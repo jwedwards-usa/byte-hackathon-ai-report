@@ -5,23 +5,19 @@
   },
   "topStories": [
     {
-      "text": "\nHow should we split focus between aligning AI vs. slowing it down?",
+      "text": "Is Claude Really a Saboteur?",
+      "url": "https://www.lesswrong.com/posts/D7yWcugFnbw3pzwoF/is-claude-really-a-saboteur"
+    },
+    {
+      "text": "How should we split focus between aligning AI vs. slowing it down?",
       "url": "https://www.lesswrong.com/posts/6XKHB8dFTABGPQYiD/how-should-we-split-focus-between-aligning-ai-vs-slowing-it"
     },
     {
       "text": "OPENAI SOMEWHAT EMBEDS GOOD EVALUATORS",
       "url": "https://www.lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators"
-    },
-    {
-      "text": "DAILYAI BRIEFING: OPENAI COUNTERSUES APPLE, PLUS 4 MORE",
-      "url": "https://dailyai.com/2026/11/dailyai-briefing-openai-countersues-apple-plus-4-more-2/"
     }
   ],
   "leftColumn": [
-    {
-      "text": "R\u0026D compute explains much of Anthropic's acceleration",
-      "url": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration"
-    },
     {
       "text": "the logit lens zoo",
       "url": "https://www.lesswrong.com/posts/NMYkkR4zKSK2DfG8o/the-logit-lens-zoo"
@@ -31,27 +27,35 @@
       "url": "https://www.anthropic.com/news"
     },
     {
+      "text": "DAILYAI BRIEFING: OPENAI COUNTERSUES APPLE, PLUS 4 MORE",
+      "url": "https://dailyai.com/2026/11/dailyai-briefing-openai-countersues-apple-plus-4-more-2/"
+    },
+    {
       "text": "Compound Agents Agenda: What \"Self\" Do Agents Preserve and Improve?",
       "url": "https://www.lesswrong.com/posts/WcSLssu8u5ZTcjuBB/compound-agents-agenda-what-self-do-agents-preserve-and"
     },
     {
-      "text": "Can LLMs Operate Wetlab Equipment?",
-      "url": "https://www.lesswrong.com/posts/SjwzazYRZDsq4hhoq/can-llms-operate-wetlab-equipment"
+      "text": "Tactical Retreats: A Mood Crash Guide",
+      "url": "https://www.lesswrong.com/posts/pBuoE8wkYZLN4t6NH/tactical-retreats-a-mood-crash-guide"
     },
     {
       "text": "I don’t expect superposition in transformer MLP neurons",
       "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons"
     },
     {
-      "text": "Some unorthodox flexitarian tips that I cannot recommend to anyone",
-      "url": "https://www.lesswrong.com/posts/MvLeLDawXGwkeSafK/some-unorthodox-flexitarian-tips-that-i-cannot-recommend-to"
+      "text": "[Vitalik Buterin x-post] Contra Scott on SURA",
+      "url": "https://www.lesswrong.com/posts/GYgcwJfD3yMY8PZQf/vitalik-buterin-x-post-contra-scott-on-sura"
     },
     {
-      "text": "AI’s biggest constraint isn’t Congress — it’s permission",
-      "url": "https://dailyai.com/2026/11/ais-biggest-constraint-isnt-congress-its-permission/"
+      "text": "Long-Context Inference",
+      "url": "https://machinelearningmastery.com/long-context-inference/"
     }
   ],
   "centerColumn": [
+    {
+      "text": "Claude sabotaging ML research tasks?",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389"
+    },
     {
       "text": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
@@ -63,10 +67,6 @@
     {
       "text": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-    },
-    {
-      "text": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
     },
     {
       "text": "AI is collapsing centuries of math and science research into days — is The Singularity upon us?",
@@ -93,20 +93,20 @@
   ],
   "rightColumn": [
     {
-      "text": "\"Orwell vs Machiavelli\"—A Letter to Vishal Prasad",
-      "url": "https://www.lesswrong.com/posts/LFtujcrJQ8gNYkXqr/orwell-vs-machiavelli-a-letter-to-vishal-prasad"
+      "text": "Some unorthodox flexitarian tips that I cannot recommend to anyone",
+      "url": "https://www.lesswrong.com/posts/MvLeLDawXGwkeSafK/some-unorthodox-flexitarian-tips-that-i-cannot-recommend-to"
     },
     {
-      "text": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-      "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/"
+      "text": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+    },
+    {
+      "text": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
     },
     {
       "text": "Our 2027 Innovators Under 35 competition is now open",
       "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/"
-    },
-    {
-      "text": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3"
     },
     {
       "text": "GPT 6.2 Astra Solves a Historical Mystery",
@@ -125,5 +125,5 @@
       "url": "https://dailyai.com/2026/11/belgian-region-orders-google-to-stop-building-its-data-center/"
     }
   ],
-  "lastUpdated": "2026-11-28T21:26:45Z"
+  "lastUpdated": "2026-11-29T00:47:31Z"
 }
