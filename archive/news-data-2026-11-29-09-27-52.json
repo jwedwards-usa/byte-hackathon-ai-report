@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Radical but required: to regain trust, journalism should look to Wikipedia's flagship policy",
+    "url": "https://www.lesswrong.com/posts/reWjDibCtybBiaZp2/radical-but-required-to-regain-trust-journalism-should-look"
+  },
+  "topStories": [
+    {
+      "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "How could we ban RSI?",
+      "url": "https://www.lesswrong.com/posts/qcrzFfckWmYLkrvDR/how-could-we-ban-rsi"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "DAILYAI BRIEFING: OPENAI COUNTERSUES APPLE, PLUS 4 MORE",
+      "url": "https://dailyai.com/2026/11/dailyai-briefing-openai-countersues-apple-plus-4-more/"
+    },
+    {
+      "text": "Robustness check of METR’s time horizon trend",
+      "url": "https://www.lesswrong.com/posts/Z5tdetbhe33dZGtk6/robustness-check-of-metr-s-time-horizon-trend"
+    },
+    {
+      "text": "Alignment is Generalization (also, the Goldilocks Problem for Reward Hackers)",
+      "url": "https://www.lesswrong.com/posts/BCy4vWPvWgG4ZC8nS/alignment-is-generalization-also-the-goldilocks-problem-for"
+    },
+    {
+      "text": "RuneScape AI Cyber Attack - Outreach Opportunity?",
+      "url": "https://www.lesswrong.com/posts/7xmvLvEAqyReJ6F5v/runescape-ai-cyber-attack-outreach-opportunity"
+    },
+    {
+      "text": "I don’t expect superposition in transformer MLP neurons",
+      "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons"
+    },
+    {
+      "text": "When You Entered The Story",
+      "url": "https://www.lesswrong.com/posts/oakxhiyYdCpGLtWyi/when-you-entered-the-story"
+    },
+    {
+      "text": "Gemma-4 strongly privileges the coordinate basis",
+      "url": "https://www.lesswrong.com/posts/Hory9LKsE8LiWJrsQ/gemma-4-strongly-privileges-the-coordinate-basis"
+    },
+    {
+      "text": "Small posts",
+      "url": "https://www.lesswrong.com/posts/TS7GzhG2puqmEcuFT/small-posts"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Claude sabotaging ML research tasks?",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389"
+    },
+    {
+      "text": "Magi-2: A 480B Frontier Video Generation Model",
+      "url": "https://sand.ai/blog/magi-2/"
+    },
+    {
+      "text": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "text": "AI is collapsing centuries of math and science research into days — is The Singularity upon us?",
+      "url": "https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/4CYFT3kd4n55iOWg0CCja4/427c62a9cbf680f0aaf0ffed97097367/Carl_Franzen_long_shot_high_angle_cinematic_35mm_crtv_recording_bc72f26a-6214-4e7e-9b93-325ae7ab74f0__1_.png?w=1200\u0026q=80",
+        "alt": "AI is collapsing centuries of math and science research into days — is The Singularity upon us?",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "DailyAI Briefing: Japan writes AI rules for its military, plus 4 more",
+      "url": "https://dailyai.com/2026/11/dailyai-briefing-japan-writes-ai-rules-for-its-military-plus-4-more/"
+    },
+    {
+      "text": "Iranian state media’s AI video threatens Amazon, Microsoft and SpaceX",
+      "url": "https://dailyai.com/2026/11/iranian-state-medias-ai-video-threatens-amazon-microsoft-and-spacex/"
+    },
+    {
+      "text": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
+    },
+    {
+      "text": "Poland signs a $300 million Palantir deal for battlefield AI",
+      "url": "https://dailyai.com/2026/11/poland-signs-a-300-million-palantir-deal-for-battlefield-ai/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Making decisions using a simulation that includes yourself",
+      "url": "https://www.lesswrong.com/posts/5ZMxiqotaGDZjWPXd/making-decisions-using-a-simulation-that-includes-yourself"
+    },
+    {
+      "text": "Long-Context Inference",
+      "url": "https://machinelearningmastery.com/long-context-inference/"
+    },
+    {
+      "text": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+    },
+    {
+      "text": "Our 2027 Innovators Under 35 competition is now open",
+      "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/"
+    },
+    {
+      "text": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+    },
+    {
+      "text": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    },
+    {
+      "text": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+    },
+    {
+      "text": "The proof nobody could read just got 228 times smaller",
+      "url": "https://dailyai.com/2026/11/the-proof-nobody-could-read-just-got-228-times-smaller/"
+    }
+  ],
+  "lastUpdated": "2026-11-29T09:27:52Z"
+}
