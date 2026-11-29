@@ -1,69 +1,75 @@
 {
   "mainHeadline": {
-    "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    "text": "Comments on Anthropic's Strategy",
+    "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy"
   },
   "topStories": [
     {
-      "text": "Radical but required: to regain trust, journalism should look to Wikipedia's flagship policy",
-      "url": "https://www.lesswrong.com/posts/reWjDibCtybBiaZp2/radical-but-required-to-regain-trust-journalism-should-look"
+      "text": "Monthly Roundup #48: November 2026",
+      "url": "https://www.lesswrong.com/posts/N3sDqz2t7KA4QHHd9/monthly-roundup-48-november-2026"
     },
     {
-      "text": "A Mechanistic Explanation for Why You Should Do Automated Interpretabiltiy",
-      "url": "https://www.lesswrong.com/posts/W8Yendct2L9AJsbuz/a-mechanistic-explanation-for-why-you-should-do-automated"
+      "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     },
     {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
+      "text": "Reflections from Vibecheck, the formal methods hackathon",
+      "url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon"
     }
   ],
   "leftColumn": [
     {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
       "text": "How would you certify a giant bird?",
       "url": "https://www.lesswrong.com/posts/G9niZiRd65Y6gKYAi/how-would-you-certify-a-giant-bird"
+    },
+    {
+      "text": "the great consensual cuckolding",
+      "url": "https://www.lesswrong.com/posts/TArAaFBKmZRcneGAR/the-great-consensual-cuckolding"
     },
     {
       "text": "DAILYAI BRIEFING: OPENAI COUNTERSUES APPLE, PLUS 4 MORE",
       "url": "https://dailyai.com/2026/11/dailyai-briefing-openai-countersues-apple-plus-4-more/"
     },
     {
+      "text": "HOW AND WHY METAGAMING MIGHT INCREASE THROUGHOUT RL",
+      "url": "https://www.lesswrong.com/posts/MwEhKTtQx9D3zF6zf/how-and-why-metagaming-might-increase-throughout-rl"
+    },
+    {
+      "text": "Spectral imaging through time – Elad Orbach",
+      "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/"
+    }
+  ],
+  "centerColumn": [
+    {
       "text": "Why I support prosaic alignment ",
       "url": "https://www.lesswrong.com/posts/jpDva4kCBJXvRn8id/why-i-support-prosaic-alignment"
     },
     {
-      "text": "How could we ban RSI?",
-      "url": "https://www.lesswrong.com/posts/qcrzFfckWmYLkrvDR/how-could-we-ban-rsi"
+      "text": "AI judges men more harshly: Gender bias in artificial intelligence",
+      "url": "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias"
     },
     {
       "text": "Alignment is Generalization (also, the Goldilocks Problem for Reward Hackers)",
       "url": "https://www.lesswrong.com/posts/BCy4vWPvWgG4ZC8nS/alignment-is-generalization-also-the-goldilocks-problem-for"
     },
     {
-      "text": "RuneScape AI Cyber Attack - Outreach Opportunity?",
-      "url": "https://www.lesswrong.com/posts/7xmvLvEAqyReJ6F5v/runescape-ai-cyber-attack-outreach-opportunity"
-    },
-    {
-      "text": "When You Entered The Story",
-      "url": "https://www.lesswrong.com/posts/oakxhiyYdCpGLtWyi/when-you-entered-the-story"
-    }
-  ],
-  "centerColumn": [
-    {
-      "text": "Claude sabotaging ML research tasks?",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389"
+      "text": "I won't be able to avert catastrophe",
+      "url": "https://www.lesswrong.com/posts/4ooGHSFZnkHLemyPs/i-won-t-be-able-to-avert-catastrophe"
     },
     {
       "text": "Robustness check of METR’s time horizon trend",
       "url": "https://www.lesswrong.com/posts/Z5tdetbhe33dZGtk6/robustness-check-of-metr-s-time-horizon-trend"
     },
     {
-      "text": "Gemma-4 strongly privileges the coordinate basis",
-      "url": "https://www.lesswrong.com/posts/Hory9LKsE8LiWJrsQ/gemma-4-strongly-privileges-the-coordinate-basis"
-    },
-    {
       "text": "AI’s biggest constraint isn’t Congress — it’s permission",
       "url": "https://dailyai.com/2026/11/ais-biggest-constraint-isnt-congress-its-permission/"
-    },
+    }
+  ],
+  "rightColumn": [
     {
       "text": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
       "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/"
@@ -77,16 +83,6 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "DailyAI Briefing: Japan writes AI rules for its military, plus 4 more",
-      "url": "https://dailyai.com/2026/11/dailyai-briefing-japan-writes-ai-rules-for-its-military-plus-4-more/"
-    }
-  ],
-  "rightColumn": [
-    {
-      "text": "Iranian state media’s AI video threatens Amazon, Microsoft and SpaceX",
-      "url": "https://dailyai.com/2026/11/iranian-state-medias-ai-video-threatens-amazon-microsoft-and-spacex/"
     },
     {
       "text": "Long-Context Inference",
@@ -113,5 +109,5 @@
       "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
     }
   ],
-  "lastUpdated": "2026-11-29T15:32:07Z"
+  "lastUpdated": "2026-11-29T18:27:38Z"
 }
