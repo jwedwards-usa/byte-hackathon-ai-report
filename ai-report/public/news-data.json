@@ -9,22 +9,18 @@
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     },
     {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
+      "text": "Why I support prosaic alignment ",
+      "url": "https://www.lesswrong.com/posts/jpDva4kCBJXvRn8id/why-i-support-prosaic-alignment"
     },
     {
-      "text": "How could we ban RSI?",
-      "url": "https://www.lesswrong.com/posts/qcrzFfckWmYLkrvDR/how-could-we-ban-rsi"
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
     }
   ],
   "leftColumn": [
     {
       "text": "DAILYAI BRIEFING: OPENAI COUNTERSUES APPLE, PLUS 4 MORE",
       "url": "https://dailyai.com/2026/11/dailyai-briefing-openai-countersues-apple-plus-4-more/"
-    },
-    {
-      "text": "Robustness check of METR’s time horizon trend",
-      "url": "https://www.lesswrong.com/posts/Z5tdetbhe33dZGtk6/robustness-check-of-metr-s-time-horizon-trend"
     },
     {
       "text": "Alignment is Generalization (also, the Goldilocks Problem for Reward Hackers)",
@@ -43,26 +39,34 @@
       "url": "https://www.lesswrong.com/posts/oakxhiyYdCpGLtWyi/when-you-entered-the-story"
     },
     {
-      "text": "Gemma-4 strongly privileges the coordinate basis",
-      "url": "https://www.lesswrong.com/posts/Hory9LKsE8LiWJrsQ/gemma-4-strongly-privileges-the-coordinate-basis"
+      "text": "How could we ban RSI?",
+      "url": "https://www.lesswrong.com/posts/qcrzFfckWmYLkrvDR/how-could-we-ban-rsi"
     },
     {
-      "text": "Small posts",
-      "url": "https://www.lesswrong.com/posts/TS7GzhG2puqmEcuFT/small-posts"
+      "text": "Robustness check of METR’s time horizon trend",
+      "url": "https://www.lesswrong.com/posts/Z5tdetbhe33dZGtk6/robustness-check-of-metr-s-time-horizon-trend"
+    },
+    {
+      "text": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "url": "https://github.com/webbrain-one/webbrain"
     }
   ],
   "centerColumn": [
+    {
+      "text": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
+      "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/"
+    },
     {
       "text": "Claude sabotaging ML research tasks?",
       "url": "https://twitter.com/RealAstropulse/status/2126119408997466389"
     },
     {
-      "text": "Magi-2: A 480B Frontier Video Generation Model",
-      "url": "https://sand.ai/blog/magi-2/"
+      "text": "Gemma-4 strongly privileges the coordinate basis",
+      "url": "https://www.lesswrong.com/posts/Hory9LKsE8LiWJrsQ/gemma-4-strongly-privileges-the-coordinate-basis"
     },
     {
-      "text": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      "text": "Magi-2: A 480B Frontier Video Generation Model",
+      "url": "https://sand.ai/blog/magi-2/"
     },
     {
       "text": "AI is collapsing centuries of math and science research into days — is The Singularity upon us?",
@@ -85,10 +89,6 @@
     {
       "text": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
       "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
-    },
-    {
-      "text": "Poland signs a $300 million Palantir deal for battlefield AI",
-      "url": "https://dailyai.com/2026/11/poland-signs-a-300-million-palantir-deal-for-battlefield-ai/"
     }
   ],
   "rightColumn": [
@@ -101,12 +101,12 @@
       "url": "https://machinelearningmastery.com/long-context-inference/"
     },
     {
-      "text": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+      "text": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
     },
     {
-      "text": "Our 2027 Innovators Under 35 competition is now open",
-      "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/"
+      "text": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
     },
     {
       "text": "GPT 6.2 Astra Solves a Historical Mystery",
@@ -125,5 +125,5 @@
       "url": "https://dailyai.com/2026/11/the-proof-nobody-could-read-just-got-228-times-smaller/"
     }
   ],
-  "lastUpdated": "2026-11-29T09:27:52Z"
+  "lastUpdated": "2026-11-29T12:34:50Z"
 }
