@@ -1,0 +1,103 @@
+{
+  "mainHeadline": {
+    "text": "Notes from seeking advice for entering (technical) AI safety (research)",
+    "url": "https://www.lesswrong.com/posts/xdKiB7mjKshSDrohB/notes-from-seeking-advice-for-entering-technical-ai-safety"
+  },
+  "topStories": [
+    {
+      "text": "Comments on Anthropic's Strategy",
+      "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy"
+    },
+    {
+      "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "text": "Stream of Observations Assumption (SOA): a consistent anthropic probability theory that seems to avoid the paradoxes",
+      "url": "https://www.lesswrong.com/posts/T2wrZFgALd7i5DCzC/stream-of-observations-assumption-soa-a-consistent-anthropic"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Monthly Roundup #48: November 2026",
+      "url": "https://www.lesswrong.com/posts/N3sDqz2t7KA4QHHd9/monthly-roundup-48-november-2026"
+    },
+    {
+      "text": "Reflections from Vibecheck, the formal methods hackathon",
+      "url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon"
+    },
+    {
+      "text": "Ethics of Mixed Martial Arts",
+      "url": "https://www.lesswrong.com/posts/3K3vhot8sKszmP9pg/ethics-of-mixed-martial-arts"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Announcing Winners From FRI’s 2026 Imprecise Forecasting Tournament!",
+      "url": "https://www.lesswrong.com/posts/GC9iicCaByyjgruYK/announcing-winners-from-fri-s-2026-imprecise-forecasting"
+    },
+    {
+      "text": "Montani semper liberi: Mountain peoples and traditions of liberty",
+      "url": "https://www.lesswrong.com/posts/pDuot8j4sQKWYvYYK/montani-semper-liberi-mountain-peoples-and-traditions-of"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "DAILYAI BRIEFING: OPENAI COUNTERSUES APPLE, PLUS 4 MORE",
+      "url": "https://dailyai.com/2026/11/dailyai-briefing-openai-countersues-apple-plus-4-more/"
+    },
+    {
+      "text": "HOW AND WHY METAGAMING MIGHT INCREASE THROUGHOUT RL",
+      "url": "https://www.lesswrong.com/posts/MwEhKTtQx9D3zF6zf/how-and-why-metagaming-might-increase-throughout-rl"
+    },
+    {
+      "text": "GPT Sol 6.2 feels Nerfed",
+      "url": "https://taoofmac.com/space/notes/2026/11/29/1133"
+    },
+    {
+      "text": "the great consensual cuckolding",
+      "url": "https://www.lesswrong.com/posts/TArAaFBKmZRcneGAR/the-great-consensual-cuckolding"
+    },
+    {
+      "text": "Spectral imaging through time – Elad Orbach",
+      "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/"
+    },
+    {
+      "text": "AI judges men more harshly: Gender bias in artificial intelligence",
+      "url": "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "AI’s biggest constraint isn’t Congress — it’s permission",
+      "url": "https://dailyai.com/2026/11/ais-biggest-constraint-isnt-congress-its-permission/"
+    },
+    {
+      "text": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
+      "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/"
+    },
+    {
+      "text": "Long-Context Inference",
+      "url": "https://machinelearningmastery.com/long-context-inference/"
+    },
+    {
+      "text": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "text": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+    },
+    {
+      "text": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+    },
+    {
+      "text": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    }
+  ],
+  "lastUpdated": "2026-11-29T21:29:48Z"
+}
