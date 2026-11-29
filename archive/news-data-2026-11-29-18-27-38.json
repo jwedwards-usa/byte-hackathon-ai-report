@@ -1,0 +1,113 @@
+{
+  "mainHeadline": {
+    "text": "Comments on Anthropic's Strategy",
+    "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy"
+  },
+  "topStories": [
+    {
+      "text": "Monthly Roundup #48: November 2026",
+      "url": "https://www.lesswrong.com/posts/N3sDqz2t7KA4QHHd9/monthly-roundup-48-november-2026"
+    },
+    {
+      "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "text": "Reflections from Vibecheck, the formal methods hackathon",
+      "url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "How would you certify a giant bird?",
+      "url": "https://www.lesswrong.com/posts/G9niZiRd65Y6gKYAi/how-would-you-certify-a-giant-bird"
+    },
+    {
+      "text": "the great consensual cuckolding",
+      "url": "https://www.lesswrong.com/posts/TArAaFBKmZRcneGAR/the-great-consensual-cuckolding"
+    },
+    {
+      "text": "DAILYAI BRIEFING: OPENAI COUNTERSUES APPLE, PLUS 4 MORE",
+      "url": "https://dailyai.com/2026/11/dailyai-briefing-openai-countersues-apple-plus-4-more/"
+    },
+    {
+      "text": "HOW AND WHY METAGAMING MIGHT INCREASE THROUGHOUT RL",
+      "url": "https://www.lesswrong.com/posts/MwEhKTtQx9D3zF6zf/how-and-why-metagaming-might-increase-throughout-rl"
+    },
+    {
+      "text": "Spectral imaging through time – Elad Orbach",
+      "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Why I support prosaic alignment ",
+      "url": "https://www.lesswrong.com/posts/jpDva4kCBJXvRn8id/why-i-support-prosaic-alignment"
+    },
+    {
+      "text": "AI judges men more harshly: Gender bias in artificial intelligence",
+      "url": "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias"
+    },
+    {
+      "text": "Alignment is Generalization (also, the Goldilocks Problem for Reward Hackers)",
+      "url": "https://www.lesswrong.com/posts/BCy4vWPvWgG4ZC8nS/alignment-is-generalization-also-the-goldilocks-problem-for"
+    },
+    {
+      "text": "I won't be able to avert catastrophe",
+      "url": "https://www.lesswrong.com/posts/4ooGHSFZnkHLemyPs/i-won-t-be-able-to-avert-catastrophe"
+    },
+    {
+      "text": "Robustness check of METR’s time horizon trend",
+      "url": "https://www.lesswrong.com/posts/Z5tdetbhe33dZGtk6/robustness-check-of-metr-s-time-horizon-trend"
+    },
+    {
+      "text": "AI’s biggest constraint isn’t Congress — it’s permission",
+      "url": "https://dailyai.com/2026/11/ais-biggest-constraint-isnt-congress-its-permission/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
+      "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/"
+    },
+    {
+      "text": "AI is collapsing centuries of math and science research into days — is The Singularity upon us?",
+      "url": "https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/4CYFT3kd4n55iOWg0CCja4/427c62a9cbf680f0aaf0ffed97097367/Carl_Franzen_long_shot_high_angle_cinematic_35mm_crtv_recording_bc72f26a-6214-4e7e-9b93-325ae7ab74f0__1_.png?w=1200\u0026q=80",
+        "alt": "AI is collapsing centuries of math and science research into days — is The Singularity upon us?",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Long-Context Inference",
+      "url": "https://machinelearningmastery.com/long-context-inference/"
+    },
+    {
+      "text": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "text": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+    },
+    {
+      "text": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+    },
+    {
+      "text": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    },
+    {
+      "text": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+    }
+  ],
+  "lastUpdated": "2026-11-29T18:27:38Z"
+}
