@@ -19,20 +19,16 @@
   ],
   "leftColumn": [
     {
+      "text": "How could we ban RSI?",
+      "url": "https://www.lesswrong.com/posts/qcrzFfckWmYLkrvDR/how-could-we-ban-rsi"
+    },
+    {
       "text": "DAILYAI BRIEFING: OPENAI COUNTERSUES APPLE, PLUS 4 MORE",
       "url": "https://dailyai.com/2026/11/dailyai-briefing-openai-countersues-apple-plus-4-more/"
     },
     {
-      "text": "the logit lens zoo",
-      "url": "https://www.lesswrong.com/posts/NMYkkR4zKSK2DfG8o/the-logit-lens-zoo"
-    },
-    {
       "text": "I don’t expect superposition in transformer MLP neurons",
       "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons"
-    },
-    {
-      "text": "Making decisions using a simulation that includes yourself",
-      "url": "https://www.lesswrong.com/posts/5ZMxiqotaGDZjWPXd/making-decisions-using-a-simulation-that-includes-yourself"
     },
     {
       "text": "Small posts",
@@ -43,22 +39,26 @@
       "url": "https://www.lesswrong.com/posts/WLSj6cwykC8RBMfiv/cold-takes"
     },
     {
-      "text": "[Vitalik Buterin x-post] Contra Scott on SURA",
-      "url": "https://www.lesswrong.com/posts/GYgcwJfD3yMY8PZQf/vitalik-buterin-x-post-contra-scott-on-sura"
+      "text": "Gemma-4 strongly privileges the coordinate basis",
+      "url": "https://www.lesswrong.com/posts/Hory9LKsE8LiWJrsQ/gemma-4-strongly-privileges-the-coordinate-basis"
     },
     {
       "text": "Inequality \u003c\u003e Democracy \u003c\u003e ASI: Pick two",
       "url": "https://www.lesswrong.com/posts/cfkdxe32g3S7tG3oj/inequality-less-than-greater-than-democracy-less-than"
+    },
+    {
+      "text": "Making decisions using a simulation that includes yourself",
+      "url": "https://www.lesswrong.com/posts/5ZMxiqotaGDZjWPXd/making-decisions-using-a-simulation-that-includes-yourself"
     }
   ],
   "centerColumn": [
     {
-      "text": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
-      "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/"
-    },
-    {
       "text": "Claude sabotaging ML research tasks?",
       "url": "https://twitter.com/RealAstropulse/status/2126119408997466389"
+    },
+    {
+      "text": "Tactical Retreats: A Mood Crash Guide",
+      "url": "https://www.lesswrong.com/posts/pBuoE8wkYZLN4t6NH/tactical-retreats-a-mood-crash-guide"
     },
     {
       "text": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -93,8 +93,12 @@
   ],
   "rightColumn": [
     {
-      "text": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+      "text": "DUTCH GROUPS ASK COURT TO HALT SALES OF META’S AI GLASSES",
+      "url": "https://dailyai.com/2026/11/dutch-groups-ask-court-to-halt-sales-of-metas-ai-glasses/"
+    },
+    {
+      "text": "Long-Context Inference",
+      "url": "https://machinelearningmastery.com/long-context-inference/"
     },
     {
       "text": "datasette-charts 0.4a0",
@@ -113,17 +117,13 @@
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
     },
     {
+      "text": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+    },
+    {
       "text": "The proof nobody could read just got 228 times smaller",
       "url": "https://dailyai.com/2026/11/the-proof-nobody-could-read-just-got-228-times-smaller/"
-    },
-    {
-      "text": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
-    },
-    {
-      "text": "Belgian region orders Google to stop building its data center",
-      "url": "https://dailyai.com/2026/11/belgian-region-orders-google-to-stop-building-its-data-center/"
     }
   ],
-  "lastUpdated": "2026-11-29T03:27:32Z"
+  "lastUpdated": "2026-11-29T06:31:54Z"
 }
