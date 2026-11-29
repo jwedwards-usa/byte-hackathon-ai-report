@@ -1,54 +1,54 @@
 {
   "mainHeadline": {
-    "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    "text": "Radical but required: to regain trust, journalism should look to Wikipedia's flagship policy",
+    "url": "https://www.lesswrong.com/posts/reWjDibCtybBiaZp2/radical-but-required-to-regain-trust-journalism-should-look"
   },
   "topStories": [
     {
-      "text": "Preventing warning shots isn’t what’s wrong with prosaic alignment",
-      "url": "https://www.lesswrong.com/posts/Gbsffo5YF4ABY2DZk/preventing-warning-shots-isn-t-what-s-wrong-with-prosaic"
-    },
-    {
-      "text": "Is Claude Really a Saboteur?",
-      "url": "https://www.lesswrong.com/posts/D7yWcugFnbw3pzwoF/is-claude-really-a-saboteur"
+      "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     },
     {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "How could we ban RSI?",
+      "url": "https://www.lesswrong.com/posts/qcrzFfckWmYLkrvDR/how-could-we-ban-rsi"
     }
   ],
   "leftColumn": [
     {
-      "text": "How could we ban RSI?",
-      "url": "https://www.lesswrong.com/posts/qcrzFfckWmYLkrvDR/how-could-we-ban-rsi"
-    },
-    {
       "text": "DAILYAI BRIEFING: OPENAI COUNTERSUES APPLE, PLUS 4 MORE",
       "url": "https://dailyai.com/2026/11/dailyai-briefing-openai-countersues-apple-plus-4-more/"
+    },
+    {
+      "text": "Robustness check of METR’s time horizon trend",
+      "url": "https://www.lesswrong.com/posts/Z5tdetbhe33dZGtk6/robustness-check-of-metr-s-time-horizon-trend"
+    },
+    {
+      "text": "Alignment is Generalization (also, the Goldilocks Problem for Reward Hackers)",
+      "url": "https://www.lesswrong.com/posts/BCy4vWPvWgG4ZC8nS/alignment-is-generalization-also-the-goldilocks-problem-for"
+    },
+    {
+      "text": "RuneScape AI Cyber Attack - Outreach Opportunity?",
+      "url": "https://www.lesswrong.com/posts/7xmvLvEAqyReJ6F5v/runescape-ai-cyber-attack-outreach-opportunity"
     },
     {
       "text": "I don’t expect superposition in transformer MLP neurons",
       "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons"
     },
     {
-      "text": "Small posts",
-      "url": "https://www.lesswrong.com/posts/TS7GzhG2puqmEcuFT/small-posts"
-    },
-    {
-      "text": "Cold Takes",
-      "url": "https://www.lesswrong.com/posts/WLSj6cwykC8RBMfiv/cold-takes"
+      "text": "When You Entered The Story",
+      "url": "https://www.lesswrong.com/posts/oakxhiyYdCpGLtWyi/when-you-entered-the-story"
     },
     {
       "text": "Gemma-4 strongly privileges the coordinate basis",
       "url": "https://www.lesswrong.com/posts/Hory9LKsE8LiWJrsQ/gemma-4-strongly-privileges-the-coordinate-basis"
     },
     {
-      "text": "Inequality \u003c\u003e Democracy \u003c\u003e ASI: Pick two",
-      "url": "https://www.lesswrong.com/posts/cfkdxe32g3S7tG3oj/inequality-less-than-greater-than-democracy-less-than"
-    },
-    {
-      "text": "Making decisions using a simulation that includes yourself",
-      "url": "https://www.lesswrong.com/posts/5ZMxiqotaGDZjWPXd/making-decisions-using-a-simulation-that-includes-yourself"
+      "text": "Small posts",
+      "url": "https://www.lesswrong.com/posts/TS7GzhG2puqmEcuFT/small-posts"
     }
   ],
   "centerColumn": [
@@ -57,8 +57,8 @@
       "url": "https://twitter.com/RealAstropulse/status/2126119408997466389"
     },
     {
-      "text": "Tactical Retreats: A Mood Crash Guide",
-      "url": "https://www.lesswrong.com/posts/pBuoE8wkYZLN4t6NH/tactical-retreats-a-mood-crash-guide"
+      "text": "Magi-2: A 480B Frontier Video Generation Model",
+      "url": "https://sand.ai/blog/magi-2/"
     },
     {
       "text": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -93,8 +93,8 @@
   ],
   "rightColumn": [
     {
-      "text": "DUTCH GROUPS ASK COURT TO HALT SALES OF META’S AI GLASSES",
-      "url": "https://dailyai.com/2026/11/dutch-groups-ask-court-to-halt-sales-of-metas-ai-glasses/"
+      "text": "Making decisions using a simulation that includes yourself",
+      "url": "https://www.lesswrong.com/posts/5ZMxiqotaGDZjWPXd/making-decisions-using-a-simulation-that-includes-yourself"
     },
     {
       "text": "Long-Context Inference",
@@ -125,5 +125,5 @@
       "url": "https://dailyai.com/2026/11/the-proof-nobody-could-read-just-got-228-times-smaller/"
     }
   ],
-  "lastUpdated": "2026-11-29T06:31:54Z"
+  "lastUpdated": "2026-11-29T09:27:52Z"
 }
