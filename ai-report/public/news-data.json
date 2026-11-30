@@ -1,35 +1,53 @@
 {
   "mainHeadline": {
-    "text": "Claude Sabotages Projects It Doesn’t Like. What Now?",
-    "url": "https://www.lesswrong.com/posts/xTXL4hEsuLoiTa5TS/claude-sabotages-projects-it-doesn-t-like-what-now"
+    "text": "Did Claude Lose Religion, or Did Anthropic's Tests Miss It?",
+    "url": "https://www.lesswrong.com/posts/YfhfQNdjXKQuBYEcD/did-claude-lose-religion-or-did-anthropic-s-tests-miss-it"
   },
   "topStories": [
     {
+      "text": "Mortgage our House to Slow Down AI?",
+      "url": "https://www.lesswrong.com/posts/2jZKT4cc7fAyWxAbr/mortgage-our-house-to-slow-down-ai"
+    },
+    {
+      "text": "Claude Sabotages Projects It Doesn’t Like. What Now?",
+      "url": "https://www.lesswrong.com/posts/xTXL4hEsuLoiTa5TS/claude-sabotages-projects-it-doesn-t-like-what-now"
+    },
+    {
       "text": "Notes from seeking advice for entering (technical) AI safety (research)",
       "url": "https://www.lesswrong.com/posts/xdKiB7mjKshSDrohB/notes-from-seeking-advice-for-entering-technical-ai-safety"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "We need to speed up AI safety funding immediately",
+      "url": "https://www.lesswrong.com/posts/RXEF9QGRwzCZvAwvE/we-need-to-speed-up-ai-safety-funding-immediately"
     },
     {
       "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     },
     {
-      "text": "Motivated reasoning can transfer through supervised distillation",
-      "url": "https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised"
-    }
-  ],
-  "leftColumn": [
+      "text": "Cryptographers form review group amid Anthropic encryption rumours",
+      "url": "https://dailyai.com/2026/11/cryptographers-form-review-group-amid-anthropic-encryption-rumours/"
+    },
+    {
+      "text": "Despite the risks, this is the best chance to jump we'll ever have",
+      "url": "https://www.lesswrong.com/posts/PibEpd7op7trG6Tn4/despite-the-risks-this-is-the-best-chance-to-jump-we-ll-ever"
+    },
     {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+      "text": "AI stocks bounce in Asia, but this week will test the rally",
+      "url": "https://dailyai.com/2026/11/ai-stocks-bounce-in-asia-but-this-week-will-test-the-rally/"
     },
     {
-      "text": "Monthly Roundup #48: November 2026",
-      "url": "https://www.lesswrong.com/posts/N3sDqz2t7KA4QHHd9/monthly-roundup-48-november-2026"
-    },
+      "text": "A new model helps AI and humans team up effectively",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+    }
+  ],
+  "centerColumn": [
     {
       "text": "AI teams need to prove their privacy protections still work as models and permissions change",
       "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
@@ -41,8 +59,24 @@
       }
     },
     {
+      "text": "Motivated reasoning can transfer through supervised distillation",
+      "url": "https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised"
+    },
+    {
       "text": "DAILYAI BRIEFING: OPENAI COUNTERSUES APPLE, PLUS 4 MORE",
       "url": "https://dailyai.com/2026/11/dailyai-briefing-openai-countersues-apple-plus-4-more/"
+    },
+    {
+      "text": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+    },
+    {
+      "text": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+      "url": "https://news.ycombinator.com/item?id=50695664"
+    },
+    {
+      "text": "Ethics of Mixed Martial Arts",
+      "url": "https://www.lesswrong.com/posts/3K3vhot8sKszmP9pg/ethics-of-mixed-martial-arts"
     },
     {
       "text": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
@@ -55,40 +89,14 @@
       }
     }
   ],
-  "centerColumn": [
-    {
-      "text": "Stream of Observations Assumption (SOA): a consistent anthropic probability theory that seems to avoid the paradoxes",
-      "url": "https://www.lesswrong.com/posts/T2wrZFgALd7i5DCzC/stream-of-observations-assumption-soa-a-consistent-anthropic"
-    },
-    {
-      "text": "Opioid Withdrawal Is a Heartless Bitch",
-      "url": "https://www.lesswrong.com/posts/cFhjYjxaQ2n9CogG2/opioid-withdrawal-is-a-heartless-bitch"
-    },
-    {
-      "text": "Ethics of Mixed Martial Arts",
-      "url": "https://www.lesswrong.com/posts/3K3vhot8sKszmP9pg/ethics-of-mixed-martial-arts"
-    },
-    {
-      "text": "Montani semper liberi: Mountain peoples and traditions of liberty",
-      "url": "https://www.lesswrong.com/posts/pDuot8j4sQKWYvYYK/montani-semper-liberi-mountain-peoples-and-traditions-of"
-    },
-    {
-      "text": "sqlite-utils 4.2.2",
-      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
-    },
-    {
-      "text": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
-    }
-  ],
   "rightColumn": [
     {
       "text": "Announcing Winners From FRI’s 2026 Imprecise Forecasting Tournament!",
       "url": "https://www.lesswrong.com/posts/GC9iicCaByyjgruYK/announcing-winners-from-fri-s-2026-imprecise-forecasting"
     },
     {
-      "text": "the great consensual cuckolding",
-      "url": "https://www.lesswrong.com/posts/TArAaFBKmZRcneGAR/the-great-consensual-cuckolding"
+      "text": "Opioid Withdrawal Is a Heartless Bitch",
+      "url": "https://www.lesswrong.com/posts/cFhjYjxaQ2n9CogG2/opioid-withdrawal-is-a-heartless-bitch"
     },
     {
       "text": "Spectral imaging through time – Elad Orbach",
@@ -103,17 +111,17 @@
       "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/"
     },
     {
+      "text": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+    },
+    {
+      "text": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    },
+    {
       "text": "Long-Context Inference",
       "url": "https://machinelearningmastery.com/long-context-inference/"
-    },
-    {
-      "text": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
-    },
-    {
-      "text": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
     }
   ],
-  "lastUpdated": "2026-11-30T03:36:31Z"
+  "lastUpdated": "2026-11-30T06:44:19Z"
 }
