@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+    "url": "https://arxiv.org/abs/2611.36697"
+  },
+  "topStories": [
+    {
+      "text": "Sunlight Fund: for fast AI safety grants",
+      "url": "https://www.lesswrong.com/posts/wo4GrwfoKZqXAaFx4/sunlight-fund-for-fast-ai-safety-grants"
+    },
+    {
+      "text": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
+      "url": "https://arxiv.org/abs/2611.34956"
+    },
+    {
+      "text": "Using influence functions to find post-training data responsible for reward hacking",
+      "url": "https://www.lesswrong.com/posts/9vs986rneqcN7Avam/using-influence-functions-to-find-post-training-data-1"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Safety-case-based pacing is not the right way to pace right now",
+      "url": "https://www.lesswrong.com/posts/WdXReKtDwu4dyALwY/safety-case-based-pacing-is-not-the-right-way-to-pace-right"
+    },
+    {
+      "text": "Freedom and Animal Welfare",
+      "url": "https://www.lesswrong.com/posts/MxH9Jj7brDzE63brm/freedom-and-animal-welfare"
+    },
+    {
+      "text": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+    },
+    {
+      "text": "Anthropic pushes back training of its next model to January",
+      "url": "https://dailyai.com/2026/11/anthropic-pushes-back-training-of-its-next-model-to-january/"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI fights India’s copyright reach, plus 4 more",
+      "url": "https://dailyai.com/2026/11/dailyai-briefing-openai-fights-indias-copyright-reach-plus-4-more/"
+    },
+    {
+      "text": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+    },
+    {
+      "text": "GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity",
+      "url": "https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/"
+    },
+    {
+      "text": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "url": "https://arxiv.org/abs/2611.37936"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "When Does Blockwise Additivity Break? Diagnosing and Repairing the Additive Assumption in Distillation-Based Architecture Search",
+      "url": "https://arxiv.org/abs/2611.07487"
+    },
+    {
+      "text": "Spatio-Temporal Pruning for Compressed Spiking Large Language Models",
+      "url": "https://arxiv.org/abs/2508.20122"
+    },
+    {
+      "text": "RAID: A benchmark dataset for testing the adversarial robustness of AI-generated image detectors",
+      "url": "https://arxiv.org/abs/2506.03988"
+    },
+    {
+      "text": "Scheduling in Queueing Systems with Uncertain and Evolving Holding Costs",
+      "url": "https://arxiv.org/abs/2505.21331"
+    },
+    {
+      "text": "Synthetic Stimuli, Real Gains: Rethinking VLM Fine-Tuning Through Fully Controlled Data Generation",
+      "url": "https://arxiv.org/abs/2511.11440"
+    },
+    {
+      "text": "Tiny Recursive Message Passing",
+      "url": "https://arxiv.org/abs/2610.18649"
+    },
+    {
+      "text": "Remembering a Number Without Revealing It: Why Chat and Voice Assistants Cannot Host Bulls-and-Cows and a Commit-Score-Reveal Fix",
+      "url": "https://arxiv.org/abs/2611.36717"
+    },
+    {
+      "text": "Assessing LLM Program Reasoning through Equivalence Proofs",
+      "url": "https://arxiv.org/abs/2611.36678"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "On the Low Rank Theory of Data Shapley: A Kernel Perspective",
+      "url": "https://arxiv.org/abs/2611.36228"
+    },
+    {
+      "text": "Debiasing Without Protected Attributes: Latent Concept Erasure from Textual Profiles",
+      "url": "https://arxiv.org/abs/2606.12088"
+    },
+    {
+      "text": "One Adapter, One Pass: Are Modular Adapters Necessary for Class-Incremental Learning?",
+      "url": "https://arxiv.org/abs/2611.36251"
+    },
+    {
+      "text": "Task Singular Vectors go Functional: Model Merging in the Data Metric",
+      "url": "https://arxiv.org/abs/2611.35082"
+    },
+    {
+      "text": "Beyond Clean Data: Robust Test-Time Adaptation on Noisy Time-Series Streams",
+      "url": "https://arxiv.org/abs/2611.35072"
+    },
+    {
+      "text": "BRepJEPA: Predictive Self-Supervised Learning on Heterogeneous B-Rep Graphs",
+      "url": "https://arxiv.org/abs/2611.35067"
+    },
+    {
+      "text": "Dual-Confidence Contrastive Decoding for Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2607.00570"
+    },
+    {
+      "text": "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
+      "url": "https://arxiv.org/abs/2611.35059"
+    }
+  ],
+  "lastUpdated": "2026-11-30T18:33:57Z"
+}
