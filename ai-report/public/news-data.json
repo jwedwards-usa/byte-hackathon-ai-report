@@ -5,26 +5,32 @@
   },
   "topStories": [
     {
-      "text": "Sunlight Fund: for fast AI safety grants",
-      "url": "https://www.lesswrong.com/posts/wo4GrwfoKZqXAaFx4/sunlight-fund-for-fast-ai-safety-grants"
+      "text": "In the foothills of handover",
+      "url": "https://www.lesswrong.com/posts/88jDqHLyYtSrbbdfe/in-the-foothills-of-handover"
+    },
+    {
+      "text": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
     },
     {
       "text": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
       "url": "https://arxiv.org/abs/2611.34956"
-    },
-    {
-      "text": "Using influence functions to find post-training data responsible for reward hacking",
-      "url": "https://www.lesswrong.com/posts/9vs986rneqcN7Avam/using-influence-functions-to-find-post-training-data-1"
     }
   ],
   "leftColumn": [
     {
-      "text": "Safety-case-based pacing is not the right way to pace right now",
-      "url": "https://www.lesswrong.com/posts/WdXReKtDwu4dyALwY/safety-case-based-pacing-is-not-the-right-way-to-pace-right"
+      "text": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
+      "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2wtyS27w8LjBCwVp9uKU4B/fe76cf67dd798cf4a8eca33e1d81569e/Dario-s_Atompunk_Signal_Lab.png?w=1200\u0026q=80",
+        "alt": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
+        "width": 600,
+        "height": 400
+      }
     },
     {
-      "text": "Freedom and Animal Welfare",
-      "url": "https://www.lesswrong.com/posts/MxH9Jj7brDzE63brm/freedom-and-animal-welfare"
+      "text": "Sunlight Fund: for fast AI safety grants",
+      "url": "https://www.lesswrong.com/posts/wo4GrwfoKZqXAaFx4/sunlight-fund-for-fast-ai-safety-grants"
     },
     {
       "text": "Here’s what you need to know about AI’s potential threat to encryption",
@@ -39,85 +45,85 @@
       "url": "https://dailyai.com/2026/11/dailyai-briefing-openai-fights-indias-copyright-reach-plus-4-more/"
     },
     {
-      "text": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
-    },
-    {
-      "text": "GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity",
-      "url": "https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/"
-    },
-    {
       "text": "Bench the Weights: Can AI Agents Debug Neural Networks?",
       "url": "https://arxiv.org/abs/2611.37936"
+    },
+    {
+      "text": "ADD-Net+: A Leakage-Free and Explainable Deep Learning Framework for Alzheimer's Disease Staging from MRI",
+      "url": "https://arxiv.org/abs/2611.35032"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
     }
   ],
   "centerColumn": [
     {
-      "text": "When Does Blockwise Additivity Break? Diagnosing and Repairing the Additive Assumption in Distillation-Based Architecture Search",
-      "url": "https://arxiv.org/abs/2611.07487"
+      "text": "XPhysICS: Cross-Physical-Domain Threat Grounding for Industrial Control Systems Security",
+      "url": "https://arxiv.org/abs/2609.30805"
     },
     {
-      "text": "Spatio-Temporal Pruning for Compressed Spiking Large Language Models",
-      "url": "https://arxiv.org/abs/2508.20122"
+      "text": "ExtremePhysBench: Do AI Weather Models Capture the Physical Structure of Extreme Weather Events?",
+      "url": "https://arxiv.org/abs/2611.35005"
     },
     {
-      "text": "RAID: A benchmark dataset for testing the adversarial robustness of AI-generated image detectors",
-      "url": "https://arxiv.org/abs/2506.03988"
+      "text": "Explainable AI for Olympic Medal Prediction: A Two-Level Framework for Temporal Generalization and Sport-Specific Advantage",
+      "url": "https://arxiv.org/abs/2611.37081"
     },
     {
-      "text": "Scheduling in Queueing Systems with Uncertain and Evolving Holding Costs",
-      "url": "https://arxiv.org/abs/2505.21331"
+      "text": "A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack",
+      "url": "https://arxiv.org/abs/2611.35031"
     },
     {
-      "text": "Synthetic Stimuli, Real Gains: Rethinking VLM Fine-Tuning Through Fully Controlled Data Generation",
-      "url": "https://arxiv.org/abs/2511.11440"
+      "text": "Customer Segmentation and Purchase Prediction Using Explainable AI",
+      "url": "https://arxiv.org/abs/2611.35373"
     },
     {
-      "text": "Tiny Recursive Message Passing",
-      "url": "https://arxiv.org/abs/2610.18649"
+      "text": "Short-term load forecasting under EU-AI Act Requirements in Safety-Critical Environments: Results from a 41-day live challenge on the aggregated German transmission-grid load",
+      "url": "https://arxiv.org/abs/2608.05018"
     },
     {
-      "text": "Remembering a Number Without Revealing It: Why Chat and Voice Assistants Cannot Host Bulls-and-Cows and a Commit-Score-Reveal Fix",
-      "url": "https://arxiv.org/abs/2611.36717"
+      "text": "Attention Function as an Intrinsic Inductive Bias: How Models' Behavior Diverges in Novel Contexts",
+      "url": "https://arxiv.org/abs/2609.39188"
     },
     {
-      "text": "Assessing LLM Program Reasoning through Equivalence Proofs",
-      "url": "https://arxiv.org/abs/2611.36678"
+      "text": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
+      "url": "https://arxiv.org/abs/2611.35247"
     }
   ],
   "rightColumn": [
     {
-      "text": "On the Low Rank Theory of Data Shapley: A Kernel Perspective",
-      "url": "https://arxiv.org/abs/2611.36228"
+      "text": "Patient Journey Insight Benchmark: Synthetic Longitudinal Records for Cross-Note Clinical Reasoning",
+      "url": "https://arxiv.org/abs/2611.36337"
     },
     {
-      "text": "Debiasing Without Protected Attributes: Latent Concept Erasure from Textual Profiles",
-      "url": "https://arxiv.org/abs/2606.12088"
+      "text": "When Data Selection Pays for Itself: Fixed-Budget Value, Evidence, and What to Test Next",
+      "url": "https://arxiv.org/abs/2611.36110"
     },
     {
-      "text": "One Adapter, One Pass: Are Modular Adapters Necessary for Class-Incremental Learning?",
-      "url": "https://arxiv.org/abs/2611.36251"
+      "text": "Greedy Resource Allocation for Online Estimation of Independent Bernoulli Processes",
+      "url": "https://arxiv.org/abs/2611.36123"
     },
     {
-      "text": "Task Singular Vectors go Functional: Model Merging in the Data Metric",
-      "url": "https://arxiv.org/abs/2611.35082"
+      "text": "Token-Level Credit Assignment via In-Context Value Learning",
+      "url": "https://arxiv.org/abs/2611.35388"
     },
     {
-      "text": "Beyond Clean Data: Robust Test-Time Adaptation on Noisy Time-Series Streams",
-      "url": "https://arxiv.org/abs/2611.35072"
+      "text": "Variational Mode Decomposition as Weighted Fuzzy $c$-Means",
+      "url": "https://arxiv.org/abs/2611.36138"
     },
     {
-      "text": "BRepJEPA: Predictive Self-Supervised Learning on Heterogeneous B-Rep Graphs",
-      "url": "https://arxiv.org/abs/2611.35067"
+      "text": "PixLUT: Nanosecond ImageNet Classification with LUT-based Convolutional Architectures on Pure FPGA Fabric",
+      "url": "https://arxiv.org/abs/2611.36160"
     },
     {
-      "text": "Dual-Confidence Contrastive Decoding for Retrieval-Augmented Generation",
-      "url": "https://arxiv.org/abs/2607.00570"
+      "text": "Data-Augmented State-Space Modelling for Fertiliser-Aware Decision Support in Precision Agricultural Automation",
+      "url": "https://arxiv.org/abs/2611.35357"
     },
     {
-      "text": "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
-      "url": "https://arxiv.org/abs/2611.35059"
+      "text": "EnRealWorld: 4D World Creation as Agentic Engineering",
+      "url": "https://arxiv.org/abs/2611.36327"
     }
   ],
-  "lastUpdated": "2026-11-30T18:33:57Z"
+  "lastUpdated": "2026-11-30T21:31:11Z"
 }
