@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+    "url": "https://arxiv.org/abs/2611.36697"
+  },
+  "topStories": [
+    {
+      "text": "Anchoring and removing an inferred concept in a transformer",
+      "url": "https://www.lesswrong.com/posts/vHseiM5wgnJkD9gNw/anchoring-and-removing-an-inferred-concept-in-a-transformer"
+    },
+    {
+      "text": "Did Claude Lose Religion, or Did Anthropic's Tests Miss It?",
+      "url": "https://www.lesswrong.com/posts/YfhfQNdjXKQuBYEcD/did-claude-lose-religion-or-did-anthropic-s-tests-miss-it"
+    },
+    {
+      "text": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
+      "url": "https://arxiv.org/abs/2611.34956"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "text": "My Experience Self-Studying The ARENA Program ",
+      "url": "https://www.lesswrong.com/posts/eXkZGegHJoDjygJii/my-experience-self-studying-the-arena-program"
+    },
+    {
+      "text": "We Gave Five AIs a Robot, a Package and a Gun",
+      "url": "https://www.lesswrong.com/posts/Gh7u4dgeS5kqwysia/we-gave-five-ais-a-robot-a-package-and-a-gun"
+    },
+    {
+      "text": "Three AI deadlines hit developers today and tomorrow",
+      "url": "https://dailyai.com/2026/11/three-ai-deadlines-hit-developers-today-and-tomorrow/"
+    },
+    {
+      "text": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "url": "https://arxiv.org/abs/2611.37936"
+    },
+    {
+      "text": "ADD-Net+: A Leakage-Free and Explainable Deep Learning Framework for Alzheimer's Disease Staging from MRI",
+      "url": "https://arxiv.org/abs/2611.35032"
+    },
+    {
+      "text": "We need to speed up AI safety funding immediately",
+      "url": "https://www.lesswrong.com/posts/RXEF9QGRwzCZvAwvE/we-need-to-speed-up-ai-safety-funding-immediately"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+      "url": "https://arxiv.org/abs/2611.36464"
+    },
+    {
+      "text": "What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models",
+      "url": "https://arxiv.org/abs/2611.35605"
+    },
+    {
+      "text": "Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU",
+      "url": "https://arxiv.org/abs/2611.35587"
+    },
+    {
+      "text": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "url": "https://arxiv.org/abs/2611.35375"
+    },
+    {
+      "text": "Limits of Per-Group Privacy Gates for Synthetic Tables: Sample-Size Floors, Pooled Masking, and Three Failed Specifications",
+      "url": "https://arxiv.org/abs/2611.35410"
+    },
+    {
+      "text": "Diagnosing source-nested label confounding in pooled biological data",
+      "url": "https://arxiv.org/abs/2611.35330"
+    },
+    {
+      "text": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
+      "url": "https://arxiv.org/abs/2611.35534"
+    },
+    {
+      "text": "How Good Are Coding Agents at Automatic Algorithm Design?",
+      "url": "https://arxiv.org/abs/2611.36339"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Learning Sparse Finite Element Operators on Graphs",
+      "url": "https://arxiv.org/abs/2611.35298"
+    },
+    {
+      "text": "GRISP: Guided Recurrent IRI Selection over SPARQL Skeletons",
+      "url": "https://arxiv.org/abs/2604.21133"
+    },
+    {
+      "text": "Federated Agentic RAG for Service Policy Consultation",
+      "url": "https://arxiv.org/abs/2611.35738"
+    },
+    {
+      "text": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "url": "https://arxiv.org/abs/2611.37375"
+    },
+    {
+      "text": "Which population does a benchmark ranking describe?",
+      "url": "https://arxiv.org/abs/2611.36400"
+    },
+    {
+      "text": "Post-Hoc Critic Comparison and Adaptive Routing via Split-Point Analysis for Offline Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2611.35248"
+    },
+    {
+      "text": "CEFIRA: Modular Correlation-Aware Ensemble for VNF Performance Forecasting in Computing Continuum",
+      "url": "https://arxiv.org/abs/2611.36441"
+    },
+    {
+      "text": "Candidate-Set Sensitivity of Proximal Pessimistic Policy Selection",
+      "url": "https://arxiv.org/abs/2611.36443"
+    }
+  ],
+  "lastUpdated": "2026-11-30T12:40:19Z"
+}

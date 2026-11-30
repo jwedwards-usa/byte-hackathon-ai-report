@@ -5,19 +5,35 @@
   },
   "topStories": [
     {
+      "text": "Anchoring and removing an inferred concept in a transformer",
+      "url": "https://www.lesswrong.com/posts/vHseiM5wgnJkD9gNw/anchoring-and-removing-an-inferred-concept-in-a-transformer"
+    },
+    {
       "text": "Did Claude Lose Religion, or Did Anthropic's Tests Miss It?",
       "url": "https://www.lesswrong.com/posts/YfhfQNdjXKQuBYEcD/did-claude-lose-religion-or-did-anthropic-s-tests-miss-it"
     },
     {
       "text": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
       "url": "https://arxiv.org/abs/2611.34956"
-    },
-    {
-      "text": "Mortgage our House to Slow Down AI?",
-      "url": "https://www.lesswrong.com/posts/2jZKT4cc7fAyWxAbr/mortgage-our-house-to-slow-down-ai"
     }
   ],
   "leftColumn": [
+    {
+      "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "text": "My Experience Self-Studying The ARENA Program ",
+      "url": "https://www.lesswrong.com/posts/eXkZGegHJoDjygJii/my-experience-self-studying-the-arena-program"
+    },
+    {
+      "text": "We Gave Five AIs a Robot, a Package and a Gun",
+      "url": "https://www.lesswrong.com/posts/Gh7u4dgeS5kqwysia/we-gave-five-ais-a-robot-a-package-and-a-gun"
+    },
+    {
+      "text": "Three AI deadlines hit developers today and tomorrow",
+      "url": "https://dailyai.com/2026/11/three-ai-deadlines-hit-developers-today-and-tomorrow/"
+    },
     {
       "text": "Bench the Weights: Can AI Agents Debug Neural Networks?",
       "url": "https://arxiv.org/abs/2611.37936"
@@ -31,93 +47,77 @@
       "url": "https://www.lesswrong.com/posts/RXEF9QGRwzCZvAwvE/we-need-to-speed-up-ai-safety-funding-immediately"
     },
     {
-      "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-    },
-    {
-      "text": "My Experience Self-Studying The ARENA Program ",
-      "url": "https://www.lesswrong.com/posts/eXkZGegHJoDjygJii/my-experience-self-studying-the-arena-program"
-    },
-    {
-      "text": "Constrained Decoding of Diffusion LLMs with Context-Free Grammars",
-      "url": "https://arxiv.org/abs/2508.10111"
-    },
-    {
-      "text": "Physics-Informed Stochastic Configuration Machine: A Backpropagation-Free Neural Network with Fast Training involving Nonlinear Differential Equations",
-      "url": "https://arxiv.org/abs/2608.26549"
-    },
-    {
-      "text": "How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models",
-      "url": "https://arxiv.org/abs/2611.36676"
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
     }
   ],
   "centerColumn": [
     {
-      "text": "SMOTE 25 Years of Magic: What Has Been Done, What the Evidence Shows, and Whom It Reached",
-      "url": "https://arxiv.org/abs/2611.34511"
+      "text": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+      "url": "https://arxiv.org/abs/2611.36464"
     },
     {
-      "text": "XPhysICS: Cross-Physical-Domain Threat Grounding for Industrial Control Systems Security",
-      "url": "https://arxiv.org/abs/2609.30805"
+      "text": "What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models",
+      "url": "https://arxiv.org/abs/2611.35605"
     },
     {
-      "text": "LegalScope: Measuring Exam-to-Case Transfer in LLM Legal Reasoning",
-      "url": "https://arxiv.org/abs/2611.35671"
+      "text": "Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU",
+      "url": "https://arxiv.org/abs/2611.35587"
     },
     {
-      "text": "When Does Blockwise Additivity Break? Diagnosing and Repairing the Additive Assumption in Distillation-Based Architecture Search",
-      "url": "https://arxiv.org/abs/2611.07487"
+      "text": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "url": "https://arxiv.org/abs/2611.35375"
     },
     {
-      "text": "Customer Segmentation and Purchase Prediction Using Explainable AI",
-      "url": "https://arxiv.org/abs/2611.35373"
+      "text": "Limits of Per-Group Privacy Gates for Synthetic Tables: Sample-Size Floors, Pooled Masking, and Three Failed Specifications",
+      "url": "https://arxiv.org/abs/2611.35410"
     },
     {
-      "text": "Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost",
-      "url": "https://arxiv.org/abs/2611.35121"
+      "text": "Diagnosing source-nested label confounding in pooled biological data",
+      "url": "https://arxiv.org/abs/2611.35330"
     },
     {
-      "text": "Cross-Scale Latent Predictive Pretraining for Whole-Slide Images",
-      "url": "https://arxiv.org/abs/2611.35136"
+      "text": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
+      "url": "https://arxiv.org/abs/2611.35534"
     },
     {
-      "text": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
-      "url": "https://arxiv.org/abs/2611.35539"
+      "text": "How Good Are Coding Agents at Automatic Algorithm Design?",
+      "url": "https://arxiv.org/abs/2611.36339"
     }
   ],
   "rightColumn": [
     {
-      "text": "How to track your tangent space: the geometry of the linear representation hypothesis",
-      "url": "https://arxiv.org/abs/2611.34986"
+      "text": "Learning Sparse Finite Element Operators on Graphs",
+      "url": "https://arxiv.org/abs/2611.35298"
     },
     {
       "text": "GRISP: Guided Recurrent IRI Selection over SPARQL Skeletons",
       "url": "https://arxiv.org/abs/2604.21133"
     },
     {
-      "text": "Temporary Adaptation with Partial Feedback for Long-Term Value Prediction in Live Streaming",
-      "url": "https://arxiv.org/abs/2611.34981"
+      "text": "Federated Agentic RAG for Service Policy Consultation",
+      "url": "https://arxiv.org/abs/2611.35738"
     },
     {
-      "text": "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference",
-      "url": "https://arxiv.org/abs/2611.34954"
-    },
-    {
-      "text": "Token Tells: Prompt Tokens That Copy a Steering Vector Need Its Direction",
-      "url": "https://arxiv.org/abs/2611.36832"
+      "text": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "url": "https://arxiv.org/abs/2611.37375"
     },
     {
       "text": "Which population does a benchmark ranking describe?",
       "url": "https://arxiv.org/abs/2611.36400"
     },
     {
-      "text": "Aynaz: Offline, Document-Grounded Explanations of Words and Figures with Small Local Language Models",
-      "url": "https://arxiv.org/abs/2611.36934"
+      "text": "Post-Hoc Critic Comparison and Adaptive Routing via Split-Point Analysis for Offline Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2611.35248"
     },
     {
-      "text": "SimCT: Recovering Lost Supervision for Cross-Tokenizer On-Policy Distillation",
-      "url": "https://arxiv.org/abs/2605.07711"
+      "text": "CEFIRA: Modular Correlation-Aware Ensemble for VNF Performance Forecasting in Computing Continuum",
+      "url": "https://arxiv.org/abs/2611.36441"
+    },
+    {
+      "text": "Candidate-Set Sensitivity of Proximal Pessimistic Policy Selection",
+      "url": "https://arxiv.org/abs/2611.36443"
     }
   ],
-  "lastUpdated": "2026-11-30T09:38:10Z"
+  "lastUpdated": "2026-11-30T12:40:19Z"
 }
