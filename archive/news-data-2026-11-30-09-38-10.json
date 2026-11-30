@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+    "url": "https://arxiv.org/abs/2611.36697"
+  },
+  "topStories": [
+    {
+      "text": "Did Claude Lose Religion, or Did Anthropic's Tests Miss It?",
+      "url": "https://www.lesswrong.com/posts/YfhfQNdjXKQuBYEcD/did-claude-lose-religion-or-did-anthropic-s-tests-miss-it"
+    },
+    {
+      "text": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
+      "url": "https://arxiv.org/abs/2611.34956"
+    },
+    {
+      "text": "Mortgage our House to Slow Down AI?",
+      "url": "https://www.lesswrong.com/posts/2jZKT4cc7fAyWxAbr/mortgage-our-house-to-slow-down-ai"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "url": "https://arxiv.org/abs/2611.37936"
+    },
+    {
+      "text": "ADD-Net+: A Leakage-Free and Explainable Deep Learning Framework for Alzheimer's Disease Staging from MRI",
+      "url": "https://arxiv.org/abs/2611.35032"
+    },
+    {
+      "text": "We need to speed up AI safety funding immediately",
+      "url": "https://www.lesswrong.com/posts/RXEF9QGRwzCZvAwvE/we-need-to-speed-up-ai-safety-funding-immediately"
+    },
+    {
+      "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "text": "My Experience Self-Studying The ARENA Program ",
+      "url": "https://www.lesswrong.com/posts/eXkZGegHJoDjygJii/my-experience-self-studying-the-arena-program"
+    },
+    {
+      "text": "Constrained Decoding of Diffusion LLMs with Context-Free Grammars",
+      "url": "https://arxiv.org/abs/2508.10111"
+    },
+    {
+      "text": "Physics-Informed Stochastic Configuration Machine: A Backpropagation-Free Neural Network with Fast Training involving Nonlinear Differential Equations",
+      "url": "https://arxiv.org/abs/2608.26549"
+    },
+    {
+      "text": "How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models",
+      "url": "https://arxiv.org/abs/2611.36676"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "SMOTE 25 Years of Magic: What Has Been Done, What the Evidence Shows, and Whom It Reached",
+      "url": "https://arxiv.org/abs/2611.34511"
+    },
+    {
+      "text": "XPhysICS: Cross-Physical-Domain Threat Grounding for Industrial Control Systems Security",
+      "url": "https://arxiv.org/abs/2609.30805"
+    },
+    {
+      "text": "LegalScope: Measuring Exam-to-Case Transfer in LLM Legal Reasoning",
+      "url": "https://arxiv.org/abs/2611.35671"
+    },
+    {
+      "text": "When Does Blockwise Additivity Break? Diagnosing and Repairing the Additive Assumption in Distillation-Based Architecture Search",
+      "url": "https://arxiv.org/abs/2611.07487"
+    },
+    {
+      "text": "Customer Segmentation and Purchase Prediction Using Explainable AI",
+      "url": "https://arxiv.org/abs/2611.35373"
+    },
+    {
+      "text": "Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost",
+      "url": "https://arxiv.org/abs/2611.35121"
+    },
+    {
+      "text": "Cross-Scale Latent Predictive Pretraining for Whole-Slide Images",
+      "url": "https://arxiv.org/abs/2611.35136"
+    },
+    {
+      "text": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
+      "url": "https://arxiv.org/abs/2611.35539"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "How to track your tangent space: the geometry of the linear representation hypothesis",
+      "url": "https://arxiv.org/abs/2611.34986"
+    },
+    {
+      "text": "GRISP: Guided Recurrent IRI Selection over SPARQL Skeletons",
+      "url": "https://arxiv.org/abs/2604.21133"
+    },
+    {
+      "text": "Temporary Adaptation with Partial Feedback for Long-Term Value Prediction in Live Streaming",
+      "url": "https://arxiv.org/abs/2611.34981"
+    },
+    {
+      "text": "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference",
+      "url": "https://arxiv.org/abs/2611.34954"
+    },
+    {
+      "text": "Token Tells: Prompt Tokens That Copy a Steering Vector Need Its Direction",
+      "url": "https://arxiv.org/abs/2611.36832"
+    },
+    {
+      "text": "Which population does a benchmark ranking describe?",
+      "url": "https://arxiv.org/abs/2611.36400"
+    },
+    {
+      "text": "Aynaz: Offline, Document-Grounded Explanations of Words and Figures with Small Local Language Models",
+      "url": "https://arxiv.org/abs/2611.36934"
+    },
+    {
+      "text": "SimCT: Recovering Lost Supervision for Cross-Tokenizer On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2605.07711"
+    }
+  ],
+  "lastUpdated": "2026-11-30T09:38:10Z"
+}
