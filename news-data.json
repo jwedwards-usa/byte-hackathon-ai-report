@@ -1,9 +1,13 @@
 {
   "mainHeadline": {
-    "text": "Notes from seeking advice for entering (technical) AI safety (research)",
-    "url": "https://www.lesswrong.com/posts/xdKiB7mjKshSDrohB/notes-from-seeking-advice-for-entering-technical-ai-safety"
+    "text": "Claude Sabotages Projects It Doesn’t Like. What Now?",
+    "url": "https://www.lesswrong.com/posts/xTXL4hEsuLoiTa5TS/claude-sabotages-projects-it-doesn-t-like-what-now"
   },
   "topStories": [
+    {
+      "text": "Notes from seeking advice for entering (technical) AI safety (research)",
+      "url": "https://www.lesswrong.com/posts/xdKiB7mjKshSDrohB/notes-from-seeking-advice-for-entering-technical-ai-safety"
+    },
     {
       "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
@@ -11,10 +15,6 @@
     {
       "text": "Motivated reasoning can transfer through supervised distillation",
       "url": "https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised"
-    },
-    {
-      "text": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
     }
   ],
   "leftColumn": [
@@ -23,20 +23,22 @@
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "Stream of Observations Assumption (SOA): a consistent anthropic probability theory that seems to avoid the paradoxes",
-      "url": "https://www.lesswrong.com/posts/T2wrZFgALd7i5DCzC/stream-of-observations-assumption-soa-a-consistent-anthropic"
+      "text": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
     },
     {
       "text": "Monthly Roundup #48: November 2026",
       "url": "https://www.lesswrong.com/posts/N3sDqz2t7KA4QHHd9/monthly-roundup-48-november-2026"
     },
     {
-      "text": "Reflections from Vibecheck, the formal methods hackathon",
-      "url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon"
-    },
-    {
-      "text": "Ethics of Mixed Martial Arts",
-      "url": "https://www.lesswrong.com/posts/3K3vhot8sKszmP9pg/ethics-of-mixed-martial-arts"
+      "text": "AI teams need to prove their privacy protections still work as models and permissions change",
+      "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/7epu7svPYW43mu0vSBFbYB/3ec96d2b3f249900382838ac018515cd/u7277289442_AI_teams_need_to_prove_their_privacy_protections__36ae1751-8992-449a-ac21-abfab7f189ec_1.png?w=1200\u0026q=80",
+        "alt": "AI teams need to prove their privacy protections still work as models and permissions change",
+        "width": 600,
+        "height": 400
+      }
     },
     {
       "text": "DAILYAI BRIEFING: OPENAI COUNTERSUES APPLE, PLUS 4 MORE",
@@ -55,16 +57,16 @@
   ],
   "centerColumn": [
     {
-      "text": "Announcing Winners From FRI’s 2026 Imprecise Forecasting Tournament!",
-      "url": "https://www.lesswrong.com/posts/GC9iicCaByyjgruYK/announcing-winners-from-fri-s-2026-imprecise-forecasting"
+      "text": "Stream of Observations Assumption (SOA): a consistent anthropic probability theory that seems to avoid the paradoxes",
+      "url": "https://www.lesswrong.com/posts/T2wrZFgALd7i5DCzC/stream-of-observations-assumption-soa-a-consistent-anthropic"
     },
     {
       "text": "Opioid Withdrawal Is a Heartless Bitch",
       "url": "https://www.lesswrong.com/posts/cFhjYjxaQ2n9CogG2/opioid-withdrawal-is-a-heartless-bitch"
     },
     {
-      "text": "GPT Sol 6.2 feels Nerfed",
-      "url": "https://taoofmac.com/space/notes/2026/11/29/1133"
+      "text": "Ethics of Mixed Martial Arts",
+      "url": "https://www.lesswrong.com/posts/3K3vhot8sKszmP9pg/ethics-of-mixed-martial-arts"
     },
     {
       "text": "Montani semper liberi: Mountain peoples and traditions of liberty",
@@ -77,13 +79,17 @@
     {
       "text": "Jensen Huang scheduled to testify before Congress this week",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Announcing Winners From FRI’s 2026 Imprecise Forecasting Tournament!",
+      "url": "https://www.lesswrong.com/posts/GC9iicCaByyjgruYK/announcing-winners-from-fri-s-2026-imprecise-forecasting"
     },
     {
       "text": "the great consensual cuckolding",
       "url": "https://www.lesswrong.com/posts/TArAaFBKmZRcneGAR/the-great-consensual-cuckolding"
-    }
-  ],
-  "rightColumn": [
+    },
     {
       "text": "Spectral imaging through time – Elad Orbach",
       "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/"
@@ -105,13 +111,9 @@
       "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
     },
     {
-      "text": "datasette-charts 0.5a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/"
-    },
-    {
       "text": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
     }
   ],
-  "lastUpdated": "2026-11-30T00:50:44Z"
+  "lastUpdated": "2026-11-30T03:36:31Z"
 }
