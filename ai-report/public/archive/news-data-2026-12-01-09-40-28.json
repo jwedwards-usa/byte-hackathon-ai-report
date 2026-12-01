@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "AI Alignment is Difficult",
+    "url": "https://www.lesswrong.com/posts/rbyJ3HKbtqEgpvx6t/ai-alignment-is-difficult"
+  },
+  "topStories": [
+    {
+      "text": "FOR RESEARCH PURPOSE ONLY --- JAILBREAKING LARGE LANGUAGE MODELS WITH JAILBREAKING RESEARCH",
+      "url": "https://arxiv.org/abs/2611.38450"
+    },
+    {
+      "text": "When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?",
+      "url": "https://arxiv.org/abs/2611.40719"
+    },
+    {
+      "text": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "OpenAI wants limits on superintelligence but won’t say where",
+      "url": "https://dailyai.com/2026/12/openai-wants-limits-on-superintelligence-but-wont-say-where/"
+    },
+    {
+      "text": "Generalization, Explainability and Limitation of Weight-Space Programming",
+      "url": "https://arxiv.org/abs/2611.37841"
+    },
+    {
+      "text": "Frontier models need only one text to unmask its human or AI author",
+      "url": "https://arxiv.org/abs/2611.26216"
+    },
+    {
+      "text": "Security-First Evaluation of Text-to-Terraform: Benchmarking LLMs and SLMs for Secure IaC Generation",
+      "url": "https://arxiv.org/abs/2608.02672"
+    },
+    {
+      "text": "Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel",
+      "url": "https://arxiv.org/abs/2611.41545"
+    },
+    {
+      "text": "The Christopher Alexander Criterion",
+      "url": "https://www.lesswrong.com/posts/6p4caACH4WQHqNDpG/the-christopher-alexander-criterion"
+    },
+    {
+      "text": "Anthropic AI finds a theoretical attack on post-quantum encryption",
+      "url": "https://dailyai.com/2026/12/anthropic-ai-finds-a-theoretical-attack-on-post-quantum-encryption/"
+    },
+    {
+      "text": "Is Vibe Coding the Future? An Empirical Assessment of LLM Generated Codes for Construction Safety",
+      "url": "https://arxiv.org/abs/2604.12311"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "What Survives a Loop? A Shared Decision Model for Encoders and Decoders",
+      "url": "https://arxiv.org/abs/2611.40948"
+    },
+    {
+      "text": "Open-sci-ref-0.02: open reference baselines for reproducible language model and dataset comparison",
+      "url": "https://arxiv.org/abs/2509.09009"
+    },
+    {
+      "text": "Yielding Fairness: Coupled Learning and Fairness for Value-Weighted Ranking",
+      "url": "https://arxiv.org/abs/2611.01647"
+    },
+    {
+      "text": "When Local Guarantees Do Not Compose: Orchestrating Agentic Workflows under Shared Resource Constraints",
+      "url": "https://arxiv.org/abs/2611.39149"
+    },
+    {
+      "text": "Interventions in Closed-Loop Learning: When Does Decision Change Translate into Performance Gain?",
+      "url": "https://arxiv.org/abs/2607.14185"
+    },
+    {
+      "text": "ChronosAttack: Adversarial Tool Scheduling Attacks on LLM Agents",
+      "url": "https://arxiv.org/abs/2609.27857"
+    },
+    {
+      "text": "No Decision Without a Record: Fail-Closed Evidence Completeness and Its Cost in an Agent Policy Decision Point",
+      "url": "https://arxiv.org/abs/2611.40782"
+    },
+    {
+      "text": "AIRoA MoMa: A Fleet-Scale Platform for Mobile-Manipulation Data Collection, Conversion, and VLA Pre-Training",
+      "url": "https://arxiv.org/abs/2611.40310"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Right Look, Wrong Destination: What Velocity-Field Models of Perturbation Cannot See Yet",
+      "url": "https://arxiv.org/abs/2611.39907"
+    },
+    {
+      "text": "Spreading a Shortcut Can Reverse AdamW's Advantage over L2",
+      "url": "https://arxiv.org/abs/2611.39920"
+    },
+    {
+      "text": "Muon-LoGo: Local Orthogonalization with On-Demand Global Corrections",
+      "url": "https://arxiv.org/abs/2611.39929"
+    },
+    {
+      "text": "Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models",
+      "url": "https://arxiv.org/abs/2611.39947"
+    },
+    {
+      "text": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+      "url": "https://arxiv.org/abs/2611.40052"
+    },
+    {
+      "text": "Agreement Is Not Fidelity: Auditing VLM Personas as a Synthetic Visual Audience",
+      "url": "https://arxiv.org/abs/2611.38245"
+    },
+    {
+      "text": "A Data-Isolated Agent Harness for Analytical Workflows",
+      "url": "https://arxiv.org/abs/2611.39978"
+    },
+    {
+      "text": "STATERA: Hidden Mass Estimation via Zero-Shot Sim-to-Real Kinematics using Frozen Temporal Tubelets",
+      "url": "https://arxiv.org/abs/2610.00003"
+    }
+  ],
+  "lastUpdated": "2026-12-01T09:40:28Z"
+}

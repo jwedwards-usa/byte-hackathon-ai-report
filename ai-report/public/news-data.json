@@ -1,123 +1,123 @@
 {
   "mainHeadline": {
-    "text": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
-    "url": "https://arxiv.org/abs/2611.36697"
+    "text": "AI Alignment is Difficult",
+    "url": "https://www.lesswrong.com/posts/rbyJ3HKbtqEgpvx6t/ai-alignment-is-difficult"
   },
   "topStories": [
     {
-      "text": "AI Alignment is Difficult",
-      "url": "https://www.lesswrong.com/posts/rbyJ3HKbtqEgpvx6t/ai-alignment-is-difficult"
+      "text": "FOR RESEARCH PURPOSE ONLY --- JAILBREAKING LARGE LANGUAGE MODELS WITH JAILBREAKING RESEARCH",
+      "url": "https://arxiv.org/abs/2611.38450"
     },
     {
-      "text": "Discovering Interpretable Failure Modes of Coding Agents",
-      "url": "https://www.lesswrong.com/posts/9FEiYmXRMPoaEuGto/discovering-interpretable-failure-modes-of-coding-agents"
+      "text": "When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?",
+      "url": "https://arxiv.org/abs/2611.40719"
     },
     {
-      "text": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-      "url": "https://arxiv.org/abs/2611.37936"
+      "text": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
     }
   ],
   "leftColumn": [
     {
-      "text": "Physics-Informed Stochastic Configuration Machine: A Backpropagation-Free Neural Network with Fast Training involving Nonlinear Differential Equations",
-      "url": "https://arxiv.org/abs/2608.26549"
+      "text": "OpenAI wants limits on superintelligence but won’t say where",
+      "url": "https://dailyai.com/2026/12/openai-wants-limits-on-superintelligence-but-wont-say-where/"
     },
     {
-      "text": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-      "url": "https://arxiv.org/abs/2611.37955"
+      "text": "Generalization, Explainability and Limitation of Weight-Space Programming",
+      "url": "https://arxiv.org/abs/2611.37841"
     },
     {
-      "text": "RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents",
-      "url": "https://arxiv.org/abs/2611.22113"
+      "text": "Frontier models need only one text to unmask its human or AI author",
+      "url": "https://arxiv.org/abs/2611.26216"
     },
     {
-      "text": "AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?",
-      "url": "https://arxiv.org/abs/2611.25360"
+      "text": "Security-First Evaluation of Text-to-Terraform: Benchmarking LLMs and SLMs for Secure IaC Generation",
+      "url": "https://arxiv.org/abs/2608.02672"
     },
     {
-      "text": "AI is a technology like wheat and horses",
-      "url": "https://www.lesswrong.com/posts/PzhhJsqT6agxxsByE/ai-is-a-technology-like-wheat-and-horses"
+      "text": "Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel",
+      "url": "https://arxiv.org/abs/2611.41545"
     },
     {
-      "text": "We need to evaluate handoff-readiness in alignment research",
-      "url": "https://www.lesswrong.com/posts/9EXkKZXqxusFjE2RP/we-need-to-evaluate-handoff-readiness-in-alignment-research"
+      "text": "The Christopher Alexander Criterion",
+      "url": "https://www.lesswrong.com/posts/6p4caACH4WQHqNDpG/the-christopher-alexander-criterion"
     },
     {
-      "text": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
-      "url": "https://arxiv.org/abs/2611.36888"
+      "text": "Anthropic AI finds a theoretical attack on post-quantum encryption",
+      "url": "https://dailyai.com/2026/12/anthropic-ai-finds-a-theoretical-attack-on-post-quantum-encryption/"
     },
     {
-      "text": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
-      "url": "https://arxiv.org/abs/2611.37917"
+      "text": "Is Vibe Coding the Future? An Empirical Assessment of LLM Generated Codes for Construction Safety",
+      "url": "https://arxiv.org/abs/2604.12311"
     }
   ],
   "centerColumn": [
     {
-      "text": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
-      "url": "https://arxiv.org/abs/2611.37801"
+      "text": "What Survives a Loop? A Shared Decision Model for Encoders and Decoders",
+      "url": "https://arxiv.org/abs/2611.40948"
     },
     {
-      "text": "LesionGuard-CT: Task-Constrained Sparse-ViewReconstruction for Reliable Pulmonary Nodule Measurement",
-      "url": "https://arxiv.org/abs/2611.36508"
+      "text": "Open-sci-ref-0.02: open reference baselines for reproducible language model and dataset comparison",
+      "url": "https://arxiv.org/abs/2509.09009"
     },
     {
-      "text": "Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
-      "url": "https://arxiv.org/abs/2611.37759"
+      "text": "Yielding Fairness: Coupled Learning and Fairness for Value-Weighted Ranking",
+      "url": "https://arxiv.org/abs/2611.01647"
     },
     {
-      "text": "ExtremePhysBench: Do AI Weather Models Capture the Physical Structure of Extreme Weather Events?",
-      "url": "https://arxiv.org/abs/2611.35005"
+      "text": "When Local Guarantees Do Not Compose: Orchestrating Agentic Workflows under Shared Resource Constraints",
+      "url": "https://arxiv.org/abs/2611.39149"
     },
     {
-      "text": "What an RL agent relearns, retains and overlooks when its world is patched",
-      "url": "https://arxiv.org/abs/2611.37737"
+      "text": "Interventions in Closed-Loop Learning: When Does Decision Change Translate into Performance Gain?",
+      "url": "https://arxiv.org/abs/2607.14185"
     },
     {
-      "text": "A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack",
-      "url": "https://arxiv.org/abs/2611.35031"
+      "text": "ChronosAttack: Adversarial Tool Scheduling Attacks on LLM Agents",
+      "url": "https://arxiv.org/abs/2609.27857"
     },
     {
-      "text": "Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule",
-      "url": "https://arxiv.org/abs/2611.37706"
+      "text": "No Decision Without a Record: Fail-Closed Evidence Completeness and Its Cost in an Agent Policy Decision Point",
+      "url": "https://arxiv.org/abs/2611.40782"
     },
     {
-      "text": "ContraRetrieve: Counterexample-Guided Evidence Retrievalfor Faithful Chest Radiograph Reports",
-      "url": "https://arxiv.org/abs/2611.36500"
+      "text": "AIRoA MoMa: A Fleet-Scale Platform for Mobile-Manipulation Data Collection, Conversion, and VLA Pre-Training",
+      "url": "https://arxiv.org/abs/2611.40310"
     }
   ],
   "rightColumn": [
     {
-      "text": "CoT-Factory: Synthesizing the Missing Reasoning in Agent Trajectories",
-      "url": "https://arxiv.org/abs/2611.37703"
+      "text": "Right Look, Wrong Destination: What Velocity-Field Models of Perturbation Cannot See Yet",
+      "url": "https://arxiv.org/abs/2611.39907"
     },
     {
-      "text": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-      "url": "https://arxiv.org/abs/2611.37957"
+      "text": "Spreading a Shortcut Can Reverse AdamW's Advantage over L2",
+      "url": "https://arxiv.org/abs/2611.39920"
     },
     {
-      "text": "MATRI: Building and Evaluating a Safety-Aware Multilingual Maternal Health Assistan",
-      "url": "https://arxiv.org/abs/2603.13168"
+      "text": "Muon-LoGo: Local Orthogonalization with On-Demand Global Corrections",
+      "url": "https://arxiv.org/abs/2611.39929"
     },
     {
-      "text": "Rich Insights from Cheap Signals: Efficient Evaluations via Tensor Factorization",
-      "url": "https://arxiv.org/abs/2603.02029"
+      "text": "Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models",
+      "url": "https://arxiv.org/abs/2611.39947"
     },
     {
-      "text": "Regime-Conditional Verification: Correctness Estimation for Adapting and Monitoring Safety Classifiers",
-      "url": "https://arxiv.org/abs/2608.14089"
+      "text": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+      "url": "https://arxiv.org/abs/2611.40052"
     },
     {
-      "text": "Subspace-Focused Search for Optimal Coalition Structure Generation",
-      "url": "https://arxiv.org/abs/2611.37408"
+      "text": "Agreement Is Not Fidelity: Auditing VLM Personas as a Synthetic Visual Audience",
+      "url": "https://arxiv.org/abs/2611.38245"
     },
     {
-      "text": "Learning Type-Aware Embeddings for Fashion Compatibility",
-      "url": "https://arxiv.org/abs/1803.09196"
+      "text": "A Data-Isolated Agent Harness for Analytical Workflows",
+      "url": "https://arxiv.org/abs/2611.39978"
     },
     {
-      "text": "Revisiting Landmarks: Learning from Previous Plans to Generalize over Problem Instances",
-      "url": "https://arxiv.org/abs/2508.21564"
+      "text": "STATERA: Hidden Mass Estimation via Zero-Shot Sim-to-Real Kinematics using Frozen Temporal Tubelets",
+      "url": "https://arxiv.org/abs/2610.00003"
     }
   ],
-  "lastUpdated": "2026-12-01T06:42:04Z"
+  "lastUpdated": "2026-12-01T09:40:28Z"
 }
