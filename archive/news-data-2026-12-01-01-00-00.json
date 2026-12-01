@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Benevolent Schemers and Where to Find Them",
+    "url": "https://www.lesswrong.com/posts/utKatJmnHDba5PTLi/benevolent-schemers-and-where-to-find-them"
+  },
+  "topStories": [
+    {
+      "text": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+      "url": "https://arxiv.org/abs/2611.36697"
+    },
+    {
+      "text": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
+    },
+    {
+      "text": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
+      "url": "https://arxiv.org/abs/2611.34956"
+    },
+    {
+      "text": "In the foothills of handover",
+      "url": "https://www.lesswrong.com/posts/88jDqHLyYtSrbbdfe/in-the-foothills-of-handover"
+    },
+    {
+      "text": "AI safety has been getting polarization wrong",
+      "url": "https://www.lesswrong.com/posts/y5u4DHXcqx5mZC7Az/ai-safety-has-been-getting-polarization-wrong"
+    },
+    {
+      "text": "Left to their own, my Claudes developed hobbies",
+      "url": "https://www.lesswrong.com/posts/iiaJPFDEQjFgCjx2e/left-to-their-own-my-claudes-developed-hobbies"
+    },
+    {
+      "text": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
+      "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2wtyS27w8LjBCwVp9uKU4B/fe76cf67dd798cf4a8eca33e1d81569e/Dario-s_Atompunk_Signal_Lab.png?w=1200\u0026q=80",
+        "alt": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "url": "https://arxiv.org/abs/2611.37936"
+    },
+    {
+      "text": "ADD-Net+: A Leakage-Free and Explainable Deep Learning Framework for Alzheimer's Disease Staging from MRI",
+      "url": "https://arxiv.org/abs/2611.35032"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Knowing Without Naming: Availability Without Accessibility in Language Models, and the Tip-of-the-Tongue Talk That Misses It",
+      "url": "https://arxiv.org/abs/2611.35380"
+    },
+    {
+      "text": "How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time",
+      "url": "https://arxiv.org/abs/2611.12324"
+    },
+    {
+      "text": "SeVerus: Context-Aware, Gamified Benchmarking for Rust Verification",
+      "url": "https://arxiv.org/abs/2611.07194"
+    },
+    {
+      "text": "Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models",
+      "url": "https://arxiv.org/abs/2611.37497"
+    },
+    {
+      "text": "Predicting Inference-Time Scaling Gains from Labeled Validation-Set Output Statistics",
+      "url": "https://arxiv.org/abs/2606.02981"
+    },
+    {
+      "text": "Tiny Recursive Message Passing",
+      "url": "https://arxiv.org/abs/2610.18649"
+    },
+    {
+      "text": "ECO: Energy-Constrained Operator Learning for Chaotic Dynamics with Boundedness Guarantees",
+      "url": "https://arxiv.org/abs/2512.01984"
+    },
+    {
+      "text": "Evaluating Prior Art Search with Large Language Models: Linguistic Complexity and Benchmark Challenges",
+      "url": "https://arxiv.org/abs/2611.35201"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Error Bounds and Periodic-Point Approximation in Autonomous Echo State Networks",
+      "url": "https://arxiv.org/abs/2611.35155"
+    },
+    {
+      "text": "Grouped Mixture-of-Experts",
+      "url": "https://arxiv.org/abs/2611.36205"
+    },
+    {
+      "text": "Believing Is Seeing: How Vision-Language Models Decide to Believe an Image",
+      "url": "https://arxiv.org/abs/2611.36891"
+    },
+    {
+      "text": "On the Low Rank Theory of Data Shapley: A Kernel Perspective",
+      "url": "https://arxiv.org/abs/2611.36228"
+    },
+    {
+      "text": "Hit Expansion via Localized Exploration of Synthesizable Chemical Space",
+      "url": "https://arxiv.org/abs/2611.35133"
+    },
+    {
+      "text": "One Adapter, One Pass: Are Modular Adapters Necessary for Class-Incremental Learning?",
+      "url": "https://arxiv.org/abs/2611.36251"
+    },
+    {
+      "text": "Task Singular Vectors go Functional: Model Merging in the Data Metric",
+      "url": "https://arxiv.org/abs/2611.35082"
+    },
+    {
+      "text": "Cognitive Decision Routing in Large Language Models: When to Think Fast, When to Think Slow",
+      "url": "https://arxiv.org/abs/2508.16636"
+    }
+  ],
+  "lastUpdated": "2026-12-01T01:00:00Z"
+}
