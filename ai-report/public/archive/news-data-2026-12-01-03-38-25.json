@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Benevolent Schemers and Where to Find Them",
+    "url": "https://www.lesswrong.com/posts/utKatJmnHDba5PTLi/benevolent-schemers-and-where-to-find-them"
+  },
+  "topStories": [
+    {
+      "text": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+      "url": "https://arxiv.org/abs/2611.36697"
+    },
+    {
+      "text": "AI is a technology like wheat and horses",
+      "url": "https://www.lesswrong.com/posts/PzhhJsqT6agxxsByE/ai-is-a-technology-like-wheat-and-horses"
+    },
+    {
+      "text": "Why we shouldn’t go all-in for inference-only verification to pace frontier AI development",
+      "url": "https://www.lesswrong.com/posts/nj92z7dKLakFmwzXx/why-we-shouldn-t-go-all-in-for-inference-only-verification"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
+      "url": "https://arxiv.org/abs/2611.34956"
+    },
+    {
+      "text": "We need to evaluate handoff-readiness in alignment research",
+      "url": "https://www.lesswrong.com/posts/9EXkKZXqxusFjE2RP/we-need-to-evaluate-handoff-readiness-in-alignment-research"
+    },
+    {
+      "text": "AI safety has been getting polarization wrong",
+      "url": "https://www.lesswrong.com/posts/y5u4DHXcqx5mZC7Az/ai-safety-has-been-getting-polarization-wrong"
+    },
+    {
+      "text": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+    },
+    {
+      "text": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "url": "https://arxiv.org/abs/2611.37936"
+    },
+    {
+      "text": "ADD-Net+: A Leakage-Free and Explainable Deep Learning Framework for Alzheimer's Disease Staging from MRI",
+      "url": "https://arxiv.org/abs/2611.35032"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "The best blindfold chess player doesn't think",
+      "url": "https://www.lesswrong.com/posts/uhibDBDB8jGS4z5uC/the-best-blindfold-chess-player-doesn-t-think"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
+      "url": "https://arxiv.org/abs/2611.37801"
+    },
+    {
+      "text": "Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
+      "url": "https://arxiv.org/abs/2611.37759"
+    },
+    {
+      "text": "What an RL agent relearns, retains and overlooks when its world is patched",
+      "url": "https://arxiv.org/abs/2611.37737"
+    },
+    {
+      "text": "Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule",
+      "url": "https://arxiv.org/abs/2611.37706"
+    },
+    {
+      "text": "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings",
+      "url": "https://arxiv.org/abs/2611.37296"
+    },
+    {
+      "text": "Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models",
+      "url": "https://arxiv.org/abs/2611.37497"
+    },
+    {
+      "text": "TARS: Extending Reinforcement Learning Gains to the Long Tail under Limited Data for Domain-Specific Visual Recognition",
+      "url": "https://arxiv.org/abs/2611.37281"
+    },
+    {
+      "text": "IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection",
+      "url": "https://arxiv.org/abs/2611.37092"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Where to Cut? Adaptive Thresholds for Density-Ratio Few-Shot Segmentation",
+      "url": "https://arxiv.org/abs/2611.35977"
+    },
+    {
+      "text": "(Near-)Pareto-Optimal Synthesized OS-Level Scheduling for Serverless Systems",
+      "url": "https://arxiv.org/abs/2611.35986"
+    },
+    {
+      "text": "Agree to Disagree: Multimodal Autonomous Negotiation and Calibration for Entity Representation Learning",
+      "url": "https://arxiv.org/abs/2611.36986"
+    },
+    {
+      "text": "Chaos Gaussian Splatting: Polynomial Regression with Gaussian Splats for Chaotic Maps with Gradient Discontinuities",
+      "url": "https://arxiv.org/abs/2611.35989"
+    },
+    {
+      "text": "Greedy Resource Allocation for Online Estimation of Independent Bernoulli Processes",
+      "url": "https://arxiv.org/abs/2611.36123"
+    },
+    {
+      "text": "Bundesrecht: An Open Resource for German Statutory Reference Processing",
+      "url": "https://arxiv.org/abs/2605.31338"
+    },
+    {
+      "text": "EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?",
+      "url": "https://arxiv.org/abs/2611.37053"
+    },
+    {
+      "text": "Quantile-Based Sequential Learning and Optimization",
+      "url": "https://arxiv.org/abs/2611.35987"
+    }
+  ],
+  "lastUpdated": "2026-12-01T03:38:25Z"
+}
