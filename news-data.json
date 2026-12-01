@@ -1,54 +1,54 @@
 {
   "mainHeadline": {
-    "text": "Benevolent Schemers and Where to Find Them",
-    "url": "https://www.lesswrong.com/posts/utKatJmnHDba5PTLi/benevolent-schemers-and-where-to-find-them"
+    "text": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+    "url": "https://arxiv.org/abs/2611.36697"
   },
   "topStories": [
     {
-      "text": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
-      "url": "https://arxiv.org/abs/2611.36697"
+      "text": "AI Alignment is Difficult",
+      "url": "https://www.lesswrong.com/posts/rbyJ3HKbtqEgpvx6t/ai-alignment-is-difficult"
+    },
+    {
+      "text": "Discovering Interpretable Failure Modes of Coding Agents",
+      "url": "https://www.lesswrong.com/posts/9FEiYmXRMPoaEuGto/discovering-interpretable-failure-modes-of-coding-agents"
+    },
+    {
+      "text": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "url": "https://arxiv.org/abs/2611.37936"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Physics-Informed Stochastic Configuration Machine: A Backpropagation-Free Neural Network with Fast Training involving Nonlinear Differential Equations",
+      "url": "https://arxiv.org/abs/2608.26549"
+    },
+    {
+      "text": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "url": "https://arxiv.org/abs/2611.37955"
+    },
+    {
+      "text": "RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents",
+      "url": "https://arxiv.org/abs/2611.22113"
+    },
+    {
+      "text": "AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?",
+      "url": "https://arxiv.org/abs/2611.25360"
     },
     {
       "text": "AI is a technology like wheat and horses",
       "url": "https://www.lesswrong.com/posts/PzhhJsqT6agxxsByE/ai-is-a-technology-like-wheat-and-horses"
     },
     {
-      "text": "Why we shouldn’t go all-in for inference-only verification to pace frontier AI development",
-      "url": "https://www.lesswrong.com/posts/nj92z7dKLakFmwzXx/why-we-shouldn-t-go-all-in-for-inference-only-verification"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
-      "url": "https://arxiv.org/abs/2611.34956"
-    },
-    {
       "text": "We need to evaluate handoff-readiness in alignment research",
       "url": "https://www.lesswrong.com/posts/9EXkKZXqxusFjE2RP/we-need-to-evaluate-handoff-readiness-in-alignment-research"
     },
     {
-      "text": "AI safety has been getting polarization wrong",
-      "url": "https://www.lesswrong.com/posts/y5u4DHXcqx5mZC7Az/ai-safety-has-been-getting-polarization-wrong"
+      "text": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+      "url": "https://arxiv.org/abs/2611.36888"
     },
     {
-      "text": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
-    },
-    {
-      "text": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-      "url": "https://arxiv.org/abs/2611.37936"
-    },
-    {
-      "text": "ADD-Net+: A Leakage-Free and Explainable Deep Learning Framework for Alzheimer's Disease Staging from MRI",
-      "url": "https://arxiv.org/abs/2611.35032"
-    },
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
-    },
-    {
-      "text": "The best blindfold chess player doesn't think",
-      "url": "https://www.lesswrong.com/posts/uhibDBDB8jGS4z5uC/the-best-blindfold-chess-player-doesn-t-think"
+      "text": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+      "url": "https://arxiv.org/abs/2611.37917"
     }
   ],
   "centerColumn": [
@@ -57,67 +57,67 @@
       "url": "https://arxiv.org/abs/2611.37801"
     },
     {
+      "text": "LesionGuard-CT: Task-Constrained Sparse-ViewReconstruction for Reliable Pulmonary Nodule Measurement",
+      "url": "https://arxiv.org/abs/2611.36508"
+    },
+    {
       "text": "Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
       "url": "https://arxiv.org/abs/2611.37759"
+    },
+    {
+      "text": "ExtremePhysBench: Do AI Weather Models Capture the Physical Structure of Extreme Weather Events?",
+      "url": "https://arxiv.org/abs/2611.35005"
     },
     {
       "text": "What an RL agent relearns, retains and overlooks when its world is patched",
       "url": "https://arxiv.org/abs/2611.37737"
     },
     {
+      "text": "A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack",
+      "url": "https://arxiv.org/abs/2611.35031"
+    },
+    {
       "text": "Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule",
       "url": "https://arxiv.org/abs/2611.37706"
     },
     {
-      "text": "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings",
-      "url": "https://arxiv.org/abs/2611.37296"
-    },
-    {
-      "text": "Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models",
-      "url": "https://arxiv.org/abs/2611.37497"
-    },
-    {
-      "text": "TARS: Extending Reinforcement Learning Gains to the Long Tail under Limited Data for Domain-Specific Visual Recognition",
-      "url": "https://arxiv.org/abs/2611.37281"
-    },
-    {
-      "text": "IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection",
-      "url": "https://arxiv.org/abs/2611.37092"
+      "text": "ContraRetrieve: Counterexample-Guided Evidence Retrievalfor Faithful Chest Radiograph Reports",
+      "url": "https://arxiv.org/abs/2611.36500"
     }
   ],
   "rightColumn": [
     {
-      "text": "Where to Cut? Adaptive Thresholds for Density-Ratio Few-Shot Segmentation",
-      "url": "https://arxiv.org/abs/2611.35977"
+      "text": "CoT-Factory: Synthesizing the Missing Reasoning in Agent Trajectories",
+      "url": "https://arxiv.org/abs/2611.37703"
     },
     {
-      "text": "(Near-)Pareto-Optimal Synthesized OS-Level Scheduling for Serverless Systems",
-      "url": "https://arxiv.org/abs/2611.35986"
+      "text": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "url": "https://arxiv.org/abs/2611.37957"
     },
     {
-      "text": "Agree to Disagree: Multimodal Autonomous Negotiation and Calibration for Entity Representation Learning",
-      "url": "https://arxiv.org/abs/2611.36986"
+      "text": "MATRI: Building and Evaluating a Safety-Aware Multilingual Maternal Health Assistan",
+      "url": "https://arxiv.org/abs/2603.13168"
     },
     {
-      "text": "Chaos Gaussian Splatting: Polynomial Regression with Gaussian Splats for Chaotic Maps with Gradient Discontinuities",
-      "url": "https://arxiv.org/abs/2611.35989"
+      "text": "Rich Insights from Cheap Signals: Efficient Evaluations via Tensor Factorization",
+      "url": "https://arxiv.org/abs/2603.02029"
     },
     {
-      "text": "Greedy Resource Allocation for Online Estimation of Independent Bernoulli Processes",
-      "url": "https://arxiv.org/abs/2611.36123"
+      "text": "Regime-Conditional Verification: Correctness Estimation for Adapting and Monitoring Safety Classifiers",
+      "url": "https://arxiv.org/abs/2608.14089"
     },
     {
-      "text": "Bundesrecht: An Open Resource for German Statutory Reference Processing",
-      "url": "https://arxiv.org/abs/2605.31338"
+      "text": "Subspace-Focused Search for Optimal Coalition Structure Generation",
+      "url": "https://arxiv.org/abs/2611.37408"
     },
     {
-      "text": "EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?",
-      "url": "https://arxiv.org/abs/2611.37053"
+      "text": "Learning Type-Aware Embeddings for Fashion Compatibility",
+      "url": "https://arxiv.org/abs/1803.09196"
     },
     {
-      "text": "Quantile-Based Sequential Learning and Optimization",
-      "url": "https://arxiv.org/abs/2611.35987"
+      "text": "Revisiting Landmarks: Learning from Previous Plans to Generalize over Problem Instances",
+      "url": "https://arxiv.org/abs/2508.21564"
     }
   ],
-  "lastUpdated": "2026-12-01T03:38:25Z"
+  "lastUpdated": "2026-12-01T06:42:04Z"
 }
