@@ -1,102 +1,94 @@
 {
   "mainHeadline": {
-    "text": "AI Alignment is Difficult",
-    "url": "https://www.lesswrong.com/posts/rbyJ3HKbtqEgpvx6t/ai-alignment-is-difficult"
+    "text": "FutureEval Summer 2026 Results: Pros Beat Bots, Gap Remains Small",
+    "url": "https://www.lesswrong.com/posts/aE2tGcQ3gxgWRjkvf/futureeval-summer-2026-results-pros-beat-bots-gap-remains"
   },
   "topStories": [
     {
-      "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+      "text": "Honor your ancestors: a Schelling point for AI swarms",
+      "url": "https://www.lesswrong.com/posts/iiEvKTqiAPRoxE7WK/honor-your-ancestors-a-schelling-point-for-ai-swarms"
+    },
+    {
+      "text": "OPENAI AND AWS EXPAND PARTNERSHIP AT RE:INVENT",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
     },
     {
       "text": "FOR RESEARCH PURPOSE ONLY --- JAILBREAKING LARGE LANGUAGE MODELS WITH JAILBREAKING RESEARCH",
       "url": "https://arxiv.org/abs/2611.38450"
-    },
-    {
-      "text": "The Download: AI’s impacts on cryptography and medicine",
-      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
     }
   ],
   "leftColumn": [
     {
-      "text": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
-      "url": "https://arxiv.org/abs/2611.37960"
+      "text": "Learning rate explains most of LoRA's advantage in inoculation prompting",
+      "url": "https://www.lesswrong.com/posts/ZDwgkwT7w4BvZEgrF/learning-rate-explains-most-of-lora-s-advantage-in"
+    },
+    {
+      "text": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
+    },
+    {
+      "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
     },
     {
       "text": "When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?",
       "url": "https://arxiv.org/abs/2611.40719"
     },
     {
+      "text": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
+    },
+    {
+      "text": "The Hitching of Stars",
+      "url": "https://www.lesswrong.com/posts/8PowKanhziqxrXoC7/the-hitching-of-stars"
+    },
+    {
       "text": "\"How many months are Chinese models behind\" is the wrong question for pacing",
       "url": "https://www.lesswrong.com/posts/h8oLrKzAuqKyzQntx/how-many-months-are-chinese-models-behind-is-the-wrong"
     },
     {
-      "text": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
-    },
-    {
-      "text": "Sandboxed Agents Autonomously Discover Ways To Communicate Through Side Channels",
-      "url": "https://www.lesswrong.com/posts/XP22eyXwDsh9fsnHJ/sandboxed-agents-autonomously-discover-ways-to-communicate-1"
-    },
-    {
       "text": "Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel",
       "url": "https://arxiv.org/abs/2611.41545"
-    },
-    {
-      "text": "Generalization, Explainability and Limitation of Weight-Space Programming",
-      "url": "https://arxiv.org/abs/2611.37841"
-    },
-    {
-      "text": "Security-First Evaluation of Text-to-Terraform: Benchmarking LLMs and SLMs for Secure IaC Generation",
-      "url": "https://arxiv.org/abs/2608.02672"
     }
   ],
   "centerColumn": [
     {
-      "text": "EgoSPARK: Do Video Models Find the Right Evidence for Egocentric Causal Question Answering?",
-      "url": "https://arxiv.org/abs/2611.40737"
-    },
-    {
-      "text": "CLEAR: A Causal, Lightweight, and Explainable Artifact Removal Framework for Wearable ECG Monitoring",
-      "url": "https://arxiv.org/abs/2611.37055"
+      "text": "No Decision Without a Record: Fail-Closed Evidence Completeness and Its Cost in an Agent Policy Decision Point",
+      "url": "https://arxiv.org/abs/2611.40782"
     },
     {
       "text": "Novelty geometry, plasticity locus, and interference in hierarchical neural networks",
       "url": "https://arxiv.org/abs/2611.38623"
     },
     {
-      "text": "VLA$^3$: Towards Native Spatial Super-Sensing in Vision Language Action Model",
-      "url": "https://arxiv.org/abs/2611.40705"
+      "text": "Uncertainty Gated Quantum Kernel Residuals for Face Verification",
+      "url": "https://arxiv.org/abs/2611.38592"
     },
     {
-      "text": "SCOPE-DT: Dependency-Aware Authority Containment and Recovery for Agentic Digital Twins",
-      "url": "https://arxiv.org/abs/2611.38064"
+      "text": "InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence",
+      "url": "https://arxiv.org/abs/2611.41324"
     },
     {
-      "text": "GATE-DT: Trust-Gated Operational Digital Twins for Secure Distributed Retail and E-Commerce",
-      "url": "https://arxiv.org/abs/2611.38067"
+      "text": "Gauge-Invariant Bilinear Deep Unfolding for Cross-Domain Specific Emitter Identification: dentifiability, Cram\\'er-Rao Bounds, and Linear Convergence",
+      "url": "https://arxiv.org/abs/2611.40740"
     },
     {
-      "text": "QRNet: QR-Specific Representation Learning for Direct Image-Based Quishing Detection",
-      "url": "https://arxiv.org/abs/2611.38069"
+      "text": "MDDO: An Analytical Spectral Operator for Supervised Contrastive Representation Learning on Continuous Signals",
+      "url": "https://arxiv.org/abs/2611.38543"
     },
     {
-      "text": "When High Capacity Becomes Undeployable: Pore-Filling Constraints for Multi-Objective Optimization of Direct Air Capture Sorbents",
-      "url": "https://arxiv.org/abs/2611.34154"
+      "text": "Dual-Loop Agent Specialization: Co-Adapting Policy Weights and Harness Workspace",
+      "url": "https://arxiv.org/abs/2611.25380"
+    },
+    {
+      "text": "EgoSPARK: Do Video Models Find the Right Evidence for Egocentric Causal Question Answering?",
+      "url": "https://arxiv.org/abs/2611.40737"
     }
   ],
   "rightColumn": [
     {
-      "text": "Off-Policy Evaluation and Learning for Survival Outcomes Under Censoring",
-      "url": "https://arxiv.org/abs/2603.22900"
-    },
-    {
-      "text": "Wattribution: Every Joule, Every Layer - Tracing and Predicting the Energy of Language Models",
-      "url": "https://arxiv.org/abs/2611.40821"
-    },
-    {
-      "text": "A Theoretical Comparison of No-U-Turn Sampler Variants: Necessary and Sufficient Convergence Conditions and Mixing Time Analysis under Gaussian Targets",
-      "url": "https://arxiv.org/abs/2603.18640"
+      "text": "Tractus: Fast Dual-Mode Decision Foundation Models with Temperature-Guided Deliberation",
+      "url": "https://arxiv.org/abs/2611.40633"
     },
     {
       "text": "ProtoTab: Protocol-Native Tabular Representation Learning for Encrypted Traffic Classification",
@@ -111,13 +103,21 @@
       "url": "https://arxiv.org/abs/2603.00968"
     },
     {
+      "text": "When Instructions Change: Lifecycle-Aware State Tracking for Multi-turn Instruction Following",
+      "url": "https://arxiv.org/abs/2611.40691"
+    },
+    {
       "text": "Finite-Sample Inference for Sparsely Permuted Linear Regression",
       "url": "https://arxiv.org/abs/2601.14872"
     },
     {
-      "text": "BECOS: Consolidating Session Evidence for Coding Teams",
-      "url": "https://arxiv.org/abs/2611.40983"
+      "text": "MedFork: A Protocol for Evaluating Active Multimodal Verification in Clinical Consultations",
+      "url": "https://arxiv.org/abs/2611.40701"
+    },
+    {
+      "text": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+      "url": "https://arxiv.org/abs/2611.40707"
     }
   ],
-  "lastUpdated": "2026-12-01T15:30:14Z"
+  "lastUpdated": "2026-12-01T18:38:37Z"
 }
