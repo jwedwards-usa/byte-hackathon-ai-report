@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "FutureEval Summer 2026 Results: Pros Beat Bots, Gap Remains Small",
+    "url": "https://www.lesswrong.com/posts/aE2tGcQ3gxgWRjkvf/futureeval-summer-2026-results-pros-beat-bots-gap-remains"
+  },
+  "topStories": [
+    {
+      "text": "Honor your ancestors: a Schelling point for AI swarms",
+      "url": "https://www.lesswrong.com/posts/iiEvKTqiAPRoxE7WK/honor-your-ancestors-a-schelling-point-for-ai-swarms"
+    },
+    {
+      "text": "OPENAI AND AWS EXPAND PARTNERSHIP AT RE:INVENT",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "text": "FOR RESEARCH PURPOSE ONLY --- JAILBREAKING LARGE LANGUAGE MODELS WITH JAILBREAKING RESEARCH",
+      "url": "https://arxiv.org/abs/2611.38450"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Learning rate explains most of LoRA's advantage in inoculation prompting",
+      "url": "https://www.lesswrong.com/posts/ZDwgkwT7w4BvZEgrF/learning-rate-explains-most-of-lora-s-advantage-in"
+    },
+    {
+      "text": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
+    },
+    {
+      "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    },
+    {
+      "text": "When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?",
+      "url": "https://arxiv.org/abs/2611.40719"
+    },
+    {
+      "text": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
+    },
+    {
+      "text": "The Hitching of Stars",
+      "url": "https://www.lesswrong.com/posts/8PowKanhziqxrXoC7/the-hitching-of-stars"
+    },
+    {
+      "text": "\"How many months are Chinese models behind\" is the wrong question for pacing",
+      "url": "https://www.lesswrong.com/posts/h8oLrKzAuqKyzQntx/how-many-months-are-chinese-models-behind-is-the-wrong"
+    },
+    {
+      "text": "Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel",
+      "url": "https://arxiv.org/abs/2611.41545"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "No Decision Without a Record: Fail-Closed Evidence Completeness and Its Cost in an Agent Policy Decision Point",
+      "url": "https://arxiv.org/abs/2611.40782"
+    },
+    {
+      "text": "Novelty geometry, plasticity locus, and interference in hierarchical neural networks",
+      "url": "https://arxiv.org/abs/2611.38623"
+    },
+    {
+      "text": "Uncertainty Gated Quantum Kernel Residuals for Face Verification",
+      "url": "https://arxiv.org/abs/2611.38592"
+    },
+    {
+      "text": "InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence",
+      "url": "https://arxiv.org/abs/2611.41324"
+    },
+    {
+      "text": "Gauge-Invariant Bilinear Deep Unfolding for Cross-Domain Specific Emitter Identification: dentifiability, Cram\\'er-Rao Bounds, and Linear Convergence",
+      "url": "https://arxiv.org/abs/2611.40740"
+    },
+    {
+      "text": "MDDO: An Analytical Spectral Operator for Supervised Contrastive Representation Learning on Continuous Signals",
+      "url": "https://arxiv.org/abs/2611.38543"
+    },
+    {
+      "text": "Dual-Loop Agent Specialization: Co-Adapting Policy Weights and Harness Workspace",
+      "url": "https://arxiv.org/abs/2611.25380"
+    },
+    {
+      "text": "EgoSPARK: Do Video Models Find the Right Evidence for Egocentric Causal Question Answering?",
+      "url": "https://arxiv.org/abs/2611.40737"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Tractus: Fast Dual-Mode Decision Foundation Models with Temperature-Guided Deliberation",
+      "url": "https://arxiv.org/abs/2611.40633"
+    },
+    {
+      "text": "ProtoTab: Protocol-Native Tabular Representation Learning for Encrypted Traffic Classification",
+      "url": "https://arxiv.org/abs/2603.10051"
+    },
+    {
+      "text": "Pareto-Optimal Anytime Algorithms via Bayesian Racing",
+      "url": "https://arxiv.org/abs/2603.08493"
+    },
+    {
+      "text": "Learning with the Nash-Sutcliffe loss",
+      "url": "https://arxiv.org/abs/2603.00968"
+    },
+    {
+      "text": "When Instructions Change: Lifecycle-Aware State Tracking for Multi-turn Instruction Following",
+      "url": "https://arxiv.org/abs/2611.40691"
+    },
+    {
+      "text": "Finite-Sample Inference for Sparsely Permuted Linear Regression",
+      "url": "https://arxiv.org/abs/2601.14872"
+    },
+    {
+      "text": "MedFork: A Protocol for Evaluating Active Multimodal Verification in Clinical Consultations",
+      "url": "https://arxiv.org/abs/2611.40701"
+    },
+    {
+      "text": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+      "url": "https://arxiv.org/abs/2611.40707"
+    }
+  ],
+  "lastUpdated": "2026-12-01T18:38:37Z"
+}
