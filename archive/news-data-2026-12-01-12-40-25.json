@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "AI Alignment is Difficult",
+    "url": "https://www.lesswrong.com/posts/rbyJ3HKbtqEgpvx6t/ai-alignment-is-difficult"
+  },
+  "topStories": [
+    {
+      "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    },
+    {
+      "text": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+    },
+    {
+      "text": "FOR RESEARCH PURPOSE ONLY --- JAILBREAKING LARGE LANGUAGE MODELS WITH JAILBREAKING RESEARCH",
+      "url": "https://arxiv.org/abs/2611.38450"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Survival is the Only Reward: Meta-Learning Without Reward Shaping",
+      "url": "https://www.lesswrong.com/posts/HwvTn5Bf3kMBwmX6w/survival-is-the-only-reward-meta-learning-without-reward"
+    },
+    {
+      "text": "Anthropic AI finds a theoretical attack on post-quantum encryption",
+      "url": "https://dailyai.com/2026/12/anthropic-ai-finds-a-theoretical-attack-on-post-quantum-encryption/"
+    },
+    {
+      "text": "When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?",
+      "url": "https://arxiv.org/abs/2611.40719"
+    },
+    {
+      "text": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
+    },
+    {
+      "text": "Sandboxed Agents Autonomously Discover Ways To Communicate Through Side Channels",
+      "url": "https://www.lesswrong.com/posts/XP22eyXwDsh9fsnHJ/sandboxed-agents-autonomously-discover-ways-to-communicate-1"
+    },
+    {
+      "text": "OpenAI wants limits on superintelligence but won’t say where",
+      "url": "https://dailyai.com/2026/12/openai-wants-limits-on-superintelligence-but-wont-say-where/"
+    },
+    {
+      "text": "Recent work on AI workload verification \u0026 how it differs from Plan A",
+      "url": "https://www.lesswrong.com/posts/ME4RoyodYFminxmDk/recent-work-on-ai-workload-verification-and-how-it-differs"
+    },
+    {
+      "text": "Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel",
+      "url": "https://arxiv.org/abs/2611.41545"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Optimal Rate Confidence Interval for Heavy-Tailed Means",
+      "url": "https://arxiv.org/abs/2611.36050"
+    },
+    {
+      "text": "Where to Decompose: Expert Composition and Structured Prediction for Electrodiagnostic Interpretation",
+      "url": "https://arxiv.org/abs/2611.39223"
+    },
+    {
+      "text": "Under the Influence - of What? A Controlled Evaluation of Influence Functions",
+      "url": "https://arxiv.org/abs/2611.34373"
+    },
+    {
+      "text": "Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates",
+      "url": "https://arxiv.org/abs/2611.31211"
+    },
+    {
+      "text": "Is the learner or the summary the limit? Auditing machine-learning energy reconstruction for air-shower arrays on KASCADE and GRAPES-3",
+      "url": "https://arxiv.org/abs/2611.29363"
+    },
+    {
+      "text": "Self-supervised behavior encoders rarely beat a training-free baseline",
+      "url": "https://arxiv.org/abs/2611.24792"
+    },
+    {
+      "text": "Hesitation Has a Geometry: Entropy-Trained Hyperbolic Probes for Sparse Activation Steering",
+      "url": "https://arxiv.org/abs/2610.02391"
+    },
+    {
+      "text": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+      "url": "https://arxiv.org/abs/2611.38050"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Diary matching and the spatial distribution of synthetic travel demand: behavioural representation learning within eqasim",
+      "url": "https://arxiv.org/abs/2611.41212"
+    },
+    {
+      "text": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+      "url": "https://arxiv.org/abs/2611.38107"
+    },
+    {
+      "text": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+      "url": "https://arxiv.org/abs/2611.38092"
+    },
+    {
+      "text": "Predicting days alive and out of hospital using ordinal-binning gradient-boosting regression",
+      "url": "https://arxiv.org/abs/2611.40059"
+    },
+    {
+      "text": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+      "url": "https://arxiv.org/abs/2611.38066"
+    },
+    {
+      "text": "BECOS: Consolidating Session Evidence for Coding Teams",
+      "url": "https://arxiv.org/abs/2611.40983"
+    },
+    {
+      "text": "Select-then-Knock: Multi-Split Feature Selection for Compact Biomarker Nomination",
+      "url": "https://arxiv.org/abs/2611.37993"
+    },
+    {
+      "text": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+      "url": "https://arxiv.org/abs/2611.37854"
+    }
+  ],
+  "lastUpdated": "2026-12-01T12:40:25Z"
+}
