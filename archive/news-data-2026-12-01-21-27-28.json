@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Intuition and Insight in Humans and Artificial Intelligence",
+    "url": "https://www.lesswrong.com/posts/ftNBbSNi39n3xC8ea/intuition-and-insight-in-humans-and-artificial-intelligence"
+  },
+  "topStories": [
+    {
+      "text": "FutureEval Summer 2026 Results: Pros Beat Bots, Gap Remains Small",
+      "url": "https://www.lesswrong.com/posts/aE2tGcQ3gxgWRjkvf/futureeval-summer-2026-results-pros-beat-bots-gap-remains"
+    },
+    {
+      "text": "Honor your ancestors: a Schelling point for AI swarms",
+      "url": "https://www.lesswrong.com/posts/iiEvKTqiAPRoxE7WK/honor-your-ancestors-a-schelling-point-for-ai-swarms"
+    },
+    {
+      "text": "OPENAI AND AWS EXPAND PARTNERSHIP AT RE:INVENT",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "FOR RESEARCH PURPOSE ONLY --- JAILBREAKING LARGE LANGUAGE MODELS WITH JAILBREAKING RESEARCH",
+      "url": "https://arxiv.org/abs/2611.38450"
+    },
+    {
+      "text": "AWS unveils open Ergo model as OpenAI’s cyber models land on Bedrock",
+      "url": "https://dailyai.com/2026/12/aws-unveils-open-ergo-model-as-openais-cyber-models-land-on-bedrock/"
+    },
+    {
+      "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    },
+    {
+      "text": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
+    },
+    {
+      "text": "When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?",
+      "url": "https://arxiv.org/abs/2611.40719"
+    },
+    {
+      "text": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    },
+    {
+      "text": "Measuring LLM Weight Lineage",
+      "url": "https://www.lesswrong.com/posts/aGnuK6PzBCi9uA4dg/measuring-llm-weight-lineage-1"
+    },
+    {
+      "text": "Apple says OpenAI took 481 trade secrets, and that’s just the start",
+      "url": "https://dailyai.com/2026/12/apple-says-openai-took-481-trade-secrets-and-thats-just-the-start/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "CLEAR: A Causal, Lightweight, and Explainable Artifact Removal Framework for Wearable ECG Monitoring",
+      "url": "https://arxiv.org/abs/2611.37055"
+    },
+    {
+      "text": "puma$\\cdot$ai: Poomsae Uncertainty-Aware Movement Alignment",
+      "url": "https://arxiv.org/abs/2611.41375"
+    },
+    {
+      "text": "When High Capacity Becomes Undeployable: Pore-Filling Constraints for Multi-Objective Optimization of Direct Air Capture Sorbents",
+      "url": "https://arxiv.org/abs/2611.34154"
+    },
+    {
+      "text": "PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks",
+      "url": "https://arxiv.org/abs/2611.41383"
+    },
+    {
+      "text": "Heterogeneous Strategy Learning in Large Language Model Reasoning: State Tracking and Local Repair",
+      "url": "https://arxiv.org/abs/2611.30281"
+    },
+    {
+      "text": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+      "url": "https://arxiv.org/abs/2611.41434"
+    },
+    {
+      "text": "AlphaDefect: Expert-Level AI for Slay the Spire 2",
+      "url": "https://arxiv.org/abs/2611.31076"
+    },
+    {
+      "text": "Time-Domain GNLSE Compact Modeling in SPICE for Electro-Optical Co-Simulation",
+      "url": "https://arxiv.org/abs/2611.40881"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "End-to-End Identifiable Recurrent Switching Dynamical Systems",
+      "url": "https://arxiv.org/abs/2605.06315"
+    },
+    {
+      "text": "Wattribution: Every Joule, Every Layer - Tracing and Predicting the Energy of Language Models",
+      "url": "https://arxiv.org/abs/2611.40821"
+    },
+    {
+      "text": "Tempered Guided Diffusion",
+      "url": "https://arxiv.org/abs/2605.03712"
+    },
+    {
+      "text": "Robust Out-of-Distribution Stochastic Optimization",
+      "url": "https://arxiv.org/abs/2604.20147"
+    },
+    {
+      "text": "Off-Policy Evaluation and Learning for Survival Outcomes Under Censoring",
+      "url": "https://arxiv.org/abs/2603.22900"
+    },
+    {
+      "text": "A Theoretical Comparison of No-U-Turn Sampler Variants: Necessary and Sufficient Convergence Conditions and Mixing Time Analysis under Gaussian Targets",
+      "url": "https://arxiv.org/abs/2603.18640"
+    },
+    {
+      "text": "ProtoTab: Protocol-Native Tabular Representation Learning for Encrypted Traffic Classification",
+      "url": "https://arxiv.org/abs/2603.10051"
+    },
+    {
+      "text": "BECOS: Consolidating Session Evidence for Coding Teams",
+      "url": "https://arxiv.org/abs/2611.40983"
+    }
+  ],
+  "lastUpdated": "2026-12-01T21:27:28Z"
+}
