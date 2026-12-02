@@ -13,8 +13,8 @@
       "url": "https://arxiv.org/abs/2611.37960"
     },
     {
-      "text": "Low cost alignment experiments and experimental design for fun and loss",
-      "url": "https://www.lesswrong.com/posts/iofzvModjwNyLCvfF/low-cost-alignment-experiments-and-experimental-design-for"
+      "text": "OpenAI cuts its price and still struggles to raise $20bn, FT says",
+      "url": "https://dailyai.com/2026/12/openai-cuts-its-price-and-still-struggles-to-raise-20bn-ft-says/"
     }
   ],
   "leftColumn": [
@@ -31,93 +31,93 @@
       "url": "https://arxiv.org/abs/2612.01856"
     },
     {
-      "text": "Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
-      "url": "https://arxiv.org/abs/2612.02061"
-    },
-    {
-      "text": "Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference",
-      "url": "https://arxiv.org/abs/2612.02368"
-    },
-    {
       "text": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
       "url": "https://arxiv.org/abs/2612.00337"
+    },
+    {
+      "text": "Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+      "url": "https://arxiv.org/abs/2612.02061"
     },
     {
       "text": "Bridging the generator gap: weight-space repair of neural networks for jet tagging with Fisher steering",
       "url": "https://arxiv.org/abs/2612.00181"
     },
     {
-      "text": "Distributed AI training is less scary than I thought",
-      "url": "https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought"
+      "text": "Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference",
+      "url": "https://arxiv.org/abs/2612.02368"
+    },
+    {
+      "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
     }
   ],
   "centerColumn": [
+    {
+      "text": "BREAKING DATA BOTTLENECKS IN HYPERSPECTRAL REMOTE SENSING: THE OFA-HSI DATASET",
+      "url": "https://arxiv.org/abs/2612.00671"
+    },
+    {
+      "text": "Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization",
+      "url": "https://arxiv.org/abs/2612.00626"
+    },
+    {
+      "text": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "url": "https://arxiv.org/abs/2612.00568"
+    },
+    {
+      "text": "Fine-Grained Analysis of Adam's Implicit Bias Near the Minimizer Manifold",
+      "url": "https://arxiv.org/abs/2612.00236"
+    },
+    {
+      "text": "Plurality, Framing, and Evidence Boundaries in AI-Generated Museum Interpretation: A Qwen3-VL Diagnostic Study",
+      "url": "https://arxiv.org/abs/2612.01246"
+    },
     {
       "text": "OpenNeuroPD: Uncertainty-Aware Differential Diagnosis of Parkinson's Disease from Blood Transcriptomes with Disentangled Representations and Conformal Abstention",
       "url": "https://arxiv.org/abs/2612.00401"
     },
     {
-      "text": "ImproveAnyTask: An Autonomous Post-Training Harness for Iterative Model Self-Improvement",
-      "url": "https://arxiv.org/abs/2610.06347"
+      "text": "An Empirical Study of Vulnerability Localization with Third-Party Reports",
+      "url": "https://arxiv.org/abs/2612.00291"
     },
     {
-      "text": "TasteBench: Multimodal Benchmark for Sensory Prediction, from Molecules to Sustainable Foods",
-      "url": "https://arxiv.org/abs/2610.02599"
-    },
-    {
-      "text": "Structured Multi-Modal Prompting for Vision-Language Reasoning in Complex Retail Scenes: Out-of-Stock Prediction as a Case Study",
-      "url": "https://arxiv.org/abs/2612.00863"
-    },
-    {
-      "text": "CHAIR2: Learning Which of a Model's Answers to Trust from Designed Questions",
-      "url": "https://arxiv.org/abs/2612.02088"
-    },
-    {
-      "text": "Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection",
-      "url": "https://arxiv.org/abs/2612.00409"
-    },
-    {
-      "text": "Can the Confidence and Decisions of System 1 Models Be Trusted? An Explainability and Perturbation Audit of Jev-Style Decision Models",
-      "url": "https://arxiv.org/abs/2611.12521"
-    },
-    {
-      "text": "HLSClaw: Bringing Vibe Coding to High-Level Synthesis through Skill-Based Agentic Harness",
-      "url": "https://arxiv.org/abs/2611.02784"
+      "text": "StressTalk: Designing and Evaluating a Sensing-Guided Conversational System for Understanding Daily Stress",
+      "url": "https://arxiv.org/abs/2612.00283"
     }
   ],
   "rightColumn": [
     {
-      "text": "AgentMem: Agent-Side Memory with Steerable Action Models in Long-Horizon Manipulation",
-      "url": "https://arxiv.org/abs/2609.11308"
+      "text": "UVIndoorLoc-RTT\u0026RSSI: A New Multi-Scenario Dataset for Wi-Fi Fine Time Measurements Indoor Localization Problems",
+      "url": "https://arxiv.org/abs/2612.00110"
     },
     {
-      "text": "If You Catch My Drift: Understanding Temporal Shift in Neural Risk Prediction",
-      "url": "https://arxiv.org/abs/2612.00951"
+      "text": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "url": "https://arxiv.org/abs/2611.41908"
     },
     {
-      "text": "From Splats to Silicon: A Workload-Centric Survey of Efficient 3D Gaussian Splatting",
-      "url": "https://arxiv.org/abs/2609.06157"
+      "text": "PE-SHAP: Causally Interpretable Path-Wise Shapley Explanations",
+      "url": "https://arxiv.org/abs/2612.00527"
     },
     {
-      "text": "Reinforcement Learning Restores Reasoning after Corrupted SFT",
-      "url": "https://arxiv.org/abs/2611.26756"
+      "text": "Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis",
+      "url": "https://arxiv.org/abs/2612.00007"
     },
     {
-      "text": "VoRTeC: Taming Foundation Flow for One-step Real time Video Compression",
-      "url": "https://arxiv.org/abs/2609.02291"
+      "text": "Above the Critical Load: Maximizing Factual Recall in a Saturated Linear Associative Memory",
+      "url": "https://arxiv.org/abs/2612.00075"
     },
     {
-      "text": "On the Robustness of Watermarking for Autoregressive Image Generation",
-      "url": "https://arxiv.org/abs/2604.11720"
+      "text": "Same Storm, Two Satellites: Measuring Acquisition Sensitivity in Learned Tropical Cyclone Intensity Estimates",
+      "url": "https://arxiv.org/abs/2612.00055"
     },
     {
-      "text": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
-      "url": "https://arxiv.org/abs/2612.00018"
+      "text": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "url": "https://arxiv.org/abs/2612.02431"
     },
     {
-      "text": "Exact Fits, Unstable Loops: Finite-Step Distribution Matching with Rebuilt Targets",
-      "url": "https://arxiv.org/abs/2612.01025"
+      "text": "Delivered Sooner: Learned Brevity Travels With a Reasoning Model's Feed-Forward Weights",
+      "url": "https://arxiv.org/abs/2612.01699"
     }
   ],
-  "lastUpdated": "2026-12-02T06:42:54Z"
+  "lastUpdated": "2026-12-02T09:33:42Z"
 }
