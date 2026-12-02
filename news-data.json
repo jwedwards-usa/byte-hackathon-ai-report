@@ -1,123 +1,123 @@
 {
   "mainHeadline": {
-    "text": "Intuition and Insight in Humans and Artificial Intelligence",
-    "url": "https://www.lesswrong.com/posts/ftNBbSNi39n3xC8ea/intuition-and-insight-in-humans-and-artificial-intelligence"
+    "text": "Machine learning revolution for exoplanet direct imaging detection: transformer architectures",
+    "url": "https://arxiv.org/abs/2508.14508"
   },
   "topStories": [
     {
-      "text": "Preventing AI research sabotage will be very hard",
-      "url": "https://www.lesswrong.com/posts/aFknizqECEDykgxdw/preventing-ai-research-sabotage-will-be-very-hard"
+      "text": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/"
     },
     {
-      "text": "Concrete directions for preventing AIs from sabotaging safety research ",
-      "url": "https://www.lesswrong.com/posts/qKYx5NRsMcyadY8Bk/concrete-directions-for-preventing-ais-from-sabotaging"
+      "text": "Uncertainty in Machine Learning: A Gentle Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
     },
     {
-      "text": "FOR RESEARCH PURPOSE ONLY --- JAILBREAKING LARGE LANGUAGE MODELS WITH JAILBREAKING RESEARCH",
-      "url": "https://arxiv.org/abs/2611.38450"
+      "text": "Low cost alignment experiments and experimental design for fun and loss",
+      "url": "https://www.lesswrong.com/posts/iofzvModjwNyLCvfF/low-cost-alignment-experiments-and-experimental-design-for"
     }
   ],
   "leftColumn": [
     {
-      "text": "A human simulator is a minimal example of a capable, aligned AI",
-      "url": "https://www.lesswrong.com/posts/9kG2RrnAyiesHJtdB/a-human-simulator-is-a-minimal-example-of-a-capable-aligned"
+      "text": "Parkinson's Disease Freezing of Gait (FoG) Symptom Detection Using Machine Learning from Wearable Sensor Data",
+      "url": "https://arxiv.org/abs/2506.12561"
+    },
+    {
+      "text": "Setting up an AI Safety program in 5 days, from scratch",
+      "url": "https://www.lesswrong.com/posts/8Jd8GeczeLM6evTtW/setting-up-an-ai-safety-program-in-5-days-from-scratch"
+    },
+    {
+      "text": "DEBISS-eval: Expert-Annotated Assessment of Brazilian Portuguese Debate Data for LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.01856"
+    },
+    {
+      "text": "Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+      "url": "https://arxiv.org/abs/2612.02061"
+    },
+    {
+      "text": "Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference",
+      "url": "https://arxiv.org/abs/2612.02368"
+    },
+    {
+      "text": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+      "url": "https://arxiv.org/abs/2612.00337"
+    },
+    {
+      "text": "Bridging the generator gap: weight-space repair of neural networks for jet tagging with Fisher steering",
+      "url": "https://arxiv.org/abs/2612.00181"
     },
     {
       "text": "Distributed AI training is less scary than I thought",
       "url": "https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought"
-    },
-    {
-      "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
-    },
-    {
-      "text": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
-      "url": "https://arxiv.org/abs/2611.37960"
-    },
-    {
-      "text": "When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?",
-      "url": "https://arxiv.org/abs/2611.40719"
-    },
-    {
-      "text": "Staying Engaged as AI Surpasses Me",
-      "url": "https://www.lesswrong.com/posts/KJ3ZATgdahmqiqFWS/staying-engaged-as-ai-surpasses-me"
-    },
-    {
-      "text": "Simple habits to reduce AI risk",
-      "url": "https://www.lesswrong.com/posts/ptcrQtw2AhDc8Besq/simple-habits-to-reduce-ai-risk"
-    },
-    {
-      "text": "OPENAI AND AWS EXPAND PARTNERSHIP AT RE:INVENT",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026"
     }
   ],
   "centerColumn": [
     {
-      "text": "Optimal Rate Confidence Interval for Heavy-Tailed Means",
-      "url": "https://arxiv.org/abs/2611.36050"
+      "text": "OpenNeuroPD: Uncertainty-Aware Differential Diagnosis of Parkinson's Disease from Blood Transcriptomes with Disentangled Representations and Conformal Abstention",
+      "url": "https://arxiv.org/abs/2612.00401"
     },
     {
-      "text": "ScenePilot: Grow-and-Repair Policy for Text-Driven 3D Indoor Scene Generation",
-      "url": "https://arxiv.org/abs/2608.30307"
+      "text": "ImproveAnyTask: An Autonomous Post-Training Harness for Iterative Model Self-Improvement",
+      "url": "https://arxiv.org/abs/2610.06347"
     },
     {
-      "text": "Under the Influence - of What? A Controlled Evaluation of Influence Functions",
-      "url": "https://arxiv.org/abs/2611.34373"
+      "text": "TasteBench: Multimodal Benchmark for Sensory Prediction, from Molecules to Sustainable Foods",
+      "url": "https://arxiv.org/abs/2610.02599"
     },
     {
-      "text": "Rethinking On-Policy Distillation in Diffusion Models: Phenomenology and Insights",
-      "url": "https://arxiv.org/abs/2611.39838"
+      "text": "Structured Multi-Modal Prompting for Vision-Language Reasoning in Complex Retail Scenes: Out-of-Stock Prediction as a Case Study",
+      "url": "https://arxiv.org/abs/2612.00863"
     },
     {
-      "text": "VCoT-Grasp: Grasp Foundation Models with Visual Chain-of-Thought Reasoning for Language-driven Grasp Generation",
-      "url": "https://arxiv.org/abs/2510.05827"
+      "text": "CHAIR2: Learning Which of a Model's Answers to Trust from Designed Questions",
+      "url": "https://arxiv.org/abs/2612.02088"
     },
     {
-      "text": "eIQ Neutron: Redefining Edge-AI Inference with Integrated NPU and Compiler Innovations",
-      "url": "https://arxiv.org/abs/2509.14388"
+      "text": "Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.00409"
     },
     {
-      "text": "Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates",
-      "url": "https://arxiv.org/abs/2611.31211"
+      "text": "Can the Confidence and Decisions of System 1 Models Be Trusted? An Explainability and Perturbation Audit of Jev-Style Decision Models",
+      "url": "https://arxiv.org/abs/2611.12521"
     },
     {
-      "text": "Is the learner or the summary the limit? Auditing machine-learning energy reconstruction for air-shower arrays on KASCADE and GRAPES-3",
-      "url": "https://arxiv.org/abs/2611.29363"
+      "text": "HLSClaw: Bringing Vibe Coding to High-Level Synthesis through Skill-Based Agentic Harness",
+      "url": "https://arxiv.org/abs/2611.02784"
     }
   ],
   "rightColumn": [
     {
-      "text": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
-      "url": "https://arxiv.org/abs/2611.40707"
+      "text": "AgentMem: Agent-Side Memory with Steerable Action Models in Long-Horizon Manipulation",
+      "url": "https://arxiv.org/abs/2609.11308"
     },
     {
-      "text": "MGPO: Mutant Group Policy Optimization for Structure-Diverse Protein Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2611.40761"
+      "text": "If You Catch My Drift: Understanding Temporal Shift in Neural Risk Prediction",
+      "url": "https://arxiv.org/abs/2612.00951"
     },
     {
-      "text": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
-      "url": "https://arxiv.org/abs/2611.38107"
+      "text": "From Splats to Silicon: A Workload-Centric Survey of Efficient 3D Gaussian Splatting",
+      "url": "https://arxiv.org/abs/2609.06157"
     },
     {
-      "text": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
-      "url": "https://arxiv.org/abs/2611.38092"
+      "text": "Reinforcement Learning Restores Reasoning after Corrupted SFT",
+      "url": "https://arxiv.org/abs/2611.26756"
     },
     {
-      "text": "Wattribution: Every Joule, Every Layer - Tracing and Predicting the Energy of Language Models",
-      "url": "https://arxiv.org/abs/2611.40821"
+      "text": "VoRTeC: Taming Foundation Flow for One-step Real time Video Compression",
+      "url": "https://arxiv.org/abs/2609.02291"
     },
     {
-      "text": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
-      "url": "https://arxiv.org/abs/2611.38066"
+      "text": "On the Robustness of Watermarking for Autoregressive Image Generation",
+      "url": "https://arxiv.org/abs/2604.11720"
     },
     {
-      "text": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
-      "url": "https://arxiv.org/abs/2611.41887"
+      "text": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+      "url": "https://arxiv.org/abs/2612.00018"
     },
     {
-      "text": "Towards Test-Time Adaptation for Emergent Language under Complexity Shifts",
-      "url": "https://arxiv.org/abs/2611.37985"
+      "text": "Exact Fits, Unstable Loops: Finite-Step Distribution Matching with Rebuilt Targets",
+      "url": "https://arxiv.org/abs/2612.01025"
     }
   ],
-  "lastUpdated": "2026-12-02T03:35:25Z"
+  "lastUpdated": "2026-12-02T06:42:54Z"
 }
