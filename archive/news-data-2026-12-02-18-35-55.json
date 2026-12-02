@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Post-Training isn't (Just) Persona Selection",
+    "url": "https://www.lesswrong.com/posts/6EezzwqTFe2xro7Fq/post-training-isn-t-just-persona-selection"
+  },
+  "topStories": [
+    {
+      "text": "The AI meter is running as Google, Apple and OpenAI tighten up",
+      "url": "https://dailyai.com/2026/12/the-ai-meter-is-running-as-google-apple-and-openai-tighten-up/"
+    },
+    {
+      "text": "Machine learning revolution for exoplanet direct imaging detection: transformer architectures",
+      "url": "https://arxiv.org/abs/2508.14508"
+    },
+    {
+      "text": "OPENAI JUST DROPPED THE COST OF DOTS BY $80 A MONTH",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Can an agent learn from what it is not allowed to know?",
+      "url": "https://www.lesswrong.com/posts/bRPuMwjW8PBS5HvPw/can-an-agent-learn-from-what-it-is-not-allowed-to-know"
+    },
+    {
+      "text": "Releasing Gleipnir: open-weight monitors for agents that decide in one forward pass",
+      "url": "https://www.lesswrong.com/posts/EE8xJF89LdrTsg5c9/releasing-gleipnir-open-weight-monitors-for-agents-that"
+    },
+    {
+      "text": "Uncertainty in Machine Learning: A Gentle Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
+    },
+    {
+      "text": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+      "text": "Ways trying to make AI go well may make things worse",
+      "url": "https://www.lesswrong.com/posts/tGnjxmWjftWKbk9Yk/ways-trying-to-make-ai-go-well-may-make-things-worse"
+    },
+    {
+      "text": "OpenAI models crack UK’s hardest AI hacking test every time",
+      "url": "https://dailyai.com/2026/12/openai-models-crack-uks-hardest-ai-hacking-test-every-time/"
+    },
+    {
+      "text": "If Time is Short, Align It Harder",
+      "url": "https://www.lesswrong.com/posts/ePkJxyyq2D9QuK72j/if-time-is-short-align-it-harder"
+    },
+    {
+      "text": "DAILYAI BRIEFING: CLAUDE COMES TO APPLE WATCH, PLUS 4 MORE",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-claude-comes-to-apple-watch-plus-4-more/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Complexity as Change Cost: A Unified Software Complexity Model and the Solvability Boundary of AI Coding Agents",
+      "url": "https://arxiv.org/abs/2612.00752"
+    },
+    {
+      "text": "WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics",
+      "url": "https://arxiv.org/abs/2611.34130"
+    },
+    {
+      "text": "Shrink the longest: improving latent space isotropy with simplicial geometry",
+      "url": "https://arxiv.org/abs/2501.05502"
+    },
+    {
+      "text": "Acquire, Preserve, or Abstain: Student-Aware Factual Knowledge Distillation",
+      "url": "https://arxiv.org/abs/2612.00676"
+    },
+    {
+      "text": "Reviving In-domain Fine-tuning Methods for Source-Free Cross-domain Few-shot Learning",
+      "url": "https://arxiv.org/abs/2605.11659"
+    },
+    {
+      "text": "Policy-Constrained Causal Repair for Tool-Using Agents",
+      "url": "https://arxiv.org/abs/2612.00565"
+    },
+    {
+      "text": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.02448"
+    },
+    {
+      "text": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+      "url": "https://arxiv.org/abs/2611.38050"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
+      "url": "https://arxiv.org/abs/2612.00870"
+    },
+    {
+      "text": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "url": "https://arxiv.org/abs/2612.02332"
+    },
+    {
+      "text": "TC-GNN-Flow: Relational Coupling Flows with Calibrated Intervals for Traffic Forecasting",
+      "url": "https://arxiv.org/abs/2612.02281"
+    },
+    {
+      "text": "Circularly Sliced Transport Couplings for Riemannian Flow Matching",
+      "url": "https://arxiv.org/abs/2612.01362"
+    },
+    {
+      "text": "Interpretable Differentially Private Continual Learning with Prototype-Based Classifiers",
+      "url": "https://arxiv.org/abs/2612.01358"
+    },
+    {
+      "text": "Honey, I Shrunk the Video Model: Ultra-Low-Memory Perception with Tapped Feature Delays",
+      "url": "https://arxiv.org/abs/2612.00818"
+    },
+    {
+      "text": "World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents",
+      "url": "https://arxiv.org/abs/2612.00802"
+    },
+    {
+      "text": "A Smartphone Photoplethysmography Foundation Model for Multidimensional Health Assessment",
+      "url": "https://arxiv.org/abs/2612.01357"
+    }
+  ],
+  "lastUpdated": "2026-12-02T18:35:55Z"
+}
