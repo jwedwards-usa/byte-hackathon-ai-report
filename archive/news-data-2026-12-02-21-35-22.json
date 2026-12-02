@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "AI safety research landscape through the lens of fellowships",
+    "url": "https://www.lesswrong.com/posts/yyW9rifbXMe6BgkPi/ai-safety-research-landscape-through-the-lens-of-fellowships"
+  },
+  "topStories": [
+    {
+      "text": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/50wUMkKXPkOvdGnnT2jxct/41ce343f7a24e88cebd1784478eaf346/Playful_Paper_Dialogue_in_Blue.png?w=1200\u0026q=80",
+        "alt": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Machine learning revolution for exoplanet direct imaging detection: transformer architectures",
+      "url": "https://arxiv.org/abs/2508.14508"
+    },
+    {
+      "text": "Claude is bad at Codenames despite being good at conceptual reasoning",
+      "url": "https://www.lesswrong.com/posts/CmBQcrYYZkbsYwJau/claude-is-bad-at-codenames-despite-being-good-at-conceptual"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The AI meter is running as Google, Apple and OpenAI tighten up",
+      "url": "https://dailyai.com/2026/12/the-ai-meter-is-running-as-google-apple-and-openai-tighten-up/"
+    },
+    {
+      "text": "Uncertainty in Machine Learning: A Gentle Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
+    },
+    {
+      "text": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+      "text": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT and the Results Are Astounding",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding"
+    },
+    {
+      "text": "On Dario’s Second Pacing the Frontier Essay",
+      "url": "https://www.lesswrong.com/posts/bvqZHuGPcPM9cqRAs/on-dario-s-second-pacing-the-frontier-essay"
+    },
+    {
+      "text": "Even if we don't have a complete list of the p(doom) risk factors, we can train AI to avoid the factors we do know",
+      "url": "https://www.lesswrong.com/posts/jKuKqArCFRkEh5qT3/even-if-we-don-t-have-a-complete-list-of-the-p-doom-risk"
+    },
+    {
+      "text": "Ways trying to make AI go well may make things worse",
+      "url": "https://www.lesswrong.com/posts/tGnjxmWjftWKbk9Yk/ways-trying-to-make-ai-go-well-may-make-things-worse"
+    },
+    {
+      "text": "OpenAI models crack UK’s hardest AI hacking test every time",
+      "url": "https://dailyai.com/2026/12/openai-models-crack-uks-hardest-ai-hacking-test-every-time/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
+      "url": "https://arxiv.org/abs/2612.00323"
+    },
+    {
+      "text": "Reviving In-domain Fine-tuning Methods for Source-Free Cross-domain Few-shot Learning",
+      "url": "https://arxiv.org/abs/2605.11659"
+    },
+    {
+      "text": "StressTalk: Designing and Evaluating a Sensing-Guided Conversational System for Understanding Daily Stress",
+      "url": "https://arxiv.org/abs/2612.00283"
+    },
+    {
+      "text": "An Empirical Study of Vulnerability Localization with Third-Party Reports",
+      "url": "https://arxiv.org/abs/2612.00291"
+    },
+    {
+      "text": "A Sealed Benchmark for Forecasting Training-Recipe Gains at Small Scale",
+      "url": "https://arxiv.org/abs/2612.01714"
+    },
+    {
+      "text": "Laying Off Experts: Domain-Conditioned Pruning of Mixture-of-Experts Models",
+      "url": "https://arxiv.org/abs/2612.01722"
+    },
+    {
+      "text": "Tree-Constrained Adaptive Coverage Search for Knowledge Extraction Attacks against Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.00801"
+    },
+    {
+      "text": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+      "url": "https://arxiv.org/abs/2612.00126"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Use What Helps, Ignore What Doesn't: Utility-Aware One-Step Diffusion for Reference-Based Super-Resolution",
+      "url": "https://arxiv.org/abs/2612.01952"
+    },
+    {
+      "text": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+      "url": "https://arxiv.org/abs/2612.01891"
+    },
+    {
+      "text": "Instability of Meta-Learning Intrinsic Rewards for Policy Gradient Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.00694"
+    },
+    {
+      "text": "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.02012"
+    },
+    {
+      "text": "It's the Writer, Not the Reader: Why Hidden-State Probes of Code Correctness Weaken on Chat-Format Instruct Models",
+      "url": "https://arxiv.org/abs/2612.01106"
+    },
+    {
+      "text": "CAR-KV: Conditional Visual KV Incremental Delivery for Disaggregated Edge VLM Serving",
+      "url": "https://arxiv.org/abs/2612.01105"
+    },
+    {
+      "text": "Query-Oriented and Reasoning-Aware Perception for Versatile Speech Understanding",
+      "url": "https://arxiv.org/abs/2612.01740"
+    },
+    {
+      "text": "What do elite plans tell us? Matched controls for visual world-model planning",
+      "url": "https://arxiv.org/abs/2612.00814"
+    }
+  ],
+  "lastUpdated": "2026-12-02T21:35:22Z"
+}
