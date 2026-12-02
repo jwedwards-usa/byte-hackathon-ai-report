@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Intuition and Insight in Humans and Artificial Intelligence",
+    "url": "https://www.lesswrong.com/posts/ftNBbSNi39n3xC8ea/intuition-and-insight-in-humans-and-artificial-intelligence"
+  },
+  "topStories": [
+    {
+      "text": "Preventing AI research sabotage will be very hard",
+      "url": "https://www.lesswrong.com/posts/aFknizqECEDykgxdw/preventing-ai-research-sabotage-will-be-very-hard"
+    },
+    {
+      "text": "Concrete directions for preventing AIs from sabotaging safety research ",
+      "url": "https://www.lesswrong.com/posts/qKYx5NRsMcyadY8Bk/concrete-directions-for-preventing-ais-from-sabotaging"
+    },
+    {
+      "text": "FOR RESEARCH PURPOSE ONLY --- JAILBREAKING LARGE LANGUAGE MODELS WITH JAILBREAKING RESEARCH",
+      "url": "https://arxiv.org/abs/2611.38450"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "AWS unveils open Ergo model as OpenAI’s cyber models land on Bedrock",
+      "url": "https://dailyai.com/2026/12/aws-unveils-open-ergo-model-as-openais-cyber-models-land-on-bedrock/"
+    },
+    {
+      "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    },
+    {
+      "text": "When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?",
+      "url": "https://arxiv.org/abs/2611.40719"
+    },
+    {
+      "text": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
+    },
+    {
+      "text": "Simple habits to reduce AI risk",
+      "url": "https://www.lesswrong.com/posts/ptcrQtw2AhDc8Besq/simple-habits-to-reduce-ai-risk"
+    },
+    {
+      "text": "Apple says OpenAI took 481 trade secrets, and that’s just the start",
+      "url": "https://dailyai.com/2026/12/apple-says-openai-took-481-trade-secrets-and-thats-just-the-start/"
+    },
+    {
+      "text": "OPENAI AND AWS EXPAND PARTNERSHIP AT RE:INVENT",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "text": "Frontier models need only one text to unmask its human or AI author",
+      "url": "https://arxiv.org/abs/2611.26216"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
+      "url": "https://arxiv.org/abs/2611.41819"
+    },
+    {
+      "text": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+      "url": "https://arxiv.org/abs/2611.41862"
+    },
+    {
+      "text": "From Editor to Dense Geometry Estimator",
+      "url": "https://arxiv.org/abs/2509.04338"
+    },
+    {
+      "text": "NavVI: A Telerobotic Simulation with Multimodal Feedback for Visually Impaired Navigation in Warehouse Environments",
+      "url": "https://arxiv.org/abs/2507.15072"
+    },
+    {
+      "text": "Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates",
+      "url": "https://arxiv.org/abs/2611.31211"
+    },
+    {
+      "text": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+      "url": "https://arxiv.org/abs/2611.41884"
+    },
+    {
+      "text": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "url": "https://arxiv.org/abs/2611.41906"
+    },
+    {
+      "text": "AlphaDefect: Expert-Level AI for Slay the Spire 2",
+      "url": "https://arxiv.org/abs/2611.31076"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+      "url": "https://arxiv.org/abs/2611.35981"
+    },
+    {
+      "text": "When Instructions Change: Lifecycle-Aware State Tracking for Multi-turn Instruction Following",
+      "url": "https://arxiv.org/abs/2611.40691"
+    },
+    {
+      "text": "Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models",
+      "url": "https://arxiv.org/abs/2611.39947"
+    },
+    {
+      "text": "MedFork: A Protocol for Evaluating Active Multimodal Verification in Clinical Consultations",
+      "url": "https://arxiv.org/abs/2611.40701"
+    },
+    {
+      "text": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+      "url": "https://arxiv.org/abs/2611.40707"
+    },
+    {
+      "text": "MGPO: Mutant Group Policy Optimization for Structure-Diverse Protein Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2611.40761"
+    },
+    {
+      "text": "ConceptBasis",
+      "url": "https://arxiv.org/abs/2611.41772"
+    },
+    {
+      "text": "Optimal Learning of Logical Semantics from Data",
+      "url": "https://arxiv.org/abs/2611.41815"
+    }
+  ],
+  "lastUpdated": "2026-12-02T01:01:42Z"
+}
