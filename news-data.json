@@ -19,89 +19,73 @@
   ],
   "leftColumn": [
     {
-      "text": "AWS unveils open Ergo model as OpenAI’s cyber models land on Bedrock",
-      "url": "https://dailyai.com/2026/12/aws-unveils-open-ergo-model-as-openais-cyber-models-land-on-bedrock/"
+      "text": "A human simulator is a minimal example of a capable, aligned AI",
+      "url": "https://www.lesswrong.com/posts/9kG2RrnAyiesHJtdB/a-human-simulator-is-a-minimal-example-of-a-capable-aligned"
+    },
+    {
+      "text": "Distributed AI training is less scary than I thought",
+      "url": "https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought"
     },
     {
       "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
       "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
     },
     {
+      "text": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
+    },
+    {
       "text": "When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?",
       "url": "https://arxiv.org/abs/2611.40719"
     },
     {
-      "text": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
-      "url": "https://arxiv.org/abs/2611.37960"
+      "text": "Staying Engaged as AI Surpasses Me",
+      "url": "https://www.lesswrong.com/posts/KJ3ZATgdahmqiqFWS/staying-engaged-as-ai-surpasses-me"
     },
     {
       "text": "Simple habits to reduce AI risk",
       "url": "https://www.lesswrong.com/posts/ptcrQtw2AhDc8Besq/simple-habits-to-reduce-ai-risk"
     },
     {
-      "text": "Apple says OpenAI took 481 trade secrets, and that’s just the start",
-      "url": "https://dailyai.com/2026/12/apple-says-openai-took-481-trade-secrets-and-thats-just-the-start/"
-    },
-    {
       "text": "OPENAI AND AWS EXPAND PARTNERSHIP AT RE:INVENT",
       "url": "https://openai.com/index/openai-aws-reinvent-2026"
-    },
-    {
-      "text": "Frontier models need only one text to unmask its human or AI author",
-      "url": "https://arxiv.org/abs/2611.26216"
     }
   ],
   "centerColumn": [
     {
-      "text": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
-      "url": "https://arxiv.org/abs/2611.41819"
+      "text": "Optimal Rate Confidence Interval for Heavy-Tailed Means",
+      "url": "https://arxiv.org/abs/2611.36050"
     },
     {
-      "text": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-      "url": "https://arxiv.org/abs/2611.41862"
+      "text": "ScenePilot: Grow-and-Repair Policy for Text-Driven 3D Indoor Scene Generation",
+      "url": "https://arxiv.org/abs/2608.30307"
     },
     {
-      "text": "From Editor to Dense Geometry Estimator",
-      "url": "https://arxiv.org/abs/2509.04338"
+      "text": "Under the Influence - of What? A Controlled Evaluation of Influence Functions",
+      "url": "https://arxiv.org/abs/2611.34373"
     },
     {
-      "text": "NavVI: A Telerobotic Simulation with Multimodal Feedback for Visually Impaired Navigation in Warehouse Environments",
-      "url": "https://arxiv.org/abs/2507.15072"
+      "text": "Rethinking On-Policy Distillation in Diffusion Models: Phenomenology and Insights",
+      "url": "https://arxiv.org/abs/2611.39838"
+    },
+    {
+      "text": "VCoT-Grasp: Grasp Foundation Models with Visual Chain-of-Thought Reasoning for Language-driven Grasp Generation",
+      "url": "https://arxiv.org/abs/2510.05827"
+    },
+    {
+      "text": "eIQ Neutron: Redefining Edge-AI Inference with Integrated NPU and Compiler Innovations",
+      "url": "https://arxiv.org/abs/2509.14388"
     },
     {
       "text": "Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates",
       "url": "https://arxiv.org/abs/2611.31211"
     },
     {
-      "text": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
-      "url": "https://arxiv.org/abs/2611.41884"
-    },
-    {
-      "text": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-      "url": "https://arxiv.org/abs/2611.41906"
-    },
-    {
-      "text": "AlphaDefect: Expert-Level AI for Slay the Spire 2",
-      "url": "https://arxiv.org/abs/2611.31076"
+      "text": "Is the learner or the summary the limit? Auditing machine-learning energy reconstruction for air-shower arrays on KASCADE and GRAPES-3",
+      "url": "https://arxiv.org/abs/2611.29363"
     }
   ],
   "rightColumn": [
-    {
-      "text": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
-      "url": "https://arxiv.org/abs/2611.35981"
-    },
-    {
-      "text": "When Instructions Change: Lifecycle-Aware State Tracking for Multi-turn Instruction Following",
-      "url": "https://arxiv.org/abs/2611.40691"
-    },
-    {
-      "text": "Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models",
-      "url": "https://arxiv.org/abs/2611.39947"
-    },
-    {
-      "text": "MedFork: A Protocol for Evaluating Active Multimodal Verification in Clinical Consultations",
-      "url": "https://arxiv.org/abs/2611.40701"
-    },
     {
       "text": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
       "url": "https://arxiv.org/abs/2611.40707"
@@ -111,13 +95,29 @@
       "url": "https://arxiv.org/abs/2611.40761"
     },
     {
-      "text": "ConceptBasis",
-      "url": "https://arxiv.org/abs/2611.41772"
+      "text": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+      "url": "https://arxiv.org/abs/2611.38107"
     },
     {
-      "text": "Optimal Learning of Logical Semantics from Data",
-      "url": "https://arxiv.org/abs/2611.41815"
+      "text": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+      "url": "https://arxiv.org/abs/2611.38092"
+    },
+    {
+      "text": "Wattribution: Every Joule, Every Layer - Tracing and Predicting the Energy of Language Models",
+      "url": "https://arxiv.org/abs/2611.40821"
+    },
+    {
+      "text": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+      "url": "https://arxiv.org/abs/2611.38066"
+    },
+    {
+      "text": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+      "url": "https://arxiv.org/abs/2611.41887"
+    },
+    {
+      "text": "Towards Test-Time Adaptation for Emergent Language under Complexity Shifts",
+      "url": "https://arxiv.org/abs/2611.37985"
     }
   ],
-  "lastUpdated": "2026-12-02T01:01:42Z"
+  "lastUpdated": "2026-12-02T03:35:25Z"
 }
