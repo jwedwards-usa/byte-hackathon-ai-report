@@ -1,123 +1,123 @@
 {
   "mainHeadline": {
-    "text": "Artificial sentience is nearer",
-    "url": "https://www.lesswrong.com/posts/suAxTPgftqdEdz6sz/artificial-sentience-is-nearer"
+    "text": "Post-Training isn't (Just) Persona Selection",
+    "url": "https://www.lesswrong.com/posts/6EezzwqTFe2xro7Fq/post-training-isn-t-just-persona-selection"
   },
   "topStories": [
     {
+      "text": "Artificial sentience is nearer",
+      "url": "https://www.lesswrong.com/posts/suAxTPgftqdEdz6sz/artificial-sentience-is-nearer"
+    },
+    {
+      "text": "The AI meter is running as Google, Apple and OpenAI tighten up",
+      "url": "https://dailyai.com/2026/12/the-ai-meter-is-running-as-google-apple-and-openai-tighten-up/"
+    },
+    {
       "text": "Was the Anthropic Paper-Title Hash Actually Cracked? Some Empirical Tests",
       "url": "https://www.lesswrong.com/posts/dhdsbgL8kexMZZsLu/was-the-anthropic-paper-title-hash-actually-cracked-some"
-    },
+    }
+  ],
+  "leftColumn": [
     {
       "text": "Machine learning revolution for exoplanet direct imaging detection: transformer architectures",
       "url": "https://arxiv.org/abs/2508.14508"
     },
     {
-      "text": "Final research agenda #4: \"Lean for philosophy\"",
-      "url": "https://www.lesswrong.com/posts/bMds2WPr9sk86nB58/final-research-agenda-4-lean-for-philosophy"
-    }
-  ],
-  "leftColumn": [
+      "text": "OPENAI JUST DROPPED THE COST OF DOTS BY $80 A MONTH",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+    },
     {
-      "text": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+      "text": "Can an agent learn from what it is not allowed to know?",
+      "url": "https://www.lesswrong.com/posts/bRPuMwjW8PBS5HvPw/can-an-agent-learn-from-what-it-is-not-allowed-to-know"
+    },
+    {
+      "text": "A closer look at the interview evidence in METR's AI R\u0026D report",
+      "url": "https://www.lesswrong.com/posts/PdYyKPFYsZ3QJNnRm/a-closer-look-at-the-interview-evidence-in-metr-s-ai-r-and-d"
+    },
+    {
+      "text": "Releasing Gleipnir: open-weight monitors for agents that decide in one forward pass",
+      "url": "https://www.lesswrong.com/posts/EE8xJF89LdrTsg5c9/releasing-gleipnir-open-weight-monitors-for-agents-that"
     },
     {
       "text": "Uncertainty in Machine Learning: A Gentle Introduction to Uncertainty Quantification for Neural Networks",
       "url": "https://arxiv.org/abs/2611.37960"
     },
     {
+      "text": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
       "text": "Synthetic vs Empirical Evaluations: Unaffordable vs Useless",
       "url": "https://www.lesswrong.com/posts/Mx2HzCnW7KaDoGzsB/synthetic-vs-empirical-evaluations-unaffordable-vs-useless"
-    },
-    {
-      "text": "OpenAI cuts its price and still struggles to raise $20bn, FT says",
-      "url": "https://dailyai.com/2026/12/openai-cuts-its-price-and-still-struggles-to-raise-20bn-ft-says/"
-    },
-    {
-      "text": "Parkinson's Disease Freezing of Gait (FoG) Symptom Detection Using Machine Learning from Wearable Sensor Data",
-      "url": "https://arxiv.org/abs/2506.12561"
-    },
-    {
-      "text": "OPENAI AND AWS EXPAND PARTNERSHIP AT RE:INVENT",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026"
-    },
-    {
-      "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
-    },
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
     }
   ],
   "centerColumn": [
     {
-      "text": "Reference-Based Bias Detection in LLMs via Relative Representations of Hidden States",
-      "url": "https://arxiv.org/abs/2609.10060"
+      "text": "Learning Steganography Is Easy, Learning Steganographic Reasoning Is Hard",
+      "url": "https://arxiv.org/abs/2609.39838"
     },
     {
-      "text": "Hybridizing Large Language Models and Ontologies for the Automated Generation of XR Learning Scenarios",
-      "url": "https://arxiv.org/abs/2612.01304"
+      "text": "HLSClaw: Bringing Vibe Coding to High-Level Synthesis through Skill-Based Agentic Harness",
+      "url": "https://arxiv.org/abs/2611.02784"
     },
     {
-      "text": "Optimal Tradeoffs Between Network Size and Parameter Magnitude in Neural Approximation and Minimax Regression",
-      "url": "https://arxiv.org/abs/2609.25710"
+      "text": "StressTalk: Designing and Evaluating a Sensing-Guided Conversational System for Understanding Daily Stress",
+      "url": "https://arxiv.org/abs/2612.00283"
     },
     {
-      "text": "Stale Does Not Mean Unsafe: Measuring Commit-Guard Precision for Tool-Using LLM Agents in Simulated and Transactional Infrastructure",
-      "url": "https://arxiv.org/abs/2609.29522"
+      "text": "An Empirical Study of Vulnerability Localization with Third-Party Reports",
+      "url": "https://arxiv.org/abs/2612.00291"
     },
     {
-      "text": "Can the Confidence and Decisions of System 1 Models Be Trusted? An Explainability and Perturbation Audit of Jev-Style Decision Models",
-      "url": "https://arxiv.org/abs/2611.12521"
+      "text": "Molecular Uncertainty Gradients: Exact Decomposition of Predictive Variance Onto Molecular Substructures",
+      "url": "https://arxiv.org/abs/2612.01905"
     },
     {
-      "text": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.02448"
+      "text": "L-TSF: A Time Series Forecasting Model Designed via Logical Reasoning",
+      "url": "https://arxiv.org/abs/2612.01977"
     },
     {
-      "text": "TasteBench: Multimodal Benchmark for Sensory Prediction, from Molecules to Sustainable Foods",
-      "url": "https://arxiv.org/abs/2610.02599"
+      "text": "Muon$^2$: Boosting Muon via Adaptive Second-Moment Preconditioning",
+      "url": "https://arxiv.org/abs/2604.09967"
     },
     {
-      "text": "AUTOEMBED: Can Coding Agents Train Text Embedding Models?",
-      "url": "https://arxiv.org/abs/2612.01133"
+      "text": "The Voice on the Line",
+      "url": "https://arxiv.org/abs/2610.35272"
     }
   ],
   "rightColumn": [
     {
-      "text": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
-      "url": "https://arxiv.org/abs/2612.02084"
+      "text": "What do elite plans tell us? Matched controls for visual world-model planning",
+      "url": "https://arxiv.org/abs/2612.00814"
     },
     {
-      "text": "On the Robust Generation of Synthetic Financial Statements",
-      "url": "https://arxiv.org/abs/2612.02096"
+      "text": "A Situational Context Model for Context-aware Prediction",
+      "url": "https://arxiv.org/abs/2612.01545"
     },
     {
-      "text": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
-      "url": "https://arxiv.org/abs/2612.02426"
+      "text": "QDMAC: Query-Distribution Mask-Aligned Context for TabPFN",
+      "url": "https://arxiv.org/abs/2612.00821"
     },
     {
-      "text": "How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3",
-      "url": "https://arxiv.org/abs/2612.02221"
+      "text": "Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction",
+      "url": "https://arxiv.org/abs/2612.01017"
     },
     {
-      "text": "The Harm Audits Can't See: How Reward-Model Bias Reaches Users",
-      "url": "https://arxiv.org/abs/2612.02240"
+      "text": "Blind Equalization for Underwater Acoustic Channels Using Bernoulli Sparse Variational Autoencoders",
+      "url": "https://arxiv.org/abs/2612.00882"
+    },
+    {
+      "text": "Disentangling Persistence, Direction, and Environmental Change in Competitive Battle Royale: A Multiscale Analysis of Apex Legends",
+      "url": "https://arxiv.org/abs/2612.01565"
     },
     {
       "text": "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization",
       "url": "https://arxiv.org/abs/2612.00972"
     },
     {
-      "text": "SwayBench: A Two-Way Benchmark for Sycophancy Across Multi-Turn Conversations",
-      "url": "https://arxiv.org/abs/2612.02296"
-    },
-    {
-      "text": "The Slippery Slope: Dose-Controlled Measurement of Reward-Gaming Behavior in a Small Language Model",
-      "url": "https://arxiv.org/abs/2612.00967"
+      "text": "pcpbench: A Benchmark for Per-Class Conformal Coverage under Distribution Shift",
+      "url": "https://arxiv.org/abs/2612.00905"
     }
   ],
-  "lastUpdated": "2026-12-02T12:42:52Z"
+  "lastUpdated": "2026-12-02T15:31:30Z"
 }
