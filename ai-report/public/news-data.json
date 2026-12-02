@@ -5,19 +5,9 @@
   },
   "topStories": [
     {
-      "text": "Artificial sentience is nearer",
-      "url": "https://www.lesswrong.com/posts/suAxTPgftqdEdz6sz/artificial-sentience-is-nearer"
-    },
-    {
       "text": "The AI meter is running as Google, Apple and OpenAI tighten up",
       "url": "https://dailyai.com/2026/12/the-ai-meter-is-running-as-google-apple-and-openai-tighten-up/"
     },
-    {
-      "text": "Was the Anthropic Paper-Title Hash Actually Cracked? Some Empirical Tests",
-      "url": "https://www.lesswrong.com/posts/dhdsbgL8kexMZZsLu/was-the-anthropic-paper-title-hash-actually-cracked-some"
-    }
-  ],
-  "leftColumn": [
     {
       "text": "Machine learning revolution for exoplanet direct imaging detection: transformer architectures",
       "url": "https://arxiv.org/abs/2508.14508"
@@ -25,14 +15,12 @@
     {
       "text": "OPENAI JUST DROPPED THE COST OF DOTS BY $80 A MONTH",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
-    },
+    }
+  ],
+  "leftColumn": [
     {
       "text": "Can an agent learn from what it is not allowed to know?",
       "url": "https://www.lesswrong.com/posts/bRPuMwjW8PBS5HvPw/can-an-agent-learn-from-what-it-is-not-allowed-to-know"
-    },
-    {
-      "text": "A closer look at the interview evidence in METR's AI R\u0026D report",
-      "url": "https://www.lesswrong.com/posts/PdYyKPFYsZ3QJNnRm/a-closer-look-at-the-interview-evidence-in-metr-s-ai-r-and-d"
     },
     {
       "text": "Releasing Gleipnir: open-weight monitors for agents that decide in one forward pass",
@@ -47,77 +35,89 @@
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
     },
     {
-      "text": "Synthetic vs Empirical Evaluations: Unaffordable vs Useless",
-      "url": "https://www.lesswrong.com/posts/Mx2HzCnW7KaDoGzsB/synthetic-vs-empirical-evaluations-unaffordable-vs-useless"
+      "text": "Ways trying to make AI go well may make things worse",
+      "url": "https://www.lesswrong.com/posts/tGnjxmWjftWKbk9Yk/ways-trying-to-make-ai-go-well-may-make-things-worse"
+    },
+    {
+      "text": "OpenAI models crack UK’s hardest AI hacking test every time",
+      "url": "https://dailyai.com/2026/12/openai-models-crack-uks-hardest-ai-hacking-test-every-time/"
+    },
+    {
+      "text": "If Time is Short, Align It Harder",
+      "url": "https://www.lesswrong.com/posts/ePkJxyyq2D9QuK72j/if-time-is-short-align-it-harder"
+    },
+    {
+      "text": "DAILYAI BRIEFING: CLAUDE COMES TO APPLE WATCH, PLUS 4 MORE",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-claude-comes-to-apple-watch-plus-4-more/"
     }
   ],
   "centerColumn": [
     {
-      "text": "Learning Steganography Is Easy, Learning Steganographic Reasoning Is Hard",
-      "url": "https://arxiv.org/abs/2609.39838"
+      "text": "Complexity as Change Cost: A Unified Software Complexity Model and the Solvability Boundary of AI Coding Agents",
+      "url": "https://arxiv.org/abs/2612.00752"
     },
     {
-      "text": "HLSClaw: Bringing Vibe Coding to High-Level Synthesis through Skill-Based Agentic Harness",
-      "url": "https://arxiv.org/abs/2611.02784"
+      "text": "WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics",
+      "url": "https://arxiv.org/abs/2611.34130"
     },
     {
-      "text": "StressTalk: Designing and Evaluating a Sensing-Guided Conversational System for Understanding Daily Stress",
-      "url": "https://arxiv.org/abs/2612.00283"
+      "text": "Shrink the longest: improving latent space isotropy with simplicial geometry",
+      "url": "https://arxiv.org/abs/2501.05502"
     },
     {
-      "text": "An Empirical Study of Vulnerability Localization with Third-Party Reports",
-      "url": "https://arxiv.org/abs/2612.00291"
+      "text": "Acquire, Preserve, or Abstain: Student-Aware Factual Knowledge Distillation",
+      "url": "https://arxiv.org/abs/2612.00676"
     },
     {
-      "text": "Molecular Uncertainty Gradients: Exact Decomposition of Predictive Variance Onto Molecular Substructures",
-      "url": "https://arxiv.org/abs/2612.01905"
+      "text": "Reviving In-domain Fine-tuning Methods for Source-Free Cross-domain Few-shot Learning",
+      "url": "https://arxiv.org/abs/2605.11659"
     },
     {
-      "text": "L-TSF: A Time Series Forecasting Model Designed via Logical Reasoning",
-      "url": "https://arxiv.org/abs/2612.01977"
+      "text": "Policy-Constrained Causal Repair for Tool-Using Agents",
+      "url": "https://arxiv.org/abs/2612.00565"
     },
     {
-      "text": "Muon$^2$: Boosting Muon via Adaptive Second-Moment Preconditioning",
-      "url": "https://arxiv.org/abs/2604.09967"
+      "text": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.02448"
     },
     {
-      "text": "The Voice on the Line",
-      "url": "https://arxiv.org/abs/2610.35272"
+      "text": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+      "url": "https://arxiv.org/abs/2611.38050"
     }
   ],
   "rightColumn": [
     {
-      "text": "What do elite plans tell us? Matched controls for visual world-model planning",
-      "url": "https://arxiv.org/abs/2612.00814"
+      "text": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
+      "url": "https://arxiv.org/abs/2612.00870"
     },
     {
-      "text": "A Situational Context Model for Context-aware Prediction",
-      "url": "https://arxiv.org/abs/2612.01545"
+      "text": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "url": "https://arxiv.org/abs/2612.02332"
     },
     {
-      "text": "QDMAC: Query-Distribution Mask-Aligned Context for TabPFN",
-      "url": "https://arxiv.org/abs/2612.00821"
+      "text": "TC-GNN-Flow: Relational Coupling Flows with Calibrated Intervals for Traffic Forecasting",
+      "url": "https://arxiv.org/abs/2612.02281"
     },
     {
-      "text": "Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction",
-      "url": "https://arxiv.org/abs/2612.01017"
+      "text": "Circularly Sliced Transport Couplings for Riemannian Flow Matching",
+      "url": "https://arxiv.org/abs/2612.01362"
     },
     {
-      "text": "Blind Equalization for Underwater Acoustic Channels Using Bernoulli Sparse Variational Autoencoders",
-      "url": "https://arxiv.org/abs/2612.00882"
+      "text": "Interpretable Differentially Private Continual Learning with Prototype-Based Classifiers",
+      "url": "https://arxiv.org/abs/2612.01358"
     },
     {
-      "text": "Disentangling Persistence, Direction, and Environmental Change in Competitive Battle Royale: A Multiscale Analysis of Apex Legends",
-      "url": "https://arxiv.org/abs/2612.01565"
+      "text": "Honey, I Shrunk the Video Model: Ultra-Low-Memory Perception with Tapped Feature Delays",
+      "url": "https://arxiv.org/abs/2612.00818"
     },
     {
-      "text": "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization",
-      "url": "https://arxiv.org/abs/2612.00972"
+      "text": "World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents",
+      "url": "https://arxiv.org/abs/2612.00802"
     },
     {
-      "text": "pcpbench: A Benchmark for Per-Class Conformal Coverage under Distribution Shift",
-      "url": "https://arxiv.org/abs/2612.00905"
+      "text": "A Smartphone Photoplethysmography Foundation Model for Multidimensional Health Assessment",
+      "url": "https://arxiv.org/abs/2612.01357"
     }
   ],
-  "lastUpdated": "2026-12-02T15:31:30Z"
+  "lastUpdated": "2026-12-02T18:35:55Z"
 }
