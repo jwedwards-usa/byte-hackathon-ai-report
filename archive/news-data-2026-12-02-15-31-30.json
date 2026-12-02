@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Post-Training isn't (Just) Persona Selection",
+    "url": "https://www.lesswrong.com/posts/6EezzwqTFe2xro7Fq/post-training-isn-t-just-persona-selection"
+  },
+  "topStories": [
+    {
+      "text": "Artificial sentience is nearer",
+      "url": "https://www.lesswrong.com/posts/suAxTPgftqdEdz6sz/artificial-sentience-is-nearer"
+    },
+    {
+      "text": "The AI meter is running as Google, Apple and OpenAI tighten up",
+      "url": "https://dailyai.com/2026/12/the-ai-meter-is-running-as-google-apple-and-openai-tighten-up/"
+    },
+    {
+      "text": "Was the Anthropic Paper-Title Hash Actually Cracked? Some Empirical Tests",
+      "url": "https://www.lesswrong.com/posts/dhdsbgL8kexMZZsLu/was-the-anthropic-paper-title-hash-actually-cracked-some"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Machine learning revolution for exoplanet direct imaging detection: transformer architectures",
+      "url": "https://arxiv.org/abs/2508.14508"
+    },
+    {
+      "text": "OPENAI JUST DROPPED THE COST OF DOTS BY $80 A MONTH",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+    },
+    {
+      "text": "Can an agent learn from what it is not allowed to know?",
+      "url": "https://www.lesswrong.com/posts/bRPuMwjW8PBS5HvPw/can-an-agent-learn-from-what-it-is-not-allowed-to-know"
+    },
+    {
+      "text": "A closer look at the interview evidence in METR's AI R\u0026D report",
+      "url": "https://www.lesswrong.com/posts/PdYyKPFYsZ3QJNnRm/a-closer-look-at-the-interview-evidence-in-metr-s-ai-r-and-d"
+    },
+    {
+      "text": "Releasing Gleipnir: open-weight monitors for agents that decide in one forward pass",
+      "url": "https://www.lesswrong.com/posts/EE8xJF89LdrTsg5c9/releasing-gleipnir-open-weight-monitors-for-agents-that"
+    },
+    {
+      "text": "Uncertainty in Machine Learning: A Gentle Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
+    },
+    {
+      "text": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+      "text": "Synthetic vs Empirical Evaluations: Unaffordable vs Useless",
+      "url": "https://www.lesswrong.com/posts/Mx2HzCnW7KaDoGzsB/synthetic-vs-empirical-evaluations-unaffordable-vs-useless"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Learning Steganography Is Easy, Learning Steganographic Reasoning Is Hard",
+      "url": "https://arxiv.org/abs/2609.39838"
+    },
+    {
+      "text": "HLSClaw: Bringing Vibe Coding to High-Level Synthesis through Skill-Based Agentic Harness",
+      "url": "https://arxiv.org/abs/2611.02784"
+    },
+    {
+      "text": "StressTalk: Designing and Evaluating a Sensing-Guided Conversational System for Understanding Daily Stress",
+      "url": "https://arxiv.org/abs/2612.00283"
+    },
+    {
+      "text": "An Empirical Study of Vulnerability Localization with Third-Party Reports",
+      "url": "https://arxiv.org/abs/2612.00291"
+    },
+    {
+      "text": "Molecular Uncertainty Gradients: Exact Decomposition of Predictive Variance Onto Molecular Substructures",
+      "url": "https://arxiv.org/abs/2612.01905"
+    },
+    {
+      "text": "L-TSF: A Time Series Forecasting Model Designed via Logical Reasoning",
+      "url": "https://arxiv.org/abs/2612.01977"
+    },
+    {
+      "text": "Muon$^2$: Boosting Muon via Adaptive Second-Moment Preconditioning",
+      "url": "https://arxiv.org/abs/2604.09967"
+    },
+    {
+      "text": "The Voice on the Line",
+      "url": "https://arxiv.org/abs/2610.35272"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "What do elite plans tell us? Matched controls for visual world-model planning",
+      "url": "https://arxiv.org/abs/2612.00814"
+    },
+    {
+      "text": "A Situational Context Model for Context-aware Prediction",
+      "url": "https://arxiv.org/abs/2612.01545"
+    },
+    {
+      "text": "QDMAC: Query-Distribution Mask-Aligned Context for TabPFN",
+      "url": "https://arxiv.org/abs/2612.00821"
+    },
+    {
+      "text": "Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction",
+      "url": "https://arxiv.org/abs/2612.01017"
+    },
+    {
+      "text": "Blind Equalization for Underwater Acoustic Channels Using Bernoulli Sparse Variational Autoencoders",
+      "url": "https://arxiv.org/abs/2612.00882"
+    },
+    {
+      "text": "Disentangling Persistence, Direction, and Environmental Change in Competitive Battle Royale: A Multiscale Analysis of Apex Legends",
+      "url": "https://arxiv.org/abs/2612.01565"
+    },
+    {
+      "text": "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization",
+      "url": "https://arxiv.org/abs/2612.00972"
+    },
+    {
+      "text": "pcpbench: A Benchmark for Per-Class Conformal Coverage under Distribution Shift",
+      "url": "https://arxiv.org/abs/2612.00905"
+    }
+  ],
+  "lastUpdated": "2026-12-02T15:31:30Z"
+}
