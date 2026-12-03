@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+  },
+  "topStories": [
+    {
+      "text": "Quantifying the mathocalypse",
+      "url": "https://www.lesswrong.com/posts/SXH88HHG4kcSdAe3J/quantifying-the-mathocalypse"
+    },
+    {
+      "text": "Checking an AI's homework",
+      "url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework"
+    },
+    {
+      "text": "Machine learning revolution for exoplanet direct imaging detection: transformer architectures",
+      "url": "https://arxiv.org/abs/2508.14508"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/50wUMkKXPkOvdGnnT2jxct/41ce343f7a24e88cebd1784478eaf346/Playful_Paper_Dialogue_in_Blue.png?w=1200\u0026q=80",
+        "alt": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "The AI meter is running as Google, Apple and OpenAI tighten up",
+      "url": "https://dailyai.com/2026/12/the-ai-meter-is-running-as-google-apple-and-openai-tighten-up/"
+    },
+    {
+      "text": "Uncertainty in Machine Learning: A Gentle Introduction to Uncertainty Quantification for Neural Networks",
+      "url": "https://arxiv.org/abs/2611.37960"
+    },
+    {
+      "text": "OPENAI JUST DROPPED THE COST OF DOTS BY $80 A MONTH",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+    },
+    {
+      "text": "Parkinson's Disease Freezing of Gait (FoG) Symptom Detection Using Machine Learning from Wearable Sensor Data",
+      "url": "https://arxiv.org/abs/2506.12561"
+    },
+    {
+      "text": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+      "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "RetraQ: Manifold-Constrained Critic Guidance for Flow Policies in RL",
+      "url": "https://arxiv.org/abs/2611.32148"
+    },
+    {
+      "text": "Recurrence Strikes Back: Efficient Neural Decoding Beyond Transformers",
+      "url": "https://arxiv.org/abs/2612.00301"
+    },
+    {
+      "text": "Benchmarks' First Exam: 13 Levels of AI Benchmarks",
+      "url": "https://arxiv.org/abs/2612.02337"
+    },
+    {
+      "text": "Constructing physical mechanisms with artificial intelligence",
+      "url": "https://arxiv.org/abs/2611.31653"
+    },
+    {
+      "text": "Tracing the Decline in Harmful-Prompt Refusal During Post-Training",
+      "url": "https://arxiv.org/abs/2612.00274"
+    },
+    {
+      "text": "AI Judges in Courts of the Future and the Right to a Fair Trial in the ECHR",
+      "url": "https://arxiv.org/abs/2612.02268"
+    },
+    {
+      "text": "ADE: A Zero-Training Unlearning Method for Latent World Models",
+      "url": "https://arxiv.org/abs/2611.31998"
+    },
+    {
+      "text": "Which Signal Should Select a Compressed LLM? An Empirical Study of Pre- and Post-Recovery Selection in Block-Replacement Search",
+      "url": "https://arxiv.org/abs/2611.35558"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+      "url": "https://arxiv.org/abs/2612.02084"
+    },
+    {
+      "text": "On the Robust Generation of Synthetic Financial Statements",
+      "url": "https://arxiv.org/abs/2612.02096"
+    },
+    {
+      "text": "Relational State Memory: Remembering What Relationships Become",
+      "url": "https://arxiv.org/abs/2612.00020"
+    },
+    {
+      "text": "How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3",
+      "url": "https://arxiv.org/abs/2612.02221"
+    },
+    {
+      "text": "The Harm Audits Can't See: How Reward-Model Bias Reaches Users",
+      "url": "https://arxiv.org/abs/2612.02240"
+    },
+    {
+      "text": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+      "url": "https://arxiv.org/abs/2612.00018"
+    },
+    {
+      "text": "SwayBench: A Two-Way Benchmark for Sycophancy Across Multi-Turn Conversations",
+      "url": "https://arxiv.org/abs/2612.02296"
+    },
+    {
+      "text": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+      "url": "https://arxiv.org/abs/2612.00012"
+    }
+  ],
+  "lastUpdated": "2026-12-03T03:38:31Z"
+}
