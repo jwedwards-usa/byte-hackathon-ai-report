@@ -5,42 +5,34 @@
   },
   "topStories": [
     {
-      "text": "Checking an AI's homework",
-      "url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework"
+      "text": "Counting Arguments for AI Doom - Distilling the Discussion",
+      "url": "https://www.lesswrong.com/posts/8mXBp87CEy8BjnqqZ/counting-arguments-for-ai-doom-distilling-the-discussion"
     },
     {
       "text": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
       "url": "https://arxiv.org/abs/2612.03698"
     },
     {
-      "text": "Quantifying the mathocalypse",
-      "url": "https://www.lesswrong.com/posts/SXH88HHG4kcSdAe3J/quantifying-the-mathocalypse"
+      "text": "SarcasmReasoner: An LLM Post-Training Framework for Multimodal Sarcasm Reasoning",
+      "url": "https://arxiv.org/abs/2603.05275"
     }
   ],
   "leftColumn": [
-    {
-      "text": "Simulating AI Policy with Multi-Agent LLMs: Dated Policy Data, Stakeholder Impacts, and Coalition Dynamics",
-      "url": "https://arxiv.org/abs/2609.03553"
-    },
-    {
-      "text": "SarcasmReasoner: An LLM Post-Training Framework for Multimodal Sarcasm Reasoning",
-      "url": "https://arxiv.org/abs/2603.05275"
-    },
     {
       "text": "Language models as blind estimators of real-world health data",
       "url": "https://arxiv.org/abs/2612.02538"
     },
     {
-      "text": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
-      "url": "https://arxiv.org/abs/2612.03312"
+      "text": "Training Neural Networks as Recognizers of Formal Languages",
+      "url": "https://arxiv.org/abs/2411.07107"
     },
     {
       "text": "Gaia Data Release 4: A neural network's view on organising 100 million variable sources using photometry and spectroscopy",
       "url": "https://arxiv.org/abs/2612.03624"
     },
     {
-      "text": "Training Neural Networks as Recognizers of Formal Languages",
-      "url": "https://arxiv.org/abs/2411.07107"
+      "text": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
+      "url": "https://arxiv.org/abs/2612.03312"
     },
     {
       "text": "Explainable Graph Neural Networks for Interbank Contagion Surveillance: A Regulatory-Aligned Framework for the U.S. Banking Sector",
@@ -49,75 +41,83 @@
     {
       "text": "Thousands of scientists find AI rarely says no in science",
       "url": "https://arxiv.org/abs/2606.08251"
+    },
+    {
+      "text": "Simulating AI Policy with Multi-Agent LLMs: Dated Policy Data, Stakeholder Impacts, and Coalition Dynamics",
+      "url": "https://arxiv.org/abs/2609.03553"
+    },
+    {
+      "text": "Checking an AI's homework",
+      "url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework"
     }
   ],
   "centerColumn": [
     {
-      "text": "Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget",
-      "url": "https://arxiv.org/abs/2612.02487"
+      "text": "PerturbCellRL: Aligning Distributions and Grounding Biology via Post-Training Perturbation Generators",
+      "url": "https://arxiv.org/abs/2606.27752"
     },
     {
-      "text": "Machine Learning Moment Closure for the Radiative Transfer Equation: Enforcing Hyperbolicity and Wave-Speed Bounds",
-      "url": "https://arxiv.org/abs/2612.02853"
+      "text": "Chain-of-Thought Breaks at Small Output Vocabularies While Direct Answers Survive",
+      "url": "https://arxiv.org/abs/2612.03969"
     },
     {
-      "text": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
-      "url": "https://arxiv.org/abs/2612.02766"
+      "text": "An Empirical Comparison of Pretraining Objectives for EEG Foundation Models",
+      "url": "https://arxiv.org/abs/2612.04233"
     },
     {
-      "text": "Performance Analysis of Tesseract and EasyOCR for Bangla Optical Character Recognition on the Novel Bangla CrossHair Dataset",
-      "url": "https://arxiv.org/abs/2612.02779"
+      "text": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
+      "url": "https://arxiv.org/abs/2612.03603"
+    },
+    {
+      "text": "GateSight: Recurrent Memory Anticipates Attention Memory for Query-Agnostic KV Eviction in Hybrid LLMs",
+      "url": "https://arxiv.org/abs/2610.14754"
     },
     {
       "text": "CHAIR2: Learning Which of a Model's Answers to Trust from Designed Questions",
       "url": "https://arxiv.org/abs/2612.02088"
     },
     {
-      "text": "Copying Under Repetition: From Prefix Matching to Position Hashing",
-      "url": "https://arxiv.org/abs/2610.26722"
+      "text": "Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning",
+      "url": "https://arxiv.org/abs/2612.04292"
     },
     {
-      "text": "Practical Wi-Fi-based Motion Recognition Under Variable Traffic Patterns",
-      "url": "https://arxiv.org/abs/2605.08308"
-    },
-    {
-      "text": "Learning interpretable Schur forms of recurrent weight matrices",
-      "url": "https://arxiv.org/abs/2612.02840"
+      "text": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
+      "url": "https://arxiv.org/abs/2612.04311"
     }
   ],
   "rightColumn": [
     {
-      "text": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
-      "url": "https://arxiv.org/abs/2612.04304"
+      "text": "Make Each Token Count: Towards Improving Long-Context Performance with KV Cache Eviction",
+      "url": "https://arxiv.org/abs/2605.09649"
     },
     {
-      "text": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
-      "url": "https://arxiv.org/abs/2612.04336"
+      "text": "CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models",
+      "url": "https://arxiv.org/abs/2612.03945"
     },
     {
-      "text": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
-      "url": "https://arxiv.org/abs/2612.03336"
+      "text": "Memorize Theorems, Not Instances: Probing SFT Generalization through Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2605.09270"
     },
     {
-      "text": "WorldEdge: Persistent Task-Driven World Expansion",
-      "url": "https://arxiv.org/abs/2611.38361"
+      "text": "ImpliCue: A Benchmark for Implicit Personal Attribute Inference from Conversational Cues",
+      "url": "https://arxiv.org/abs/2612.04019"
     },
     {
-      "text": "Spacing Test for Fused Lasso",
-      "url": "https://arxiv.org/abs/2509.14229"
+      "text": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "url": "https://arxiv.org/abs/2611.39809"
     },
     {
-      "text": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
-      "url": "https://arxiv.org/abs/2611.38998"
+      "text": "Grounded Recursive Self-Improvement of Robot Agents",
+      "url": "https://arxiv.org/abs/2611.39595"
     },
     {
-      "text": "Settling the Reward Hypothesis",
-      "url": "https://arxiv.org/abs/2212.10420"
+      "text": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+      "url": "https://arxiv.org/abs/2611.39488"
     },
     {
-      "text": "A Positivstellensatz for Conditional SAGE Signomials",
-      "url": "https://arxiv.org/abs/2003.03731"
+      "text": "Stitch the Fragments: One-Shot Hierarchical Federated Clustering",
+      "url": "https://arxiv.org/abs/2601.06404"
     }
   ],
-  "lastUpdated": "2026-12-03T06:41:31Z"
+  "lastUpdated": "2026-12-03T09:36:50Z"
 }

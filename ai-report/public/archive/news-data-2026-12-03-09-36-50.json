@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+  },
+  "topStories": [
+    {
+      "text": "Counting Arguments for AI Doom - Distilling the Discussion",
+      "url": "https://www.lesswrong.com/posts/8mXBp87CEy8BjnqqZ/counting-arguments-for-ai-doom-distilling-the-discussion"
+    },
+    {
+      "text": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
+      "url": "https://arxiv.org/abs/2612.03698"
+    },
+    {
+      "text": "SarcasmReasoner: An LLM Post-Training Framework for Multimodal Sarcasm Reasoning",
+      "url": "https://arxiv.org/abs/2603.05275"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Language models as blind estimators of real-world health data",
+      "url": "https://arxiv.org/abs/2612.02538"
+    },
+    {
+      "text": "Training Neural Networks as Recognizers of Formal Languages",
+      "url": "https://arxiv.org/abs/2411.07107"
+    },
+    {
+      "text": "Gaia Data Release 4: A neural network's view on organising 100 million variable sources using photometry and spectroscopy",
+      "url": "https://arxiv.org/abs/2612.03624"
+    },
+    {
+      "text": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
+      "url": "https://arxiv.org/abs/2612.03312"
+    },
+    {
+      "text": "Explainable Graph Neural Networks for Interbank Contagion Surveillance: A Regulatory-Aligned Framework for the U.S. Banking Sector",
+      "url": "https://arxiv.org/abs/2604.14232"
+    },
+    {
+      "text": "Thousands of scientists find AI rarely says no in science",
+      "url": "https://arxiv.org/abs/2606.08251"
+    },
+    {
+      "text": "Simulating AI Policy with Multi-Agent LLMs: Dated Policy Data, Stakeholder Impacts, and Coalition Dynamics",
+      "url": "https://arxiv.org/abs/2609.03553"
+    },
+    {
+      "text": "Checking an AI's homework",
+      "url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "PerturbCellRL: Aligning Distributions and Grounding Biology via Post-Training Perturbation Generators",
+      "url": "https://arxiv.org/abs/2606.27752"
+    },
+    {
+      "text": "Chain-of-Thought Breaks at Small Output Vocabularies While Direct Answers Survive",
+      "url": "https://arxiv.org/abs/2612.03969"
+    },
+    {
+      "text": "An Empirical Comparison of Pretraining Objectives for EEG Foundation Models",
+      "url": "https://arxiv.org/abs/2612.04233"
+    },
+    {
+      "text": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
+      "url": "https://arxiv.org/abs/2612.03603"
+    },
+    {
+      "text": "GateSight: Recurrent Memory Anticipates Attention Memory for Query-Agnostic KV Eviction in Hybrid LLMs",
+      "url": "https://arxiv.org/abs/2610.14754"
+    },
+    {
+      "text": "CHAIR2: Learning Which of a Model's Answers to Trust from Designed Questions",
+      "url": "https://arxiv.org/abs/2612.02088"
+    },
+    {
+      "text": "Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning",
+      "url": "https://arxiv.org/abs/2612.04292"
+    },
+    {
+      "text": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
+      "url": "https://arxiv.org/abs/2612.04311"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Make Each Token Count: Towards Improving Long-Context Performance with KV Cache Eviction",
+      "url": "https://arxiv.org/abs/2605.09649"
+    },
+    {
+      "text": "CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models",
+      "url": "https://arxiv.org/abs/2612.03945"
+    },
+    {
+      "text": "Memorize Theorems, Not Instances: Probing SFT Generalization through Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2605.09270"
+    },
+    {
+      "text": "ImpliCue: A Benchmark for Implicit Personal Attribute Inference from Conversational Cues",
+      "url": "https://arxiv.org/abs/2612.04019"
+    },
+    {
+      "text": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "url": "https://arxiv.org/abs/2611.39809"
+    },
+    {
+      "text": "Grounded Recursive Self-Improvement of Robot Agents",
+      "url": "https://arxiv.org/abs/2611.39595"
+    },
+    {
+      "text": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+      "url": "https://arxiv.org/abs/2611.39488"
+    },
+    {
+      "text": "Stitch the Fragments: One-Shot Hierarchical Federated Clustering",
+      "url": "https://arxiv.org/abs/2601.06404"
+    }
+  ],
+  "lastUpdated": "2026-12-03T09:36:50Z"
+}
