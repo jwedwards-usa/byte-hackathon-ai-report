@@ -9,22 +9,26 @@
       "url": "https://openai.com/index/expanding-our-salesforce-partnership"
     },
     {
-      "text": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
-      "url": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/"
+      "text": "Monitorability Is Trainable: Post-Training for CoT Monitorability",
+      "url": "https://www.lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot"
     },
     {
-      "text": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
-      "url": "https://maccus.fr/en/icecat-openai-lawsuit/"
+      "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit"
     }
   ],
   "leftColumn": [
     {
-      "text": "Counting Arguments for AI Doom - Distilling the Discussion",
-      "url": "https://www.lesswrong.com/posts/8mXBp87CEy8BjnqqZ/counting-arguments-for-ai-doom-distilling-the-discussion"
+      "text": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+      "url": "https://maccus.fr/en/icecat-openai-lawsuit/"
     },
     {
-      "text": "Checking an AI's homework",
-      "url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework"
+      "text": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+    },
+    {
+      "text": "CEOs have more leverage over AI safety than they're using",
+      "url": "https://www.lesswrong.com/posts/qA2rprsPS6aKX9qJn/ceos-have-more-leverage-over-ai-safety-than-they-re-using"
     },
     {
       "text": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
@@ -37,93 +41,89 @@
       }
     },
     {
-      "text": "The AI meter is running as Google, Apple and OpenAI tighten up",
-      "url": "https://dailyai.com/2026/12/the-ai-meter-is-running-as-google-apple-and-openai-tighten-up/"
+      "text": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
+      "url": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/"
+    },
+    {
+      "text": "Counting Arguments for AI Doom - Distilling the Discussion",
+      "url": "https://www.lesswrong.com/posts/8mXBp87CEy8BjnqqZ/counting-arguments-for-ai-doom-distilling-the-discussion"
     },
     {
       "text": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
       "url": "https://arxiv.org/abs/2612.03698"
     },
     {
-      "text": "OPENAI JUST DROPPED THE COST OF DOTS BY $80 A MONTH",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
-    },
-    {
       "text": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-    },
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
     }
   ],
   "centerColumn": [
     {
-      "text": "Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall",
-      "url": "https://arxiv.org/abs/2611.29290"
+      "text": "v-Means: A Visible and Explainable Clustering Algorithm",
+      "url": "https://arxiv.org/abs/2612.02951"
     },
     {
-      "text": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
-      "url": "https://arxiv.org/abs/2612.02720"
+      "text": "Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning",
+      "url": "https://arxiv.org/abs/2612.03035"
     },
     {
-      "text": "Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies",
-      "url": "https://arxiv.org/abs/2612.02664"
+      "text": "PrimAsm: A Benchmark and Learning Framework for Primitive Geometric Constraint Prediction in CAD Assembly",
+      "url": "https://arxiv.org/abs/2612.03120"
     },
     {
-      "text": "Inter-Model Semantic Hub: Training-Free Latent Transfer from a DNA Model into Frozen Language Models",
-      "url": "https://arxiv.org/abs/2611.05401"
+      "text": "FastDIRE: Accelerating Diffusion-Generated Image Detection with Multi-Level Reconstruction Errors",
+      "url": "https://arxiv.org/abs/2612.03220"
     },
     {
-      "text": "Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models",
-      "url": "https://arxiv.org/abs/2612.02941"
+      "text": "AdaptiveDeltaXAI: Adaptive Online Explanation for Continuous Datacenter Telemetry Monitoring",
+      "url": "https://arxiv.org/abs/2611.40027"
     },
     {
-      "text": "Neuro-Symbolic Reasoning for Electronics Supply Chain Knowledge Graphs",
-      "url": "https://arxiv.org/abs/2611.39033"
+      "text": "Global Response Normalization in a Convolutional Transformer Network for Cross-Session Motor Imagery EEG",
+      "url": "https://arxiv.org/abs/2611.39636"
     },
     {
-      "text": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
-      "url": "https://arxiv.org/abs/2612.03091"
+      "text": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+      "url": "https://arxiv.org/abs/2611.39561"
     },
     {
-      "text": "J-Anchor: Defending Against Prefill Attacks via J-Space Selective Refusal Restoration",
-      "url": "https://arxiv.org/abs/2611.01342"
+      "text": "ScientistCrew: A Multi-Agent Crew of AI Scientists That Writes, Checks, and Polishes Your Paper",
+      "url": "https://arxiv.org/abs/2611.39546"
     }
   ],
   "rightColumn": [
     {
-      "text": "RACE: Rule-evolving Agentic Context Engineering",
-      "url": "https://arxiv.org/abs/2612.03366"
+      "text": "Beyond Independent Optimization: Compression, MoE Routing, and Quantization Interactions in Multimodal Edge Intelligence",
+      "url": "https://arxiv.org/abs/2607.20981"
     },
     {
-      "text": "Understanding the Evolution of Quantum Circuits via Agentic Systems",
-      "url": "https://arxiv.org/abs/2612.02678"
-    },
-    {
-      "text": "Same Component, Different Role: Automatic Role-Aware Circuit Discovery",
-      "url": "https://arxiv.org/abs/2612.03340"
-    },
-    {
-      "text": "MultiChartNet: Task-Aware Data Generation for Multi-Panel Chart Understanding",
-      "url": "https://arxiv.org/abs/2612.02690"
-    },
-    {
-      "text": "Enacted Diagnostic-Interventive Activities of Pre-Service Computer Science Teachers in a Debugging Simulation",
-      "url": "https://arxiv.org/abs/2612.02721"
-    },
-    {
-      "text": "MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.02737"
+      "text": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
+      "url": "https://arxiv.org/abs/2612.02762"
     },
     {
       "text": "Not Intruders, but Over-Amplified Directions: Rethinking Forgetting in LoRA and Full Fine-Tuning",
       "url": "https://arxiv.org/abs/2612.03595"
     },
     {
-      "text": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
-      "url": "https://arxiv.org/abs/2612.02762"
+      "text": "Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection",
+      "url": "https://arxiv.org/abs/2612.02787"
+    },
+    {
+      "text": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+      "url": "https://arxiv.org/abs/2612.04324"
+    },
+    {
+      "text": "Learning the Myopic Policy in Restless Bandits with Unknown Markovian Dynamics",
+      "url": "https://arxiv.org/abs/2612.03635"
+    },
+    {
+      "text": "Dynamic Subsidy Allocation with Budget-Feasible Stochastic Policies and Reliable Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.03654"
+    },
+    {
+      "text": "Certified Inverse Feature Attribution",
+      "url": "https://arxiv.org/abs/2612.03657"
     }
   ],
-  "lastUpdated": "2026-12-03T12:35:56Z"
+  "lastUpdated": "2026-12-03T15:28:01Z"
 }

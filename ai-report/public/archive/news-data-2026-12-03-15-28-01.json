@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "ANTHROPIC, OPENAI, AND OTHERS PUSH FOR URGENT UPGRADE TO ADVANCED ENCRYPTION",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+  },
+  "topStories": [
+    {
+      "text": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+    },
+    {
+      "text": "Monitorability Is Trainable: Post-Training for CoT Monitorability",
+      "url": "https://www.lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot"
+    },
+    {
+      "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+      "url": "https://maccus.fr/en/icecat-openai-lawsuit/"
+    },
+    {
+      "text": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+    },
+    {
+      "text": "CEOs have more leverage over AI safety than they're using",
+      "url": "https://www.lesswrong.com/posts/qA2rprsPS6aKX9qJn/ceos-have-more-leverage-over-ai-safety-than-they-re-using"
+    },
+    {
+      "text": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/50wUMkKXPkOvdGnnT2jxct/41ce343f7a24e88cebd1784478eaf346/Playful_Paper_Dialogue_in_Blue.png?w=1200\u0026q=80",
+        "alt": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
+      "url": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/"
+    },
+    {
+      "text": "Counting Arguments for AI Doom - Distilling the Discussion",
+      "url": "https://www.lesswrong.com/posts/8mXBp87CEy8BjnqqZ/counting-arguments-for-ai-doom-distilling-the-discussion"
+    },
+    {
+      "text": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
+      "url": "https://arxiv.org/abs/2612.03698"
+    },
+    {
+      "text": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "v-Means: A Visible and Explainable Clustering Algorithm",
+      "url": "https://arxiv.org/abs/2612.02951"
+    },
+    {
+      "text": "Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning",
+      "url": "https://arxiv.org/abs/2612.03035"
+    },
+    {
+      "text": "PrimAsm: A Benchmark and Learning Framework for Primitive Geometric Constraint Prediction in CAD Assembly",
+      "url": "https://arxiv.org/abs/2612.03120"
+    },
+    {
+      "text": "FastDIRE: Accelerating Diffusion-Generated Image Detection with Multi-Level Reconstruction Errors",
+      "url": "https://arxiv.org/abs/2612.03220"
+    },
+    {
+      "text": "AdaptiveDeltaXAI: Adaptive Online Explanation for Continuous Datacenter Telemetry Monitoring",
+      "url": "https://arxiv.org/abs/2611.40027"
+    },
+    {
+      "text": "Global Response Normalization in a Convolutional Transformer Network for Cross-Session Motor Imagery EEG",
+      "url": "https://arxiv.org/abs/2611.39636"
+    },
+    {
+      "text": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+      "url": "https://arxiv.org/abs/2611.39561"
+    },
+    {
+      "text": "ScientistCrew: A Multi-Agent Crew of AI Scientists That Writes, Checks, and Polishes Your Paper",
+      "url": "https://arxiv.org/abs/2611.39546"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Beyond Independent Optimization: Compression, MoE Routing, and Quantization Interactions in Multimodal Edge Intelligence",
+      "url": "https://arxiv.org/abs/2607.20981"
+    },
+    {
+      "text": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
+      "url": "https://arxiv.org/abs/2612.02762"
+    },
+    {
+      "text": "Not Intruders, but Over-Amplified Directions: Rethinking Forgetting in LoRA and Full Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.03595"
+    },
+    {
+      "text": "Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection",
+      "url": "https://arxiv.org/abs/2612.02787"
+    },
+    {
+      "text": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+      "url": "https://arxiv.org/abs/2612.04324"
+    },
+    {
+      "text": "Learning the Myopic Policy in Restless Bandits with Unknown Markovian Dynamics",
+      "url": "https://arxiv.org/abs/2612.03635"
+    },
+    {
+      "text": "Dynamic Subsidy Allocation with Budget-Feasible Stochastic Policies and Reliable Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.03654"
+    },
+    {
+      "text": "Certified Inverse Feature Attribution",
+      "url": "https://arxiv.org/abs/2612.03657"
+    }
+  ],
+  "lastUpdated": "2026-12-03T15:28:01Z"
+}
