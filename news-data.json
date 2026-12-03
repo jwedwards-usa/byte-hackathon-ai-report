@@ -1,123 +1,129 @@
 {
   "mainHeadline": {
-    "text": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+    "text": "ANTHROPIC, OPENAI, AND OTHERS PUSH FOR URGENT UPGRADE TO ADVANCED ENCRYPTION",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
   },
   "topStories": [
     {
+      "text": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+    },
+    {
+      "text": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
+      "url": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/"
+    },
+    {
+      "text": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+      "url": "https://maccus.fr/en/icecat-openai-lawsuit/"
+    }
+  ],
+  "leftColumn": [
+    {
       "text": "Counting Arguments for AI Doom - Distilling the Discussion",
       "url": "https://www.lesswrong.com/posts/8mXBp87CEy8BjnqqZ/counting-arguments-for-ai-doom-distilling-the-discussion"
+    },
+    {
+      "text": "Checking an AI's homework",
+      "url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework"
+    },
+    {
+      "text": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/50wUMkKXPkOvdGnnT2jxct/41ce343f7a24e88cebd1784478eaf346/Playful_Paper_Dialogue_in_Blue.png?w=1200\u0026q=80",
+        "alt": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "The AI meter is running as Google, Apple and OpenAI tighten up",
+      "url": "https://dailyai.com/2026/12/the-ai-meter-is-running-as-google-apple-and-openai-tighten-up/"
     },
     {
       "text": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
       "url": "https://arxiv.org/abs/2612.03698"
     },
     {
-      "text": "SarcasmReasoner: An LLM Post-Training Framework for Multimodal Sarcasm Reasoning",
-      "url": "https://arxiv.org/abs/2603.05275"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "Language models as blind estimators of real-world health data",
-      "url": "https://arxiv.org/abs/2612.02538"
+      "text": "OPENAI JUST DROPPED THE COST OF DOTS BY $80 A MONTH",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
     },
     {
-      "text": "Training Neural Networks as Recognizers of Formal Languages",
-      "url": "https://arxiv.org/abs/2411.07107"
+      "text": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
     },
     {
-      "text": "Gaia Data Release 4: A neural network's view on organising 100 million variable sources using photometry and spectroscopy",
-      "url": "https://arxiv.org/abs/2612.03624"
-    },
-    {
-      "text": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
-      "url": "https://arxiv.org/abs/2612.03312"
-    },
-    {
-      "text": "Explainable Graph Neural Networks for Interbank Contagion Surveillance: A Regulatory-Aligned Framework for the U.S. Banking Sector",
-      "url": "https://arxiv.org/abs/2604.14232"
-    },
-    {
-      "text": "Thousands of scientists find AI rarely says no in science",
-      "url": "https://arxiv.org/abs/2606.08251"
-    },
-    {
-      "text": "Simulating AI Policy with Multi-Agent LLMs: Dated Policy Data, Stakeholder Impacts, and Coalition Dynamics",
-      "url": "https://arxiv.org/abs/2609.03553"
-    },
-    {
-      "text": "Checking an AI's homework",
-      "url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework"
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
     }
   ],
   "centerColumn": [
     {
-      "text": "PerturbCellRL: Aligning Distributions and Grounding Biology via Post-Training Perturbation Generators",
-      "url": "https://arxiv.org/abs/2606.27752"
+      "text": "Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall",
+      "url": "https://arxiv.org/abs/2611.29290"
     },
     {
-      "text": "Chain-of-Thought Breaks at Small Output Vocabularies While Direct Answers Survive",
-      "url": "https://arxiv.org/abs/2612.03969"
+      "text": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.02720"
     },
     {
-      "text": "An Empirical Comparison of Pretraining Objectives for EEG Foundation Models",
-      "url": "https://arxiv.org/abs/2612.04233"
+      "text": "Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies",
+      "url": "https://arxiv.org/abs/2612.02664"
     },
     {
-      "text": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
-      "url": "https://arxiv.org/abs/2612.03603"
+      "text": "Inter-Model Semantic Hub: Training-Free Latent Transfer from a DNA Model into Frozen Language Models",
+      "url": "https://arxiv.org/abs/2611.05401"
     },
     {
-      "text": "GateSight: Recurrent Memory Anticipates Attention Memory for Query-Agnostic KV Eviction in Hybrid LLMs",
-      "url": "https://arxiv.org/abs/2610.14754"
+      "text": "Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.02941"
     },
     {
-      "text": "CHAIR2: Learning Which of a Model's Answers to Trust from Designed Questions",
-      "url": "https://arxiv.org/abs/2612.02088"
+      "text": "Neuro-Symbolic Reasoning for Electronics Supply Chain Knowledge Graphs",
+      "url": "https://arxiv.org/abs/2611.39033"
     },
     {
-      "text": "Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning",
-      "url": "https://arxiv.org/abs/2612.04292"
+      "text": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.03091"
     },
     {
-      "text": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
-      "url": "https://arxiv.org/abs/2612.04311"
+      "text": "J-Anchor: Defending Against Prefill Attacks via J-Space Selective Refusal Restoration",
+      "url": "https://arxiv.org/abs/2611.01342"
     }
   ],
   "rightColumn": [
     {
-      "text": "Make Each Token Count: Towards Improving Long-Context Performance with KV Cache Eviction",
-      "url": "https://arxiv.org/abs/2605.09649"
+      "text": "RACE: Rule-evolving Agentic Context Engineering",
+      "url": "https://arxiv.org/abs/2612.03366"
     },
     {
-      "text": "CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models",
-      "url": "https://arxiv.org/abs/2612.03945"
+      "text": "Understanding the Evolution of Quantum Circuits via Agentic Systems",
+      "url": "https://arxiv.org/abs/2612.02678"
     },
     {
-      "text": "Memorize Theorems, Not Instances: Probing SFT Generalization through Mathematical Reasoning",
-      "url": "https://arxiv.org/abs/2605.09270"
+      "text": "Same Component, Different Role: Automatic Role-Aware Circuit Discovery",
+      "url": "https://arxiv.org/abs/2612.03340"
     },
     {
-      "text": "ImpliCue: A Benchmark for Implicit Personal Attribute Inference from Conversational Cues",
-      "url": "https://arxiv.org/abs/2612.04019"
+      "text": "MultiChartNet: Task-Aware Data Generation for Multi-Panel Chart Understanding",
+      "url": "https://arxiv.org/abs/2612.02690"
     },
     {
-      "text": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
-      "url": "https://arxiv.org/abs/2611.39809"
+      "text": "Enacted Diagnostic-Interventive Activities of Pre-Service Computer Science Teachers in a Debugging Simulation",
+      "url": "https://arxiv.org/abs/2612.02721"
     },
     {
-      "text": "Grounded Recursive Self-Improvement of Robot Agents",
-      "url": "https://arxiv.org/abs/2611.39595"
+      "text": "MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.02737"
     },
     {
-      "text": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
-      "url": "https://arxiv.org/abs/2611.39488"
+      "text": "Not Intruders, but Over-Amplified Directions: Rethinking Forgetting in LoRA and Full Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.03595"
     },
     {
-      "text": "Stitch the Fragments: One-Shot Hierarchical Federated Clustering",
-      "url": "https://arxiv.org/abs/2601.06404"
+      "text": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
+      "url": "https://arxiv.org/abs/2612.02762"
     }
   ],
-  "lastUpdated": "2026-12-03T09:36:50Z"
+  "lastUpdated": "2026-12-03T12:35:56Z"
 }
