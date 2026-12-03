@@ -5,125 +5,119 @@
   },
   "topStories": [
     {
-      "text": "Quantifying the mathocalypse",
-      "url": "https://www.lesswrong.com/posts/SXH88HHG4kcSdAe3J/quantifying-the-mathocalypse"
-    },
-    {
       "text": "Checking an AI's homework",
       "url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework"
     },
     {
-      "text": "Machine learning revolution for exoplanet direct imaging detection: transformer architectures",
-      "url": "https://arxiv.org/abs/2508.14508"
+      "text": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
+      "url": "https://arxiv.org/abs/2612.03698"
+    },
+    {
+      "text": "Quantifying the mathocalypse",
+      "url": "https://www.lesswrong.com/posts/SXH88HHG4kcSdAe3J/quantifying-the-mathocalypse"
     }
   ],
   "leftColumn": [
     {
-      "text": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
-      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/50wUMkKXPkOvdGnnT2jxct/41ce343f7a24e88cebd1784478eaf346/Playful_Paper_Dialogue_in_Blue.png?w=1200\u0026q=80",
-        "alt": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
-        "width": 600,
-        "height": 400
-      }
+      "text": "Simulating AI Policy with Multi-Agent LLMs: Dated Policy Data, Stakeholder Impacts, and Coalition Dynamics",
+      "url": "https://arxiv.org/abs/2609.03553"
     },
     {
-      "text": "The AI meter is running as Google, Apple and OpenAI tighten up",
-      "url": "https://dailyai.com/2026/12/the-ai-meter-is-running-as-google-apple-and-openai-tighten-up/"
+      "text": "SarcasmReasoner: An LLM Post-Training Framework for Multimodal Sarcasm Reasoning",
+      "url": "https://arxiv.org/abs/2603.05275"
     },
     {
-      "text": "Uncertainty in Machine Learning: A Gentle Introduction to Uncertainty Quantification for Neural Networks",
-      "url": "https://arxiv.org/abs/2611.37960"
+      "text": "Language models as blind estimators of real-world health data",
+      "url": "https://arxiv.org/abs/2612.02538"
     },
     {
-      "text": "OPENAI JUST DROPPED THE COST OF DOTS BY $80 A MONTH",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+      "text": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
+      "url": "https://arxiv.org/abs/2612.03312"
     },
     {
-      "text": "Parkinson's Disease Freezing of Gait (FoG) Symptom Detection Using Machine Learning from Wearable Sensor Data",
-      "url": "https://arxiv.org/abs/2506.12561"
+      "text": "Gaia Data Release 4: A neural network's view on organising 100 million variable sources using photometry and spectroscopy",
+      "url": "https://arxiv.org/abs/2612.03624"
     },
     {
-      "text": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+      "text": "Training Neural Networks as Recognizers of Formal Languages",
+      "url": "https://arxiv.org/abs/2411.07107"
     },
     {
-      "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+      "text": "Explainable Graph Neural Networks for Interbank Contagion Surveillance: A Regulatory-Aligned Framework for the U.S. Banking Sector",
+      "url": "https://arxiv.org/abs/2604.14232"
     },
     {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
+      "text": "Thousands of scientists find AI rarely says no in science",
+      "url": "https://arxiv.org/abs/2606.08251"
     }
   ],
   "centerColumn": [
     {
-      "text": "RetraQ: Manifold-Constrained Critic Guidance for Flow Policies in RL",
-      "url": "https://arxiv.org/abs/2611.32148"
+      "text": "Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget",
+      "url": "https://arxiv.org/abs/2612.02487"
     },
     {
-      "text": "Recurrence Strikes Back: Efficient Neural Decoding Beyond Transformers",
-      "url": "https://arxiv.org/abs/2612.00301"
+      "text": "Machine Learning Moment Closure for the Radiative Transfer Equation: Enforcing Hyperbolicity and Wave-Speed Bounds",
+      "url": "https://arxiv.org/abs/2612.02853"
     },
     {
-      "text": "Benchmarks' First Exam: 13 Levels of AI Benchmarks",
-      "url": "https://arxiv.org/abs/2612.02337"
+      "text": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+      "url": "https://arxiv.org/abs/2612.02766"
     },
     {
-      "text": "Constructing physical mechanisms with artificial intelligence",
-      "url": "https://arxiv.org/abs/2611.31653"
+      "text": "Performance Analysis of Tesseract and EasyOCR for Bangla Optical Character Recognition on the Novel Bangla CrossHair Dataset",
+      "url": "https://arxiv.org/abs/2612.02779"
     },
     {
-      "text": "Tracing the Decline in Harmful-Prompt Refusal During Post-Training",
-      "url": "https://arxiv.org/abs/2612.00274"
+      "text": "CHAIR2: Learning Which of a Model's Answers to Trust from Designed Questions",
+      "url": "https://arxiv.org/abs/2612.02088"
     },
     {
-      "text": "AI Judges in Courts of the Future and the Right to a Fair Trial in the ECHR",
-      "url": "https://arxiv.org/abs/2612.02268"
+      "text": "Copying Under Repetition: From Prefix Matching to Position Hashing",
+      "url": "https://arxiv.org/abs/2610.26722"
     },
     {
-      "text": "ADE: A Zero-Training Unlearning Method for Latent World Models",
-      "url": "https://arxiv.org/abs/2611.31998"
+      "text": "Practical Wi-Fi-based Motion Recognition Under Variable Traffic Patterns",
+      "url": "https://arxiv.org/abs/2605.08308"
     },
     {
-      "text": "Which Signal Should Select a Compressed LLM? An Empirical Study of Pre- and Post-Recovery Selection in Block-Replacement Search",
-      "url": "https://arxiv.org/abs/2611.35558"
+      "text": "Learning interpretable Schur forms of recurrent weight matrices",
+      "url": "https://arxiv.org/abs/2612.02840"
     }
   ],
   "rightColumn": [
     {
-      "text": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
-      "url": "https://arxiv.org/abs/2612.02084"
+      "text": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+      "url": "https://arxiv.org/abs/2612.04304"
     },
     {
-      "text": "On the Robust Generation of Synthetic Financial Statements",
-      "url": "https://arxiv.org/abs/2612.02096"
+      "text": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "url": "https://arxiv.org/abs/2612.04336"
     },
     {
-      "text": "Relational State Memory: Remembering What Relationships Become",
-      "url": "https://arxiv.org/abs/2612.00020"
+      "text": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "url": "https://arxiv.org/abs/2612.03336"
     },
     {
-      "text": "How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3",
-      "url": "https://arxiv.org/abs/2612.02221"
+      "text": "WorldEdge: Persistent Task-Driven World Expansion",
+      "url": "https://arxiv.org/abs/2611.38361"
     },
     {
-      "text": "The Harm Audits Can't See: How Reward-Model Bias Reaches Users",
-      "url": "https://arxiv.org/abs/2612.02240"
+      "text": "Spacing Test for Fused Lasso",
+      "url": "https://arxiv.org/abs/2509.14229"
     },
     {
-      "text": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
-      "url": "https://arxiv.org/abs/2612.00018"
+      "text": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
+      "url": "https://arxiv.org/abs/2611.38998"
     },
     {
-      "text": "SwayBench: A Two-Way Benchmark for Sycophancy Across Multi-Turn Conversations",
-      "url": "https://arxiv.org/abs/2612.02296"
+      "text": "Settling the Reward Hypothesis",
+      "url": "https://arxiv.org/abs/2212.10420"
     },
     {
-      "text": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
-      "url": "https://arxiv.org/abs/2612.00012"
+      "text": "A Positivstellensatz for Conditional SAGE Signomials",
+      "url": "https://arxiv.org/abs/2003.03731"
     }
   ],
-  "lastUpdated": "2026-12-03T03:38:31Z"
+  "lastUpdated": "2026-12-03T06:41:31Z"
 }
