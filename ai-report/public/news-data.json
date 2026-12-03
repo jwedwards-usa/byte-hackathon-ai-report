@@ -1,35 +1,23 @@
 {
   "mainHeadline": {
-    "text": "AI #197: Beware the Handover",
-    "url": "https://www.lesswrong.com/posts/aFnYtStpovKy7fnYf/ai-197-beware-the-handover"
+    "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "url": "https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
   },
   "topStories": [
     {
-      "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-      "url": "https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+      "text": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
     },
     {
       "text": "Did AI synthesize novel viruses? …Not really",
       "url": "https://www.lesswrong.com/posts/AzcEtpdi5fxuqfdf7/did-ai-synthesize-novel-viruses-not-really"
     },
     {
-      "text": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+      "text": "Toward a science of RL dynamics",
+      "url": "https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
     }
   ],
   "leftColumn": [
-    {
-      "text": "Toward a science of RL dynamics",
-      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
-    },
-    {
-      "text": "DailyAI Briefing: ChatGPT’s Dots reach Plus and Europe, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-chatgpts-dots-reach-plus-and-europe-plus-4-more/"
-    },
-    {
-      "text": "Monitorability Is Trainable: Post-Training for CoT Monitorability",
-      "url": "https://www.lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot"
-    },
     {
       "text": "ANTHROPIC, OPENAI, AND OTHERS PUSH FOR URGENT UPGRADE TO ADVANCED ENCRYPTION",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
@@ -39,85 +27,97 @@
       "url": "https://www.lesswrong.com/posts/sKL52JbkAx2Z2e2iW/how-does-reinforcement-learning-select-for-model-cognition-a"
     },
     {
-      "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit"
+      "text": "DailyAI Briefing: ChatGPT’s Dots reach Plus and Europe, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-chatgpts-dots-reach-plus-and-europe-plus-4-more/"
+    },
+    {
+      "text": "Seeing the future with enterprise AI",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
+    },
+    {
+      "text": "User awareness in grading safety research proposals",
+      "url": "https://www.lesswrong.com/posts/Zzc4JLBpTyxvmyTv5/user-awareness-in-grading-safety-research-proposals"
     },
     {
       "text": "Anthropic plans an applied AI lab in India to work with government",
       "url": "https://dailyai.com/2026/12/anthropic-plans-an-applied-ai-lab-in-india-to-work-with-government/"
     },
     {
-      "text": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      "text": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+    },
+    {
+      "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit"
     }
   ],
   "centerColumn": [
     {
-      "text": "Base Models Can Reason By Taking a Cue From Training Data",
-      "url": "https://arxiv.org/abs/2610.06851"
+      "text": "Inter-Model Semantic Hub: Training-Free Latent Transfer from a DNA Model into Frozen Language Models",
+      "url": "https://arxiv.org/abs/2611.05401"
     },
     {
-      "text": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
-      "url": "https://arxiv.org/abs/2612.02720"
+      "text": "InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence",
+      "url": "https://arxiv.org/abs/2611.41324"
     },
     {
-      "text": "Do World Models Learn Global Understanding?",
-      "url": "https://arxiv.org/abs/2609.34058"
+      "text": "RankCert: Certifying Close Comparisons in AI Leaderboards with FDR-Controlled Deployment Decisions",
+      "url": "https://arxiv.org/abs/2612.04061"
+    },
+    {
+      "text": "AgenticRei:A Holistic Security Framework for Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2612.04095"
     },
     {
       "text": "Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies",
       "url": "https://arxiv.org/abs/2612.02664"
     },
     {
-      "text": "Nuqta OCR: Open Vision-Language Models for Arabic Document OCR with Faithful Diacritics (Tashkeel)",
-      "url": "https://arxiv.org/abs/2612.03484"
+      "text": "Context Kubernetes: Declarative Orchestration of Enterprise Knowledge for Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2604.11623"
     },
     {
-      "text": "Constitutive parameterized deep energy method for solid mechanics problems with random material parameters",
-      "url": "https://arxiv.org/abs/2603.26030"
+      "text": "SplatWAM: Splatting World Action Models for Real-Time 3D Imagination",
+      "url": "https://arxiv.org/abs/2611.33467"
     },
     {
-      "text": "Weaker Press Freedom, Not AI Readiness, Is Associated With Higher Use of AI Chatbots for News",
-      "url": "https://arxiv.org/abs/2612.00847"
-    },
-    {
-      "text": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
-      "url": "https://arxiv.org/abs/2612.00952"
+      "text": "Stepwise Penalization for Length-Efficient Chain-of-Thought Reasoning",
+      "url": "https://arxiv.org/abs/2603.00296"
     }
   ],
   "rightColumn": [
     {
-      "text": "Reward-Tilted Noise for Generative Robot Policies",
-      "url": "https://arxiv.org/abs/2612.03730"
+      "text": "Conservative Overlap Fuzzy Rough Sets for Incomplete Data",
+      "url": "https://arxiv.org/abs/2611.31329"
     },
     {
-      "text": "DP-CondFL: Differentially Private Client-Conditional Federated Learning for Heterogeneous Data",
-      "url": "https://arxiv.org/abs/2612.03728"
+      "text": "WorldEdge: Persistent Task-Driven World Expansion",
+      "url": "https://arxiv.org/abs/2611.38361"
     },
     {
-      "text": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
-      "url": "https://arxiv.org/abs/2612.03069"
+      "text": "Finite-Cadence Refresh Equilibria for Streaming Prior-Anchored Ridge: A Closed-Form Forgetting Window and Spectral Correction",
+      "url": "https://arxiv.org/abs/2611.14586"
     },
     {
-      "text": "C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer",
-      "url": "https://arxiv.org/abs/2612.03677"
+      "text": "Auditing Safety Preference Supervision with Recorded Derivations",
+      "url": "https://arxiv.org/abs/2610.27266"
     },
     {
-      "text": "Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models",
-      "url": "https://arxiv.org/abs/2612.02560"
+      "text": "AgentDiscover: Autonomous Discovery with Minimal Search Scaffolding",
+      "url": "https://arxiv.org/abs/2610.05334"
     },
     {
-      "text": "Certified Inverse Feature Attribution",
-      "url": "https://arxiv.org/abs/2612.03657"
+      "text": "Stochastic Gradient Descent over P2",
+      "url": "https://arxiv.org/abs/2609.13343"
     },
     {
-      "text": "AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship",
-      "url": "https://arxiv.org/abs/2612.03028"
+      "text": "Holographic Neural PCFG for Unsupervised Parsing",
+      "url": "https://arxiv.org/abs/2607.08063"
     },
     {
-      "text": "Auditing VideoQA Benchmarks",
-      "url": "https://arxiv.org/abs/2612.02628"
+      "text": "SLMJury: Can Small Language Models Judge as Well as Large Ones?",
+      "url": "https://arxiv.org/abs/2606.07810"
     }
   ],
-  "lastUpdated": "2026-12-03T18:38:03Z"
+  "lastUpdated": "2026-12-03T21:54:02Z"
 }
