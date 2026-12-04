@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+  },
+  "topStories": [
+    {
+      "text": "NSA asked OpenAI and Anthropic to pause cryptography research",
+      "url": "https://dailyai.com/2026/12/nsa-asked-openai-and-anthropic-to-pause-cryptography-research/"
+    },
+    {
+      "text": "A weekend of AI safety at Essex Woods",
+      "url": "https://www.lesswrong.com/posts/546g5GGv3PemZ9TKW/a-weekend-of-ai-safety-at-essex-woods"
+    },
+    {
+      "text": "ANTHROPIC, OPENAI, AND OTHERS PUSH FOR URGENT UPGRADE TO ADVANCED ENCRYPTION",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
+      "url": "https://arxiv.org/abs/2612.05014"
+    },
+    {
+      "text": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
+      "url": "https://arxiv.org/abs/2612.04711"
+    },
+    {
+      "text": "Toward a science of RL dynamics",
+      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+    },
+    {
+      "text": "DailyAI Briefing: ChatGPT’s Dots reach Plus and Europe, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-chatgpts-dots-reach-plus-and-europe-plus-4-more/"
+    },
+    {
+      "text": "Six AI labs have until 31 December to hire outside safety auditors",
+      "url": "https://dailyai.com/2026/12/six-ai-labs-have-until-31-december-to-hire-outside-safety-auditors/"
+    },
+    {
+      "text": "Donald Knuth, Near The End",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+    },
+    {
+      "text": "Constraint Adherence in Multi-Turn LLM Ideation",
+      "url": "https://arxiv.org/abs/2604.28031"
+    },
+    {
+      "text": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
+      "url": "https://arxiv.org/abs/2612.05702"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "A Neuro-Symbolic Framework for Knowledge Graph Construction from Text",
+      "url": "https://arxiv.org/abs/2612.04731"
+    },
+    {
+      "text": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
+      "url": "https://arxiv.org/abs/2612.00874"
+    },
+    {
+      "text": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+      "url": "https://arxiv.org/abs/2612.04466"
+    },
+    {
+      "text": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "https://arxiv.org/abs/2611.41901"
+    },
+    {
+      "text": "Monitorable-by-design architectures for a post-Astra world: a compartmentalization-based approach",
+      "url": "https://arxiv.org/abs/2611.31610"
+    },
+    {
+      "text": "GPA: Generative Population Annealing for Test-Time Sequence Design with Pretrained Generative Models",
+      "url": "https://arxiv.org/abs/2612.04555"
+    },
+    {
+      "text": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+      "url": "https://arxiv.org/abs/2612.06298"
+    },
+    {
+      "text": "FedRio: Personalized Federated Social Bot Detection via Cooperative Reinforced Contrastive Adversarial Distillation",
+      "url": "https://arxiv.org/abs/2604.10678"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "MedScope: Structured Clinical Optimization through Preference Estimation",
+      "url": "https://arxiv.org/abs/2612.05235"
+    },
+    {
+      "text": "Fast and Interpretable Sequence Classification through Lazy Rule Learning",
+      "url": "https://arxiv.org/abs/2612.05078"
+    },
+    {
+      "text": "Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank",
+      "url": "https://arxiv.org/abs/2612.05081"
+    },
+    {
+      "text": "PhantomBench: Benchmarking the Non-existential Threat of Language Models",
+      "url": "https://arxiv.org/abs/2606.11105"
+    },
+    {
+      "text": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
+      "url": "https://arxiv.org/abs/2612.05129"
+    },
+    {
+      "text": "Transplanting, inverting, and preventing a misalignment persona: LoRA versus full fine-tuning in Qwen2.5-32B",
+      "url": "https://arxiv.org/abs/2607.04510"
+    },
+    {
+      "text": "Evaluating Enterprise Agents From the Traces They Leave",
+      "url": "https://arxiv.org/abs/2612.05459"
+    },
+    {
+      "text": "Shieldstral",
+      "url": "https://arxiv.org/abs/2607.25857"
+    }
+  ],
+  "lastUpdated": "2026-12-04T09:41:39Z"
+}

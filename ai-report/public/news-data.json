@@ -5,12 +5,12 @@
   },
   "topStories": [
     {
-      "text": "Contrastive Eval Design for Auditing Hidden Scheming Propensities",
-      "url": "https://www.lesswrong.com/posts/wvQKvjQnHBcLJoese/contrastive-eval-design-for-auditing-hidden-scheming"
+      "text": "NSA asked OpenAI and Anthropic to pause cryptography research",
+      "url": "https://dailyai.com/2026/12/nsa-asked-openai-and-anthropic-to-pause-cryptography-research/"
     },
     {
-      "text": "Donald Knuth, Near The End",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+      "text": "A weekend of AI safety at Essex Woods",
+      "url": "https://www.lesswrong.com/posts/546g5GGv3PemZ9TKW/a-weekend-of-ai-safety-at-essex-woods"
     },
     {
       "text": "ANTHROPIC, OPENAI, AND OTHERS PUSH FOR URGENT UPGRADE TO ADVANCED ENCRYPTION",
@@ -27,10 +27,6 @@
       "url": "https://arxiv.org/abs/2612.04711"
     },
     {
-      "text": "What Is a Feature?",
-      "url": "https://www.lesswrong.com/posts/yDQzMbbLdFaCTjCeJ/what-is-a-feature"
-    },
-    {
       "text": "Toward a science of RL dynamics",
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
     },
@@ -39,85 +35,89 @@
       "url": "https://dailyai.com/2026/12/dailyai-briefing-chatgpts-dots-reach-plus-and-europe-plus-4-more/"
     },
     {
-      "text": "EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning",
-      "url": "https://arxiv.org/abs/2612.06066"
+      "text": "Six AI labs have until 31 December to hire outside safety auditors",
+      "url": "https://dailyai.com/2026/12/six-ai-labs-have-until-31-december-to-hire-outside-safety-auditors/"
     },
     {
-      "text": "A Novel Supervised Deep Learning Solution to Detect Distributed Denial of Service (DDoS) attacks on Edge Systems using Convolutional Neural Networks (CNN)",
-      "url": "https://arxiv.org/abs/2309.05646"
+      "text": "Donald Knuth, Near The End",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
     },
     {
-      "text": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
-      "url": "https://arxiv.org/abs/2612.05434"
+      "text": "Constraint Adherence in Multi-Turn LLM Ideation",
+      "url": "https://arxiv.org/abs/2604.28031"
+    },
+    {
+      "text": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
+      "url": "https://arxiv.org/abs/2612.05702"
     }
   ],
   "centerColumn": [
     {
-      "text": "A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt",
-      "url": "https://arxiv.org/abs/2612.05667"
+      "text": "A Neuro-Symbolic Framework for Knowledge Graph Construction from Text",
+      "url": "https://arxiv.org/abs/2612.04731"
     },
     {
-      "text": "Bipartite Edge Recovery in Formalized Mathematics",
-      "url": "https://arxiv.org/abs/2612.02458"
+      "text": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
+      "url": "https://arxiv.org/abs/2612.00874"
+    },
+    {
+      "text": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+      "url": "https://arxiv.org/abs/2612.04466"
+    },
+    {
+      "text": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "https://arxiv.org/abs/2611.41901"
+    },
+    {
+      "text": "Monitorable-by-design architectures for a post-Astra world: a compartmentalization-based approach",
+      "url": "https://arxiv.org/abs/2611.31610"
+    },
+    {
+      "text": "GPA: Generative Population Annealing for Test-Time Sequence Design with Pretrained Generative Models",
+      "url": "https://arxiv.org/abs/2612.04555"
     },
     {
       "text": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
       "url": "https://arxiv.org/abs/2612.06298"
     },
     {
-      "text": "SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems",
-      "url": "https://arxiv.org/abs/2612.01625"
-    },
-    {
-      "text": "Tensor Train Importance Sampling for Unbiased Estimation of Rare Event Probabilities for Stochastic Reaction Networks",
-      "url": "https://arxiv.org/abs/2612.05598"
-    },
-    {
-      "text": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
-      "url": "https://arxiv.org/abs/2612.06014"
-    },
-    {
-      "text": "RL-PaO: Prediction as Action in Decision Making under Uncertainty",
-      "url": "https://arxiv.org/abs/2609.37065"
-    },
-    {
-      "text": "Leveraging Spreading Activation for Improved Document Retrieval in Knowledge-Graph-Based RAG Systems",
-      "url": "https://arxiv.org/abs/2512.15922"
+      "text": "FedRio: Personalized Federated Social Bot Detection via Cooperative Reinforced Contrastive Adversarial Distillation",
+      "url": "https://arxiv.org/abs/2604.10678"
     }
   ],
   "rightColumn": [
     {
-      "text": "Intelligent Embedding Pruning for Large-Scale Recommendation Models",
-      "url": "https://arxiv.org/abs/2611.25288"
+      "text": "MedScope: Structured Clinical Optimization through Preference Estimation",
+      "url": "https://arxiv.org/abs/2612.05235"
     },
     {
-      "text": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
-      "url": "https://arxiv.org/abs/2612.06002"
+      "text": "Fast and Interpretable Sequence Classification through Lazy Rule Learning",
+      "url": "https://arxiv.org/abs/2612.05078"
     },
     {
-      "text": "On Evaluating User Simulators for Interactive Agents",
-      "url": "https://arxiv.org/abs/2611.24892"
+      "text": "Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank",
+      "url": "https://arxiv.org/abs/2612.05081"
     },
     {
-      "text": "A Law of Robustness for Log-Concave Covariates",
-      "url": "https://arxiv.org/abs/2611.03653"
+      "text": "PhantomBench: Benchmarking the Non-existential Threat of Language Models",
+      "url": "https://arxiv.org/abs/2606.11105"
     },
     {
-      "text": "On the Monitorability of Natural Language Autoencoders through the Lens of Emergent Communication",
-      "url": "https://arxiv.org/abs/2610.18727"
+      "text": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
+      "url": "https://arxiv.org/abs/2612.05129"
     },
     {
-      "text": "Long-Horizon Scaling: Stalls Predict When, Headroom Predicts How Much",
-      "url": "https://arxiv.org/abs/2609.35236"
+      "text": "Transplanting, inverting, and preventing a misalignment persona: LoRA versus full fine-tuning in Qwen2.5-32B",
+      "url": "https://arxiv.org/abs/2607.04510"
     },
     {
-      "text": "Fast and Precise Learned Charged-Particle Trajectory Regression at the Large Hadron Collider",
-      "url": "https://arxiv.org/abs/2609.32479"
+      "text": "Evaluating Enterprise Agents From the Traces They Leave",
+      "url": "https://arxiv.org/abs/2612.05459"
     },
     {
-      "text": "Exact-Form Regret for Gradient Descent, Mirror Descent and Follow-the-Regularized-Leader",
-      "url": "https://arxiv.org/abs/2609.09466"
+      "text": "Shieldstral",
+      "url": "https://arxiv.org/abs/2607.25857"
     }
   ],
-  "lastUpdated": "2026-12-04T06:35:51Z"
+  "lastUpdated": "2026-12-04T09:41:39Z"
 }
