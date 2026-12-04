@@ -1,20 +1,20 @@
 {
   "mainHeadline": {
-    "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+    "text": "Contrastive Eval Design for Auditing Hidden Scheming Propensities",
+    "url": "https://www.lesswrong.com/posts/wvQKvjQnHBcLJoese/contrastive-eval-design-for-auditing-hidden-scheming"
   },
   "topStories": [
     {
-      "text": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+      "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+      "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+    },
+    {
+      "text": "What Is a Feature?",
+      "url": "https://www.lesswrong.com/posts/yDQzMbbLdFaCTjCeJ/what-is-a-feature"
     },
     {
       "text": "ANTHROPIC, OPENAI, AND OTHERS PUSH FOR URGENT UPGRADE TO ADVANCED ENCRYPTION",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
-    },
-    {
-      "text": "Did AI synthesize novel viruses? …Not really",
-      "url": "https://www.lesswrong.com/posts/AzcEtpdi5fxuqfdf7/did-ai-synthesize-novel-viruses-not-really"
     }
   ],
   "leftColumn": [
@@ -27,16 +27,14 @@
       "url": "https://dailyai.com/2026/12/dailyai-briefing-chatgpts-dots-reach-plus-and-europe-plus-4-more/"
     },
     {
-      "text": "Chain-of-thought helps alignment, not just monitoring",
-      "url": "https://www.lesswrong.com/posts/4HRoby9ucDdDqwN56/chain-of-thought-helps-alignment-not-just-monitoring"
-    },
-    {
-      "text": "Black magic and crayons: zero-knowledge proofs\n",
-      "url": "https://www.lesswrong.com/posts/ryJk5hKCrY5MBsFoc/black-magic-and-crayons-zero-knowledge-proofs"
-    },
-    {
-      "text": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+      "text": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+      "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6vnvYwMeW5QVUGNtsZ2tUg/1c2e0ac22c727876cfd4a1bb6f89b4e1/Lonely_programmer_beneath_a_neon_G__1_.png?w=1200\u0026q=80",
+        "alt": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+        "width": 600,
+        "height": 400
+      }
     },
     {
       "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -55,75 +53,83 @@
         "width": 600,
         "height": 400
       }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
     }
   ],
   "centerColumn": [
     {
-      "text": "Multi-Signal Internal-State Online Quality Monitoring for LLM Serving",
-      "url": "https://arxiv.org/abs/2612.03021"
+      "text": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
+      "url": "https://arxiv.org/abs/2612.04311"
     },
     {
-      "text": "Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization",
-      "url": "https://arxiv.org/abs/2612.02996"
-    },
-    {
-      "text": "Multilingual Content Production with AI Assistance",
-      "url": "https://arxiv.org/abs/2612.03978"
-    },
-    {
-      "text": "A Regulatory Governance Framework for AI-Driven Financial Fraud Detection in U.S. Banking: Integrating OCC, SR 11-7, CFPB, and FinCEN Compliance Requirements for Model Development, Validation, and Monitoring Lifecycles",
-      "url": "https://arxiv.org/abs/2605.04076"
-    },
-    {
-      "text": "Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies",
-      "url": "https://arxiv.org/abs/2612.02664"
+      "text": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.03696"
     },
     {
       "text": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
       "url": "https://arxiv.org/abs/2612.03735"
     },
     {
-      "text": "Machine Learning Moment Closure for the Radiative Transfer Equation: Enforcing Hyperbolicity and Wave-Speed Bounds",
-      "url": "https://arxiv.org/abs/2612.02853"
+      "text": "Explainable Innovation Engine: Dual-Tree Agent-RAG with Methods-as-Nodes and Verifiable Write-Back",
+      "url": "https://arxiv.org/abs/2603.09192"
     },
     {
-      "text": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
-      "url": "https://arxiv.org/abs/2612.02720"
+      "text": "Domain Adaptation with Target Information via Doubly-Anchored Distributionally Robust Optimization",
+      "url": "https://arxiv.org/abs/2609.32730"
+    },
+    {
+      "text": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "url": "https://arxiv.org/abs/2612.04353"
+    },
+    {
+      "text": "Large-scale AI-Ready Data for Anti-Cancer Drug Response Modeling",
+      "url": "https://arxiv.org/abs/2608.11444"
+    },
+    {
+      "text": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+      "url": "https://arxiv.org/abs/2611.39561"
     }
   ],
   "rightColumn": [
     {
-      "text": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models",
-      "url": "https://arxiv.org/abs/2612.03928"
+      "text": "SLMJury: Can Small Language Models Judge as Well as Large Ones?",
+      "url": "https://arxiv.org/abs/2606.07810"
     },
     {
-      "text": "Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models",
-      "url": "https://arxiv.org/abs/2612.02560"
+      "text": "Dissociating word retrieval from semantic control in lesioned language models",
+      "url": "https://arxiv.org/abs/2612.02466"
     },
     {
-      "text": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies",
-      "url": "https://arxiv.org/abs/2612.03855"
+      "text": "Tool Calling is Linearly Readable and Steerable in Language Models",
+      "url": "https://arxiv.org/abs/2605.07990"
     },
     {
-      "text": "Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts",
-      "url": "https://arxiv.org/abs/2612.03136"
+      "text": "When Prompts Override Vision: Prompt-Induced Hallucinations in LVLMs",
+      "url": "https://arxiv.org/abs/2604.21911"
     },
     {
-      "text": "ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval",
-      "url": "https://arxiv.org/abs/2612.02602"
+      "text": "CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models",
+      "url": "https://arxiv.org/abs/2612.03945"
     },
     {
-      "text": "Reward Fine-tuning of One-step Generators via Backward Drifting",
-      "url": "https://arxiv.org/abs/2612.03760"
+      "text": "Scenario theory for multi-criteria data-driven decision making",
+      "url": "https://arxiv.org/abs/2604.00553"
     },
     {
-      "text": "Reward-Tilted Noise for Generative Robot Policies",
-      "url": "https://arxiv.org/abs/2612.03730"
+      "text": "ImpliCue: A Benchmark for Implicit Personal Attribute Inference from Conversational Cues",
+      "url": "https://arxiv.org/abs/2612.04019"
     },
     {
-      "text": "DP-CondFL: Differentially Private Client-Conditional Federated Learning for Heterogeneous Data",
-      "url": "https://arxiv.org/abs/2612.03728"
+      "text": "Beyond Validity: Statistical Power Limits in the Joint Discovery Process of Conformal Anomaly Detection",
+      "url": "https://arxiv.org/abs/2603.23205"
     }
   ],
-  "lastUpdated": "2026-12-04T01:00:43Z"
+  "lastUpdated": "2026-12-04T03:45:33Z"
 }
