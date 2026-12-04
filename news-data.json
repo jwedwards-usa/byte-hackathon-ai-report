@@ -9,15 +9,23 @@
       "url": "https://dailyai.com/2026/12/nsa-asked-openai-and-anthropic-to-pause-cryptography-research/"
     },
     {
-      "text": "A weekend of AI safety at Essex Woods",
-      "url": "https://www.lesswrong.com/posts/546g5GGv3PemZ9TKW/a-weekend-of-ai-safety-at-essex-woods"
+      "text": "Toward a science of RL dynamics",
+      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
     },
     {
-      "text": "ANTHROPIC, OPENAI, AND OTHERS PUSH FOR URGENT UPGRADE TO ADVANCED ENCRYPTION",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+      "text": "Does RLVR make Olmo a reward seeker? No",
+      "url": "https://www.lesswrong.com/posts/2pg5GLSY33DDjaRZT/does-rlvr-make-olmo-a-reward-seeker-no"
     }
   ],
   "leftColumn": [
+    {
+      "text": "OpenAI’s revenue has stalled, and AI stocks are falling with it",
+      "url": "https://dailyai.com/2026/12/openais-revenue-has-stalled-and-ai-stocks-are-falling-with-it/"
+    },
+    {
+      "text": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+    },
     {
       "text": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
       "url": "https://arxiv.org/abs/2612.05014"
@@ -27,68 +35,74 @@
       "url": "https://arxiv.org/abs/2612.04711"
     },
     {
-      "text": "Toward a science of RL dynamics",
-      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+      "text": "What Is a Feature?",
+      "url": "https://www.lesswrong.com/posts/yDQzMbbLdFaCTjCeJ/what-is-a-feature"
     },
     {
-      "text": "DailyAI Briefing: ChatGPT’s Dots reach Plus and Europe, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-chatgpts-dots-reach-plus-and-europe-plus-4-more/"
+      "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit"
     },
     {
-      "text": "Six AI labs have until 31 December to hire outside safety auditors",
-      "url": "https://dailyai.com/2026/12/six-ai-labs-have-until-31-december-to-hire-outside-safety-auditors/"
+      "text": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/50wUMkKXPkOvdGnnT2jxct/41ce343f7a24e88cebd1784478eaf346/Playful_Paper_Dialogue_in_Blue.png?w=1200\u0026q=80",
+        "alt": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+        "width": 600,
+        "height": 400
+      }
     },
     {
-      "text": "Donald Knuth, Near The End",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
-    },
-    {
-      "text": "Constraint Adherence in Multi-Turn LLM Ideation",
-      "url": "https://arxiv.org/abs/2604.28031"
-    },
-    {
-      "text": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
-      "url": "https://arxiv.org/abs/2612.05702"
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
     }
   ],
   "centerColumn": [
     {
-      "text": "A Neuro-Symbolic Framework for Knowledge Graph Construction from Text",
-      "url": "https://arxiv.org/abs/2612.04731"
+      "text": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+      "url": "https://arxiv.org/abs/2612.06225"
     },
     {
-      "text": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
-      "url": "https://arxiv.org/abs/2612.00874"
+      "text": "AI-Powered Facial Mask Removal Is Not Suitable For Identification",
+      "url": "https://arxiv.org/abs/2603.27747"
     },
     {
-      "text": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
-      "url": "https://arxiv.org/abs/2612.04466"
+      "text": "Training-free L2-Accented Speech Generation",
+      "url": "https://arxiv.org/abs/2603.07550"
     },
     {
-      "text": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-      "url": "https://arxiv.org/abs/2611.41901"
+      "text": "Value-Based Pre-Training With Downstream Feedback: Meta-Learn Your Pre-Training Objectives",
+      "url": "https://arxiv.org/abs/2601.22108"
     },
     {
-      "text": "Monitorable-by-design architectures for a post-Astra world: a compartmentalization-based approach",
-      "url": "https://arxiv.org/abs/2611.31610"
+      "text": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+      "url": "https://arxiv.org/abs/2612.04365"
     },
     {
-      "text": "GPA: Generative Population Annealing for Test-Time Sequence Design with Pretrained Generative Models",
-      "url": "https://arxiv.org/abs/2612.04555"
+      "text": "Are LLMs producing the sum of the web's parts? Structurally comparing model and human visual corpora",
+      "url": "https://arxiv.org/abs/2612.04369"
     },
     {
-      "text": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
-      "url": "https://arxiv.org/abs/2612.06298"
+      "text": "Staircase Mechanisms: Optimal Additive Noise for Differential Privacy in Any Dimension",
+      "url": "https://arxiv.org/abs/2601.14597"
     },
     {
-      "text": "FedRio: Personalized Federated Social Bot Detection via Cooperative Reinforced Contrastive Adversarial Distillation",
-      "url": "https://arxiv.org/abs/2604.10678"
+      "text": "Rethinking Retrieval-Augmented Generation for Medicine: A Large-Scale, Systematic Expert Evaluation and Practical Insights",
+      "url": "https://arxiv.org/abs/2511.06738"
     }
   ],
   "rightColumn": [
     {
-      "text": "MedScope: Structured Clinical Optimization through Preference Estimation",
-      "url": "https://arxiv.org/abs/2612.05235"
+      "text": "Reconstruction-Based Sobolev Supervision for Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.05039"
+    },
+    {
+      "text": "Reusing formal Vlasov-Maxwell proofs to audit plasma simulations",
+      "url": "https://arxiv.org/abs/2611.23319"
+    },
+    {
+      "text": "Linear? Representation? Hypothesis?",
+      "url": "https://arxiv.org/abs/2612.06321"
     },
     {
       "text": "Fast and Interpretable Sequence Classification through Lazy Rule Learning",
@@ -99,25 +113,17 @@
       "url": "https://arxiv.org/abs/2612.05081"
     },
     {
-      "text": "PhantomBench: Benchmarking the Non-existential Threat of Language Models",
-      "url": "https://arxiv.org/abs/2606.11105"
+      "text": "Learning to Learn Experiential Knowledge",
+      "url": "https://arxiv.org/abs/2612.06319"
     },
     {
-      "text": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
-      "url": "https://arxiv.org/abs/2612.05129"
+      "text": "Rethinking Text Simplification Evaluation as Preference Learning",
+      "url": "https://arxiv.org/abs/2612.06254"
     },
     {
-      "text": "Transplanting, inverting, and preventing a misalignment persona: LoRA versus full fine-tuning in Qwen2.5-32B",
-      "url": "https://arxiv.org/abs/2607.04510"
-    },
-    {
-      "text": "Evaluating Enterprise Agents From the Traces They Leave",
-      "url": "https://arxiv.org/abs/2612.05459"
-    },
-    {
-      "text": "Shieldstral",
-      "url": "https://arxiv.org/abs/2607.25857"
+      "text": "What Do Code Judges Add Beyond Public Tests and Generator Priors?",
+      "url": "https://arxiv.org/abs/2612.05399"
     }
   ],
-  "lastUpdated": "2026-12-04T09:41:39Z"
+  "lastUpdated": "2026-12-04T12:38:06Z"
 }
