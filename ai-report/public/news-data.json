@@ -1,16 +1,16 @@
 {
   "mainHeadline": {
-    "text": "Contrastive Eval Design for Auditing Hidden Scheming Propensities",
-    "url": "https://www.lesswrong.com/posts/wvQKvjQnHBcLJoese/contrastive-eval-design-for-auditing-hidden-scheming"
+    "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
   },
   "topStories": [
     {
-      "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-      "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+      "text": "Contrastive Eval Design for Auditing Hidden Scheming Propensities",
+      "url": "https://www.lesswrong.com/posts/wvQKvjQnHBcLJoese/contrastive-eval-design-for-auditing-hidden-scheming"
     },
     {
-      "text": "What Is a Feature?",
-      "url": "https://www.lesswrong.com/posts/yDQzMbbLdFaCTjCeJ/what-is-a-feature"
+      "text": "Donald Knuth, Near The End",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
     },
     {
       "text": "ANTHROPIC, OPENAI, AND OTHERS PUSH FOR URGENT UPGRADE TO ADVANCED ENCRYPTION",
@@ -18,6 +18,18 @@
     }
   ],
   "leftColumn": [
+    {
+      "text": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
+      "url": "https://arxiv.org/abs/2612.05014"
+    },
+    {
+      "text": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
+      "url": "https://arxiv.org/abs/2612.04711"
+    },
+    {
+      "text": "What Is a Feature?",
+      "url": "https://www.lesswrong.com/posts/yDQzMbbLdFaCTjCeJ/what-is-a-feature"
+    },
     {
       "text": "Toward a science of RL dynamics",
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
@@ -27,109 +39,85 @@
       "url": "https://dailyai.com/2026/12/dailyai-briefing-chatgpts-dots-reach-plus-and-europe-plus-4-more/"
     },
     {
-      "text": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
-      "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6vnvYwMeW5QVUGNtsZ2tUg/1c2e0ac22c727876cfd4a1bb6f89b4e1/Lonely_programmer_beneath_a_neon_G__1_.png?w=1200\u0026q=80",
-        "alt": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
-        "width": 600,
-        "height": 400
-      }
+      "text": "EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning",
+      "url": "https://arxiv.org/abs/2612.06066"
     },
     {
-      "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit"
+      "text": "A Novel Supervised Deep Learning Solution to Detect Distributed Denial of Service (DDoS) attacks on Edge Systems using Convolutional Neural Networks (CNN)",
+      "url": "https://arxiv.org/abs/2309.05646"
     },
     {
-      "text": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
-      "url": "https://arxiv.org/abs/2612.03698"
-    },
-    {
-      "text": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
-      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/50wUMkKXPkOvdGnnT2jxct/41ce343f7a24e88cebd1784478eaf346/Playful_Paper_Dialogue_in_Blue.png?w=1200\u0026q=80",
-        "alt": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
-        "width": 600,
-        "height": 400
-      }
-    },
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
-    },
-    {
-      "text": "Could AI be used to predict pregnancy complications?",
-      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+      "text": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+      "url": "https://arxiv.org/abs/2612.05434"
     }
   ],
   "centerColumn": [
     {
-      "text": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
-      "url": "https://arxiv.org/abs/2612.04311"
+      "text": "A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt",
+      "url": "https://arxiv.org/abs/2612.05667"
     },
     {
-      "text": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
-      "url": "https://arxiv.org/abs/2612.03696"
+      "text": "Bipartite Edge Recovery in Formalized Mathematics",
+      "url": "https://arxiv.org/abs/2612.02458"
     },
     {
-      "text": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
-      "url": "https://arxiv.org/abs/2612.03735"
+      "text": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+      "url": "https://arxiv.org/abs/2612.06298"
     },
     {
-      "text": "Explainable Innovation Engine: Dual-Tree Agent-RAG with Methods-as-Nodes and Verifiable Write-Back",
-      "url": "https://arxiv.org/abs/2603.09192"
+      "text": "SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems",
+      "url": "https://arxiv.org/abs/2612.01625"
     },
     {
-      "text": "Domain Adaptation with Target Information via Doubly-Anchored Distributionally Robust Optimization",
-      "url": "https://arxiv.org/abs/2609.32730"
+      "text": "Tensor Train Importance Sampling for Unbiased Estimation of Rare Event Probabilities for Stochastic Reaction Networks",
+      "url": "https://arxiv.org/abs/2612.05598"
     },
     {
-      "text": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-      "url": "https://arxiv.org/abs/2612.04353"
+      "text": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
+      "url": "https://arxiv.org/abs/2612.06014"
     },
     {
-      "text": "Large-scale AI-Ready Data for Anti-Cancer Drug Response Modeling",
-      "url": "https://arxiv.org/abs/2608.11444"
+      "text": "RL-PaO: Prediction as Action in Decision Making under Uncertainty",
+      "url": "https://arxiv.org/abs/2609.37065"
     },
     {
-      "text": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
-      "url": "https://arxiv.org/abs/2611.39561"
+      "text": "Leveraging Spreading Activation for Improved Document Retrieval in Knowledge-Graph-Based RAG Systems",
+      "url": "https://arxiv.org/abs/2512.15922"
     }
   ],
   "rightColumn": [
     {
-      "text": "SLMJury: Can Small Language Models Judge as Well as Large Ones?",
-      "url": "https://arxiv.org/abs/2606.07810"
+      "text": "Intelligent Embedding Pruning for Large-Scale Recommendation Models",
+      "url": "https://arxiv.org/abs/2611.25288"
     },
     {
-      "text": "Dissociating word retrieval from semantic control in lesioned language models",
-      "url": "https://arxiv.org/abs/2612.02466"
+      "text": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+      "url": "https://arxiv.org/abs/2612.06002"
     },
     {
-      "text": "Tool Calling is Linearly Readable and Steerable in Language Models",
-      "url": "https://arxiv.org/abs/2605.07990"
+      "text": "On Evaluating User Simulators for Interactive Agents",
+      "url": "https://arxiv.org/abs/2611.24892"
     },
     {
-      "text": "When Prompts Override Vision: Prompt-Induced Hallucinations in LVLMs",
-      "url": "https://arxiv.org/abs/2604.21911"
+      "text": "A Law of Robustness for Log-Concave Covariates",
+      "url": "https://arxiv.org/abs/2611.03653"
     },
     {
-      "text": "CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models",
-      "url": "https://arxiv.org/abs/2612.03945"
+      "text": "On the Monitorability of Natural Language Autoencoders through the Lens of Emergent Communication",
+      "url": "https://arxiv.org/abs/2610.18727"
     },
     {
-      "text": "Scenario theory for multi-criteria data-driven decision making",
-      "url": "https://arxiv.org/abs/2604.00553"
+      "text": "Long-Horizon Scaling: Stalls Predict When, Headroom Predicts How Much",
+      "url": "https://arxiv.org/abs/2609.35236"
     },
     {
-      "text": "ImpliCue: A Benchmark for Implicit Personal Attribute Inference from Conversational Cues",
-      "url": "https://arxiv.org/abs/2612.04019"
+      "text": "Fast and Precise Learned Charged-Particle Trajectory Regression at the Large Hadron Collider",
+      "url": "https://arxiv.org/abs/2609.32479"
     },
     {
-      "text": "Beyond Validity: Statistical Power Limits in the Joint Discovery Process of Conformal Anomaly Detection",
-      "url": "https://arxiv.org/abs/2603.23205"
+      "text": "Exact-Form Regret for Gradient Descent, Mirror Descent and Follow-the-Regularized-Leader",
+      "url": "https://arxiv.org/abs/2609.09466"
     }
   ],
-  "lastUpdated": "2026-12-04T03:45:33Z"
+  "lastUpdated": "2026-12-04T06:35:51Z"
 }

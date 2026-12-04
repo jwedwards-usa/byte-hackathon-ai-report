@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+  },
+  "topStories": [
+    {
+      "text": "Contrastive Eval Design for Auditing Hidden Scheming Propensities",
+      "url": "https://www.lesswrong.com/posts/wvQKvjQnHBcLJoese/contrastive-eval-design-for-auditing-hidden-scheming"
+    },
+    {
+      "text": "Donald Knuth, Near The End",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+    },
+    {
+      "text": "ANTHROPIC, OPENAI, AND OTHERS PUSH FOR URGENT UPGRADE TO ADVANCED ENCRYPTION",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
+      "url": "https://arxiv.org/abs/2612.05014"
+    },
+    {
+      "text": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
+      "url": "https://arxiv.org/abs/2612.04711"
+    },
+    {
+      "text": "What Is a Feature?",
+      "url": "https://www.lesswrong.com/posts/yDQzMbbLdFaCTjCeJ/what-is-a-feature"
+    },
+    {
+      "text": "Toward a science of RL dynamics",
+      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+    },
+    {
+      "text": "DailyAI Briefing: ChatGPT’s Dots reach Plus and Europe, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-chatgpts-dots-reach-plus-and-europe-plus-4-more/"
+    },
+    {
+      "text": "EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning",
+      "url": "https://arxiv.org/abs/2612.06066"
+    },
+    {
+      "text": "A Novel Supervised Deep Learning Solution to Detect Distributed Denial of Service (DDoS) attacks on Edge Systems using Convolutional Neural Networks (CNN)",
+      "url": "https://arxiv.org/abs/2309.05646"
+    },
+    {
+      "text": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+      "url": "https://arxiv.org/abs/2612.05434"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt",
+      "url": "https://arxiv.org/abs/2612.05667"
+    },
+    {
+      "text": "Bipartite Edge Recovery in Formalized Mathematics",
+      "url": "https://arxiv.org/abs/2612.02458"
+    },
+    {
+      "text": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+      "url": "https://arxiv.org/abs/2612.06298"
+    },
+    {
+      "text": "SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems",
+      "url": "https://arxiv.org/abs/2612.01625"
+    },
+    {
+      "text": "Tensor Train Importance Sampling for Unbiased Estimation of Rare Event Probabilities for Stochastic Reaction Networks",
+      "url": "https://arxiv.org/abs/2612.05598"
+    },
+    {
+      "text": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
+      "url": "https://arxiv.org/abs/2612.06014"
+    },
+    {
+      "text": "RL-PaO: Prediction as Action in Decision Making under Uncertainty",
+      "url": "https://arxiv.org/abs/2609.37065"
+    },
+    {
+      "text": "Leveraging Spreading Activation for Improved Document Retrieval in Knowledge-Graph-Based RAG Systems",
+      "url": "https://arxiv.org/abs/2512.15922"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Intelligent Embedding Pruning for Large-Scale Recommendation Models",
+      "url": "https://arxiv.org/abs/2611.25288"
+    },
+    {
+      "text": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+      "url": "https://arxiv.org/abs/2612.06002"
+    },
+    {
+      "text": "On Evaluating User Simulators for Interactive Agents",
+      "url": "https://arxiv.org/abs/2611.24892"
+    },
+    {
+      "text": "A Law of Robustness for Log-Concave Covariates",
+      "url": "https://arxiv.org/abs/2611.03653"
+    },
+    {
+      "text": "On the Monitorability of Natural Language Autoencoders through the Lens of Emergent Communication",
+      "url": "https://arxiv.org/abs/2610.18727"
+    },
+    {
+      "text": "Long-Horizon Scaling: Stalls Predict When, Headroom Predicts How Much",
+      "url": "https://arxiv.org/abs/2609.35236"
+    },
+    {
+      "text": "Fast and Precise Learned Charged-Particle Trajectory Regression at the Large Hadron Collider",
+      "url": "https://arxiv.org/abs/2609.32479"
+    },
+    {
+      "text": "Exact-Form Regret for Gradient Descent, Mirror Descent and Follow-the-Regularized-Leader",
+      "url": "https://arxiv.org/abs/2609.09466"
+    }
+  ],
+  "lastUpdated": "2026-12-04T06:35:51Z"
+}
