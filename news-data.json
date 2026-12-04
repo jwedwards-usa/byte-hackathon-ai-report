@@ -1,7 +1,7 @@
 {
   "mainHeadline": {
     "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-    "url": "https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
   },
   "topStories": [
     {
@@ -9,38 +9,30 @@
       "url": "https://openai.com/index/expanding-our-salesforce-partnership"
     },
     {
-      "text": "Did AI synthesize novel viruses? …Not really",
-      "url": "https://www.lesswrong.com/posts/AzcEtpdi5fxuqfdf7/did-ai-synthesize-novel-viruses-not-really"
-    },
-    {
-      "text": "Toward a science of RL dynamics",
-      "url": "https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
-    }
-  ],
-  "leftColumn": [
-    {
       "text": "ANTHROPIC, OPENAI, AND OTHERS PUSH FOR URGENT UPGRADE TO ADVANCED ENCRYPTION",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
     },
     {
-      "text": "How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3",
-      "url": "https://www.lesswrong.com/posts/sKL52JbkAx2Z2e2iW/how-does-reinforcement-learning-select-for-model-cognition-a"
+      "text": "Did AI synthesize novel viruses? …Not really",
+      "url": "https://www.lesswrong.com/posts/AzcEtpdi5fxuqfdf7/did-ai-synthesize-novel-viruses-not-really"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Toward a science of RL dynamics",
+      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
     },
     {
       "text": "DailyAI Briefing: ChatGPT’s Dots reach Plus and Europe, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-chatgpts-dots-reach-plus-and-europe-plus-4-more/"
     },
     {
-      "text": "Seeing the future with enterprise AI",
-      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
+      "text": "Chain-of-thought helps alignment, not just monitoring",
+      "url": "https://www.lesswrong.com/posts/4HRoby9ucDdDqwN56/chain-of-thought-helps-alignment-not-just-monitoring"
     },
     {
-      "text": "User awareness in grading safety research proposals",
-      "url": "https://www.lesswrong.com/posts/Zzc4JLBpTyxvmyTv5/user-awareness-in-grading-safety-research-proposals"
-    },
-    {
-      "text": "Anthropic plans an applied AI lab in India to work with government",
-      "url": "https://dailyai.com/2026/12/anthropic-plans-an-applied-ai-lab-in-india-to-work-with-government/"
+      "text": "Black magic and crayons: zero-knowledge proofs\n",
+      "url": "https://www.lesswrong.com/posts/ryJk5hKCrY5MBsFoc/black-magic-and-crayons-zero-knowledge-proofs"
     },
     {
       "text": "OpenAI slapped with a human rights complaint over its climate pollution",
@@ -49,75 +41,89 @@
     {
       "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "url": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+      "text": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
+      "url": "https://arxiv.org/abs/2612.03698"
+    },
+    {
+      "text": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/50wUMkKXPkOvdGnnT2jxct/41ce343f7a24e88cebd1784478eaf346/Playful_Paper_Dialogue_in_Blue.png?w=1200\u0026q=80",
+        "alt": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+        "width": 600,
+        "height": 400
+      }
     }
   ],
   "centerColumn": [
     {
-      "text": "Inter-Model Semantic Hub: Training-Free Latent Transfer from a DNA Model into Frozen Language Models",
-      "url": "https://arxiv.org/abs/2611.05401"
+      "text": "Multi-Signal Internal-State Online Quality Monitoring for LLM Serving",
+      "url": "https://arxiv.org/abs/2612.03021"
     },
     {
-      "text": "InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence",
-      "url": "https://arxiv.org/abs/2611.41324"
+      "text": "Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization",
+      "url": "https://arxiv.org/abs/2612.02996"
     },
     {
-      "text": "RankCert: Certifying Close Comparisons in AI Leaderboards with FDR-Controlled Deployment Decisions",
-      "url": "https://arxiv.org/abs/2612.04061"
+      "text": "Multilingual Content Production with AI Assistance",
+      "url": "https://arxiv.org/abs/2612.03978"
     },
     {
-      "text": "AgenticRei:A Holistic Security Framework for Agentic AI Systems",
-      "url": "https://arxiv.org/abs/2612.04095"
+      "text": "A Regulatory Governance Framework for AI-Driven Financial Fraud Detection in U.S. Banking: Integrating OCC, SR 11-7, CFPB, and FinCEN Compliance Requirements for Model Development, Validation, and Monitoring Lifecycles",
+      "url": "https://arxiv.org/abs/2605.04076"
     },
     {
       "text": "Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies",
       "url": "https://arxiv.org/abs/2612.02664"
     },
     {
-      "text": "Context Kubernetes: Declarative Orchestration of Enterprise Knowledge for Agentic AI Systems",
-      "url": "https://arxiv.org/abs/2604.11623"
+      "text": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
+      "url": "https://arxiv.org/abs/2612.03735"
     },
     {
-      "text": "SplatWAM: Splatting World Action Models for Real-Time 3D Imagination",
-      "url": "https://arxiv.org/abs/2611.33467"
+      "text": "Machine Learning Moment Closure for the Radiative Transfer Equation: Enforcing Hyperbolicity and Wave-Speed Bounds",
+      "url": "https://arxiv.org/abs/2612.02853"
     },
     {
-      "text": "Stepwise Penalization for Length-Efficient Chain-of-Thought Reasoning",
-      "url": "https://arxiv.org/abs/2603.00296"
+      "text": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.02720"
     }
   ],
   "rightColumn": [
     {
-      "text": "Conservative Overlap Fuzzy Rough Sets for Incomplete Data",
-      "url": "https://arxiv.org/abs/2611.31329"
+      "text": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models",
+      "url": "https://arxiv.org/abs/2612.03928"
     },
     {
-      "text": "WorldEdge: Persistent Task-Driven World Expansion",
-      "url": "https://arxiv.org/abs/2611.38361"
+      "text": "Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models",
+      "url": "https://arxiv.org/abs/2612.02560"
     },
     {
-      "text": "Finite-Cadence Refresh Equilibria for Streaming Prior-Anchored Ridge: A Closed-Form Forgetting Window and Spectral Correction",
-      "url": "https://arxiv.org/abs/2611.14586"
+      "text": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies",
+      "url": "https://arxiv.org/abs/2612.03855"
     },
     {
-      "text": "Auditing Safety Preference Supervision with Recorded Derivations",
-      "url": "https://arxiv.org/abs/2610.27266"
+      "text": "Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts",
+      "url": "https://arxiv.org/abs/2612.03136"
     },
     {
-      "text": "AgentDiscover: Autonomous Discovery with Minimal Search Scaffolding",
-      "url": "https://arxiv.org/abs/2610.05334"
+      "text": "ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval",
+      "url": "https://arxiv.org/abs/2612.02602"
     },
     {
-      "text": "Stochastic Gradient Descent over P2",
-      "url": "https://arxiv.org/abs/2609.13343"
+      "text": "Reward Fine-tuning of One-step Generators via Backward Drifting",
+      "url": "https://arxiv.org/abs/2612.03760"
     },
     {
-      "text": "Holographic Neural PCFG for Unsupervised Parsing",
-      "url": "https://arxiv.org/abs/2607.08063"
+      "text": "Reward-Tilted Noise for Generative Robot Policies",
+      "url": "https://arxiv.org/abs/2612.03730"
     },
     {
-      "text": "SLMJury: Can Small Language Models Judge as Well as Large Ones?",
-      "url": "https://arxiv.org/abs/2606.07810"
+      "text": "DP-CondFL: Differentially Private Client-Conditional Federated Learning for Heterogeneous Data",
+      "url": "https://arxiv.org/abs/2612.03728"
     }
   ],
-  "lastUpdated": "2026-12-03T21:54:02Z"
+  "lastUpdated": "2026-12-04T01:00:43Z"
 }
