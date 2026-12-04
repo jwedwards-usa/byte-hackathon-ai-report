@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+  },
+  "topStories": [
+    {
+      "text": "LLM Introspection: Where are we now?",
+      "url": "https://www.lesswrong.com/posts/2fW9SL6d7xiabFumR/llm-introspection-where-are-we-now"
+    },
+    {
+      "text": "Adversarial Training Makes Scheming Monitors Harder to Evade",
+      "url": "https://www.lesswrong.com/posts/YRE7Chpfnmp2rknh2/adversarial-training-makes-scheming-monitors-harder-to-evade"
+    },
+    {
+      "text": "Being Against Handoverism",
+      "url": "https://www.lesswrong.com/posts/2iqyaPQgH7CHXmf5Z/being-against-handoverism"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Rough thoughts on AI consciousness",
+      "url": "https://www.lesswrong.com/posts/dyB5Eaqx7Wv9fCKzb/rough-thoughts-on-ai-consciousness"
+    },
+    {
+      "text": "My AGI safety research: 2026 review, ’27 plans",
+      "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans"
+    },
+    {
+      "text": "NSA asked OpenAI and Anthropic to pause cryptography research",
+      "url": "https://dailyai.com/2026/12/nsa-asked-openai-and-anthropic-to-pause-cryptography-research/"
+    },
+    {
+      "text": "Toward a science of RL dynamics",
+      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+    },
+    {
+      "text": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "text": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
+      "url": "https://arxiv.org/abs/2612.04711"
+    },
+    {
+      "text": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
+      "url": "https://arxiv.org/abs/2612.05014"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Attention as Conditioning: What Classical Learning Theory Predicts About Linear Transformers",
+      "url": "https://arxiv.org/abs/2508.08289"
+    },
+    {
+      "text": "Attention as Intrinsic Optimizers: Forward Inference through the Energy Principle",
+      "url": "https://arxiv.org/abs/2511.00907"
+    },
+    {
+      "text": "Scalable Bayesian Network Structure Learning Using Tsetlin Machine to Constrain the Search Space",
+      "url": "https://arxiv.org/abs/2511.19273"
+    },
+    {
+      "text": "Bridging Requirements and Architecture: Multi-Agent Orchestration with External Knowledge and Hierarchical Memory",
+      "url": "https://arxiv.org/abs/2606.01385"
+    },
+    {
+      "text": "Value-Based Pre-Training With Downstream Feedback: Meta-Learn Your Pre-Training Objectives",
+      "url": "https://arxiv.org/abs/2601.22108"
+    },
+    {
+      "text": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+      "url": "https://arxiv.org/abs/2612.04466"
+    },
+    {
+      "text": "Training-free L2-Accented Speech Generation",
+      "url": "https://arxiv.org/abs/2603.07550"
+    },
+    {
+      "text": "Counterfactual Maps: What They Are and How to Find Them",
+      "url": "https://arxiv.org/abs/2602.09128"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance",
+      "url": "https://arxiv.org/abs/2612.05442"
+    },
+    {
+      "text": "ShatterNet: Progress-Dependent Parameter Sharing for Multi-Agent Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.04531"
+    },
+    {
+      "text": "Fast and Interpretable Sequence Classification through Lazy Rule Learning",
+      "url": "https://arxiv.org/abs/2612.05078"
+    },
+    {
+      "text": "Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank",
+      "url": "https://arxiv.org/abs/2612.05081"
+    },
+    {
+      "text": "Online Planning for Continuous Robust POMDPs with Formal Guarantees",
+      "url": "https://arxiv.org/abs/2612.05173"
+    },
+    {
+      "text": "Evaluating Enterprise Agents From the Traces They Leave",
+      "url": "https://arxiv.org/abs/2612.05459"
+    },
+    {
+      "text": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+      "url": "https://arxiv.org/abs/2612.04403"
+    },
+    {
+      "text": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
+      "url": "https://arxiv.org/abs/2612.04367"
+    }
+  ],
+  "lastUpdated": "2026-12-04T18:38:52Z"
+}
