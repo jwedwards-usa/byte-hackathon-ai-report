@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+  },
+  "topStories": [
+    {
+      "text": "NSA asked OpenAI and Anthropic to pause cryptography research",
+      "url": "https://dailyai.com/2026/12/nsa-asked-openai-and-anthropic-to-pause-cryptography-research/"
+    },
+    {
+      "text": "Toward a science of RL dynamics",
+      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+    },
+    {
+      "text": "Does RLVR make Olmo a reward seeker? No",
+      "url": "https://www.lesswrong.com/posts/2pg5GLSY33DDjaRZT/does-rlvr-make-olmo-a-reward-seeker-no"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "OpenAI’s revenue has stalled, and AI stocks are falling with it",
+      "url": "https://dailyai.com/2026/12/openais-revenue-has-stalled-and-ai-stocks-are-falling-with-it/"
+    },
+    {
+      "text": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+    },
+    {
+      "text": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
+      "url": "https://arxiv.org/abs/2612.05014"
+    },
+    {
+      "text": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
+      "url": "https://arxiv.org/abs/2612.04711"
+    },
+    {
+      "text": "What Is a Feature?",
+      "url": "https://www.lesswrong.com/posts/yDQzMbbLdFaCTjCeJ/what-is-a-feature"
+    },
+    {
+      "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+      "text": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/50wUMkKXPkOvdGnnT2jxct/41ce343f7a24e88cebd1784478eaf346/Playful_Paper_Dialogue_in_Blue.png?w=1200\u0026q=80",
+        "alt": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+      "url": "https://arxiv.org/abs/2612.06225"
+    },
+    {
+      "text": "AI-Powered Facial Mask Removal Is Not Suitable For Identification",
+      "url": "https://arxiv.org/abs/2603.27747"
+    },
+    {
+      "text": "Training-free L2-Accented Speech Generation",
+      "url": "https://arxiv.org/abs/2603.07550"
+    },
+    {
+      "text": "Value-Based Pre-Training With Downstream Feedback: Meta-Learn Your Pre-Training Objectives",
+      "url": "https://arxiv.org/abs/2601.22108"
+    },
+    {
+      "text": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+      "url": "https://arxiv.org/abs/2612.04365"
+    },
+    {
+      "text": "Are LLMs producing the sum of the web's parts? Structurally comparing model and human visual corpora",
+      "url": "https://arxiv.org/abs/2612.04369"
+    },
+    {
+      "text": "Staircase Mechanisms: Optimal Additive Noise for Differential Privacy in Any Dimension",
+      "url": "https://arxiv.org/abs/2601.14597"
+    },
+    {
+      "text": "Rethinking Retrieval-Augmented Generation for Medicine: A Large-Scale, Systematic Expert Evaluation and Practical Insights",
+      "url": "https://arxiv.org/abs/2511.06738"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Reconstruction-Based Sobolev Supervision for Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.05039"
+    },
+    {
+      "text": "Reusing formal Vlasov-Maxwell proofs to audit plasma simulations",
+      "url": "https://arxiv.org/abs/2611.23319"
+    },
+    {
+      "text": "Linear? Representation? Hypothesis?",
+      "url": "https://arxiv.org/abs/2612.06321"
+    },
+    {
+      "text": "Fast and Interpretable Sequence Classification through Lazy Rule Learning",
+      "url": "https://arxiv.org/abs/2612.05078"
+    },
+    {
+      "text": "Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank",
+      "url": "https://arxiv.org/abs/2612.05081"
+    },
+    {
+      "text": "Learning to Learn Experiential Knowledge",
+      "url": "https://arxiv.org/abs/2612.06319"
+    },
+    {
+      "text": "Rethinking Text Simplification Evaluation as Preference Learning",
+      "url": "https://arxiv.org/abs/2612.06254"
+    },
+    {
+      "text": "What Do Code Judges Add Beyond Public Tests and Generator Priors?",
+      "url": "https://arxiv.org/abs/2612.05399"
+    }
+  ],
+  "lastUpdated": "2026-12-04T12:38:06Z"
+}
