@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+  },
+  "topStories": [
+    {
+      "text": "EU READIES FIRST AI ACT PROBES OF ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/eu-readies-first-ai-act-probes-of-anthropic-and-openai/"
+    },
+    {
+      "text": "Which AI Self Do You Mean?",
+      "url": "https://www.lesswrong.com/posts/wFwusWvgG4WpjvAz5/which-ai-self-do-you-mean"
+    },
+    {
+      "text": "LLM Introspection: Where are we now?",
+      "url": "https://www.lesswrong.com/posts/2fW9SL6d7xiabFumR/llm-introspection-where-are-we-now"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Adversarial Training Makes Scheming Monitors Harder to Evade",
+      "url": "https://www.lesswrong.com/posts/YRE7Chpfnmp2rknh2/adversarial-training-makes-scheming-monitors-harder-to-evade"
+    },
+    {
+      "text": "Being Against Handoverism",
+      "url": "https://www.lesswrong.com/posts/2iqyaPQgH7CHXmf5Z/being-against-handoverism"
+    },
+    {
+      "text": "NSA asked OpenAI and Anthropic to pause cryptography research",
+      "url": "https://dailyai.com/2026/12/nsa-asked-openai-and-anthropic-to-pause-cryptography-research/"
+    },
+    {
+      "text": "Toward a science of RL dynamics",
+      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+    },
+    {
+      "text": "Understanding compositional representation learning with the staircase model",
+      "url": "https://www.lesswrong.com/posts/gKcntpv2sJQzAEGEb/understanding-compositional-representation-learning-with-the"
+    },
+    {
+      "text": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "text": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
+      "url": "https://arxiv.org/abs/2612.05014"
+    },
+    {
+      "text": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
+      "url": "https://arxiv.org/abs/2612.04711"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Online Fair Division with Maximin Share Information",
+      "url": "https://arxiv.org/abs/2612.05266"
+    },
+    {
+      "text": "RelFlexformer: Efficient Attention 3D-Transformers for Integrable Relative Positional Encodings",
+      "url": "https://arxiv.org/abs/2605.10706"
+    },
+    {
+      "text": "TraceScope: Tracing Failures from Evidence to Decision in Upper-GI Endoscopy",
+      "url": "https://arxiv.org/abs/2612.05242"
+    },
+    {
+      "text": "TACIT-Switch: Cost-Aware Model Escalation for LLM Agents from Censored Supervision",
+      "url": "https://arxiv.org/abs/2608.27911"
+    },
+    {
+      "text": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "https://arxiv.org/abs/2611.41901"
+    },
+    {
+      "text": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
+      "url": "https://arxiv.org/abs/2612.00874"
+    },
+    {
+      "text": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "url": "https://arxiv.org/abs/2612.05163"
+    },
+    {
+      "text": "Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking",
+      "url": "https://arxiv.org/abs/2612.02056"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Multivariate Time Series Causal Foundation Model with In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.05159"
+    },
+    {
+      "text": "Beyond Refusal: Auditing Internal Representations After Safety Fine-Tuning in Romanized Hindi",
+      "url": "https://arxiv.org/abs/2612.05012"
+    },
+    {
+      "text": "Deterministic and Probabilistic Spatio-Temporal Interaction Order Prediction from Human Mobility",
+      "url": "https://arxiv.org/abs/2612.04908"
+    },
+    {
+      "text": "CORE: Counterfactual Robust Expert Learning for Backdoor-Resilient Continual Learning",
+      "url": "https://arxiv.org/abs/2612.05185"
+    },
+    {
+      "text": "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
+      "url": "https://arxiv.org/abs/2612.05187"
+    },
+    {
+      "text": "DLL: Deep Latent Learning via Layer-Wise Latent Supervision",
+      "url": "https://arxiv.org/abs/2612.05195"
+    },
+    {
+      "text": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
+      "url": "https://arxiv.org/abs/2612.04890"
+    },
+    {
+      "text": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "url": "https://arxiv.org/abs/2612.05210"
+    }
+  ],
+  "lastUpdated": "2026-12-04T21:36:35Z"
+}

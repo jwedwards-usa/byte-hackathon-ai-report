@@ -5,9 +5,19 @@
   },
   "topStories": [
     {
+      "text": "EU READIES FIRST AI ACT PROBES OF ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/eu-readies-first-ai-act-probes-of-anthropic-and-openai/"
+    },
+    {
+      "text": "Which AI Self Do You Mean?",
+      "url": "https://www.lesswrong.com/posts/wFwusWvgG4WpjvAz5/which-ai-self-do-you-mean"
+    },
+    {
       "text": "LLM Introspection: Where are we now?",
       "url": "https://www.lesswrong.com/posts/2fW9SL6d7xiabFumR/llm-introspection-where-are-we-now"
-    },
+    }
+  ],
+  "leftColumn": [
     {
       "text": "Adversarial Training Makes Scheming Monitors Harder to Evade",
       "url": "https://www.lesswrong.com/posts/YRE7Chpfnmp2rknh2/adversarial-training-makes-scheming-monitors-harder-to-evade"
@@ -15,16 +25,6 @@
     {
       "text": "Being Against Handoverism",
       "url": "https://www.lesswrong.com/posts/2iqyaPQgH7CHXmf5Z/being-against-handoverism"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "Rough thoughts on AI consciousness",
-      "url": "https://www.lesswrong.com/posts/dyB5Eaqx7Wv9fCKzb/rough-thoughts-on-ai-consciousness"
-    },
-    {
-      "text": "My AGI safety research: 2026 review, ’27 plans",
-      "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans"
     },
     {
       "text": "NSA asked OpenAI and Anthropic to pause cryptography research",
@@ -35,89 +35,89 @@
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
     },
     {
-      "text": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government"
+      "text": "Understanding compositional representation learning with the staircase model",
+      "url": "https://www.lesswrong.com/posts/gKcntpv2sJQzAEGEb/understanding-compositional-representation-learning-with-the"
     },
     {
-      "text": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
-      "url": "https://arxiv.org/abs/2612.04711"
+      "text": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
     },
     {
       "text": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
       "url": "https://arxiv.org/abs/2612.05014"
     },
     {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
+      "text": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
+      "url": "https://arxiv.org/abs/2612.04711"
     }
   ],
   "centerColumn": [
     {
-      "text": "Attention as Conditioning: What Classical Learning Theory Predicts About Linear Transformers",
-      "url": "https://arxiv.org/abs/2508.08289"
+      "text": "Online Fair Division with Maximin Share Information",
+      "url": "https://arxiv.org/abs/2612.05266"
     },
     {
-      "text": "Attention as Intrinsic Optimizers: Forward Inference through the Energy Principle",
-      "url": "https://arxiv.org/abs/2511.00907"
+      "text": "RelFlexformer: Efficient Attention 3D-Transformers for Integrable Relative Positional Encodings",
+      "url": "https://arxiv.org/abs/2605.10706"
     },
     {
-      "text": "Scalable Bayesian Network Structure Learning Using Tsetlin Machine to Constrain the Search Space",
-      "url": "https://arxiv.org/abs/2511.19273"
+      "text": "TraceScope: Tracing Failures from Evidence to Decision in Upper-GI Endoscopy",
+      "url": "https://arxiv.org/abs/2612.05242"
     },
     {
-      "text": "Bridging Requirements and Architecture: Multi-Agent Orchestration with External Knowledge and Hierarchical Memory",
-      "url": "https://arxiv.org/abs/2606.01385"
+      "text": "TACIT-Switch: Cost-Aware Model Escalation for LLM Agents from Censored Supervision",
+      "url": "https://arxiv.org/abs/2608.27911"
     },
     {
-      "text": "Value-Based Pre-Training With Downstream Feedback: Meta-Learn Your Pre-Training Objectives",
-      "url": "https://arxiv.org/abs/2601.22108"
+      "text": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "https://arxiv.org/abs/2611.41901"
     },
     {
-      "text": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
-      "url": "https://arxiv.org/abs/2612.04466"
+      "text": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
+      "url": "https://arxiv.org/abs/2612.00874"
     },
     {
-      "text": "Training-free L2-Accented Speech Generation",
-      "url": "https://arxiv.org/abs/2603.07550"
+      "text": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "url": "https://arxiv.org/abs/2612.05163"
     },
     {
-      "text": "Counterfactual Maps: What They Are and How to Find Them",
-      "url": "https://arxiv.org/abs/2602.09128"
+      "text": "Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking",
+      "url": "https://arxiv.org/abs/2612.02056"
     }
   ],
   "rightColumn": [
     {
-      "text": "G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance",
-      "url": "https://arxiv.org/abs/2612.05442"
+      "text": "Multivariate Time Series Causal Foundation Model with In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.05159"
     },
     {
-      "text": "ShatterNet: Progress-Dependent Parameter Sharing for Multi-Agent Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.04531"
+      "text": "Beyond Refusal: Auditing Internal Representations After Safety Fine-Tuning in Romanized Hindi",
+      "url": "https://arxiv.org/abs/2612.05012"
     },
     {
-      "text": "Fast and Interpretable Sequence Classification through Lazy Rule Learning",
-      "url": "https://arxiv.org/abs/2612.05078"
+      "text": "Deterministic and Probabilistic Spatio-Temporal Interaction Order Prediction from Human Mobility",
+      "url": "https://arxiv.org/abs/2612.04908"
     },
     {
-      "text": "Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank",
-      "url": "https://arxiv.org/abs/2612.05081"
+      "text": "CORE: Counterfactual Robust Expert Learning for Backdoor-Resilient Continual Learning",
+      "url": "https://arxiv.org/abs/2612.05185"
     },
     {
-      "text": "Online Planning for Continuous Robust POMDPs with Formal Guarantees",
-      "url": "https://arxiv.org/abs/2612.05173"
+      "text": "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
+      "url": "https://arxiv.org/abs/2612.05187"
     },
     {
-      "text": "Evaluating Enterprise Agents From the Traces They Leave",
-      "url": "https://arxiv.org/abs/2612.05459"
+      "text": "DLL: Deep Latent Learning via Layer-Wise Latent Supervision",
+      "url": "https://arxiv.org/abs/2612.05195"
     },
     {
-      "text": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
-      "url": "https://arxiv.org/abs/2612.04403"
+      "text": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
+      "url": "https://arxiv.org/abs/2612.04890"
     },
     {
-      "text": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
-      "url": "https://arxiv.org/abs/2612.04367"
+      "text": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "url": "https://arxiv.org/abs/2612.05210"
     }
   ],
-  "lastUpdated": "2026-12-04T18:38:52Z"
+  "lastUpdated": "2026-12-04T21:36:35Z"
 }
