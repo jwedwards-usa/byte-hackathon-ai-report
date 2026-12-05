@@ -5,22 +5,26 @@
   },
   "topStories": [
     {
-      "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-      "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+      "text": "QUOTING JOINT STATEMENT FROM OPENAI AND ANTHROPIC",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+    },
+    {
+      "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
     },
     {
       "text": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
       "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought"
-    },
-    {
-      "text": "Unbraided (\u0026Can you intuit 4d space better than Astra?)",
-      "url": "https://www.lesswrong.com/posts/rDaHDJoxGbFyGrYod/unbraided-and-can-you-intuit-4d-space-better-than-astra"
     }
   ],
   "leftColumn": [
     {
       "text": "BAIR at NeurIPS 2026",
       "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
+    },
+    {
+      "text": "DailyAI Briefing: Anthropic shows its training curve, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-anthropic-shows-its-training-curve-plus-4-more/"
     },
     {
       "text": "Dario Amodei disavowed AI handoverism. I don't believe him.",
@@ -31,30 +35,48 @@
       "url": "https://dailyai.com/2026/12/eu-readies-first-ai-act-probes-of-anthropic-and-openai/"
     },
     {
-      "text": "Toward a science of RL dynamics",
-      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+      "text": "Unbraided (\u0026Can you intuit 4d space better than Astra?)",
+      "url": "https://www.lesswrong.com/posts/rDaHDJoxGbFyGrYod/unbraided-and-can-you-intuit-4d-space-better-than-astra"
     },
     {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+      "text": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
     },
     {
-      "text": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
-      "url": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/"
-    },
-    {
-      "text": "A semi-EA case for optimizing introductory ESL resources",
-      "url": "https://www.lesswrong.com/posts/ipCkFxRXiscQ4unTb/a-semi-ea-case-for-optimizing-introductory-esl-resources"
+      "text": "Italy tells firms to swap their encryption as AI threat grows",
+      "url": "https://dailyai.com/2026/12/italy-tells-firms-to-swap-their-encryption-as-ai-threat-grows/"
     }
   ],
   "centerColumn": [
     {
-      "text": "DailyAI Briefing: AI models can spot safety tests, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-ai-models-can-spot-safety-tests-plus-4-more/"
+      "text": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+      "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6vnvYwMeW5QVUGNtsZ2tUg/1c2e0ac22c727876cfd4a1bb6f89b4e1/Lonely_programmer_beneath_a_neon_G__1_.png?w=1200\u0026q=80",
+        "alt": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+    },
+    {
+      "text": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
+    },
+    {
+      "text": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/"
+    },
+    {
+      "text": "\"[Drummer] hears [band] for the first time\" is Great Entertainment",
+      "url": "https://www.lesswrong.com/posts/pLhrbJ6FYsJmoxRmq/drummer-hears-band-for-the-first-time-is-great-entertainment"
     },
     {
       "text": "The Download: Air-breathing satellites and AI’s drug industry takeover",
@@ -67,22 +89,6 @@
     {
       "text": "Air-breathing engines are in a race for the lowest Earth orbits",
       "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
-    },
-    {
-      "text": "Could AI be used to predict pregnancy complications?",
-      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
-    },
-    {
-      "text": "Seeing the future with enterprise AI",
-      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
-    },
-    {
-      "text": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
-    },
-    {
-      "text": "YouTube stops paying subscription money to fully AI-made songs",
-      "url": "https://dailyai.com/2026/12/youtube-stops-paying-subscription-money-to-fully-ai-made-songs/"
     }
   ],
   "rightColumn": [
@@ -93,20 +99,6 @@
     {
       "text": "Sierra completes 3 months of work in 2 days with Codex",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    },
-    {
-      "text": "My AI shopping agent failed me on Black Friday",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
-    },
-    {
-      "text": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
-      "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/3eCm0yAxJkbwHS7U2P820I/ca1760ebfa67b95b8661f1029b9a85cc/Thoughtful_man_studies_colorful_padlocks.png?w=1200\u0026q=80",
-        "alt": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
-        "width": 600,
-        "height": 400
-      }
     },
     {
       "text": "Modal logic as a decision procedure for the PA provability predicate",
@@ -129,7 +121,15 @@
         "width": 600,
         "height": 400
       }
+    },
+    {
+      "text": "Nvidia confirms it will miss its quarterly filing deadline",
+      "url": "https://dailyai.com/2026/12/nvidia-shares-slide-on-report-it-will-miss-quarterly-filing-deadline/"
+    },
+    {
+      "text": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
     }
   ],
-  "lastUpdated": "2026-12-05T15:29:59Z"
+  "lastUpdated": "2026-12-05T18:32:28Z"
 }
