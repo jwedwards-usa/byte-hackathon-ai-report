@@ -5,16 +5,16 @@
   },
   "topStories": [
     {
+      "text": "Detecting Steganographic Reasoning Capability via Transfer Learning Effects",
+      "url": "https://www.lesswrong.com/posts/yg46hoKTRPE8AYGRq/detecting-steganographic-reasoning-capability-via-transfer"
+    },
+    {
       "text": "EU READIES FIRST AI ACT PROBES OF ANTHROPIC AND OPENAI",
       "url": "https://dailyai.com/2026/12/eu-readies-first-ai-act-probes-of-anthropic-and-openai/"
     },
     {
       "text": "Which AI Self Do You Mean?",
       "url": "https://www.lesswrong.com/posts/wFwusWvgG4WpjvAz5/which-ai-self-do-you-mean"
-    },
-    {
-      "text": "LLM Introspection: Where are we now?",
-      "url": "https://www.lesswrong.com/posts/2fW9SL6d7xiabFumR/llm-introspection-where-are-we-now"
     }
   ],
   "leftColumn": [
@@ -23,101 +23,101 @@
       "url": "https://www.lesswrong.com/posts/YRE7Chpfnmp2rknh2/adversarial-training-makes-scheming-monitors-harder-to-evade"
     },
     {
-      "text": "Being Against Handoverism",
-      "url": "https://www.lesswrong.com/posts/2iqyaPQgH7CHXmf5Z/being-against-handoverism"
-    },
-    {
-      "text": "NSA asked OpenAI and Anthropic to pause cryptography research",
-      "url": "https://dailyai.com/2026/12/nsa-asked-openai-and-anthropic-to-pause-cryptography-research/"
-    },
-    {
       "text": "Toward a science of RL dynamics",
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+    },
+    {
+      "text": "Viral rumour says OpenAI proved P=BQP. Here’s what we actually know",
+      "url": "https://dailyai.com/2026/12/viral-rumour-says-openai-proved-p-bqp-heres-what-we-actually-know/"
     },
     {
       "text": "Understanding compositional representation learning with the staircase model",
       "url": "https://www.lesswrong.com/posts/gKcntpv2sJQzAEGEb/understanding-compositional-representation-learning-with-the"
     },
     {
-      "text": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government"
+      "text": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
+      "url": "https://arxiv.org/abs/2612.04711"
     },
     {
       "text": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
       "url": "https://arxiv.org/abs/2612.05014"
     },
     {
-      "text": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
-      "url": "https://arxiv.org/abs/2612.04711"
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "My AGI safety research: 2026 review, ’27 plans",
+      "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans"
     }
   ],
   "centerColumn": [
     {
-      "text": "Online Fair Division with Maximin Share Information",
-      "url": "https://arxiv.org/abs/2612.05266"
+      "text": "Same Spectrum, Different Fate: Trainability of Single-Qubit Re-Uploading Circuits through the Lens of Quantum Signal Processing",
+      "url": "https://arxiv.org/abs/2610.21778"
     },
     {
-      "text": "RelFlexformer: Efficient Attention 3D-Transformers for Integrable Relative Positional Encodings",
-      "url": "https://arxiv.org/abs/2605.10706"
+      "text": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
+      "url": "https://arxiv.org/abs/2612.04833"
     },
     {
-      "text": "TraceScope: Tracing Failures from Evidence to Decision in Upper-GI Endoscopy",
-      "url": "https://arxiv.org/abs/2612.05242"
+      "text": "CROSS-TRACE: Cost-Sensitive Linkage Auditing for Heterogeneous Security Alerts under Uncertain Evidence",
+      "url": "https://arxiv.org/abs/2612.04900"
     },
     {
-      "text": "TACIT-Switch: Cost-Aware Model Escalation for LLM Agents from Censored Supervision",
-      "url": "https://arxiv.org/abs/2608.27911"
+      "text": "TailSteer: Trajectory-Tail Steering for Drift-Resistant Multi-turn Image Editing",
+      "url": "https://arxiv.org/abs/2611.06741"
     },
     {
-      "text": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-      "url": "https://arxiv.org/abs/2611.41901"
+      "text": "Rethinking Domain Specialization for Open-Ended Scientific Reasoning in Astronomy Language Models",
+      "url": "https://arxiv.org/abs/2609.17644"
     },
     {
-      "text": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
-      "url": "https://arxiv.org/abs/2612.00874"
+      "text": "ExpertHTR: Structure-Aware Multitask Supervision and Pointer-Guided Fine-Grained Experts for Page-Level Handwritten Text Recognition",
+      "url": "https://arxiv.org/abs/2609.12705"
     },
     {
-      "text": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "url": "https://arxiv.org/abs/2612.05163"
+      "text": "A Mean-Field Framework for Inference-Time Distributional Control of Diffusion Models",
+      "url": "https://arxiv.org/abs/2608.08770"
     },
     {
-      "text": "Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking",
-      "url": "https://arxiv.org/abs/2612.02056"
+      "text": "When Unknowns Share the Domain: Semantic Exit Competition for CLIP-Based Open-Set Test-Time Adaptation",
+      "url": "https://arxiv.org/abs/2612.05068"
     }
   ],
   "rightColumn": [
     {
-      "text": "Multivariate Time Series Causal Foundation Model with In-Context Learning",
-      "url": "https://arxiv.org/abs/2612.05159"
+      "text": "Evaluating Enterprise Agents From the Traces They Leave",
+      "url": "https://arxiv.org/abs/2612.05459"
     },
     {
-      "text": "Beyond Refusal: Auditing Internal Representations After Safety Fine-Tuning in Romanized Hindi",
-      "url": "https://arxiv.org/abs/2612.05012"
+      "text": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+      "url": "https://arxiv.org/abs/2612.06002"
     },
     {
-      "text": "Deterministic and Probabilistic Spatio-Temporal Interaction Order Prediction from Human Mobility",
-      "url": "https://arxiv.org/abs/2612.04908"
+      "text": "G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance",
+      "url": "https://arxiv.org/abs/2612.05442"
     },
     {
-      "text": "CORE: Counterfactual Robust Expert Learning for Backdoor-Resilient Continual Learning",
-      "url": "https://arxiv.org/abs/2612.05185"
+      "text": "Phantom Paradoxes: Language Models Treat Unresolved Circular Truth Dependence as Contradiction",
+      "url": "https://arxiv.org/abs/2604.12128"
     },
     {
-      "text": "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
-      "url": "https://arxiv.org/abs/2612.05187"
+      "text": "CSE-UOI at SemEval-2026 Task 6: A Two-Stage Heterogeneous Ensemble with Deliberative Complexity Gating for Political Evasion Detection",
+      "url": "https://arxiv.org/abs/2603.12453"
     },
     {
-      "text": "DLL: Deep Latent Learning via Layer-Wise Latent Supervision",
-      "url": "https://arxiv.org/abs/2612.05195"
+      "text": "Interpretable Text Embeddings Based on Hierarchical Questions",
+      "url": "https://arxiv.org/abs/2611.06402"
     },
     {
-      "text": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
-      "url": "https://arxiv.org/abs/2612.04890"
+      "text": "Reinforcement Learning Restores Reasoning after Corrupted SFT",
+      "url": "https://arxiv.org/abs/2611.26756"
     },
     {
-      "text": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
-      "url": "https://arxiv.org/abs/2612.05210"
+      "text": "DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting",
+      "url": "https://arxiv.org/abs/2612.05292"
     }
   ],
-  "lastUpdated": "2026-12-04T21:36:35Z"
+  "lastUpdated": "2026-12-05T00:48:41Z"
 }
