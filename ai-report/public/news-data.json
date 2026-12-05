@@ -5,42 +5,38 @@
   },
   "topStories": [
     {
+      "text": "Dario Amodei disavowed AI handoverism. I don't believe him.",
+      "url": "https://www.lesswrong.com/posts/7Q8r9LJ8AKBuacaJR/dario-amodei-disavowed-ai-handoverism-i-don-t-believe-him"
+    },
+    {
+      "text": "LLMs don’t know who they are",
+      "url": "https://www.lesswrong.com/posts/AhjXhuv9qBLKakgAR/llms-don-t-know-who-they-are"
+    },
+    {
       "text": "Detecting Steganographic Reasoning Capability via Transfer Learning Effects",
       "url": "https://www.lesswrong.com/posts/yg46hoKTRPE8AYGRq/detecting-steganographic-reasoning-capability-via-transfer"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Current AIs beat you on benchmarks",
+      "url": "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks"
     },
     {
       "text": "EU READIES FIRST AI ACT PROBES OF ANTHROPIC AND OPENAI",
       "url": "https://dailyai.com/2026/12/eu-readies-first-ai-act-probes-of-anthropic-and-openai/"
     },
     {
-      "text": "Which AI Self Do You Mean?",
-      "url": "https://www.lesswrong.com/posts/wFwusWvgG4WpjvAz5/which-ai-self-do-you-mean"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "Adversarial Training Makes Scheming Monitors Harder to Evade",
-      "url": "https://www.lesswrong.com/posts/YRE7Chpfnmp2rknh2/adversarial-training-makes-scheming-monitors-harder-to-evade"
-    },
-    {
       "text": "Toward a science of RL dynamics",
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
     },
     {
-      "text": "Viral rumour says OpenAI proved P=BQP. Here’s what we actually know",
-      "url": "https://dailyai.com/2026/12/viral-rumour-says-openai-proved-p-bqp-heres-what-we-actually-know/"
-    },
-    {
-      "text": "Understanding compositional representation learning with the staircase model",
-      "url": "https://www.lesswrong.com/posts/gKcntpv2sJQzAEGEb/understanding-compositional-representation-learning-with-the"
+      "text": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
+      "url": "https://arxiv.org/abs/2612.05014"
     },
     {
       "text": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
       "url": "https://arxiv.org/abs/2612.04711"
-    },
-    {
-      "text": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
-      "url": "https://arxiv.org/abs/2612.05014"
     },
     {
       "text": "Sample Blog Post",
@@ -49,75 +45,79 @@
     {
       "text": "My AGI safety research: 2026 review, ’27 plans",
       "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans"
+    },
+    {
+      "text": "OpenAI’s revenue has stalled, and AI stocks are falling with it",
+      "url": "https://dailyai.com/2026/12/openais-revenue-has-stalled-and-ai-stocks-are-falling-with-it/"
     }
   ],
   "centerColumn": [
     {
-      "text": "Same Spectrum, Different Fate: Trainability of Single-Qubit Re-Uploading Circuits through the Lens of Quantum Signal Processing",
-      "url": "https://arxiv.org/abs/2610.21778"
+      "text": "EgoPVA: When and Where Must We Look? Benchmarking Precise Visual Attention on Egocentric AI Glasses",
+      "url": "https://arxiv.org/abs/2612.04747"
     },
     {
-      "text": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
-      "url": "https://arxiv.org/abs/2612.04833"
+      "text": "Optimality of Affine Policies in Distributionally Robust Constrained Linear Control",
+      "url": "https://arxiv.org/abs/2612.05120"
     },
     {
-      "text": "CROSS-TRACE: Cost-Sensitive Linkage Auditing for Heterogeneous Security Alerts under Uncertain Evidence",
-      "url": "https://arxiv.org/abs/2612.04900"
+      "text": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting",
+      "url": "https://arxiv.org/abs/2612.05032"
     },
     {
-      "text": "TailSteer: Trajectory-Tail Steering for Drift-Resistant Multi-turn Image Editing",
-      "url": "https://arxiv.org/abs/2611.06741"
+      "text": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "https://arxiv.org/abs/2611.41901"
     },
     {
-      "text": "Rethinking Domain Specialization for Open-Ended Scientific Reasoning in Astronomy Language Models",
-      "url": "https://arxiv.org/abs/2609.17644"
+      "text": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
+      "url": "https://arxiv.org/abs/2612.00874"
     },
     {
-      "text": "ExpertHTR: Structure-Aware Multitask Supervision and Pointer-Guided Fine-Grained Experts for Page-Level Handwritten Text Recognition",
-      "url": "https://arxiv.org/abs/2609.12705"
+      "text": "Bipartite Edge Recovery in Formalized Mathematics",
+      "url": "https://arxiv.org/abs/2612.02458"
     },
     {
-      "text": "A Mean-Field Framework for Inference-Time Distributional Control of Diffusion Models",
-      "url": "https://arxiv.org/abs/2608.08770"
+      "text": "Observable-Aligned Learning: Estimation Under Distributional and Dynamical Constraints",
+      "url": "https://arxiv.org/abs/2612.05448"
     },
     {
-      "text": "When Unknowns Share the Domain: Semantic Exit Competition for CLIP-Based Open-Set Test-Time Adaptation",
-      "url": "https://arxiv.org/abs/2612.05068"
+      "text": "Counterexample-Aware Influence Routing for Budgeted LLM Reasoning",
+      "url": "https://arxiv.org/abs/2612.05356"
     }
   ],
   "rightColumn": [
     {
-      "text": "Evaluating Enterprise Agents From the Traces They Leave",
-      "url": "https://arxiv.org/abs/2612.05459"
+      "text": "From Static Portfolios to Online Switching: Robust MaxSAT Stochastic Local Search with Trajectory-Aware Selection",
+      "url": "https://arxiv.org/abs/2612.05946"
+    },
+    {
+      "text": "Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage",
+      "url": "https://arxiv.org/abs/2612.06178"
     },
     {
       "text": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
       "url": "https://arxiv.org/abs/2612.06002"
     },
     {
-      "text": "G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance",
-      "url": "https://arxiv.org/abs/2612.05442"
+      "text": "Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts",
+      "url": "https://arxiv.org/abs/2612.06122"
     },
     {
-      "text": "Phantom Paradoxes: Language Models Treat Unresolved Circular Truth Dependence as Contradiction",
-      "url": "https://arxiv.org/abs/2604.12128"
+      "text": "Nonconvex Singular-Value Shrinkage for Low-Rank Image Denoising: Global Linear Convergence and Oracle Error Bounds",
+      "url": "https://arxiv.org/abs/2612.06100"
     },
     {
-      "text": "CSE-UOI at SemEval-2026 Task 6: A Two-Stage Heterogeneous Ensemble with Deliberative Complexity Gating for Political Evasion Detection",
-      "url": "https://arxiv.org/abs/2603.12453"
+      "text": "Similarity Is Not Recurrence: Self-Normalized Occupancy Routing for Continual Offline Navigation",
+      "url": "https://arxiv.org/abs/2612.05201"
     },
     {
-      "text": "Interpretable Text Embeddings Based on Hierarchical Questions",
-      "url": "https://arxiv.org/abs/2611.06402"
+      "text": "SLED-LoRA: Streaming LoRA Expert Discovery for Metadata-Free Continual Adaptation of Large Language Models",
+      "url": "https://arxiv.org/abs/2612.05200"
     },
     {
-      "text": "Reinforcement Learning Restores Reasoning after Corrupted SFT",
-      "url": "https://arxiv.org/abs/2611.26756"
-    },
-    {
-      "text": "DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting",
-      "url": "https://arxiv.org/abs/2612.05292"
+      "text": "Online Planning for Continuous Robust POMDPs with Formal Guarantees",
+      "url": "https://arxiv.org/abs/2612.05173"
     }
   ],
-  "lastUpdated": "2026-12-05T00:48:41Z"
+  "lastUpdated": "2026-12-05T03:30:25Z"
 }
