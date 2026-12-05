@@ -1,23 +1,27 @@
 {
   "mainHeadline": {
-    "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+    "text": "AI Makes Breakthroughs in Cryptography",
+    "url": "https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography"
   },
   "topStories": [
     {
+      "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+      "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+    },
+    {
+      "text": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
+      "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought"
+    },
+    {
       "text": "Unbraided (\u0026Can you intuit 4d space better than Astra?)",
       "url": "https://www.lesswrong.com/posts/rDaHDJoxGbFyGrYod/unbraided-and-can-you-intuit-4d-space-better-than-astra"
-    },
+    }
+  ],
+  "leftColumn": [
     {
       "text": "BAIR at NeurIPS 2026",
       "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
     },
-    {
-      "text": "Fantastic ML Discoveries and Where to Find Them",
-      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
-    }
-  ],
-  "leftColumn": [
     {
       "text": "Dario Amodei disavowed AI handoverism. I don't believe him.",
       "url": "https://www.lesswrong.com/posts/7Q8r9LJ8AKBuacaJR/dario-amodei-disavowed-ai-handoverism-i-don-t-believe-him"
@@ -31,27 +35,39 @@
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
     },
     {
-      "text": "Anthropic investor Jaan Tallinn calls for a pause on AI training",
-      "url": "https://dailyai.com/2026/12/anthropic-investor-jaan-tallinn-calls-for-a-pause-on-ai-training/"
-    },
-    {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "How arbitrary are clusters of political thought?",
-      "url": "https://www.lesswrong.com/posts/eFmp2xoPRywuwxLMz/how-arbitrary-are-clusters-of-political-thought"
+      "text": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
+    {
+      "text": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
+      "url": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/"
     },
     {
       "text": "A semi-EA case for optimizing introductory ESL resources",
       "url": "https://www.lesswrong.com/posts/ipCkFxRXiscQ4unTb/a-semi-ea-case-for-optimizing-introductory-esl-resources"
-    },
-    {
-      "text": "My AGI safety research: 2026 review, ’27 plans",
-      "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans"
     }
   ],
   "centerColumn": [
+    {
+      "text": "DailyAI Briefing: AI models can spot safety tests, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-ai-models-can-spot-safety-tests-plus-4-more/"
+    },
+    {
+      "text": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+    },
+    {
+      "text": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
+      "url": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/"
+    },
+    {
+      "text": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+    },
     {
       "text": "Could AI be used to predict pregnancy complications?",
       "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
@@ -65,27 +81,15 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
     },
     {
-      "text": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
-    },
-    {
-      "text": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
-    },
-    {
-      "text": "Modal logic as a decision procedure for the PA provability predicate",
-      "url": "https://www.lesswrong.com/posts/4Ydvw5dEomWZ9cphq/modal-logic-as-a-decision-procedure-for-the-pa-provability"
-    },
-    {
       "text": "YouTube stops paying subscription money to fully AI-made songs",
       "url": "https://dailyai.com/2026/12/youtube-stops-paying-subscription-money-to-fully-ai-made-songs/"
-    },
-    {
-      "text": "November sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Dec/4/november/"
     }
   ],
   "rightColumn": [
+    {
+      "text": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+    },
     {
       "text": "Sierra completes 3 months of work in 2 days with Codex",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
@@ -105,16 +109,8 @@
       }
     },
     {
-      "text": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
-    },
-    {
-      "text": "The Quantum Computing Stack, Explained",
-      "url": "https://towardsdatascience.com/the-quantum-computing-stack-explained/"
-    },
-    {
-      "text": "The Download: A renewables power couple and encryption alarm bells",
-      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
+      "text": "Modal logic as a decision procedure for the PA provability predicate",
+      "url": "https://www.lesswrong.com/posts/4Ydvw5dEomWZ9cphq/modal-logic-as-a-decision-procedure-for-the-pa-provability"
     },
     {
       "text": "Talk Python: Hello Python 3.15, now we can use 3.11",
@@ -123,7 +119,17 @@
     {
       "text": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
       "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+    },
+    {
+      "text": "After the NSA's encryption warning, a former Navy cryptologist recommends upgrading key exchange before digital signatures",
+      "url": "https://venturebeat.com/security/after-the-nsas-encryption-warning-a-former-navy-cryptologist-recommends-upgrading-key-exchange-before-digital-signatures",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6M0RvAT6QyVNim9KBQ00FP/da8004efa61726dd85680c9344804641/Gemini_Generated_Image_43xzow43xzow43xz.jpeg?w=1200\u0026q=80",
+        "alt": "After the NSA's encryption warning, a former Navy cryptologist recommends upgrading key exchange before digital signatures",
+        "width": 600,
+        "height": 400
+      }
     }
   ],
-  "lastUpdated": "2026-12-05T12:35:51Z"
+  "lastUpdated": "2026-12-05T15:29:59Z"
 }
