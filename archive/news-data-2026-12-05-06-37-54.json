@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+  },
+  "topStories": [
+    {
+      "text": "Dario Amodei disavowed AI handoverism. I don't believe him.",
+      "url": "https://www.lesswrong.com/posts/7Q8r9LJ8AKBuacaJR/dario-amodei-disavowed-ai-handoverism-i-don-t-believe-him"
+    },
+    {
+      "text": "LLMs don’t know who they are",
+      "url": "https://www.lesswrong.com/posts/AhjXhuv9qBLKakgAR/llms-don-t-know-who-they-are"
+    },
+    {
+      "text": "A very basic take on AI safety comms",
+      "url": "https://www.lesswrong.com/posts/qus3muoSJzo2A5vnM/a-very-basic-take-on-ai-safety-comms"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "EU READIES FIRST AI ACT PROBES OF ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/eu-readies-first-ai-act-probes-of-anthropic-and-openai/"
+    },
+    {
+      "text": "Toward a science of RL dynamics",
+      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+    },
+    {
+      "text": "Current AIs beat you on benchmarks",
+      "url": "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "The Meek Shall Inherit the Stars",
+      "url": "https://www.lesswrong.com/posts/A3CfkyHSnS2YXqArB/the-meek-shall-inherit-the-stars"
+    },
+    {
+      "text": "My AGI safety research: 2026 review, ’27 plans",
+      "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans"
+    },
+    {
+      "text": "OpenAI’s revenue has stalled, and AI stocks are falling with it",
+      "url": "https://dailyai.com/2026/12/openais-revenue-has-stalled-and-ai-stocks-are-falling-with-it/"
+    },
+    {
+      "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Alignment might be hard for us and easy for them",
+      "url": "https://www.lesswrong.com/posts/CjSAinoXjz6YtLefr/alignment-might-be-hard-for-us-and-easy-for-them"
+    },
+    {
+      "text": "DailyAI Briefing: AI models can spot safety tests, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-ai-models-can-spot-safety-tests-plus-4-more/"
+    },
+    {
+      "text": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+    },
+    {
+      "text": "Seeing the future with enterprise AI",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
+    },
+    {
+      "text": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    },
+    {
+      "text": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    },
+    {
+      "text": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+    },
+    {
+      "text": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "My AI shopping agent failed me on Black Friday",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+    },
+    {
+      "text": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
+      "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/3eCm0yAxJkbwHS7U2P820I/ca1760ebfa67b95b8661f1029b9a85cc/Thoughtful_man_studies_colorful_padlocks.png?w=1200\u0026q=80",
+        "alt": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+    },
+    {
+      "text": "The Quantum Computing Stack, Explained",
+      "url": "https://towardsdatascience.com/the-quantum-computing-stack-explained/"
+    },
+    {
+      "text": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
+    },
+    {
+      "text": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment"
+    },
+    {
+      "text": "Calibrating Scikit-LLM Classifiers: Knowing When to Trust an LLM Prediction",
+      "url": "https://machinelearningmastery.com/calibrating-scikit-llm-classifiers-knowing-when-to-trust-an-llm-prediction/"
+    },
+    {
+      "text": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury"
+    }
+  ],
+  "lastUpdated": "2026-12-05T06:37:54Z"
+}

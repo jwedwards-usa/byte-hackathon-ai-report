@@ -13,15 +13,11 @@
       "url": "https://www.lesswrong.com/posts/AhjXhuv9qBLKakgAR/llms-don-t-know-who-they-are"
     },
     {
-      "text": "Detecting Steganographic Reasoning Capability via Transfer Learning Effects",
-      "url": "https://www.lesswrong.com/posts/yg46hoKTRPE8AYGRq/detecting-steganographic-reasoning-capability-via-transfer"
+      "text": "A very basic take on AI safety comms",
+      "url": "https://www.lesswrong.com/posts/qus3muoSJzo2A5vnM/a-very-basic-take-on-ai-safety-comms"
     }
   ],
   "leftColumn": [
-    {
-      "text": "Current AIs beat you on benchmarks",
-      "url": "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks"
-    },
     {
       "text": "EU READIES FIRST AI ACT PROBES OF ANTHROPIC AND OPENAI",
       "url": "https://dailyai.com/2026/12/eu-readies-first-ai-act-probes-of-anthropic-and-openai/"
@@ -31,16 +27,16 @@
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
     },
     {
-      "text": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
-      "url": "https://arxiv.org/abs/2612.05014"
-    },
-    {
-      "text": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
-      "url": "https://arxiv.org/abs/2612.04711"
+      "text": "Current AIs beat you on benchmarks",
+      "url": "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks"
     },
     {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "The Meek Shall Inherit the Stars",
+      "url": "https://www.lesswrong.com/posts/A3CfkyHSnS2YXqArB/the-meek-shall-inherit-the-stars"
     },
     {
       "text": "My AGI safety research: 2026 review, ’27 plans",
@@ -49,75 +45,85 @@
     {
       "text": "OpenAI’s revenue has stalled, and AI stocks are falling with it",
       "url": "https://dailyai.com/2026/12/openais-revenue-has-stalled-and-ai-stocks-are-falling-with-it/"
+    },
+    {
+      "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit"
     }
   ],
   "centerColumn": [
     {
-      "text": "EgoPVA: When and Where Must We Look? Benchmarking Precise Visual Attention on Egocentric AI Glasses",
-      "url": "https://arxiv.org/abs/2612.04747"
+      "text": "Alignment might be hard for us and easy for them",
+      "url": "https://www.lesswrong.com/posts/CjSAinoXjz6YtLefr/alignment-might-be-hard-for-us-and-easy-for-them"
     },
     {
-      "text": "Optimality of Affine Policies in Distributionally Robust Constrained Linear Control",
-      "url": "https://arxiv.org/abs/2612.05120"
+      "text": "DailyAI Briefing: AI models can spot safety tests, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-ai-models-can-spot-safety-tests-plus-4-more/"
     },
     {
-      "text": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting",
-      "url": "https://arxiv.org/abs/2612.05032"
+      "text": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
     },
     {
-      "text": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-      "url": "https://arxiv.org/abs/2611.41901"
+      "text": "Seeing the future with enterprise AI",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
     },
     {
-      "text": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
-      "url": "https://arxiv.org/abs/2612.00874"
+      "text": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
     },
     {
-      "text": "Bipartite Edge Recovery in Formalized Mathematics",
-      "url": "https://arxiv.org/abs/2612.02458"
+      "text": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
     },
     {
-      "text": "Observable-Aligned Learning: Estimation Under Distributional and Dynamical Constraints",
-      "url": "https://arxiv.org/abs/2612.05448"
+      "text": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
     },
     {
-      "text": "Counterexample-Aware Influence Routing for Budgeted LLM Reasoning",
-      "url": "https://arxiv.org/abs/2612.05356"
+      "text": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/"
     }
   ],
   "rightColumn": [
     {
-      "text": "From Static Portfolios to Online Switching: Robust MaxSAT Stochastic Local Search with Trajectory-Aware Selection",
-      "url": "https://arxiv.org/abs/2612.05946"
+      "text": "My AI shopping agent failed me on Black Friday",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
     },
     {
-      "text": "Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage",
-      "url": "https://arxiv.org/abs/2612.06178"
+      "text": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
+      "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/3eCm0yAxJkbwHS7U2P820I/ca1760ebfa67b95b8661f1029b9a85cc/Thoughtful_man_studies_colorful_padlocks.png?w=1200\u0026q=80",
+        "alt": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
+        "width": 600,
+        "height": 400
+      }
     },
     {
-      "text": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
-      "url": "https://arxiv.org/abs/2612.06002"
+      "text": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
     },
     {
-      "text": "Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts",
-      "url": "https://arxiv.org/abs/2612.06122"
+      "text": "The Quantum Computing Stack, Explained",
+      "url": "https://towardsdatascience.com/the-quantum-computing-stack-explained/"
     },
     {
-      "text": "Nonconvex Singular-Value Shrinkage for Low-Rank Image Denoising: Global Linear Convergence and Oracle Error Bounds",
-      "url": "https://arxiv.org/abs/2612.06100"
+      "text": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
     },
     {
-      "text": "Similarity Is Not Recurrence: Self-Normalized Occupancy Routing for Continual Offline Navigation",
-      "url": "https://arxiv.org/abs/2612.05201"
+      "text": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment"
     },
     {
-      "text": "SLED-LoRA: Streaming LoRA Expert Discovery for Metadata-Free Continual Adaptation of Large Language Models",
-      "url": "https://arxiv.org/abs/2612.05200"
+      "text": "Calibrating Scikit-LLM Classifiers: Knowing When to Trust an LLM Prediction",
+      "url": "https://machinelearningmastery.com/calibrating-scikit-llm-classifiers-knowing-when-to-trust-an-llm-prediction/"
     },
     {
-      "text": "Online Planning for Continuous Robust POMDPs with Formal Guarantees",
-      "url": "https://arxiv.org/abs/2612.05173"
+      "text": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury"
     }
   ],
-  "lastUpdated": "2026-12-05T03:30:25Z"
+  "lastUpdated": "2026-12-05T06:37:54Z"
 }
