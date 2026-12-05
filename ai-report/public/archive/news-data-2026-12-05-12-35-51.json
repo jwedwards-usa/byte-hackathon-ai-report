@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+  },
+  "topStories": [
+    {
+      "text": "Unbraided (\u0026Can you intuit 4d space better than Astra?)",
+      "url": "https://www.lesswrong.com/posts/rDaHDJoxGbFyGrYod/unbraided-and-can-you-intuit-4d-space-better-than-astra"
+    },
+    {
+      "text": "BAIR at NeurIPS 2026",
+      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
+    },
+    {
+      "text": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Dario Amodei disavowed AI handoverism. I don't believe him.",
+      "url": "https://www.lesswrong.com/posts/7Q8r9LJ8AKBuacaJR/dario-amodei-disavowed-ai-handoverism-i-don-t-believe-him"
+    },
+    {
+      "text": "EU READIES FIRST AI ACT PROBES OF ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/eu-readies-first-ai-act-probes-of-anthropic-and-openai/"
+    },
+    {
+      "text": "Toward a science of RL dynamics",
+      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+    },
+    {
+      "text": "Anthropic investor Jaan Tallinn calls for a pause on AI training",
+      "url": "https://dailyai.com/2026/12/anthropic-investor-jaan-tallinn-calls-for-a-pause-on-ai-training/"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "How arbitrary are clusters of political thought?",
+      "url": "https://www.lesswrong.com/posts/eFmp2xoPRywuwxLMz/how-arbitrary-are-clusters-of-political-thought"
+    },
+    {
+      "text": "A semi-EA case for optimizing introductory ESL resources",
+      "url": "https://www.lesswrong.com/posts/ipCkFxRXiscQ4unTb/a-semi-ea-case-for-optimizing-introductory-esl-resources"
+    },
+    {
+      "text": "My AGI safety research: 2026 review, ’27 plans",
+      "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+    },
+    {
+      "text": "Seeing the future with enterprise AI",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
+    },
+    {
+      "text": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    },
+    {
+      "text": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+    },
+    {
+      "text": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    },
+    {
+      "text": "Modal logic as a decision procedure for the PA provability predicate",
+      "url": "https://www.lesswrong.com/posts/4Ydvw5dEomWZ9cphq/modal-logic-as-a-decision-procedure-for-the-pa-provability"
+    },
+    {
+      "text": "YouTube stops paying subscription money to fully AI-made songs",
+      "url": "https://dailyai.com/2026/12/youtube-stops-paying-subscription-money-to-fully-ai-made-songs/"
+    },
+    {
+      "text": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
+    {
+      "text": "My AI shopping agent failed me on Black Friday",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+    },
+    {
+      "text": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
+      "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/3eCm0yAxJkbwHS7U2P820I/ca1760ebfa67b95b8661f1029b9a85cc/Thoughtful_man_studies_colorful_padlocks.png?w=1200\u0026q=80",
+        "alt": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+    },
+    {
+      "text": "The Quantum Computing Stack, Explained",
+      "url": "https://towardsdatascience.com/the-quantum-computing-stack-explained/"
+    },
+    {
+      "text": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
+    },
+    {
+      "text": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/"
+    },
+    {
+      "text": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+    }
+  ],
+  "lastUpdated": "2026-12-05T12:35:51Z"
+}
