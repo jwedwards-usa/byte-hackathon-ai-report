@@ -5,6 +5,20 @@
   },
   "topStories": [
     {
+      "text": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+    },
+    {
+      "text": "Anthropic investor Jaan Tallinn calls for a pause on AI training",
+      "url": "https://dailyai.com/2026/12/anthropic-investor-jaan-tallinn-calls-for-a-pause-on-ai-training/"
+    },
+    {
+      "text": "BAIR at NeurIPS 2026",
+      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
+    }
+  ],
+  "leftColumn": [
+    {
       "text": "Dario Amodei disavowed AI handoverism. I don't believe him.",
       "url": "https://www.lesswrong.com/posts/7Q8r9LJ8AKBuacaJR/dario-amodei-disavowed-ai-handoverism-i-don-t-believe-him"
     },
@@ -13,22 +27,12 @@
       "url": "https://www.lesswrong.com/posts/AhjXhuv9qBLKakgAR/llms-don-t-know-who-they-are"
     },
     {
-      "text": "A very basic take on AI safety comms",
-      "url": "https://www.lesswrong.com/posts/qus3muoSJzo2A5vnM/a-very-basic-take-on-ai-safety-comms"
-    }
-  ],
-  "leftColumn": [
-    {
       "text": "EU READIES FIRST AI ACT PROBES OF ANTHROPIC AND OPENAI",
       "url": "https://dailyai.com/2026/12/eu-readies-first-ai-act-probes-of-anthropic-and-openai/"
     },
     {
       "text": "Toward a science of RL dynamics",
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
-    },
-    {
-      "text": "Current AIs beat you on benchmarks",
-      "url": "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks"
     },
     {
       "text": "Sample Blog Post",
@@ -45,16 +49,16 @@
     {
       "text": "OpenAI’s revenue has stalled, and AI stocks are falling with it",
       "url": "https://dailyai.com/2026/12/openais-revenue-has-stalled-and-ai-stocks-are-falling-with-it/"
-    },
-    {
-      "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit"
     }
   ],
   "centerColumn": [
     {
-      "text": "Alignment might be hard for us and easy for them",
-      "url": "https://www.lesswrong.com/posts/CjSAinoXjz6YtLefr/alignment-might-be-hard-for-us-and-easy-for-them"
+      "text": "7 possible labels to replace \"Doomer\"",
+      "url": "https://www.lesswrong.com/posts/hCs3LvHjSYuKWpcKa/7-possible-labels-to-replace-doomer"
+    },
+    {
+      "text": "Importing my Old Mail",
+      "url": "https://www.lesswrong.com/posts/B8gTXsBdh9Dh79qGQ/importing-my-old-mail"
     },
     {
       "text": "DailyAI Briefing: AI models can spot safety tests, plus 4 more",
@@ -73,16 +77,12 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
     },
     {
-      "text": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
-    },
-    {
       "text": "Building for two complementary modes of AI work",
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
     },
     {
-      "text": "November sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Dec/4/november/"
+      "text": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
     }
   ],
   "rightColumn": [
@@ -121,9 +121,9 @@
       "url": "https://machinelearningmastery.com/calibrating-scikit-llm-classifiers-knowing-when-to-trust-an-llm-prediction/"
     },
     {
-      "text": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury"
+      "text": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/"
     }
   ],
-  "lastUpdated": "2026-12-05T06:37:54Z"
+  "lastUpdated": "2026-12-05T09:30:58Z"
 }
