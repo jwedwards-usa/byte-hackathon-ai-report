@@ -5,12 +5,12 @@
   },
   "topStories": [
     {
-      "text": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+      "text": "Why I'm Scared About AI",
+      "url": "https://www.lesswrong.com/posts/WbE3nQQ2pYCJSTyD8/why-i-m-scared-about-ai"
     },
     {
-      "text": "QUOTING JOINT STATEMENT FROM OPENAI AND ANTHROPIC",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+      "text": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
     },
     {
       "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -19,16 +19,20 @@
   ],
   "leftColumn": [
     {
-      "text": "OpenAI says its AI has disproved the 4D Poincaré conjecture",
-      "url": "https://dailyai.com/2026/12/openai-says-its-ai-has-disproved-the-4d-poincare-conjecture/"
-    },
-    {
-      "text": "LLM novelty vs the credulity of kids",
-      "url": "https://www.lesswrong.com/posts/f9Fj2goSWPzmCedCr/llm-novelty-vs-the-credulity-of-kids"
-    },
-    {
       "text": "BAIR at NeurIPS 2026",
       "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
+    },
+    {
+      "text": "QUOTING JOINT STATEMENT FROM OPENAI AND ANTHROPIC",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+    },
+    {
+      "text": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    },
+    {
+      "text": "OpenAI says its AI has disproved the 4D Poincaré conjecture",
+      "url": "https://dailyai.com/2026/12/openai-says-its-ai-has-disproved-the-4d-poincare-conjecture/"
     },
     {
       "text": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
@@ -39,10 +43,6 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "OPENAI TELLS STAFF REVENUE IS NOW ITS NORTH STAR BEFORE IPO",
-      "url": "https://dailyai.com/2026/12/openai-tells-staff-revenue-is-now-its-north-star-before-ipo/"
     },
     {
       "text": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
@@ -85,19 +85,31 @@
       }
     },
     {
-      "text": "Sieve-df: a Rust fuzzer for LLM structured-output engines (llguidance, outlines)",
-      "url": "https://github.com/Flotrpy/sieve-df"
+      "text": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com"
+    },
+    {
+      "text": "Italy tells firms to swap their encryption as AI threat grows",
+      "url": "https://dailyai.com/2026/12/italy-tells-firms-to-swap-their-encryption-as-ai-threat-grows/"
+    },
+    {
+      "text": "Anthropic refuses MPs the full METR safety report",
+      "url": "https://dailyai.com/2026/12/anthropic-refuses-mps-the-full-metr-safety-report/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "MI6 chief calls for AI crisis hotlines with China",
+      "url": "https://dailyai.com/2026/12/mi6-chief-calls-for-ai-crisis-hotlines-with-china/"
     },
     {
       "text": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
       "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
     },
     {
-      "text": "The King, MI6 and HSBC: Britain’s week of AI warnings",
-      "url": "https://dailyai.com/2026/12/the-king-mi6-and-hsbc-britains-week-of-ai-warnings/"
-    }
-  ],
-  "rightColumn": [
+      "text": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/"
+    },
     {
       "text": "Quoting Lawrence Lessig",
       "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
@@ -115,21 +127,9 @@
       "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     },
     {
-      "text": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    },
-    {
       "text": "Modal logic as a decision procedure for the PA provability predicate",
       "url": "https://www.lesswrong.com/posts/4Ydvw5dEomWZ9cphq/modal-logic-as-a-decision-procedure-for-the-pa-provability"
-    },
-    {
-      "text": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python/"
-    },
-    {
-      "text": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
     }
   ],
-  "lastUpdated": "2026-12-05T21:32:43Z"
+  "lastUpdated": "2026-12-06T00:50:15Z"
 }
