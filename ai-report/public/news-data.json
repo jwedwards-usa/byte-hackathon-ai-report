@@ -1,27 +1,23 @@
 {
   "mainHeadline": {
-    "text": "AI Makes Breakthroughs in Cryptography",
-    "url": "https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography"
+    "text": "Anthropic and OpenAI confirm their AI found encryption weaknesses",
+    "url": "https://dailyai.com/2026/12/anthropic-and-openai-confirm-their-ai-found-encryption-weaknesses/"
   },
   "topStories": [
     {
-      "text": "Frontier models fold proteins with recall, not reasoning",
-      "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning"
+      "text": "Why I'm Scared About AI",
+      "url": "https://www.lesswrong.com/posts/WbE3nQQ2pYCJSTyD8/why-i-m-scared-about-ai"
     },
     {
       "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
     },
     {
-      "text": "Why I'm Scared About AI",
-      "url": "https://www.lesswrong.com/posts/WbE3nQQ2pYCJSTyD8/why-i-m-scared-about-ai"
+      "text": "Frontier models fold proteins with recall, not reasoning",
+      "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning"
     }
   ],
   "leftColumn": [
-    {
-      "text": "BAIR at NeurIPS 2026",
-      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
-    },
     {
       "text": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
@@ -31,12 +27,16 @@
       "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
     },
     {
-      "text": "LLM novelty vs the credulity of kids",
-      "url": "https://www.lesswrong.com/posts/f9Fj2goSWPzmCedCr/llm-novelty-vs-the-credulity-of-kids"
+      "text": "In search of bright lines for RSI",
+      "url": "https://www.lesswrong.com/posts/XJxdieZ6p7AefXKpi/in-search-of-bright-lines-for-rsi"
     },
     {
-      "text": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
-      "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought"
+      "text": "If you're an accelerationist, you must take AI risk seriously!",
+      "url": "https://www.lesswrong.com/posts/Dit947S8Nd8C53jbm/if-you-re-an-accelerationist-you-must-take-ai-risk-seriously"
+    },
+    {
+      "text": "LLM novelty vs the credulity of kids",
+      "url": "https://www.lesswrong.com/posts/f9Fj2goSWPzmCedCr/llm-novelty-vs-the-credulity-of-kids"
     },
     {
       "text": "Sample Blog Post",
@@ -47,14 +47,18 @@
       "url": "https://dailyai.com/2026/12/dailyai-briefing-anthropic-shows-its-training-curve-plus-4-more/"
     },
     {
-      "text": "Fantastic ML Discoveries and Where to Find Them",
-      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+      "text": "DeepMind turns nearly 28,000 maths papers into checkable code",
+      "url": "https://dailyai.com/2026/12/deepmind-turns-nearly-28000-maths-papers-into-checkable-code/"
     }
   ],
   "centerColumn": [
     {
-      "text": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+      "text": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+    },
+    {
+      "text": "I am a passenger",
+      "url": "https://www.lesswrong.com/posts/9kdGAAmhLWiwNrRRk/i-am-a-passenger"
     },
     {
       "text": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
@@ -73,10 +77,6 @@
       "url": "https://dailyai.com/2026/12/anthropic-refuses-mps-the-full-metr-safety-report/"
     },
     {
-      "text": "The King, MI6 and HSBC: Britain’s week of AI warnings",
-      "url": "https://dailyai.com/2026/12/the-king-mi6-and-hsbc-britains-week-of-ai-warnings/"
-    },
-    {
       "text": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
     },
@@ -86,6 +86,14 @@
     }
   ],
   "rightColumn": [
+    {
+      "text": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+    },
+    {
+      "text": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com"
+    },
     {
       "text": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
       "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
@@ -107,17 +115,9 @@
       "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     },
     {
-      "text": "Social Security Between Humanity and Misaligned ASI can (Kinda) Work",
-      "url": "https://www.lesswrong.com/posts/mPFHKz3QB9DFK2qWv/social-security-between-humanity-and-misaligned-asi-can"
-    },
-    {
-      "text": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-    },
-    {
       "text": "Quoting Lawrence Lessig",
       "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
     }
   ],
-  "lastUpdated": "2026-12-06T06:32:52Z"
+  "lastUpdated": "2026-12-06T09:24:39Z"
 }
