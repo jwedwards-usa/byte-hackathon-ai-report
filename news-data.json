@@ -35,38 +35,30 @@
       "url": "https://www.lesswrong.com/posts/Dit947S8Nd8C53jbm/if-you-re-an-accelerationist-you-must-take-ai-risk-seriously"
     },
     {
-      "text": "LLM novelty vs the credulity of kids",
-      "url": "https://www.lesswrong.com/posts/f9Fj2goSWPzmCedCr/llm-novelty-vs-the-credulity-of-kids"
-    },
-    {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "The learning theory-many body correspondence: Part 3",
+      "url": "https://www.lesswrong.com/posts/rSsiHoywJEtEYEs7x/the-learning-theory-many-body-correspondence-part-3"
     },
     {
       "text": "DailyAI Briefing: Anthropic shows its training curve, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-anthropic-shows-its-training-curve-plus-4-more/"
     },
     {
-      "text": "DeepMind turns nearly 28,000 maths papers into checkable code",
-      "url": "https://dailyai.com/2026/12/deepmind-turns-nearly-28000-maths-papers-into-checkable-code/"
+      "text": "The Ashes of Tokyo",
+      "url": "https://www.lesswrong.com/posts/4oZFvzAM29e5uHNgi/the-ashes-of-tokyo"
     }
   ],
   "centerColumn": [
     {
-      "text": "Here’s how AI is hijacking the drug industry from the inside",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
-    },
-    {
-      "text": "I am a passenger",
-      "url": "https://www.lesswrong.com/posts/9kdGAAmhLWiwNrRRk/i-am-a-passenger"
+      "text": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
     },
     {
       "text": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
-    },
-    {
-      "text": "Ban RSI Rally at the California State Capitol",
-      "url": "https://www.lesswrong.com/events/MArDZBgLF5LWAqkP8/ban-rsi-rally-at-the-california-state-capitol-1"
     },
     {
       "text": "Italy tells firms to swap their encryption as AI threat grows",
@@ -81,19 +73,19 @@
       "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
     },
     {
-      "text": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
-      "url": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/"
+      "text": "Incompleteness is beyond the logic of provability",
+      "url": "https://www.lesswrong.com/posts/Adjj59LveecqAt4sb/incompleteness-is-beyond-the-logic-of-provability"
+    },
+    {
+      "text": "FBI warns hackers are letting AI run their attacks",
+      "url": "https://dailyai.com/2026/12/fbi-warns-hackers-are-letting-ai-run-their-attacks/"
+    },
+    {
+      "text": "I Went to a Shrimp Welfare Protest",
+      "url": "https://www.lesswrong.com/posts/HkHjeARhiukjP7B9k/i-went-to-a-shrimp-welfare-protest"
     }
   ],
   "rightColumn": [
-    {
-      "text": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
-    },
-    {
-      "text": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-      "url": "https://d20bench.com"
-    },
     {
       "text": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
       "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
@@ -111,13 +103,21 @@
       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
     },
     {
-      "text": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+      "text": "Having a Blog is like having a GitHub but for think-y jobs",
+      "url": "https://www.lesswrong.com/posts/Z9CB8Hd3fHYFfKqyQ/having-a-blog-is-like-having-a-github-but-for-think-y-jobs"
+    },
+    {
+      "text": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
     },
     {
       "text": "Quoting Lawrence Lessig",
       "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+    },
+    {
+      "text": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
     }
   ],
-  "lastUpdated": "2026-12-06T09:24:39Z"
+  "lastUpdated": "2026-12-06T12:35:29Z"
 }

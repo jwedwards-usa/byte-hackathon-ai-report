@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Anthropic and OpenAI confirm their AI found encryption weaknesses",
+    "url": "https://dailyai.com/2026/12/anthropic-and-openai-confirm-their-ai-found-encryption-weaknesses/"
+  },
+  "topStories": [
+    {
+      "text": "Why I'm Scared About AI",
+      "url": "https://www.lesswrong.com/posts/WbE3nQQ2pYCJSTyD8/why-i-m-scared-about-ai"
+    },
+    {
+      "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "text": "Frontier models fold proteins with recall, not reasoning",
+      "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "text": "QUOTING JOINT STATEMENT FROM OPENAI AND ANTHROPIC",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+    },
+    {
+      "text": "In search of bright lines for RSI",
+      "url": "https://www.lesswrong.com/posts/XJxdieZ6p7AefXKpi/in-search-of-bright-lines-for-rsi"
+    },
+    {
+      "text": "If you're an accelerationist, you must take AI risk seriously!",
+      "url": "https://www.lesswrong.com/posts/Dit947S8Nd8C53jbm/if-you-re-an-accelerationist-you-must-take-ai-risk-seriously"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "The learning theory-many body correspondence: Part 3",
+      "url": "https://www.lesswrong.com/posts/rSsiHoywJEtEYEs7x/the-learning-theory-many-body-correspondence-part-3"
+    },
+    {
+      "text": "DailyAI Briefing: Anthropic shows its training curve, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-anthropic-shows-its-training-curve-plus-4-more/"
+    },
+    {
+      "text": "The Ashes of Tokyo",
+      "url": "https://www.lesswrong.com/posts/4oZFvzAM29e5uHNgi/the-ashes-of-tokyo"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "text": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    },
+    {
+      "text": "Italy tells firms to swap their encryption as AI threat grows",
+      "url": "https://dailyai.com/2026/12/italy-tells-firms-to-swap-their-encryption-as-ai-threat-grows/"
+    },
+    {
+      "text": "Anthropic refuses MPs the full METR safety report",
+      "url": "https://dailyai.com/2026/12/anthropic-refuses-mps-the-full-metr-safety-report/"
+    },
+    {
+      "text": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+    },
+    {
+      "text": "Incompleteness is beyond the logic of provability",
+      "url": "https://www.lesswrong.com/posts/Adjj59LveecqAt4sb/incompleteness-is-beyond-the-logic-of-provability"
+    },
+    {
+      "text": "FBI warns hackers are letting AI run their attacks",
+      "url": "https://dailyai.com/2026/12/fbi-warns-hackers-are-letting-ai-run-their-attacks/"
+    },
+    {
+      "text": "I Went to a Shrimp Welfare Protest",
+      "url": "https://www.lesswrong.com/posts/HkHjeARhiukjP7B9k/i-went-to-a-shrimp-welfare-protest"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
+    },
+    {
+      "text": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/"
+    },
+    {
+      "text": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/"
+    },
+    {
+      "text": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    },
+    {
+      "text": "Having a Blog is like having a GitHub but for think-y jobs",
+      "url": "https://www.lesswrong.com/posts/Z9CB8Hd3fHYFfKqyQ/having-a-blog-is-like-having-a-github-but-for-think-y-jobs"
+    },
+    {
+      "text": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+    },
+    {
+      "text": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+    },
+    {
+      "text": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    }
+  ],
+  "lastUpdated": "2026-12-06T12:35:29Z"
+}
