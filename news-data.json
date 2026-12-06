@@ -1,9 +1,13 @@
 {
   "mainHeadline": {
-    "text": "[Linkpost] The NSA's secret scramble to slow down AI",
-    "url": "https://www.lesswrong.com/posts/8YLBJRg7iJGcwGXb3/linkpost-the-nsa-s-secret-scramble-to-slow-down-ai"
+    "text": "Massachusetts might become the first US state to require independent AI evals",
+    "url": "https://www.lesswrong.com/posts/fjoDczdRdCNfgdD7j/massachusetts-might-become-the-first-us-state-to-require"
   },
   "topStories": [
+    {
+      "text": "[Linkpost] The NSA's secret scramble to slow down AI",
+      "url": "https://www.lesswrong.com/posts/8YLBJRg7iJGcwGXb3/linkpost-the-nsa-s-secret-scramble-to-slow-down-ai"
+    },
     {
       "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
@@ -11,10 +15,6 @@
     {
       "text": "Congress Roasts Jensen Huang",
       "url": "https://www.lesswrong.com/posts/SZemTyoLkwMXmdwgq/congress-roasts-jensen-huang"
-    },
-    {
-      "text": "DailyAI Briefing: Claude robots fail safety tests, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-claude-robots-fail-safety-tests-plus-4-more/"
     }
   ],
   "leftColumn": [
@@ -27,20 +27,20 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
     },
     {
-      "text": "Takeaways from David Thorstad's \"Against the singularity hypothesis\"",
-      "url": "https://www.lesswrong.com/posts/bpjSDwKgCjXinRGaC/takeaways-from-david-thorstad-s-against-the-singularity"
-    },
-    {
-      "text": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
-      "url": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/"
-    },
-    {
       "text": "QUOTING JOINT STATEMENT FROM OPENAI AND ANTHROPIC",
       "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
     },
     {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "DailyAI Briefing: Claude robots fail safety tests, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-claude-robots-fail-safety-tests-plus-4-more/"
+    },
+    {
+      "text": "The frontier labs are about to hand superintelligence to China",
+      "url": "https://www.lesswrong.com/posts/ttBbm4fCRYvGJ39Gr/the-frontier-labs-are-about-to-hand-superintelligence-to"
     },
     {
       "text": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
@@ -53,77 +53,77 @@
       }
     },
     {
-      "text": "The week AI moved the internet’s encryption deadline forward",
-      "url": "https://dailyai.com/2026/12/the-week-ai-moved-the-internets-encryption-deadline-forward/"
+      "text": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
+      "url": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/"
     }
   ],
   "centerColumn": [
     {
-      "text": "Seattle Solstice",
-      "url": "https://www.lesswrong.com/events/qSPqtDfE6bgNZSDnY/seattle-solstice"
+      "text": "India delays its AI rulebook to catch up with the encryption scare",
+      "url": "https://dailyai.com/2026/12/india-delays-its-ai-rulebook-to-catch-up-with-the-encryption-scare/"
     },
     {
       "text": "YouTube is demonetizing AI music",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
     },
     {
-      "text": "HOW MICROSOFT GOT ME INTO LINUX",
-      "url": "https://www.lesswrong.com/posts/dwFGkN68ruDiJphhT/how-microsoft-got-me-into-linux"
-    },
-    {
-      "text": "UK rules out a new AI law after a week of warnings",
-      "url": "https://dailyai.com/2026/12/uk-rules-out-a-new-ai-law-after-a-week-of-warnings/"
-    },
-    {
       "text": "datasette-llm 0.2a0",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
     },
     {
-      "text": "OPENAI TELLS STAFF REVENUE IS NOW ITS NORTH STAR BEFORE IPO",
-      "url": "https://dailyai.com/2026/12/openai-tells-staff-revenue-is-now-its-north-star-before-ipo/"
+      "text": "OpenAI says its AI has disproved the 4D Poincaré conjecture",
+      "url": "https://dailyai.com/2026/12/openai-says-its-ai-has-disproved-the-4d-poincare-conjecture/"
+    },
+    {
+      "text": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network"
     },
     {
       "text": "Protecting Beliefs vs Pursuing Goals",
       "url": "https://www.lesswrong.com/posts/hbxJHj3sAPT9LjLzJ/protecting-beliefs-vs-pursuing-goals"
     },
     {
-      "text": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+      "text": "The week AI moved the internet’s encryption deadline forward",
+      "url": "https://dailyai.com/2026/12/the-week-ai-moved-the-internets-encryption-deadline-forward/"
+    },
+    {
+      "text": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+      "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/"
     }
   ],
   "rightColumn": [
     {
-      "text": "Texas Supreme Court clears AI transcripts of depositions",
-      "url": "https://dailyai.com/2026/12/texas-supreme-court-clears-ai-transcripts-of-depositions/"
+      "text": "UK rules out a new AI law after a week of warnings",
+      "url": "https://dailyai.com/2026/12/uk-rules-out-a-new-ai-law-after-a-week-of-warnings/"
     },
     {
-      "text": "Binance puts 10 million dollars into preparing crypto for AI threats",
-      "url": "https://dailyai.com/2026/12/binance-puts-10-million-dollars-into-preparing-crypto-for-ai-threats/"
+      "text": "The learning theory-many body correspondence: Part 3",
+      "url": "https://www.lesswrong.com/posts/rSsiHoywJEtEYEs7x/the-learning-theory-many-body-correspondence-part-3"
+    },
+    {
+      "text": "FBI warns hackers are letting AI run their attacks",
+      "url": "https://dailyai.com/2026/12/fbi-warns-hackers-are-letting-ai-run-their-attacks/"
+    },
+    {
+      "text": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
     },
     {
       "text": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
       "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
     },
     {
-      "text": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+      "text": "Texas Supreme Court clears AI transcripts of depositions",
+      "url": "https://dailyai.com/2026/12/texas-supreme-court-clears-ai-transcripts-of-depositions/"
     },
     {
       "text": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
       "url": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/"
     },
     {
-      "text": "November sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Dec/4/november/"
-    },
-    {
-      "text": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-    },
-    {
-      "text": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "url": "https://kidger.site/thoughts/just-know-stuff/"
+      "text": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
     }
   ],
-  "lastUpdated": "2026-12-06T18:33:08Z"
+  "lastUpdated": "2026-12-06T21:30:55Z"
 }
