@@ -5,12 +5,12 @@
   },
   "topStories": [
     {
-      "text": "Why I'm Scared About AI",
-      "url": "https://www.lesswrong.com/posts/WbE3nQQ2pYCJSTyD8/why-i-m-scared-about-ai"
+      "text": "Frontier models fold proteins with recall, not reasoning",
+      "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning"
     },
     {
-      "text": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+      "text": "Why I'm Scared About AI",
+      "url": "https://www.lesswrong.com/posts/WbE3nQQ2pYCJSTyD8/why-i-m-scared-about-ai"
     },
     {
       "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -23,70 +23,50 @@
       "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
     },
     {
+      "text": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
       "text": "QUOTING JOINT STATEMENT FROM OPENAI AND ANTHROPIC",
       "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
     },
     {
-      "text": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
-    },
-    {
-      "text": "OpenAI says its AI has disproved the 4D Poincaré conjecture",
-      "url": "https://dailyai.com/2026/12/openai-says-its-ai-has-disproved-the-4d-poincare-conjecture/"
-    },
-    {
-      "text": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
-      "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/4WYm3OHJPD6SglvlgX1U1k/3fefce4a2df1c7de38062582015bd6ff/u7277289442_Make_--ar_169_--edit_httpss.mj.runYHBfdO0x4mQ_--v_6b0e136c-e401-408c-a540-c6ace8bdf4ce_0.png?w=1200\u0026q=80",
-        "alt": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
-        "width": 600,
-        "height": 400
-      }
+      "text": "LLM novelty vs the credulity of kids",
+      "url": "https://www.lesswrong.com/posts/f9Fj2goSWPzmCedCr/llm-novelty-vs-the-credulity-of-kids"
     },
     {
       "text": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
       "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought"
     },
     {
-      "text": "Unbraided (\u0026Can you intuit 4d space better than Astra?)",
-      "url": "https://www.lesswrong.com/posts/rDaHDJoxGbFyGrYod/unbraided-and-can-you-intuit-4d-space-better-than-astra"
-    },
-    {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+    },
+    {
+      "text": "DailyAI Briefing: Anthropic shows its training curve, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-anthropic-shows-its-training-curve-plus-4-more/"
     }
   ],
   "centerColumn": [
-    {
-      "text": "Binance puts 10 million dollars into preparing crypto for AI threats",
-      "url": "https://dailyai.com/2026/12/binance-puts-10-million-dollars-into-preparing-crypto-for-ai-threats/"
-    },
-    {
-      "text": "A semi-EA case for optimizing introductory ESL resources",
-      "url": "https://www.lesswrong.com/posts/ipCkFxRXiscQ4unTb/a-semi-ea-case-for-optimizing-introductory-esl-resources"
-    },
-    {
-      "text": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government"
-    },
     {
       "text": "Here’s how AI is hijacking the drug industry from the inside",
       "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
     },
     {
-      "text": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
-      "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6vnvYwMeW5QVUGNtsZ2tUg/1c2e0ac22c727876cfd4a1bb6f89b4e1/Lonely_programmer_beneath_a_neon_G__1_.png?w=1200\u0026q=80",
-        "alt": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
-        "width": 600,
-        "height": 400
-      }
+      "text": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
     },
     {
       "text": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
       "url": "https://d20bench.com"
+    },
+    {
+      "text": "Ban RSI Rally at the California State Capitol",
+      "url": "https://www.lesswrong.com/events/MArDZBgLF5LWAqkP8/ban-rsi-rally-at-the-california-state-capitol-1"
     },
     {
       "text": "Italy tells firms to swap their encryption as AI threat grows",
@@ -95,9 +75,21 @@
     {
       "text": "Anthropic refuses MPs the full METR safety report",
       "url": "https://dailyai.com/2026/12/anthropic-refuses-mps-the-full-metr-safety-report/"
+    },
+    {
+      "text": "The King, MI6 and HSBC: Britain’s week of AI warnings",
+      "url": "https://dailyai.com/2026/12/the-king-mi6-and-hsbc-britains-week-of-ai-warnings/"
+    },
+    {
+      "text": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
     }
   ],
   "rightColumn": [
+    {
+      "text": "How arbitrary are clusters of political thought?",
+      "url": "https://www.lesswrong.com/posts/eFmp2xoPRywuwxLMz/how-arbitrary-are-clusters-of-political-thought"
+    },
     {
       "text": "MI6 chief calls for AI crisis hotlines with China",
       "url": "https://dailyai.com/2026/12/mi6-chief-calls-for-ai-crisis-hotlines-with-china/"
@@ -125,11 +117,7 @@
     {
       "text": "AI video can now reframe reality, making it harder than ever to tell what’s real",
       "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
-    },
-    {
-      "text": "Modal logic as a decision procedure for the PA provability predicate",
-      "url": "https://www.lesswrong.com/posts/4Ydvw5dEomWZ9cphq/modal-logic-as-a-decision-procedure-for-the-pa-provability"
     }
   ],
-  "lastUpdated": "2026-12-06T00:50:15Z"
+  "lastUpdated": "2026-12-06T03:31:08Z"
 }
