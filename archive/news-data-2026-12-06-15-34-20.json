@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
+    "url": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/"
+  },
+  "topStories": [
+    {
+      "text": "Why I'm Scared About AI",
+      "url": "https://www.lesswrong.com/posts/WbE3nQQ2pYCJSTyD8/why-i-m-scared-about-ai"
+    },
+    {
+      "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "text": "Anthropic and OpenAI confirm their AI found encryption weaknesses",
+      "url": "https://dailyai.com/2026/12/anthropic-and-openai-confirm-their-ai-found-encryption-weaknesses/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Frontier models fold proteins with recall, not reasoning",
+      "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning"
+    },
+    {
+      "text": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "text": "QUOTING JOINT STATEMENT FROM OPENAI AND ANTHROPIC",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "The week AI moved the internet’s encryption deadline forward",
+      "url": "https://dailyai.com/2026/12/the-week-ai-moved-the-internets-encryption-deadline-forward/"
+    },
+    {
+      "text": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+      "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/"
+    },
+    {
+      "text": "The Ashes of Tokyo",
+      "url": "https://www.lesswrong.com/posts/4oZFvzAM29e5uHNgi/the-ashes-of-tokyo"
+    },
+    {
+      "text": "In search of bright lines for RSI",
+      "url": "https://www.lesswrong.com/posts/XJxdieZ6p7AefXKpi/in-search-of-bright-lines-for-rsi"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "UK rules out a new AI law after a week of warnings",
+      "url": "https://dailyai.com/2026/12/uk-rules-out-a-new-ai-law-after-a-week-of-warnings/"
+    },
+    {
+      "text": "The learning theory-many body correspondence: Part 3",
+      "url": "https://www.lesswrong.com/posts/rSsiHoywJEtEYEs7x/the-learning-theory-many-body-correspondence-part-3"
+    },
+    {
+      "text": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+    },
+    {
+      "text": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "text": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+    },
+    {
+      "text": "DeepMind turns nearly 28,000 maths papers into checkable code",
+      "url": "https://dailyai.com/2026/12/deepmind-turns-nearly-28000-maths-papers-into-checkable-code/"
+    },
+    {
+      "text": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    },
+    {
+      "text": "Italy tells firms to swap their encryption as AI threat grows",
+      "url": "https://dailyai.com/2026/12/italy-tells-firms-to-swap-their-encryption-as-ai-threat-grows/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
+    },
+    {
+      "text": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
+      "url": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/"
+    },
+    {
+      "text": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
+    {
+      "text": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/"
+    },
+    {
+      "text": "Incompleteness is beyond the logic of provability",
+      "url": "https://www.lesswrong.com/posts/Adjj59LveecqAt4sb/incompleteness-is-beyond-the-logic-of-provability"
+    },
+    {
+      "text": "Having a Blog is like having a GitHub but for think-y jobs",
+      "url": "https://www.lesswrong.com/posts/Z9CB8Hd3fHYFfKqyQ/having-a-blog-is-like-having-a-github-but-for-think-y-jobs"
+    },
+    {
+      "text": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+    },
+    {
+      "text": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/"
+    }
+  ],
+  "lastUpdated": "2026-12-06T15:34:20Z"
+}
