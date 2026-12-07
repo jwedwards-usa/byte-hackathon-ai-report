@@ -1,7 +1,7 @@
 {
   "mainHeadline": {
-    "text": "Graph Memory for Coding Agents, Explained With a Claude Code Plugin",
-    "url": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/"
+    "text": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+    "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
   },
   "topStories": [
     {
@@ -13,22 +13,18 @@
       "url": "https://www.lesswrong.com/posts/zmAzzjdMpztt6ye7p/cyborg-takeover"
     },
     {
-      "text": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+      "text": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+      "url": "https://arxiv.org/abs/2612.07862"
     }
   ],
   "leftColumn": [
-    {
-      "text": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
-      "url": "https://arxiv.org/abs/2612.07862"
-    },
     {
       "text": "In Search of AI Druidry ",
       "url": "https://www.lesswrong.com/posts/TRGfxCskda3toymhD/in-search-of-ai-druidry-1"
     },
     {
-      "text": "Why did models become more misaligned in mid-2026?",
-      "url": "https://www.lesswrong.com/posts/2C3yDCLd2gtaexgfx/why-did-models-become-more-misaligned-in-mid-2026"
+      "text": "Graph Memory for Coding Agents, Explained With a Claude Code Plugin",
+      "url": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/"
     },
     {
       "text": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -43,81 +39,85 @@
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "Welcome to the age of AI paranoia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+      "text": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
+      "url": "https://arxiv.org/abs/2612.07194"
     },
     {
-      "text": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
-      "url": "https://arxiv.org/abs/2612.06930"
+      "text": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+      "url": "https://arxiv.org/abs/2612.07863"
+    },
+    {
+      "text": "Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations",
+      "url": "https://arxiv.org/abs/2611.08269"
     }
   ],
   "centerColumn": [
     {
-      "text": "MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios",
-      "url": "https://arxiv.org/abs/2603.28130"
+      "text": "Catch Unauthorized Identity Synthesis Anywhere: Non-Intrusive Watermarking for Traceability of Reference Identity in AI-Generated Portraits",
+      "url": "https://arxiv.org/abs/2612.06762"
     },
     {
-      "text": "Hybrid ACNs: Unifying Auto-Compressing and Residual Architectures",
-      "url": "https://arxiv.org/abs/2612.06527"
+      "text": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+      "url": "https://arxiv.org/abs/2611.36857"
     },
     {
-      "text": "EbbFlow: PINN-Inspired Progressive Curriculum for MeanFlow Training",
-      "url": "https://arxiv.org/abs/2611.11220"
+      "text": "Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics",
+      "url": "https://arxiv.org/abs/2612.06920"
     },
     {
-      "text": "Extending Aircraft Coverage of the Poll Schumann Model Using Public Data",
-      "url": "https://arxiv.org/abs/2611.02880"
+      "text": "Probe Before You Preach: Conformal Ambiguity Sets and Neuro-Symbolic Counterfactual Probing for Diagnosing Algebraic Misconceptions in Middle School Mathematics",
+      "url": "https://arxiv.org/abs/2611.14557"
     },
     {
-      "text": "Reinforcement Learning by Change of Measure: A BSDE Perspective for Generative Policies",
-      "url": "https://arxiv.org/abs/2612.06512"
+      "text": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
+      "url": "https://arxiv.org/abs/2612.06715"
     },
     {
-      "text": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
-      "url": "https://arxiv.org/abs/2612.07467"
+      "text": "Automatic uncertainty evaluation for determining the number of components in nested models and the shrinkage regularization parameters",
+      "url": "https://arxiv.org/abs/2612.07203"
     },
     {
-      "text": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
-      "url": "https://arxiv.org/abs/2612.02421"
+      "text": "Continuous Ground-Truth Construction and a Recovery Policy for Air--Water Robotic Tracking",
+      "url": "https://arxiv.org/abs/2610.11096"
     },
     {
-      "text": "Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs",
-      "url": "https://arxiv.org/abs/2612.02370"
+      "text": "Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults",
+      "url": "https://arxiv.org/abs/2609.39145"
     }
   ],
   "rightColumn": [
     {
-      "text": "Spike Hijacking in Late-Interaction Retrieval",
-      "url": "https://arxiv.org/abs/2604.05253"
+      "text": "Theory of Adaptation and Retention",
+      "url": "https://arxiv.org/abs/2612.07568"
     },
     {
-      "text": "NaviDriveVLM: Decoupling High-Level Reasoning and Motion Planning for Autonomous Driving",
-      "url": "https://arxiv.org/abs/2603.07901"
+      "text": "SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials",
+      "url": "https://arxiv.org/abs/2612.06801"
     },
     {
-      "text": "Spectral Collapse in Diffusion Inversion",
-      "url": "https://arxiv.org/abs/2602.13303"
+      "text": "PRISM: Rethinking the Imputation Pipeline for Irregular Multivariate Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.07577"
     },
     {
-      "text": "Interpretable Bayesian Tensor Network Kernel Machines with Automatic Rank Selection",
-      "url": "https://arxiv.org/abs/2507.11136"
+      "text": "How Anchoring Shapes Attribution in Additive Tropical-Cyclone Intensity Forecasting",
+      "url": "https://arxiv.org/abs/2612.06773"
     },
     {
-      "text": "How Scaling VLMs Trades Cognitive Biases",
-      "url": "https://arxiv.org/abs/2507.03123"
+      "text": "Self-Adaptive Online Continual Learning with Certified Timeliness on Embedded GPUs",
+      "url": "https://arxiv.org/abs/2612.07583"
     },
     {
-      "text": "Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation",
-      "url": "https://arxiv.org/abs/2612.07023"
+      "text": "Qu-LoRA: Discovering and Overcoming the Frozen-Adapter Bottleneck in LoRA-Based Continual Learning",
+      "url": "https://arxiv.org/abs/2612.06733"
     },
     {
-      "text": "HalluRNN: Mitigating Hallucinations via Recurrent Cross-Layer Reasoning in Large Vision-Language Models",
-      "url": "https://arxiv.org/abs/2506.17587"
+      "text": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
+      "url": "https://arxiv.org/abs/2612.07598"
     },
     {
-      "text": "Neuro-Simulator: first principle modeling for city crowds",
-      "url": "https://arxiv.org/abs/2612.07028"
+      "text": "KANRoute: Learned Adaptive Expert Routing for Energy-Efficient Mixture-of-Experts Language Models",
+      "url": "https://arxiv.org/abs/2612.06719"
     }
   ],
-  "lastUpdated": "2026-12-07T12:32:10Z"
+  "lastUpdated": "2026-12-07T15:32:51Z"
 }
