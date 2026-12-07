@@ -5,103 +5,87 @@
   },
   "topStories": [
     {
-      "text": "NVIDIA, MICROSOFT, AND OPENAI TEAM UP TO CONNECT AI AGENTS",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+      "text": "Open Co-Audit",
+      "url": "https://www.lesswrong.com/posts/yvLqD5BrxhwZ473gQ/open-co-audit"
     },
     {
       "text": "Beneficial Trait RL",
       "url": "https://www.lesswrong.com/posts/7onpLGtsZnyXbBjGB/beneficial-trait-rl"
     },
     {
-      "text": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
+      "text": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+      "url": "https://arxiv.org/abs/2612.07862"
     }
   ],
   "leftColumn": [
     {
-      "text": "DailyAI Briefing: OpenAI’s ad boom is built on one day, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-openais-ad-boom-is-built-on-one-day-plus-4-more/"
+      "text": "Non-AI content still does fine on LessWrong!",
+      "url": "https://www.lesswrong.com/posts/gNFQHXCwgH5sjymej/non-ai-content-still-does-fine-on-lesswrong"
     },
     {
-      "text": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
-      "url": "https://arxiv.org/abs/2612.07862"
+      "text": "Center on Long-Term Risk: Review of 2026 \u0026 Plans for 2027",
+      "url": "https://www.lesswrong.com/posts/kAkNfvQnv95Hkf49X/center-on-long-term-risk-review-of-2026-and-plans-for-2027"
+    },
+    {
+      "text": "NVIDIA, MICROSOFT, AND OPENAI TEAM UP TO CONNECT AI AGENTS",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    },
+    {
+      "text": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
     },
     {
       "text": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
     },
     {
-      "text": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-    },
-    {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "Expanding LoRA science by calculating how many LoRAs are actually needed to isolate the mean update",
-      "url": "https://www.lesswrong.com/posts/bYsFvKibixKhBmhmd/expanding-lora-science-by-calculating-how-many-loras-are"
+      "text": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
     },
     {
-      "text": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
-      "url": "https://arxiv.org/abs/2612.07194"
-    },
-    {
-      "text": "Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations",
-      "url": "https://arxiv.org/abs/2611.08269"
+      "text": "JOIN GOOGLE AND KAGGLE’S NEW AI EVALUATION INTENSIVE",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
     }
   ],
   "centerColumn": [
     {
-      "text": "Hyperparameter Transfer For Reinforcement Learning Post-Training",
-      "url": "https://arxiv.org/abs/2612.02728"
+      "text": "ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible",
+      "url": "https://arxiv.org/abs/2609.39933"
     },
     {
-      "text": "Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
-      "url": "https://arxiv.org/abs/2612.04139"
+      "text": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "url": "https://arxiv.org/abs/2612.02421"
     },
     {
-      "text": "AI agents in the wild spontaneously develop shared vocabularies",
-      "url": "https://arxiv.org/abs/2612.06544"
+      "text": "Rethinking Text-First Pretraining for Audio Language Models",
+      "url": "https://arxiv.org/abs/2612.06721"
     },
     {
-      "text": "Label leakage through file headers: geometry and batch confounds in public mammography datasets, and a pre-training acceptance gate",
-      "url": "https://arxiv.org/abs/2611.32899"
+      "text": "Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.02370"
     },
     {
-      "text": "Loop Corrections in Random Feature Models: Mixed Train-Test Covariances Beyond the Mean Kernel",
-      "url": "https://arxiv.org/abs/2604.12827"
+      "text": "SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems",
+      "url": "https://arxiv.org/abs/2612.01625"
     },
     {
-      "text": "Evolutionary In-Context Learning for Classification with Large Language Models",
-      "url": "https://arxiv.org/abs/2612.07400"
+      "text": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+      "url": "https://arxiv.org/abs/2612.06575"
     },
     {
-      "text": "Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting",
-      "url": "https://arxiv.org/abs/2612.07369"
+      "text": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+      "url": "https://arxiv.org/abs/2612.06494"
     },
     {
-      "text": "Performance Evaluation of Low-Cost Machine Vision Cameras for Image-Based Grasp Verification",
-      "url": "https://arxiv.org/abs/2003.10167"
+      "text": "Catch Unauthorized Identity Synthesis Anywhere: Non-Intrusive Watermarking for Traceability of Reference Identity in AI-Generated Portraits",
+      "url": "https://arxiv.org/abs/2612.06762"
     }
   ],
   "rightColumn": [
-    {
-      "text": "The Robustness of Persistent Homology Under Imputation-Induced Perturbations",
-      "url": "https://arxiv.org/abs/2612.07257"
-    },
-    {
-      "text": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-      "url": "https://arxiv.org/abs/2612.05986"
-    },
-    {
-      "text": "Lethe: A Physics-Initialized State-Space Policy for Closed-Loop Propofol Anesthesia",
-      "url": "https://arxiv.org/abs/2612.07308"
-    },
-    {
-      "text": "FieldProbe: Evidence-Grounded Composition of Hidden Force Fields in World Models",
-      "url": "https://arxiv.org/abs/2612.07343"
-    },
     {
       "text": "EMBEDDING METAGENOMES VIA PARAMETER-EFFICIENT FINE-TUNING",
       "url": "https://arxiv.org/abs/2612.07352"
@@ -115,9 +99,25 @@
       "url": "https://arxiv.org/abs/2612.07358"
     },
     {
-      "text": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-      "url": "https://arxiv.org/abs/2612.05701"
+      "text": "SpatialCell-JEPA: do pathology foundation-model cell embeddings already encode neighborhood context?",
+      "url": "https://arxiv.org/abs/2612.06501"
+    },
+    {
+      "text": "Revisiting Doob's Lagrangian for Underdamped Langevin Dynamics",
+      "url": "https://arxiv.org/abs/2612.06495"
+    },
+    {
+      "text": "Does a Learned Divider Pay? An Audit of Neural Divide-and-Conquer for Large-Scale Combinatorial Optimisation",
+      "url": "https://arxiv.org/abs/2612.07425"
+    },
+    {
+      "text": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+      "url": "https://arxiv.org/abs/2612.07676"
+    },
+    {
+      "text": "EventGate: Event-Triggered Refresh Scheduling for Live Counter-Strike Round-Win Probability Displays",
+      "url": "https://arxiv.org/abs/2612.07298"
     }
   ],
-  "lastUpdated": "2026-12-07T18:39:09Z"
+  "lastUpdated": "2026-12-07T21:36:25Z"
 }
