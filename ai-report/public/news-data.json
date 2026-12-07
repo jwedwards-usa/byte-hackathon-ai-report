@@ -9,115 +9,115 @@
       "url": "https://arxiv.org/abs/2612.07862"
     },
     {
-      "text": "In Search of AI Druidry ",
-      "url": "https://www.lesswrong.com/posts/TRGfxCskda3toymhD/in-search-of-ai-druidry-1"
-    },
-    {
       "text": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
       "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    },
-    {
-      "text": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
-      "url": "https://arxiv.org/abs/2612.06930"
     },
     {
       "text": "Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations",
       "url": "https://arxiv.org/abs/2611.08269"
-    },
+    }
+  ],
+  "leftColumn": [
     {
-      "text": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
-      "url": "https://arxiv.org/abs/2612.07194"
+      "text": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
+      "url": "https://arxiv.org/abs/2612.06930"
     },
     {
       "text": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
       "url": "https://arxiv.org/abs/2612.07863"
     },
     {
-      "text": "Massachusetts might become the first US state to require independent AI evals",
-      "url": "https://www.lesswrong.com/posts/fjoDczdRdCNfgdD7j/massachusetts-might-become-the-first-us-state-to-require"
+      "text": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
+      "url": "https://arxiv.org/abs/2612.07194"
     },
     {
-      "text": "Anthropic and OpenAI confirm their AI found encryption weaknesses",
-      "url": "https://dailyai.com/2026/12/anthropic-and-openai-confirm-their-ai-found-encryption-weaknesses/"
+      "text": "In Search of AI Druidry ",
+      "url": "https://www.lesswrong.com/posts/TRGfxCskda3toymhD/in-search-of-ai-druidry-1"
+    },
+    {
+      "text": "Why did models become more misaligned in mid-2026?",
+      "url": "https://www.lesswrong.com/posts/2C3yDCLd2gtaexgfx/why-did-models-become-more-misaligned-in-mid-2026"
     },
     {
       "text": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
       "url": "https://arxiv.org/abs/2612.06726"
+    },
+    {
+      "text": "ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "url": "https://arxiv.org/abs/2612.07307"
+    },
+    {
+      "text": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+      "url": "https://arxiv.org/abs/2612.07094"
     }
   ],
   "centerColumn": [
     {
-      "text": "Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics",
-      "url": "https://arxiv.org/abs/2612.06920"
+      "text": "Human-AI Divergence in Ego-centric Action Recognition under Spatial and Spatiotemporal Manipulations",
+      "url": "https://arxiv.org/abs/2603.08317"
     },
     {
-      "text": "Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants",
-      "url": "https://arxiv.org/abs/2612.06329"
+      "text": "ExComm: Exploration-Stage Communication for Error-Resilient Agentic Test-Time Scaling",
+      "url": "https://arxiv.org/abs/2605.22102"
     },
     {
-      "text": "Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults",
-      "url": "https://arxiv.org/abs/2609.39145"
+      "text": "From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies",
+      "url": "https://arxiv.org/abs/2612.07000"
     },
     {
-      "text": "Catch Unauthorized Identity Synthesis Anywhere: Non-Intrusive Watermarking for Traceability of Reference Identity in AI-Generated Portraits",
-      "url": "https://arxiv.org/abs/2612.06762"
+      "text": "GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing",
+      "url": "https://arxiv.org/abs/2612.07483"
     },
     {
-      "text": "PairFlow: Joint Distribution-Guided Dataset Distillation for Image Restoration",
-      "url": "https://arxiv.org/abs/2612.07327"
+      "text": "Diagnosing and Mitigating Modality Interference in Multimodal Large Language Models",
+      "url": "https://arxiv.org/abs/2505.19616"
     },
     {
-      "text": "Standing on the Shoulders of Giants: Rethinking EEG Foundation Model Pretraining via Multi-Teacher Distillation",
-      "url": "https://arxiv.org/abs/2603.04478"
+      "text": "Solver-Integrated Adversarial Attacking and Training of Neural Operators",
+      "url": "https://arxiv.org/abs/2510.18989"
     },
     {
-      "text": "Improving and Learning to Guide Heuristics for 2-Edge-Connectivity Augmentation: Efficient, Lightweight, and Generalizable",
-      "url": "https://arxiv.org/abs/2612.06338"
+      "text": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+      "url": "https://arxiv.org/abs/2611.36857"
     },
     {
-      "text": "Clustering-Based Real-Time Traffic Accident Prediction with Explainable AI for Improved Risk Assessment",
-      "url": "https://arxiv.org/abs/2612.06381"
+      "text": "Accelerated Predictive Coding Networks via Direct Kolen-Pollack Feedback Alignment",
+      "url": "https://arxiv.org/abs/2602.15571"
     }
   ],
   "rightColumn": [
     {
-      "text": "EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning",
-      "url": "https://arxiv.org/abs/2612.04849"
+      "text": "The Robustness of Persistent Homology Under Imputation-Induced Perturbations",
+      "url": "https://arxiv.org/abs/2612.07257"
     },
     {
-      "text": "Just-in-Time Physics Adaptation: Regime-Adaptive PINNs",
-      "url": "https://arxiv.org/abs/2612.07495"
+      "text": "Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments",
+      "url": "https://arxiv.org/abs/2612.07299"
     },
     {
-      "text": "VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling",
-      "url": "https://arxiv.org/abs/2612.07534"
+      "text": "Lethe: A Physics-Initialized State-Space Policy for Closed-Loop Propofol Anesthesia",
+      "url": "https://arxiv.org/abs/2612.07308"
     },
     {
-      "text": "When Can You Trust a Jev Probability? Typed Decision Models as Measurements",
-      "url": "https://arxiv.org/abs/2612.07552"
+      "text": "FieldProbe: Evidence-Grounded Composition of Hidden Force Fields in World Models",
+      "url": "https://arxiv.org/abs/2612.07343"
     },
     {
-      "text": "Exact test-trial copies in motor-imagery EEG benchmarks: controlled effects on scores and decoder rankings, and a separate-run test of model selection",
-      "url": "https://arxiv.org/abs/2612.07565"
+      "text": "EMBEDDING METAGENOMES VIA PARAMETER-EFFICIENT FINE-TUNING",
+      "url": "https://arxiv.org/abs/2612.07352"
     },
     {
-      "text": "Theory of Adaptation and Retention",
-      "url": "https://arxiv.org/abs/2612.07568"
+      "text": "OCAP: Online Collaborative Adapter Personalization for Mental-Health Monitoring",
+      "url": "https://arxiv.org/abs/2612.07357"
     },
     {
-      "text": "FastCWM: Streaming Code World Models That Learn from Their Own Renders",
-      "url": "https://arxiv.org/abs/2612.01144"
+      "text": "ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models",
+      "url": "https://arxiv.org/abs/2612.07358"
     },
     {
-      "text": "PRISM: Rethinking the Imputation Pipeline for Irregular Multivariate Time Series Forecasting",
-      "url": "https://arxiv.org/abs/2612.07577"
+      "text": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
+      "url": "https://arxiv.org/abs/2612.07456"
     }
   ],
-  "lastUpdated": "2026-12-07T06:43:54Z"
+  "lastUpdated": "2026-12-07T09:32:00Z"
 }

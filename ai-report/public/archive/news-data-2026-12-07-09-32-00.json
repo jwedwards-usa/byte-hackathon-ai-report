@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Cyborg Takeover",
+    "url": "https://www.lesswrong.com/posts/zmAzzjdMpztt6ye7p/cyborg-takeover"
+  },
+  "topStories": [
+    {
+      "text": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+      "url": "https://arxiv.org/abs/2612.07862"
+    },
+    {
+      "text": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+    },
+    {
+      "text": "Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations",
+      "url": "https://arxiv.org/abs/2611.08269"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
+      "url": "https://arxiv.org/abs/2612.06930"
+    },
+    {
+      "text": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+      "url": "https://arxiv.org/abs/2612.07863"
+    },
+    {
+      "text": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
+      "url": "https://arxiv.org/abs/2612.07194"
+    },
+    {
+      "text": "In Search of AI Druidry ",
+      "url": "https://www.lesswrong.com/posts/TRGfxCskda3toymhD/in-search-of-ai-druidry-1"
+    },
+    {
+      "text": "Why did models become more misaligned in mid-2026?",
+      "url": "https://www.lesswrong.com/posts/2C3yDCLd2gtaexgfx/why-did-models-become-more-misaligned-in-mid-2026"
+    },
+    {
+      "text": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+      "url": "https://arxiv.org/abs/2612.06726"
+    },
+    {
+      "text": "ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "url": "https://arxiv.org/abs/2612.07307"
+    },
+    {
+      "text": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+      "url": "https://arxiv.org/abs/2612.07094"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Human-AI Divergence in Ego-centric Action Recognition under Spatial and Spatiotemporal Manipulations",
+      "url": "https://arxiv.org/abs/2603.08317"
+    },
+    {
+      "text": "ExComm: Exploration-Stage Communication for Error-Resilient Agentic Test-Time Scaling",
+      "url": "https://arxiv.org/abs/2605.22102"
+    },
+    {
+      "text": "From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies",
+      "url": "https://arxiv.org/abs/2612.07000"
+    },
+    {
+      "text": "GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing",
+      "url": "https://arxiv.org/abs/2612.07483"
+    },
+    {
+      "text": "Diagnosing and Mitigating Modality Interference in Multimodal Large Language Models",
+      "url": "https://arxiv.org/abs/2505.19616"
+    },
+    {
+      "text": "Solver-Integrated Adversarial Attacking and Training of Neural Operators",
+      "url": "https://arxiv.org/abs/2510.18989"
+    },
+    {
+      "text": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+      "url": "https://arxiv.org/abs/2611.36857"
+    },
+    {
+      "text": "Accelerated Predictive Coding Networks via Direct Kolen-Pollack Feedback Alignment",
+      "url": "https://arxiv.org/abs/2602.15571"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "The Robustness of Persistent Homology Under Imputation-Induced Perturbations",
+      "url": "https://arxiv.org/abs/2612.07257"
+    },
+    {
+      "text": "Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments",
+      "url": "https://arxiv.org/abs/2612.07299"
+    },
+    {
+      "text": "Lethe: A Physics-Initialized State-Space Policy for Closed-Loop Propofol Anesthesia",
+      "url": "https://arxiv.org/abs/2612.07308"
+    },
+    {
+      "text": "FieldProbe: Evidence-Grounded Composition of Hidden Force Fields in World Models",
+      "url": "https://arxiv.org/abs/2612.07343"
+    },
+    {
+      "text": "EMBEDDING METAGENOMES VIA PARAMETER-EFFICIENT FINE-TUNING",
+      "url": "https://arxiv.org/abs/2612.07352"
+    },
+    {
+      "text": "OCAP: Online Collaborative Adapter Personalization for Mental-Health Monitoring",
+      "url": "https://arxiv.org/abs/2612.07357"
+    },
+    {
+      "text": "ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models",
+      "url": "https://arxiv.org/abs/2612.07358"
+    },
+    {
+      "text": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
+      "url": "https://arxiv.org/abs/2612.07456"
+    }
+  ],
+  "lastUpdated": "2026-12-07T09:32:00Z"
+}
