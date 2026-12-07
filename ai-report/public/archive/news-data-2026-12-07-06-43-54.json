@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Cyborg Takeover",
+    "url": "https://www.lesswrong.com/posts/zmAzzjdMpztt6ye7p/cyborg-takeover"
+  },
+  "topStories": [
+    {
+      "text": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+      "url": "https://arxiv.org/abs/2612.07862"
+    },
+    {
+      "text": "In Search of AI Druidry ",
+      "url": "https://www.lesswrong.com/posts/TRGfxCskda3toymhD/in-search-of-ai-druidry-1"
+    },
+    {
+      "text": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "text": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
+      "url": "https://arxiv.org/abs/2612.06930"
+    },
+    {
+      "text": "Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations",
+      "url": "https://arxiv.org/abs/2611.08269"
+    },
+    {
+      "text": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
+      "url": "https://arxiv.org/abs/2612.07194"
+    },
+    {
+      "text": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+      "url": "https://arxiv.org/abs/2612.07863"
+    },
+    {
+      "text": "Massachusetts might become the first US state to require independent AI evals",
+      "url": "https://www.lesswrong.com/posts/fjoDczdRdCNfgdD7j/massachusetts-might-become-the-first-us-state-to-require"
+    },
+    {
+      "text": "Anthropic and OpenAI confirm their AI found encryption weaknesses",
+      "url": "https://dailyai.com/2026/12/anthropic-and-openai-confirm-their-ai-found-encryption-weaknesses/"
+    },
+    {
+      "text": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+      "url": "https://arxiv.org/abs/2612.06726"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics",
+      "url": "https://arxiv.org/abs/2612.06920"
+    },
+    {
+      "text": "Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants",
+      "url": "https://arxiv.org/abs/2612.06329"
+    },
+    {
+      "text": "Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults",
+      "url": "https://arxiv.org/abs/2609.39145"
+    },
+    {
+      "text": "Catch Unauthorized Identity Synthesis Anywhere: Non-Intrusive Watermarking for Traceability of Reference Identity in AI-Generated Portraits",
+      "url": "https://arxiv.org/abs/2612.06762"
+    },
+    {
+      "text": "PairFlow: Joint Distribution-Guided Dataset Distillation for Image Restoration",
+      "url": "https://arxiv.org/abs/2612.07327"
+    },
+    {
+      "text": "Standing on the Shoulders of Giants: Rethinking EEG Foundation Model Pretraining via Multi-Teacher Distillation",
+      "url": "https://arxiv.org/abs/2603.04478"
+    },
+    {
+      "text": "Improving and Learning to Guide Heuristics for 2-Edge-Connectivity Augmentation: Efficient, Lightweight, and Generalizable",
+      "url": "https://arxiv.org/abs/2612.06338"
+    },
+    {
+      "text": "Clustering-Based Real-Time Traffic Accident Prediction with Explainable AI for Improved Risk Assessment",
+      "url": "https://arxiv.org/abs/2612.06381"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.04849"
+    },
+    {
+      "text": "Just-in-Time Physics Adaptation: Regime-Adaptive PINNs",
+      "url": "https://arxiv.org/abs/2612.07495"
+    },
+    {
+      "text": "VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling",
+      "url": "https://arxiv.org/abs/2612.07534"
+    },
+    {
+      "text": "When Can You Trust a Jev Probability? Typed Decision Models as Measurements",
+      "url": "https://arxiv.org/abs/2612.07552"
+    },
+    {
+      "text": "Exact test-trial copies in motor-imagery EEG benchmarks: controlled effects on scores and decoder rankings, and a separate-run test of model selection",
+      "url": "https://arxiv.org/abs/2612.07565"
+    },
+    {
+      "text": "Theory of Adaptation and Retention",
+      "url": "https://arxiv.org/abs/2612.07568"
+    },
+    {
+      "text": "FastCWM: Streaming Code World Models That Learn from Their Own Renders",
+      "url": "https://arxiv.org/abs/2612.01144"
+    },
+    {
+      "text": "PRISM: Rethinking the Imputation Pipeline for Irregular Multivariate Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.07577"
+    }
+  ],
+  "lastUpdated": "2026-12-07T06:43:54Z"
+}
