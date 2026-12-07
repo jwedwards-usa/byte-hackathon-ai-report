@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "In Search of AI Druidry ",
+    "url": "https://www.lesswrong.com/posts/TRGfxCskda3toymhD/in-search-of-ai-druidry-1"
+  },
+  "topStories": [
+    {
+      "text": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+    },
+    {
+      "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "text": "Why do models behave worse when tested?",
+      "url": "https://www.lesswrong.com/posts/aAp4f8FEa85nA7ZdE/why-do-models-behave-worse-when-tested"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Massachusetts might become the first US state to require independent AI evals",
+      "url": "https://www.lesswrong.com/posts/fjoDczdRdCNfgdD7j/massachusetts-might-become-the-first-us-state-to-require"
+    },
+    {
+      "text": "Anthropic and OpenAI confirm their AI found encryption weaknesses",
+      "url": "https://dailyai.com/2026/12/anthropic-and-openai-confirm-their-ai-found-encryption-weaknesses/"
+    },
+    {
+      "text": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
+      "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/4WYm3OHJPD6SglvlgX1U1k/3fefce4a2df1c7de38062582015bd6ff/u7277289442_Make_--ar_169_--edit_httpss.mj.runYHBfdO0x4mQ_--v_6b0e136c-e401-408c-a540-c6ace8bdf4ce_0.png?w=1200\u0026q=80",
+        "alt": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "[Linkpost] The NSA's secret scramble to slow down AI",
+      "url": "https://www.lesswrong.com/posts/8YLBJRg7iJGcwGXb3/linkpost-the-nsa-s-secret-scramble-to-slow-down-ai"
+    },
+    {
+      "text": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "text": "QUOTING JOINT STATEMENT FROM OPENAI AND ANTHROPIC",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Congress Roasts Jensen Huang",
+      "url": "https://www.lesswrong.com/posts/SZemTyoLkwMXmdwgq/congress-roasts-jensen-huang"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+    },
+    {
+      "text": "OpenAI says its AI has disproved the 4D Poincaré conjecture",
+      "url": "https://dailyai.com/2026/12/openai-says-its-ai-has-disproved-the-4d-poincare-conjecture/"
+    },
+    {
+      "text": "The frontier labs are about to hand superintelligence to China",
+      "url": "https://www.lesswrong.com/posts/ttBbm4fCRYvGJ39Gr/the-frontier-labs-are-about-to-hand-superintelligence-to"
+    },
+    {
+      "text": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
+      "url": "https://venturebeat.com/orchestration/when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer-enough",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2wuaIMEbPAxxTpaqlPDRfI/1fdc4b9cb8c52121e274751e71f0e0ef/u7277289442_How_to_cut_the_cost_of_running_AI_agents_by_reser_0e6d3745-7929-43c8-baa4-bdb3b479cab6_0.png?w=1200\u0026q=80",
+        "alt": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "The week AI moved the internet’s encryption deadline forward",
+      "url": "https://dailyai.com/2026/12/the-week-ai-moved-the-internets-encryption-deadline-forward/"
+    },
+    {
+      "text": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+      "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/"
+    },
+    {
+      "text": "DeepMind turns nearly 28,000 maths papers into checkable code",
+      "url": "https://dailyai.com/2026/12/deepmind-turns-nearly-28000-maths-papers-into-checkable-code/"
+    },
+    {
+      "text": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "FBI warns hackers are letting AI run their attacks",
+      "url": "https://dailyai.com/2026/12/fbi-warns-hackers-are-letting-ai-run-their-attacks/"
+    },
+    {
+      "text": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    },
+    {
+      "text": "KV Cache Memory Management",
+      "url": "https://machinelearningmastery.com/kv-cache-memory-management/"
+    },
+    {
+      "text": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network"
+    },
+    {
+      "text": "Protecting Beliefs vs Pursuing Goals",
+      "url": "https://www.lesswrong.com/posts/hbxJHj3sAPT9LjLzJ/protecting-beliefs-vs-pursuing-goals"
+    },
+    {
+      "text": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+    },
+    {
+      "text": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
+      "url": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/"
+    },
+    {
+      "text": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    }
+  ],
+  "lastUpdated": "2026-12-07T03:30:18Z"
+}

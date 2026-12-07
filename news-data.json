@@ -1,12 +1,12 @@
 {
   "mainHeadline": {
-    "text": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+    "text": "In Search of AI Druidry ",
+    "url": "https://www.lesswrong.com/posts/TRGfxCskda3toymhD/in-search-of-ai-druidry-1"
   },
   "topStories": [
     {
-      "text": "Massachusetts might become the first US state to require independent AI evals",
-      "url": "https://www.lesswrong.com/posts/fjoDczdRdCNfgdD7j/massachusetts-might-become-the-first-us-state-to-require"
+      "text": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
     },
     {
       "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -18,6 +18,10 @@
     }
   ],
   "leftColumn": [
+    {
+      "text": "Massachusetts might become the first US state to require independent AI evals",
+      "url": "https://www.lesswrong.com/posts/fjoDczdRdCNfgdD7j/massachusetts-might-become-the-first-us-state-to-require"
+    },
     {
       "text": "Anthropic and OpenAI confirm their AI found encryption weaknesses",
       "url": "https://dailyai.com/2026/12/anthropic-and-openai-confirm-their-ai-found-encryption-weaknesses/"
@@ -51,10 +55,6 @@
     {
       "text": "Congress Roasts Jensen Huang",
       "url": "https://www.lesswrong.com/posts/SZemTyoLkwMXmdwgq/congress-roasts-jensen-huang"
-    },
-    {
-      "text": "DailyAI Briefing: Claude robots fail safety tests, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-claude-robots-fail-safety-tests-plus-4-more/"
     }
   ],
   "centerColumn": [
@@ -63,24 +63,12 @@
       "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
     },
     {
-      "text": "APPLE COULD BUILD AN APP STORE FOR AI AGENTS",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-    },
-    {
-      "text": "APPLE WEIGHS AN APP STORE FOR AI AGENTS TO PROTECT ITS CUT",
-      "url": "https://dailyai.com/2026/12/apple-weighs-an-app-store-for-ai-agents-to-protect-its-cut/"
-    },
-    {
       "text": "OpenAI says its AI has disproved the 4D Poincaré conjecture",
       "url": "https://dailyai.com/2026/12/openai-says-its-ai-has-disproved-the-4d-poincare-conjecture/"
     },
     {
-      "text": "KV Cache Memory Management",
-      "url": "https://machinelearningmastery.com/kv-cache-memory-management/"
-    },
-    {
-      "text": "Learnings from running an LLM honeypot network",
-      "url": "https://vectoral.com/blog/llm-honeypot-network"
+      "text": "The frontier labs are about to hand superintelligence to China",
+      "url": "https://www.lesswrong.com/posts/ttBbm4fCRYvGJ39Gr/the-frontier-labs-are-about-to-hand-superintelligence-to"
     },
     {
       "text": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
@@ -95,17 +83,21 @@
     {
       "text": "The week AI moved the internet’s encryption deadline forward",
       "url": "https://dailyai.com/2026/12/the-week-ai-moved-the-internets-encryption-deadline-forward/"
+    },
+    {
+      "text": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+      "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/"
+    },
+    {
+      "text": "DeepMind turns nearly 28,000 maths papers into checkable code",
+      "url": "https://dailyai.com/2026/12/deepmind-turns-nearly-28000-maths-papers-into-checkable-code/"
+    },
+    {
+      "text": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
     }
   ],
   "rightColumn": [
-    {
-      "text": "HOW MICROSOFT GOT ME INTO LINUX",
-      "url": "https://www.lesswrong.com/posts/dwFGkN68ruDiJphhT/how-microsoft-got-me-into-linux"
-    },
-    {
-      "text": "UK rules out a new AI law after a week of warnings",
-      "url": "https://dailyai.com/2026/12/uk-rules-out-a-new-ai-law-after-a-week-of-warnings/"
-    },
     {
       "text": "FBI warns hackers are letting AI run their attacks",
       "url": "https://dailyai.com/2026/12/fbi-warns-hackers-are-letting-ai-run-their-attacks/"
@@ -113,6 +105,14 @@
     {
       "text": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    },
+    {
+      "text": "KV Cache Memory Management",
+      "url": "https://machinelearningmastery.com/kv-cache-memory-management/"
+    },
+    {
+      "text": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network"
     },
     {
       "text": "Protecting Beliefs vs Pursuing Goals",
@@ -123,13 +123,13 @@
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
     },
     {
-      "text": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
-    },
-    {
       "text": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
       "url": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/"
+    },
+    {
+      "text": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
     }
   ],
-  "lastUpdated": "2026-12-07T00:48:23Z"
+  "lastUpdated": "2026-12-07T03:30:18Z"
 }
