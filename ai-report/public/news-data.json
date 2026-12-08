@@ -9,115 +9,115 @@
       "url": "https://www.lesswrong.com/posts/DxBm3G6iyzg5gaTLW/china-ai-safety-regulation-monthly-monitor-issue-2-october-1"
     },
     {
-      "text": "What's in it for me?",
-      "url": "https://www.lesswrong.com/posts/JoQiresvxr8HYeetY/what-s-in-it-for-me"
+      "text": "Fighting Fire with Fire: On the Feasibility of Protecting Exercises Against AI Cheating",
+      "url": "https://arxiv.org/abs/2608.01112"
     },
     {
-      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/"
+      "text": "JAILBREAKING LLMS VIA CALIBRATION",
+      "url": "https://arxiv.org/abs/2602.00619"
     }
   ],
   "leftColumn": [
     {
-      "text": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
-      "url": "https://arxiv.org/abs/2612.07194"
+      "text": "JAILBREAKING ROBOT CODING AGENTS VIA SEQUENTIAL DECOMPOSITION ATTACKS",
+      "url": "https://arxiv.org/abs/2612.08233"
     },
     {
-      "text": "Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations",
-      "url": "https://arxiv.org/abs/2611.08269"
+      "text": "UNGUIDED AUTOMATIC JAILBREAKING",
+      "url": "https://arxiv.org/abs/2612.11264"
     },
     {
-      "text": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
-      "url": "https://arxiv.org/abs/2612.06930"
+      "text": "Training-Free Progressive LLM Quantization via Gaussian-Motivated Residual-Sign Refinement",
+      "url": "https://arxiv.org/abs/2611.31089"
     },
     {
-      "text": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
-      "url": "https://arxiv.org/abs/2611.37500"
+      "text": "Towards Monte Carlo Uncertainty in One Forward Pass: Calibrated Variance Propagation for Bayesian Deep Learning",
+      "url": "https://arxiv.org/abs/2606.16214"
     },
     {
-      "text": "Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards",
-      "url": "https://arxiv.org/abs/2607.10474"
+      "text": "Aligning LLMs with Strategic Human Feedback: Truthful Aggregation without Monetary Incentives",
+      "url": "https://arxiv.org/abs/2612.10364"
     },
     {
-      "text": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
-      "url": "https://arxiv.org/abs/2612.06726"
+      "text": "Recall Without Discrimination: Multi-Agent LLM Vulnerability Detectors on Paired Code",
+      "url": "https://arxiv.org/abs/2602.17875"
     },
     {
-      "text": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
-      "url": "https://arxiv.org/abs/2612.07307"
+      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/"
     },
     {
-      "text": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
-      "url": "https://arxiv.org/abs/2612.07094"
+      "text": "OpenAI’s chief scientist wants a ‘stopping point’ for AI",
+      "url": "https://dailyai.com/2026/12/openais-chief-scientist-wants-a-stopping-point-for-ai/"
     }
   ],
   "centerColumn": [
     {
-      "text": "AI agents in the wild spontaneously develop shared vocabularies",
-      "url": "https://arxiv.org/abs/2612.06544"
+      "text": "Addressing Signal Collapse in One-shot Pruned Vision Models",
+      "url": "https://arxiv.org/abs/2502.15790"
     },
     {
-      "text": "Same Diagnosis, Different Evidence Maps: A \"Rashomon Effect\" in Clinical Evidence Appraisal",
-      "url": "https://arxiv.org/abs/2612.06563"
+      "text": "Local Repair and Downstream Reliability in Medical VLMs: A Controlled Study",
+      "url": "https://arxiv.org/abs/2612.09363"
     },
     {
-      "text": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.06827"
+      "text": "Reproducer Synthesis for AI-Reported Bugs in the Linux Kernel",
+      "url": "https://arxiv.org/abs/2611.34142"
     },
     {
-      "text": "MiniCorp: The Last Mile to an AI Agent Corporation",
-      "url": "https://arxiv.org/abs/2610.05912"
+      "text": "A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt",
+      "url": "https://arxiv.org/abs/2612.05667"
     },
     {
-      "text": "ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.06768"
+      "text": "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
+      "url": "https://arxiv.org/abs/2612.08350"
     },
     {
-      "text": "ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible",
-      "url": "https://arxiv.org/abs/2609.39933"
+      "text": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
+      "url": "https://arxiv.org/abs/2612.10515"
     },
     {
-      "text": "DKnown-Jev-2: Article-Level Answer-Evidence Classification and Efficient Inference with a Pre-trained Language Model",
-      "url": "https://arxiv.org/abs/2611.31056"
+      "text": "Rescene-ESM: an Earth system model built around a frozen AI weather model",
+      "url": "https://arxiv.org/abs/2611.11066"
     },
     {
-      "text": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
-      "url": "https://arxiv.org/abs/2611.36857"
+      "text": "How Much of a Retrieval Gain Is Noise?",
+      "url": "https://arxiv.org/abs/2612.10224"
     }
   ],
   "rightColumn": [
     {
-      "text": "Approximate Speculative Decoding",
-      "url": "https://arxiv.org/abs/2608.03447"
+      "text": "HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.10249"
     },
     {
-      "text": "ECG-RSI: Recursive Self-Improvement through Targeted Electrocardiogram Waveform Evolution",
-      "url": "https://arxiv.org/abs/2610.17718"
+      "text": "Phase-Associative Memory: Sequence Modeling in Complex Hilbert Space",
+      "url": "https://arxiv.org/abs/2604.05030"
     },
     {
-      "text": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
-      "url": "https://arxiv.org/abs/2612.07894"
+      "text": "UniSAFE: A Comprehensive Benchmark for Safety Evaluation of Unified Multimodal Models",
+      "url": "https://arxiv.org/abs/2603.17476"
     },
     {
-      "text": "PriVisE-Bench: Benchmarking Human-Grounded Contextual Privacy Reasoning of Vision Language Models over Whole-Scene Images",
-      "url": "https://arxiv.org/abs/2612.06516"
+      "text": "SpaceEval: A Multi-Sport Python Framework for Spatial Evaluation in Invasion Sports",
+      "url": "https://arxiv.org/abs/2603.06585"
     },
     {
-      "text": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
-      "url": "https://arxiv.org/abs/2612.06331"
+      "text": "Are Hypergraph Benchmarks Truly Higher Order? An Information Theoretic Evaluation",
+      "url": "https://arxiv.org/abs/2612.10327"
     },
     {
-      "text": "ReA-Bench: Benchmarking Responsible Agent Auditing",
-      "url": "https://arxiv.org/abs/2611.16493"
+      "text": "Spectral Re-Basin for Aligning Neural Weights",
+      "url": "https://arxiv.org/abs/2612.10330"
     },
     {
-      "text": "Classical Energies Learn to Reason 1,000x Faster than Looped Models",
-      "url": "https://arxiv.org/abs/2611.17309"
+      "text": "Generator Disagreement Acquisition for Sample-Efficient Molecular Discovery",
+      "url": "https://arxiv.org/abs/2612.10352"
     },
     {
-      "text": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
-      "url": "https://arxiv.org/abs/2612.07869"
+      "text": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
+      "url": "https://arxiv.org/abs/2612.10360"
     }
   ],
-  "lastUpdated": "2026-12-08T06:37:30Z"
+  "lastUpdated": "2026-12-08T09:35:12Z"
 }
