@@ -1,34 +1,34 @@
 {
   "mainHeadline": {
-    "text": "Systematizing Humanity's Search for Meaning: A Control-Theoretic Alignment Scaffold",
-    "url": "https://www.lesswrong.com/posts/mSJDupbp9qEYPQjbG/systematizing-humanity-s-search-for-meaning-a-control"
+    "text": "The LLM Scaffolding Fallacy",
+    "url": "https://www.lesswrong.com/posts/MBroz4pYGqhkmLq4s/the-llm-scaffolding-fallacy"
   },
   "topStories": [
     {
+      "text": "AI Research Into Cryptography Is Paused",
+      "url": "https://www.lesswrong.com/posts/mYJggRH4Cqic8vMZL/ai-research-into-cryptography-is-paused"
+    },
+    {
+      "text": "The Assistant Axis Is Mostly a Register Axis",
+      "url": "https://www.lesswrong.com/posts/xyTDrFEjMsajvjf9D/the-assistant-axis-is-mostly-a-register-axis"
+    },
+    {
       "text": "Open Co-Audit",
       "url": "https://www.lesswrong.com/posts/yvLqD5BrxhwZ473gQ/open-co-audit"
-    },
-    {
-      "text": "Beneficial Trait RL",
-      "url": "https://www.lesswrong.com/posts/7onpLGtsZnyXbBjGB/beneficial-trait-rl"
-    },
-    {
-      "text": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
-      "url": "https://arxiv.org/abs/2612.07862"
     }
   ],
   "leftColumn": [
     {
-      "text": "Non-AI content still does fine on LessWrong!",
-      "url": "https://www.lesswrong.com/posts/gNFQHXCwgH5sjymej/non-ai-content-still-does-fine-on-lesswrong"
+      "text": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+      "url": "https://arxiv.org/abs/2612.07862"
     },
     {
-      "text": "Center on Long-Term Risk: Review of 2026 \u0026 Plans for 2027",
-      "url": "https://www.lesswrong.com/posts/kAkNfvQnv95Hkf49X/center-on-long-term-risk-review-of-2026-and-plans-for-2027"
+      "text": "Machine Gods",
+      "url": "https://www.lesswrong.com/posts/RyfpCGkawZMHW588q/machine-gods"
     },
     {
-      "text": "NVIDIA, MICROSOFT, AND OPENAI TEAM UP TO CONNECT AI AGENTS",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+      "text": "Anthropic’s Amodei backs an AI pause, but only if China joins",
+      "url": "https://dailyai.com/2026/12/anthropics-amodei-backs-an-ai-pause-but-only-if-china-joins/"
     },
     {
       "text": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
@@ -43,38 +43,34 @@
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+      "text": "DailyAI Briefing: OpenAI’s ad boom is built on one day, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openais-ad-boom-is-built-on-one-day-plus-4-more/"
     },
     {
-      "text": "JOIN GOOGLE AND KAGGLE’S NEW AI EVALUATION INTENSIVE",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+      "text": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
+      "url": "https://arxiv.org/abs/2612.07194"
     }
   ],
   "centerColumn": [
     {
-      "text": "ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible",
-      "url": "https://arxiv.org/abs/2609.39933"
+      "text": "Representing Uncertainty in Stochastic Programming Using SPNs",
+      "url": "https://arxiv.org/abs/2612.07687"
     },
     {
-      "text": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
-      "url": "https://arxiv.org/abs/2612.02421"
+      "text": "Beyond Synthetic Priors: Context-Aware Learning Curve Extrapolation for Data Collection",
+      "url": "https://arxiv.org/abs/2612.07730"
+    },
+    {
+      "text": "Manifold-Weighted Neural Networks",
+      "url": "https://arxiv.org/abs/2612.07950"
     },
     {
       "text": "Rethinking Text-First Pretraining for Audio Language Models",
       "url": "https://arxiv.org/abs/2612.06721"
     },
     {
-      "text": "Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs",
-      "url": "https://arxiv.org/abs/2612.02370"
-    },
-    {
-      "text": "SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems",
-      "url": "https://arxiv.org/abs/2612.01625"
-    },
-    {
-      "text": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
-      "url": "https://arxiv.org/abs/2612.06575"
+      "text": "Why Do Audio Deepfake Detectors Fail Out-of-Distribution? A Mechanistic Analysis Across Languages and Generators",
+      "url": "https://arxiv.org/abs/2612.06349"
     },
     {
       "text": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
@@ -83,9 +79,25 @@
     {
       "text": "Catch Unauthorized Identity Synthesis Anywhere: Non-Intrusive Watermarking for Traceability of Reference Identity in AI-Generated Portraits",
       "url": "https://arxiv.org/abs/2612.06762"
+    },
+    {
+      "text": "The Metanym Game: An LLM Benchmark Without Ground Truth That Rises With the Models It Measures",
+      "url": "https://arxiv.org/abs/2606.21008"
     }
   ],
   "rightColumn": [
+    {
+      "text": "Revisiting Doob's Lagrangian for Underdamped Langevin Dynamics",
+      "url": "https://arxiv.org/abs/2612.06495"
+    },
+    {
+      "text": "Lethe: A Physics-Initialized State-Space Policy for Closed-Loop Propofol Anesthesia",
+      "url": "https://arxiv.org/abs/2612.07308"
+    },
+    {
+      "text": "FieldProbe: Evidence-Grounded Composition of Hidden Force Fields in World Models",
+      "url": "https://arxiv.org/abs/2612.07343"
+    },
     {
       "text": "EMBEDDING METAGENOMES VIA PARAMETER-EFFICIENT FINE-TUNING",
       "url": "https://arxiv.org/abs/2612.07352"
@@ -99,25 +111,13 @@
       "url": "https://arxiv.org/abs/2612.07358"
     },
     {
-      "text": "SpatialCell-JEPA: do pathology foundation-model cell embeddings already encode neighborhood context?",
-      "url": "https://arxiv.org/abs/2612.06501"
-    },
-    {
-      "text": "Revisiting Doob's Lagrangian for Underdamped Langevin Dynamics",
-      "url": "https://arxiv.org/abs/2612.06495"
-    },
-    {
-      "text": "Does a Learned Divider Pay? An Audit of Neural Divide-and-Conquer for Large-Scale Combinatorial Optimisation",
-      "url": "https://arxiv.org/abs/2612.07425"
+      "text": "Tokenization Renormalization Group",
+      "url": "https://arxiv.org/abs/2612.07659"
     },
     {
       "text": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
       "url": "https://arxiv.org/abs/2612.07676"
-    },
-    {
-      "text": "EventGate: Event-Triggered Refresh Scheduling for Live Counter-Strike Round-Win Probability Displays",
-      "url": "https://arxiv.org/abs/2612.07298"
     }
   ],
-  "lastUpdated": "2026-12-07T21:36:25Z"
+  "lastUpdated": "2026-12-08T00:45:48Z"
 }
