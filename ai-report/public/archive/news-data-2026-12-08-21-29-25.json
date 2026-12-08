@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "There Is No Consensus Intro to AI Safety Reading List",
+    "url": "https://www.lesswrong.com/posts/vJ3ohbbGSvGsAGT2J/there-is-no-consensus-intro-to-ai-safety-reading-list"
+  },
+  "topStories": [
+    {
+      "text": "The Subtle Art of Just Doing The Damn Thing",
+      "url": "https://www.lesswrong.com/posts/ZiertLYRGzyhgCPcX/the-subtle-art-of-just-doing-the-damn-thing"
+    },
+    {
+      "text": "How to one-shot language unlearning",
+      "url": "https://www.lesswrong.com/posts/Rff49ZcDsSFsf8JXP/how-to-one-shot-language-unlearning"
+    },
+    {
+      "text": "OPENAI SAYS TUMBLER RIDGE SHOOTING SUSPECT TURNED TO GROK",
+      "url": "https://dailyai.com/2026/12/openai-says-tumbler-ridge-shooting-suspect-turned-to-grok/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Fighting Fire with Fire: On the Feasibility of Protecting Exercises Against AI Cheating",
+      "url": "https://arxiv.org/abs/2608.01112"
+    },
+    {
+      "text": "MILLENNIUM EXPANDS ACCESS TO OPENAI MODELS AND EXPERTISE",
+      "url": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/"
+    },
+    {
+      "text": "JAILBREAKING LLMS VIA CALIBRATION",
+      "url": "https://arxiv.org/abs/2602.00619"
+    },
+    {
+      "text": "JAILBREAKING ROBOT CODING AGENTS VIA SEQUENTIAL DECOMPOSITION ATTACKS",
+      "url": "https://arxiv.org/abs/2612.08233"
+    },
+    {
+      "text": "UNGUIDED AUTOMATIC JAILBREAKING",
+      "url": "https://arxiv.org/abs/2612.11264"
+    },
+    {
+      "text": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+    },
+    {
+      "text": "Plan G: Avoiding Permanent Techno Feudalism",
+      "url": "https://www.lesswrong.com/posts/euzKbuhxtqNhi57LY/plan-g-avoiding-permanent-techno-feudalism"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Folio: Retractable Nogoods and Shared Lemmas for Multi-Branch LLM Reasoning",
+      "url": "https://arxiv.org/abs/2612.10848"
+    },
+    {
+      "text": "PLAN: Parallel Liquid-Inspired Approximation Network for Efficient Representation Learning in Flexible Job Shop Scheduling",
+      "url": "https://arxiv.org/abs/2608.03041"
+    },
+    {
+      "text": "CascadeLedger: Counterfactual Auditing of Information and Resource Integrity in LLM Cascades",
+      "url": "https://arxiv.org/abs/2610.20668"
+    },
+    {
+      "text": "Commit Then Explore: Early Answer Decodability and Reduced Late-Chain Causal Influence in Reasoning Models",
+      "url": "https://arxiv.org/abs/2612.09047"
+    },
+    {
+      "text": "MoE-DeepMONet: A mixture-of-experts deep operator network for multi-operator learning of partial differential equations with conformalized uncertainty quantification",
+      "url": "https://arxiv.org/abs/2612.10672"
+    },
+    {
+      "text": "Inspiration Sliders: Exploring Inspiration with Training-Free Image Editing",
+      "url": "https://arxiv.org/abs/2612.11002"
+    },
+    {
+      "text": "Data-Constrained Language Model Pretraining: Improved Regularization and Scaling Laws",
+      "url": "https://arxiv.org/abs/2606.06888"
+    },
+    {
+      "text": "TLA+-Bench: An Execution-Grounded Benchmark and Dataset for Natural-Language to TLA Specification Generation",
+      "url": "https://arxiv.org/abs/2607.23425"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Spectral Re-Basin for Aligning Neural Weights",
+      "url": "https://arxiv.org/abs/2612.10330"
+    },
+    {
+      "text": "Generator Disagreement Acquisition for Sample-Efficient Molecular Discovery",
+      "url": "https://arxiv.org/abs/2612.10352"
+    },
+    {
+      "text": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
+      "url": "https://arxiv.org/abs/2612.10360"
+    },
+    {
+      "text": "RELACE: retrospective likelihood-based action credit estimation for long-horizon language agents",
+      "url": "https://arxiv.org/abs/2610.07349"
+    },
+    {
+      "text": "Compact Second-Scale Vital-Sign Forecasting via Persistence-Anchored Residual Learning",
+      "url": "https://arxiv.org/abs/2612.10393"
+    },
+    {
+      "text": "Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
+      "url": "https://arxiv.org/abs/2609.33066"
+    },
+    {
+      "text": "The Missing Certificate: Sparse Sinkhorn for Semi-Relaxed Optimal Transport",
+      "url": "https://arxiv.org/abs/2612.10410"
+    },
+    {
+      "text": "Tolerance-Aware Reservoir Property Prediction from Wireline Logs: Representation Complementarity, Decision Sensitivity, and Offline Transfer",
+      "url": "https://arxiv.org/abs/2612.10411"
+    }
+  ],
+  "lastUpdated": "2026-12-08T21:29:25Z"
+}
