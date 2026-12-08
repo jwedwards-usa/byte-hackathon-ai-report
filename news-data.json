@@ -5,12 +5,12 @@
   },
   "topStories": [
     {
-      "text": "China AI Safety Regulation Monthly Monitor, Issue 2 (October 2026)",
-      "url": "https://www.lesswrong.com/posts/DxBm3G6iyzg5gaTLW/china-ai-safety-regulation-monthly-monitor-issue-2-october-1"
-    },
-    {
       "text": "Fighting Fire with Fire: On the Feasibility of Protecting Exercises Against AI Cheating",
       "url": "https://arxiv.org/abs/2608.01112"
+    },
+    {
+      "text": "MILLENNIUM EXPANDS ACCESS TO OPENAI MODELS AND EXPERTISE",
+      "url": "https://openai.com/index/millennium-expands-openai-access"
     },
     {
       "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
@@ -19,81 +19,73 @@
   ],
   "leftColumn": [
     {
-      "text": "OpenAI’s chief scientist wants a ‘stopping point’ for AI",
-      "url": "https://dailyai.com/2026/12/openais-chief-scientist-wants-a-stopping-point-for-ai/"
+      "text": "Which recent Pride and Prejudice Variations are AI written according to Pangram?",
+      "url": "https://www.lesswrong.com/posts/rYexoPrWMFdPiE55W/which-recent-pride-and-prejudice-variations-are-ai-written"
     },
     {
       "text": "JAILBREAKING LLMS VIA CALIBRATION",
       "url": "https://arxiv.org/abs/2602.00619"
     },
     {
-      "text": "UNGUIDED AUTOMATIC JAILBREAKING",
-      "url": "https://arxiv.org/abs/2612.11264"
-    },
-    {
       "text": "JAILBREAKING ROBOT CODING AGENTS VIA SEQUENTIAL DECOMPOSITION ATTACKS",
       "url": "https://arxiv.org/abs/2612.08233"
     },
     {
-      "text": "On blue",
-      "url": "https://www.lesswrong.com/posts/kegZdYeJvivn78cEc/on-blue"
+      "text": "UNGUIDED AUTOMATIC JAILBREAKING",
+      "url": "https://arxiv.org/abs/2612.11264"
     },
     {
-      "text": "Training-Free Progressive LLM Quantization via Gaussian-Motivated Residual-Sign Refinement",
-      "url": "https://arxiv.org/abs/2611.31089"
+      "text": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
     },
     {
-      "text": "Towards Monte Carlo Uncertainty in One Forward Pass: Calibrated Variance Propagation for Bayesian Deep Learning",
-      "url": "https://arxiv.org/abs/2606.16214"
+      "text": "Aligning LLMs with Strategic Human Feedback: Truthful Aggregation without Monetary Incentives",
+      "url": "https://arxiv.org/abs/2612.10364"
     },
     {
       "text": "Recall Without Discrimination: Multi-Agent LLM Vulnerability Detectors on Paired Code",
       "url": "https://arxiv.org/abs/2602.17875"
+    },
+    {
+      "text": "Training-Free Progressive LLM Quantization via Gaussian-Motivated Residual-Sign Refinement",
+      "url": "https://arxiv.org/abs/2611.31089"
     }
   ],
   "centerColumn": [
     {
-      "text": "Saidzoda-Tajik-MarbleNet-VAD: A Voice Activity Detector with 89.2K Parameters for Tajik Read Speech",
-      "url": "https://arxiv.org/abs/2612.08287"
-    },
-    {
-      "text": "Detection Is Not Protection: What Public Audits Certify After LLM Reranking",
-      "url": "https://arxiv.org/abs/2612.11532"
-    },
-    {
-      "text": "Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining",
-      "url": "https://arxiv.org/abs/2612.11626"
-    },
-    {
-      "text": "KQE-FM: a training-free quantum foundation model for reproducible single-cell discovery",
-      "url": "https://arxiv.org/abs/2612.08567"
-    },
-    {
-      "text": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
-      "url": "https://arxiv.org/abs/2612.11681"
+      "text": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight",
+      "url": "https://arxiv.org/abs/2612.09314"
     },
     {
       "text": "Theoretical Grounds for Popularity Bias in Two-Tower Models Trained with Cosine-Based Loss",
       "url": "https://arxiv.org/abs/2612.08068"
     },
     {
-      "text": "MANAS-2: Constrained Reconstruction for EEG Foundation Models",
-      "url": "https://arxiv.org/abs/2609.13717"
+      "text": "Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition",
+      "url": "https://arxiv.org/abs/2612.09349"
     },
     {
       "text": "Can AI Reduce Risk in Anticipatory Medium-Term Quantitative Trading?",
       "url": "https://arxiv.org/abs/2612.08107"
+    },
+    {
+      "text": "Locating Visual Information in Hybrid Linear-Attention Vision-Language Models: Training-Free Interventions on the KV Cache, Recurrent State and Convolution Cache",
+      "url": "https://arxiv.org/abs/2612.08134"
+    },
+    {
+      "text": "Who Said What to Whom? Recovering Conversation Structure in Videos via Audiovisual and Language Grounding",
+      "url": "https://arxiv.org/abs/2612.10461"
+    },
+    {
+      "text": "Learning the robust optimum: a single-loop Bayesian framework for multidisciplinary design optimization under uncertainty",
+      "url": "https://arxiv.org/abs/2612.08453"
+    },
+    {
+      "text": "The statistics of an abstaining seizure advisory system: chance levels and a Monte Carlo test for false reassurance",
+      "url": "https://arxiv.org/abs/2612.08439"
     }
   ],
   "rightColumn": [
-    {
-      "text": "Automating Low-Code RAG Agent Service Operations through Diagnosis and Improvement Guidance",
-      "url": "https://arxiv.org/abs/2612.08102"
-    },
-    {
-      "text": "Many Decisions, One Interface: Evaluating and Adapting Multimodal Decision Models for Industrial Classification",
-      "url": "https://arxiv.org/abs/2612.08250"
-    },
     {
       "text": "Teaching through Trajectories: Shaping Student Reasoning with On-Policy Distillation",
       "url": "https://arxiv.org/abs/2612.10449"
@@ -107,17 +99,25 @@
       "url": "https://arxiv.org/abs/2612.10475"
     },
     {
-      "text": "QCG: Calibrated Directed Geometry for Planning with Visual World Models",
-      "url": "https://arxiv.org/abs/2612.09709"
+      "text": "Past the Plateau: Offline Optimization of Already-Strong Prompts",
+      "url": "https://arxiv.org/abs/2612.09781"
     },
     {
       "text": "MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction",
       "url": "https://arxiv.org/abs/2612.10485"
     },
     {
-      "text": "Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis",
-      "url": "https://arxiv.org/abs/2612.09697"
+      "text": "WeLD: Label-Free Distillation of Weak-Form Estimators for Physical World Models",
+      "url": "https://arxiv.org/abs/2612.08407"
+    },
+    {
+      "text": "Fused Geospatial Embeddings for Compact Neural Representations: A Winning Solution to the Embed2Scale Challenge",
+      "url": "https://arxiv.org/abs/2612.10495"
+    },
+    {
+      "text": "Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation",
+      "url": "https://arxiv.org/abs/2612.10506"
     }
   ],
-  "lastUpdated": "2026-12-08T12:49:19Z"
+  "lastUpdated": "2026-12-08T15:26:15Z"
 }
