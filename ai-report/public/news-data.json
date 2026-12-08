@@ -1,123 +1,123 @@
 {
   "mainHeadline": {
-    "text": "AI Research Into Cryptography Is Paused",
-    "url": "https://www.lesswrong.com/posts/mYJggRH4Cqic8vMZL/ai-research-into-cryptography-is-paused"
+    "text": "The Missing Feedback Loop in AI Safety Research",
+    "url": "https://www.lesswrong.com/posts/j7FBW5aQ6mbpYat24/the-missing-feedback-loop-in-ai-safety-research"
   },
   "topStories": [
     {
-      "text": "The LLM Scaffolding Fallacy",
-      "url": "https://www.lesswrong.com/posts/MBroz4pYGqhkmLq4s/the-llm-scaffolding-fallacy"
+      "text": "China AI Safety Regulation Monthly Monitor, Issue 2 (October 2026)",
+      "url": "https://www.lesswrong.com/posts/DxBm3G6iyzg5gaTLW/china-ai-safety-regulation-monthly-monitor-issue-2-october-1"
+    },
+    {
+      "text": "What's in it for me?",
+      "url": "https://www.lesswrong.com/posts/JoQiresvxr8HYeetY/what-s-in-it-for-me"
     },
     {
       "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
       "url": "https://simonwillison.net/2026/Dec/7/llm/"
-    },
-    {
-      "text": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
-      "url": "https://arxiv.org/abs/2612.07862"
     }
   ],
   "leftColumn": [
     {
-      "text": "Machine Gods",
-      "url": "https://www.lesswrong.com/posts/RyfpCGkawZMHW588q/machine-gods"
+      "text": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
+      "url": "https://arxiv.org/abs/2612.07194"
     },
     {
-      "text": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
+      "text": "Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations",
+      "url": "https://arxiv.org/abs/2611.08269"
     },
     {
-      "text": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+      "text": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
+      "url": "https://arxiv.org/abs/2612.06930"
     },
     {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
+      "text": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+      "url": "https://arxiv.org/abs/2611.37500"
     },
     {
-      "text": "Sky Above Sky",
-      "url": "https://www.lesswrong.com/posts/XjNCWDeQEwDTaWxk2/sky-above-sky"
+      "text": "Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards",
+      "url": "https://arxiv.org/abs/2607.10474"
     },
     {
-      "text": "The Assistant Axis Is Mostly a Register Axis",
-      "url": "https://www.lesswrong.com/posts/xyTDrFEjMsajvjf9D/the-assistant-axis-is-mostly-a-register-axis"
+      "text": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+      "url": "https://arxiv.org/abs/2612.06726"
     },
     {
-      "text": "Open Co-Audit",
-      "url": "https://www.lesswrong.com/posts/yvLqD5BrxhwZ473gQ/open-co-audit"
+      "text": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "url": "https://arxiv.org/abs/2612.07307"
     },
     {
-      "text": "DailyAI Briefing: OpenAI’s ad boom is built on one day, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-openais-ad-boom-is-built-on-one-day-plus-4-more/"
+      "text": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+      "url": "https://arxiv.org/abs/2612.07094"
     }
   ],
   "centerColumn": [
     {
-      "text": "From Exploits to Guidelines: What LLMs Can and Cannot Automate in IoT Threat Intelligence",
-      "url": "https://arxiv.org/abs/2612.07019"
-    },
-    {
-      "text": "Manifold-Weighted Neural Networks",
-      "url": "https://arxiv.org/abs/2612.07950"
-    },
-    {
-      "text": "From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies",
-      "url": "https://arxiv.org/abs/2612.07000"
-    },
-    {
-      "text": "Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety",
-      "url": "https://arxiv.org/abs/2612.06981"
-    },
-    {
-      "text": "Why Do Audio Deepfake Detectors Fail Out-of-Distribution? A Mechanistic Analysis Across Languages and Generators",
-      "url": "https://arxiv.org/abs/2612.06349"
-    },
-    {
-      "text": "Catch Unauthorized Identity Synthesis Anywhere: Non-Intrusive Watermarking for Traceability of Reference Identity in AI-Generated Portraits",
-      "url": "https://arxiv.org/abs/2612.06762"
-    },
-    {
-      "text": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
-      "url": "https://arxiv.org/abs/2612.06757"
-    },
-    {
       "text": "AI agents in the wild spontaneously develop shared vocabularies",
       "url": "https://arxiv.org/abs/2612.06544"
+    },
+    {
+      "text": "Same Diagnosis, Different Evidence Maps: A \"Rashomon Effect\" in Clinical Evidence Appraisal",
+      "url": "https://arxiv.org/abs/2612.06563"
+    },
+    {
+      "text": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06827"
+    },
+    {
+      "text": "MiniCorp: The Last Mile to an AI Agent Corporation",
+      "url": "https://arxiv.org/abs/2610.05912"
+    },
+    {
+      "text": "ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.06768"
+    },
+    {
+      "text": "ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible",
+      "url": "https://arxiv.org/abs/2609.39933"
+    },
+    {
+      "text": "DKnown-Jev-2: Article-Level Answer-Evidence Classification and Efficient Inference with a Pre-trained Language Model",
+      "url": "https://arxiv.org/abs/2611.31056"
+    },
+    {
+      "text": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+      "url": "https://arxiv.org/abs/2611.36857"
     }
   ],
   "rightColumn": [
     {
-      "text": "Overcoming State Inertia in Full-Duplex Spoken Language Models via Activation Steering",
-      "url": "https://arxiv.org/abs/2606.11386"
+      "text": "Approximate Speculative Decoding",
+      "url": "https://arxiv.org/abs/2608.03447"
     },
     {
-      "text": "How Scaling VLMs Trades Cognitive Biases",
-      "url": "https://arxiv.org/abs/2507.03123"
+      "text": "ECG-RSI: Recursive Self-Improvement through Targeted Electrocardiogram Waveform Evolution",
+      "url": "https://arxiv.org/abs/2610.17718"
     },
     {
-      "text": "Rethinking Patient Education as Multi-turn Multi-modal Interaction",
-      "url": "https://arxiv.org/abs/2604.14656"
+      "text": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+      "url": "https://arxiv.org/abs/2612.07894"
     },
     {
-      "text": "Value-Aware Stochastic KV Cache Eviction for Reasoning Models",
-      "url": "https://arxiv.org/abs/2606.03928"
+      "text": "PriVisE-Bench: Benchmarking Human-Grounded Contextual Privacy Reasoning of Vision Language Models over Whole-Scene Images",
+      "url": "https://arxiv.org/abs/2612.06516"
     },
     {
-      "text": "Slaying the Hydra: Interaction-Aware Circuit Discovery in Language Models",
-      "url": "https://arxiv.org/abs/2610.04017"
+      "text": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+      "url": "https://arxiv.org/abs/2612.06331"
     },
     {
-      "text": "Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation",
-      "url": "https://arxiv.org/abs/2612.07023"
+      "text": "ReA-Bench: Benchmarking Responsible Agent Auditing",
+      "url": "https://arxiv.org/abs/2611.16493"
     },
     {
-      "text": "Faster Mask-Aware Label Assignment for YOLO Instance Segmentation without Changing a Single Bit",
-      "url": "https://arxiv.org/abs/2612.06804"
+      "text": "Classical Energies Learn to Reason 1,000x Faster than Looped Models",
+      "url": "https://arxiv.org/abs/2611.17309"
     },
     {
-      "text": "Neuro-Simulator: first principle modeling for city crowds",
-      "url": "https://arxiv.org/abs/2612.07028"
+      "text": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+      "url": "https://arxiv.org/abs/2612.07869"
     }
   ],
-  "lastUpdated": "2026-12-08T03:36:17Z"
+  "lastUpdated": "2026-12-08T06:37:30Z"
 }
