@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "The Missing Feedback Loop in AI Safety Research",
+    "url": "https://www.lesswrong.com/posts/j7FBW5aQ6mbpYat24/the-missing-feedback-loop-in-ai-safety-research"
+  },
+  "topStories": [
+    {
+      "text": "China AI Safety Regulation Monthly Monitor, Issue 2 (October 2026)",
+      "url": "https://www.lesswrong.com/posts/DxBm3G6iyzg5gaTLW/china-ai-safety-regulation-monthly-monitor-issue-2-october-1"
+    },
+    {
+      "text": "Fighting Fire with Fire: On the Feasibility of Protecting Exercises Against AI Cheating",
+      "url": "https://arxiv.org/abs/2608.01112"
+    },
+    {
+      "text": "JAILBREAKING LLMS VIA CALIBRATION",
+      "url": "https://arxiv.org/abs/2602.00619"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "JAILBREAKING ROBOT CODING AGENTS VIA SEQUENTIAL DECOMPOSITION ATTACKS",
+      "url": "https://arxiv.org/abs/2612.08233"
+    },
+    {
+      "text": "UNGUIDED AUTOMATIC JAILBREAKING",
+      "url": "https://arxiv.org/abs/2612.11264"
+    },
+    {
+      "text": "Training-Free Progressive LLM Quantization via Gaussian-Motivated Residual-Sign Refinement",
+      "url": "https://arxiv.org/abs/2611.31089"
+    },
+    {
+      "text": "Towards Monte Carlo Uncertainty in One Forward Pass: Calibrated Variance Propagation for Bayesian Deep Learning",
+      "url": "https://arxiv.org/abs/2606.16214"
+    },
+    {
+      "text": "Aligning LLMs with Strategic Human Feedback: Truthful Aggregation without Monetary Incentives",
+      "url": "https://arxiv.org/abs/2612.10364"
+    },
+    {
+      "text": "Recall Without Discrimination: Multi-Agent LLM Vulnerability Detectors on Paired Code",
+      "url": "https://arxiv.org/abs/2602.17875"
+    },
+    {
+      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/"
+    },
+    {
+      "text": "OpenAI’s chief scientist wants a ‘stopping point’ for AI",
+      "url": "https://dailyai.com/2026/12/openais-chief-scientist-wants-a-stopping-point-for-ai/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Addressing Signal Collapse in One-shot Pruned Vision Models",
+      "url": "https://arxiv.org/abs/2502.15790"
+    },
+    {
+      "text": "Local Repair and Downstream Reliability in Medical VLMs: A Controlled Study",
+      "url": "https://arxiv.org/abs/2612.09363"
+    },
+    {
+      "text": "Reproducer Synthesis for AI-Reported Bugs in the Linux Kernel",
+      "url": "https://arxiv.org/abs/2611.34142"
+    },
+    {
+      "text": "A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt",
+      "url": "https://arxiv.org/abs/2612.05667"
+    },
+    {
+      "text": "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
+      "url": "https://arxiv.org/abs/2612.08350"
+    },
+    {
+      "text": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
+      "url": "https://arxiv.org/abs/2612.10515"
+    },
+    {
+      "text": "Rescene-ESM: an Earth system model built around a frozen AI weather model",
+      "url": "https://arxiv.org/abs/2611.11066"
+    },
+    {
+      "text": "How Much of a Retrieval Gain Is Noise?",
+      "url": "https://arxiv.org/abs/2612.10224"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.10249"
+    },
+    {
+      "text": "Phase-Associative Memory: Sequence Modeling in Complex Hilbert Space",
+      "url": "https://arxiv.org/abs/2604.05030"
+    },
+    {
+      "text": "UniSAFE: A Comprehensive Benchmark for Safety Evaluation of Unified Multimodal Models",
+      "url": "https://arxiv.org/abs/2603.17476"
+    },
+    {
+      "text": "SpaceEval: A Multi-Sport Python Framework for Spatial Evaluation in Invasion Sports",
+      "url": "https://arxiv.org/abs/2603.06585"
+    },
+    {
+      "text": "Are Hypergraph Benchmarks Truly Higher Order? An Information Theoretic Evaluation",
+      "url": "https://arxiv.org/abs/2612.10327"
+    },
+    {
+      "text": "Spectral Re-Basin for Aligning Neural Weights",
+      "url": "https://arxiv.org/abs/2612.10330"
+    },
+    {
+      "text": "Generator Disagreement Acquisition for Sample-Efficient Molecular Discovery",
+      "url": "https://arxiv.org/abs/2612.10352"
+    },
+    {
+      "text": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
+      "url": "https://arxiv.org/abs/2612.10360"
+    }
+  ],
+  "lastUpdated": "2026-12-08T09:35:12Z"
+}
