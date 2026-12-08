@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "AI Research Into Cryptography Is Paused",
+    "url": "https://www.lesswrong.com/posts/mYJggRH4Cqic8vMZL/ai-research-into-cryptography-is-paused"
+  },
+  "topStories": [
+    {
+      "text": "The LLM Scaffolding Fallacy",
+      "url": "https://www.lesswrong.com/posts/MBroz4pYGqhkmLq4s/the-llm-scaffolding-fallacy"
+    },
+    {
+      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/"
+    },
+    {
+      "text": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+      "url": "https://arxiv.org/abs/2612.07862"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Machine Gods",
+      "url": "https://www.lesswrong.com/posts/RyfpCGkawZMHW588q/machine-gods"
+    },
+    {
+      "text": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
+    },
+    {
+      "text": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Sky Above Sky",
+      "url": "https://www.lesswrong.com/posts/XjNCWDeQEwDTaWxk2/sky-above-sky"
+    },
+    {
+      "text": "The Assistant Axis Is Mostly a Register Axis",
+      "url": "https://www.lesswrong.com/posts/xyTDrFEjMsajvjf9D/the-assistant-axis-is-mostly-a-register-axis"
+    },
+    {
+      "text": "Open Co-Audit",
+      "url": "https://www.lesswrong.com/posts/yvLqD5BrxhwZ473gQ/open-co-audit"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI’s ad boom is built on one day, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openais-ad-boom-is-built-on-one-day-plus-4-more/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "From Exploits to Guidelines: What LLMs Can and Cannot Automate in IoT Threat Intelligence",
+      "url": "https://arxiv.org/abs/2612.07019"
+    },
+    {
+      "text": "Manifold-Weighted Neural Networks",
+      "url": "https://arxiv.org/abs/2612.07950"
+    },
+    {
+      "text": "From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies",
+      "url": "https://arxiv.org/abs/2612.07000"
+    },
+    {
+      "text": "Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety",
+      "url": "https://arxiv.org/abs/2612.06981"
+    },
+    {
+      "text": "Why Do Audio Deepfake Detectors Fail Out-of-Distribution? A Mechanistic Analysis Across Languages and Generators",
+      "url": "https://arxiv.org/abs/2612.06349"
+    },
+    {
+      "text": "Catch Unauthorized Identity Synthesis Anywhere: Non-Intrusive Watermarking for Traceability of Reference Identity in AI-Generated Portraits",
+      "url": "https://arxiv.org/abs/2612.06762"
+    },
+    {
+      "text": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
+      "url": "https://arxiv.org/abs/2612.06757"
+    },
+    {
+      "text": "AI agents in the wild spontaneously develop shared vocabularies",
+      "url": "https://arxiv.org/abs/2612.06544"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Overcoming State Inertia in Full-Duplex Spoken Language Models via Activation Steering",
+      "url": "https://arxiv.org/abs/2606.11386"
+    },
+    {
+      "text": "How Scaling VLMs Trades Cognitive Biases",
+      "url": "https://arxiv.org/abs/2507.03123"
+    },
+    {
+      "text": "Rethinking Patient Education as Multi-turn Multi-modal Interaction",
+      "url": "https://arxiv.org/abs/2604.14656"
+    },
+    {
+      "text": "Value-Aware Stochastic KV Cache Eviction for Reasoning Models",
+      "url": "https://arxiv.org/abs/2606.03928"
+    },
+    {
+      "text": "Slaying the Hydra: Interaction-Aware Circuit Discovery in Language Models",
+      "url": "https://arxiv.org/abs/2610.04017"
+    },
+    {
+      "text": "Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation",
+      "url": "https://arxiv.org/abs/2612.07023"
+    },
+    {
+      "text": "Faster Mask-Aware Label Assignment for YOLO Instance Segmentation without Changing a Single Bit",
+      "url": "https://arxiv.org/abs/2612.06804"
+    },
+    {
+      "text": "Neuro-Simulator: first principle modeling for city crowds",
+      "url": "https://arxiv.org/abs/2612.07028"
+    }
+  ],
+  "lastUpdated": "2026-12-08T03:36:17Z"
+}
