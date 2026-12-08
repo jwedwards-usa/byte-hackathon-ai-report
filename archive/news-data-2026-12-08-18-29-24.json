@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "How to one-shot language unlearning",
+    "url": "https://www.lesswrong.com/posts/Rff49ZcDsSFsf8JXP/how-to-one-shot-language-unlearning"
+  },
+  "topStories": [
+    {
+      "text": "OPENAI SAYS TUMBLER RIDGE SHOOTING SUSPECT TURNED TO GROK",
+      "url": "https://dailyai.com/2026/12/openai-says-tumbler-ridge-shooting-suspect-turned-to-grok/"
+    },
+    {
+      "text": "MILLENNIUM EXPANDS ACCESS TO OPENAI MODELS AND EXPERTISE",
+      "url": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+      "text": "Fighting Fire with Fire: On the Feasibility of Protecting Exercises Against AI Cheating",
+      "url": "https://arxiv.org/abs/2608.01112"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/"
+    },
+    {
+      "text": "The AI Safety Movement Should Not Go All In",
+      "url": "https://www.lesswrong.com/posts/3AG8eNi2Ff8myZ5S9/the-ai-safety-movement-should-not-go-all-in"
+    },
+    {
+      "text": "Which recent Pride and Prejudice Variations are AI written according to Pangram?",
+      "url": "https://www.lesswrong.com/posts/rYexoPrWMFdPiE55W/which-recent-pride-and-prejudice-variations-are-ai-written"
+    },
+    {
+      "text": "JAILBREAKING LLMS VIA CALIBRATION",
+      "url": "https://arxiv.org/abs/2602.00619"
+    },
+    {
+      "text": "UNGUIDED AUTOMATIC JAILBREAKING",
+      "url": "https://arxiv.org/abs/2612.11264"
+    },
+    {
+      "text": "JAILBREAKING ROBOT CODING AGENTS VIA SEQUENTIAL DECOMPOSITION ATTACKS",
+      "url": "https://arxiv.org/abs/2612.08233"
+    },
+    {
+      "text": "Contra Brown on Aligning the Swarm",
+      "url": "https://www.lesswrong.com/posts/56p74qCaYMjdPM5p5/contra-brown-on-aligning-the-swarm"
+    },
+    {
+      "text": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "FAER: Failure-Aware Auditing of Selection-to-Learning Validity in Offline Language-Model Replay",
+      "url": "https://arxiv.org/abs/2610.00385"
+    },
+    {
+      "text": "Accelerating Discrete Langevin Samplers via Continuous Intermediates",
+      "url": "https://arxiv.org/abs/2612.09123"
+    },
+    {
+      "text": "Enhancing Structural Fitness Evaluation Fidelity in LLM-driven Automated Heuristic Design via Affordable Parameter Optimization",
+      "url": "https://arxiv.org/abs/2612.11134"
+    },
+    {
+      "text": "Enforcing Hard Constraints with Soft Barriers: Safe Reinforcement Learning in Unknown Stochastic Environments",
+      "url": "https://arxiv.org/abs/2209.15090"
+    },
+    {
+      "text": "Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework",
+      "url": "https://arxiv.org/abs/2612.11138"
+    },
+    {
+      "text": "Emptying Input Columns at a Fixed Weight Count: A Pre-Specified Placebo Test in Pruned Transformer Encoders",
+      "url": "https://arxiv.org/abs/2612.09092"
+    },
+    {
+      "text": "Semiparametric Nonlinear Bipartite Graph Representation Learning with Provable Guarantees",
+      "url": "https://arxiv.org/abs/2003.01013"
+    },
+    {
+      "text": "Saidzoda-Tajik-MarbleNet-VAD: A Voice Activity Detector with 89.2K Parameters for Tajik Read Speech",
+      "url": "https://arxiv.org/abs/2612.08287"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+      "url": "https://arxiv.org/abs/2612.08720"
+    },
+    {
+      "text": "Toward Safe Autonomous Robotic Endovascular Interventions using World Models",
+      "url": "https://arxiv.org/abs/2604.20151"
+    },
+    {
+      "text": "Lightweight Cybersickness Detection based on User-Specific Eye and Head Tracking Data in Virtual Reality",
+      "url": "https://arxiv.org/abs/2604.17158"
+    },
+    {
+      "text": "Phase-Associative Memory: Sequence Modeling in Complex Hilbert Space",
+      "url": "https://arxiv.org/abs/2604.05030"
+    },
+    {
+      "text": "Downstream Transfer of Scaling in Molecular Language Models",
+      "url": "https://arxiv.org/abs/2612.10613"
+    },
+    {
+      "text": "Generative Modeling under Non-Monotone MAR Missingness via Approximate Wasserstein Gradient Flows",
+      "url": "https://arxiv.org/abs/2604.04567"
+    },
+    {
+      "text": "Solar Delta Attention: Channel-Grouped Decay Gates for Chunkwise Delta-Rule Linear Attention",
+      "url": "https://arxiv.org/abs/2612.08728"
+    },
+    {
+      "text": "Rewriting Your Own Draft: When and Why It Helps in Document-Level Translation",
+      "url": "https://arxiv.org/abs/2612.08864"
+    }
+  ],
+  "lastUpdated": "2026-12-08T18:29:24Z"
+}
