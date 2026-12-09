@@ -1,123 +1,123 @@
 {
   "mainHeadline": {
-    "text": "RTFB: California Bills AB 1 and SB 27",
-    "url": "https://www.lesswrong.com/posts/xeyGojtp65LQrxCiL/rtfb-california-bills-ab-1-and-sb-27"
+    "text": "Insight Is Compression: A Computational Account of Intuition and Insight",
+    "url": "https://www.lesswrong.com/posts/bSHaRZe8MTscZsoGa/insight-is-compression-a-computational-account-of-intuition"
   },
   "topStories": [
     {
-      "text": "MILLENNIUM EXPANDS ACCESS TO OPENAI MODELS AND EXPERTISE",
-      "url": "https://openai.com/index/millennium-expands-openai-access"
+      "text": "REVISING THE NIST TAXONOMY OF DEFENSES AGAINST PROMPT INJECTION AND JAILBREAKING: A SYSTEMATIC REVIEW",
+      "url": "https://arxiv.org/abs/2601.22240"
     },
     {
-      "text": "Fighting Fire with Fire: On the Feasibility of Protecting Exercises Against AI Cheating",
-      "url": "https://arxiv.org/abs/2608.01112"
+      "text": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826"
     },
     {
-      "text": "Should AI research be top secret? (I think it's probably a bad policy)",
-      "url": "https://www.lesswrong.com/posts/gAnhqd9CwqBhGaCbe/should-ai-research-be-top-secret-i-think-it-s-probably-a-bad"
+      "text": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+      "url": "https://arxiv.org/abs/2612.12564"
     }
   ],
   "leftColumn": [
     {
-      "text": "UNGUIDED AUTOMATIC JAILBREAKING",
-      "url": "https://arxiv.org/abs/2612.11264"
+      "text": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "url": "https://arxiv.org/abs/2612.11759"
     },
     {
-      "text": "JAILBREAKING LLMS VIA CALIBRATION",
-      "url": "https://arxiv.org/abs/2602.00619"
+      "text": "Can LLM Interviewers Hear What Is Not Said: A Benchmark and Human Interview Corpus for Deep Listening",
+      "url": "https://arxiv.org/abs/2612.12757"
     },
     {
-      "text": "JAILBREAKING ROBOT CODING AGENTS VIA SEQUENTIAL DECOMPOSITION ATTACKS",
-      "url": "https://arxiv.org/abs/2612.08233"
+      "text": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+      "url": "https://arxiv.org/abs/2611.38036"
     },
     {
-      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/"
+      "text": "Quality-Aware Fragile Watermarking for Tamper-Sensitive Verification of LLM Outputs",
+      "url": "https://arxiv.org/abs/2612.09855"
     },
     {
-      "text": "Pacing will look great in most worlds",
-      "url": "https://www.lesswrong.com/posts/3itc5JGXmkdMs9sBZ/pacing-will-look-great-in-most-worlds"
+      "text": "From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools",
+      "url": "https://arxiv.org/abs/2612.12444"
     },
     {
-      "text": "OPENAI SAYS TUMBLER RIDGE SHOOTING SUSPECT TURNED TO GROK",
-      "url": "https://dailyai.com/2026/12/openai-says-tumbler-ridge-shooting-suspect-turned-to-grok/"
+      "text": "Partial backpropagation for efficient neural network training and adaptation",
+      "url": "https://arxiv.org/abs/2612.11777"
     },
     {
-      "text": "Towards Monte Carlo Uncertainty in One Forward Pass: Calibrated Variance Propagation for Bayesian Deep Learning",
-      "url": "https://arxiv.org/abs/2606.16214"
+      "text": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+      "url": "https://arxiv.org/abs/2612.13614"
     },
     {
-      "text": "Aligning LLMs with Strategic Human Feedback: Truthful Aggregation without Monetary Incentives",
-      "url": "https://arxiv.org/abs/2612.10364"
+      "text": "RTFB: California Bills AB 1 and SB 27",
+      "url": "https://www.lesswrong.com/posts/xeyGojtp65LQrxCiL/rtfb-california-bills-ab-1-and-sb-27"
     }
   ],
   "centerColumn": [
     {
-      "text": "Enhancing Structural Fitness Evaluation Fidelity in LLM-driven Automated Heuristic Design via Affordable Parameter Optimization",
-      "url": "https://arxiv.org/abs/2612.11134"
+      "text": "Network Contention State Aware Dynamic Optimizer for Accelerator Collective Communication Libraries",
+      "url": "https://arxiv.org/abs/2611.10984"
     },
     {
-      "text": "TRACE: Continual Learning for Pretrained ECG Foundation Models",
-      "url": "https://arxiv.org/abs/2612.05106"
+      "text": "Stockmark-OCR: Failure-Driven Render-as-Annotation Synthesis with Verifiable Preference and Policy Optimization for Complex Japanese Documents",
+      "url": "https://arxiv.org/abs/2612.12515"
     },
     {
-      "text": "Locating Visual Information in Hybrid Linear-Attention Vision-Language Models: Training-Free Interventions on the KV Cache, Recurrent State and Convolution Cache",
-      "url": "https://arxiv.org/abs/2612.08134"
+      "text": "Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation",
+      "url": "https://arxiv.org/abs/2612.13137"
     },
     {
-      "text": "Poetics: A Unified Training Framework for Generative Patient Models",
-      "url": "https://arxiv.org/abs/2612.01795"
+      "text": "Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL",
+      "url": "https://arxiv.org/abs/2305.18258"
     },
     {
-      "text": "Why Looking Again Works: A Causal Audit of Training-Free Visual Tool Use",
-      "url": "https://arxiv.org/abs/2612.08138"
+      "text": "Picid: A Modular Evaluation Infrastructure for Reproducible PHM Across Tasks and Domains",
+      "url": "https://arxiv.org/abs/2605.28345"
     },
     {
-      "text": "Certifying Remaining AUC with Selective Verification",
-      "url": "https://arxiv.org/abs/2612.01729"
+      "text": "RoT-WAM: Refinement of Transitions for World-Action Models",
+      "url": "https://arxiv.org/abs/2612.11791"
     },
     {
-      "text": "Less Is More: Generating High-Impact Essay Feedback via Ranked LLM Revisions",
-      "url": "https://arxiv.org/abs/2612.11256"
+      "text": "A new strategy for model-free valid prediction of future insurance claims in supervised learning",
+      "url": "https://arxiv.org/abs/2601.21153"
     },
     {
-      "text": "FedIDEALS: Federated Inferred-Domain Expert Routing with Branch-Specific Adaptive Layer-Wise Scaling",
-      "url": "https://arxiv.org/abs/2612.09461"
+      "text": "DeepLINK-T: deep learning inference for time series data using knockoffs and LSTM with applications to metagenomic data",
+      "url": "https://arxiv.org/abs/2404.04317"
     }
   ],
   "rightColumn": [
     {
-      "text": "Toward Safe Autonomous Robotic Endovascular Interventions using World Models",
-      "url": "https://arxiv.org/abs/2604.20151"
+      "text": "Two-level preconditioning with Matrix-free NGOs",
+      "url": "https://arxiv.org/abs/2612.13032"
     },
     {
-      "text": "Lightweight Cybersickness Detection based on User-Specific Eye and Head Tracking Data in Virtual Reality",
-      "url": "https://arxiv.org/abs/2604.17158"
+      "text": "Route Choice as Generative Modeling: On the Equivalence and Generalization of Logit Route Choice via Generative Flow Networks",
+      "url": "https://arxiv.org/abs/2612.12346"
     },
     {
-      "text": "Phase-Associative Memory: Sequence Modeling in Complex Hilbert Space",
-      "url": "https://arxiv.org/abs/2604.05030"
+      "text": "MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces",
+      "url": "https://arxiv.org/abs/2611.37309"
     },
     {
-      "text": "Generative Modeling under Non-Monotone MAR Missingness via Approximate Wasserstein Gradient Flows",
-      "url": "https://arxiv.org/abs/2604.04567"
+      "text": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+      "url": "https://arxiv.org/abs/2612.11116"
     },
     {
-      "text": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
-      "url": "https://arxiv.org/abs/2612.10511"
+      "text": "YoJo: Low-Cost Verification and Correction of Road Map Attributes from Driving Video",
+      "url": "https://arxiv.org/abs/2612.13112"
     },
     {
-      "text": "Representing Text for Continuous Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.08555"
+      "text": "Noise Schedule Tuning for Flow Matching",
+      "url": "https://arxiv.org/abs/2612.13634"
     },
     {
-      "text": "VeriLing: A Linguistic Measurement Framework with a Formally Verified Core",
-      "url": "https://arxiv.org/abs/2612.08710"
+      "text": "Hypercomplex Operational Latent Spaces",
+      "url": "https://arxiv.org/abs/2612.12214"
     },
     {
-      "text": "CADS-Eval: A Quality Evaluation Framework for Chinese Ambient Digital Scribing",
-      "url": "https://arxiv.org/abs/2612.10545"
+      "text": "IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models",
+      "url": "https://arxiv.org/abs/2612.13160"
     }
   ],
-  "lastUpdated": "2026-12-09T03:40:29Z"
+  "lastUpdated": "2026-12-09T06:47:24Z"
 }
