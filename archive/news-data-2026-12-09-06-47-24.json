@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Insight Is Compression: A Computational Account of Intuition and Insight",
+    "url": "https://www.lesswrong.com/posts/bSHaRZe8MTscZsoGa/insight-is-compression-a-computational-account-of-intuition"
+  },
+  "topStories": [
+    {
+      "text": "REVISING THE NIST TAXONOMY OF DEFENSES AGAINST PROMPT INJECTION AND JAILBREAKING: A SYSTEMATIC REVIEW",
+      "url": "https://arxiv.org/abs/2601.22240"
+    },
+    {
+      "text": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826"
+    },
+    {
+      "text": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+      "url": "https://arxiv.org/abs/2612.12564"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "url": "https://arxiv.org/abs/2612.11759"
+    },
+    {
+      "text": "Can LLM Interviewers Hear What Is Not Said: A Benchmark and Human Interview Corpus for Deep Listening",
+      "url": "https://arxiv.org/abs/2612.12757"
+    },
+    {
+      "text": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+      "url": "https://arxiv.org/abs/2611.38036"
+    },
+    {
+      "text": "Quality-Aware Fragile Watermarking for Tamper-Sensitive Verification of LLM Outputs",
+      "url": "https://arxiv.org/abs/2612.09855"
+    },
+    {
+      "text": "From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools",
+      "url": "https://arxiv.org/abs/2612.12444"
+    },
+    {
+      "text": "Partial backpropagation for efficient neural network training and adaptation",
+      "url": "https://arxiv.org/abs/2612.11777"
+    },
+    {
+      "text": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+      "url": "https://arxiv.org/abs/2612.13614"
+    },
+    {
+      "text": "RTFB: California Bills AB 1 and SB 27",
+      "url": "https://www.lesswrong.com/posts/xeyGojtp65LQrxCiL/rtfb-california-bills-ab-1-and-sb-27"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Network Contention State Aware Dynamic Optimizer for Accelerator Collective Communication Libraries",
+      "url": "https://arxiv.org/abs/2611.10984"
+    },
+    {
+      "text": "Stockmark-OCR: Failure-Driven Render-as-Annotation Synthesis with Verifiable Preference and Policy Optimization for Complex Japanese Documents",
+      "url": "https://arxiv.org/abs/2612.12515"
+    },
+    {
+      "text": "Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation",
+      "url": "https://arxiv.org/abs/2612.13137"
+    },
+    {
+      "text": "Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL",
+      "url": "https://arxiv.org/abs/2305.18258"
+    },
+    {
+      "text": "Picid: A Modular Evaluation Infrastructure for Reproducible PHM Across Tasks and Domains",
+      "url": "https://arxiv.org/abs/2605.28345"
+    },
+    {
+      "text": "RoT-WAM: Refinement of Transitions for World-Action Models",
+      "url": "https://arxiv.org/abs/2612.11791"
+    },
+    {
+      "text": "A new strategy for model-free valid prediction of future insurance claims in supervised learning",
+      "url": "https://arxiv.org/abs/2601.21153"
+    },
+    {
+      "text": "DeepLINK-T: deep learning inference for time series data using knockoffs and LSTM with applications to metagenomic data",
+      "url": "https://arxiv.org/abs/2404.04317"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Two-level preconditioning with Matrix-free NGOs",
+      "url": "https://arxiv.org/abs/2612.13032"
+    },
+    {
+      "text": "Route Choice as Generative Modeling: On the Equivalence and Generalization of Logit Route Choice via Generative Flow Networks",
+      "url": "https://arxiv.org/abs/2612.12346"
+    },
+    {
+      "text": "MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces",
+      "url": "https://arxiv.org/abs/2611.37309"
+    },
+    {
+      "text": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+      "url": "https://arxiv.org/abs/2612.11116"
+    },
+    {
+      "text": "YoJo: Low-Cost Verification and Correction of Road Map Attributes from Driving Video",
+      "url": "https://arxiv.org/abs/2612.13112"
+    },
+    {
+      "text": "Noise Schedule Tuning for Flow Matching",
+      "url": "https://arxiv.org/abs/2612.13634"
+    },
+    {
+      "text": "Hypercomplex Operational Latent Spaces",
+      "url": "https://arxiv.org/abs/2612.12214"
+    },
+    {
+      "text": "IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models",
+      "url": "https://arxiv.org/abs/2612.13160"
+    }
+  ],
+  "lastUpdated": "2026-12-09T06:47:24Z"
+}
