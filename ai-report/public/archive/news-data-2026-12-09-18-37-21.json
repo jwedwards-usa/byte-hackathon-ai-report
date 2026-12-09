@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+    "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+    "image": {
+      "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1sLWMT31xYP5tNMIQjWrrC/45e3d92cfa65dfc3ca9ad8fc8c376222/Ivory_paper_backdrop_with_charcoal_rays.png?w=1200\u0026q=80",
+      "alt": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+      "width": 600,
+      "height": 400
+    }
+  },
+  "topStories": [
+    {
+      "text": "How Will AIs Respond to Moral Uncertainty?",
+      "url": "https://www.lesswrong.com/posts/rdJqNS5tAt55bY9Xy/how-will-ais-respond-to-moral-uncertainty"
+    },
+    {
+      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+    },
+    {
+      "text": "Exploring Perplexity and How to Pace the Frontier",
+      "url": "https://www.lesswrong.com/posts/DmhuPxLFGGuM2fkrZ/exploring-perplexity-and-how-to-pace-the-frontier"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "text": "What Is It Like to Be a Whirlpool?",
+      "url": "https://www.lesswrong.com/posts/XPsTFWZqzSj2G7emA/what-is-it-like-to-be-a-whirlpool-1"
+    },
+    {
+      "text": "REVISING THE NIST TAXONOMY OF DEFENSES AGAINST PROMPT INJECTION AND JAILBREAKING: A SYSTEMATIC REVIEW",
+      "url": "https://arxiv.org/abs/2601.22240"
+    },
+    {
+      "text": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826"
+    },
+    {
+      "text": "MILLENNIUM EXPANDS ACCESS TO OPENAI MODELS AND EXPERTISE",
+      "url": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/"
+    },
+    {
+      "text": "Alignment training via grafting avoids post-training erosion",
+      "url": "https://www.lesswrong.com/posts/ea43zomAe5zFCbsEN/alignment-training-via-grafting-avoids-post-training-erosion"
+    },
+    {
+      "text": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
+      "url": "https://arxiv.org/abs/2612.13502"
+    },
+    {
+      "text": "Open-ended and auditable chemical discovery with AI agents",
+      "url": "https://arxiv.org/abs/2612.13505"
+    },
+    {
+      "text": "Unknown-aware Dual-temperature Open-set Contrastive Graph Domain Adaptation",
+      "url": "https://arxiv.org/abs/2611.40711"
+    },
+    {
+      "text": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
+      "url": "https://arxiv.org/abs/2612.13513"
+    },
+    {
+      "text": "PatientLM: Controllable Patient Simulation for Interactive Medical Evaluation and Training",
+      "url": "https://arxiv.org/abs/2612.12583"
+    },
+    {
+      "text": "ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models",
+      "url": "https://arxiv.org/abs/2611.14035"
+    },
+    {
+      "text": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
+      "url": "https://arxiv.org/abs/2508.19308"
+    },
+    {
+      "text": "Micro-Perturb: An Automated Perturbation-Based Framework for Evaluating LLMs on Table-Text Weakness Detection",
+      "url": "https://arxiv.org/abs/2612.13188"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+      "url": "https://arxiv.org/abs/2612.12902"
+    },
+    {
+      "text": "Quantum Federated Learning Based on Bures--Uhlmann Geometry for Heterogeneous Noisy Clients",
+      "url": "https://arxiv.org/abs/2608.28379"
+    },
+    {
+      "text": "Not the Dimension, the Norm: What Matters in Gradient-Free Weight Perturbation of Language Models",
+      "url": "https://arxiv.org/abs/2608.01624"
+    },
+    {
+      "text": "SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking",
+      "url": "https://arxiv.org/abs/2612.12969"
+    },
+    {
+      "text": "Recall Before You Rank: Similarity-Guided Top-$K$ Reuse for Efficient Long-Context Attention",
+      "url": "https://arxiv.org/abs/2607.27692"
+    },
+    {
+      "text": "Twisted Schr\\\"odinger Bridge Matching",
+      "url": "https://arxiv.org/abs/2607.16987"
+    },
+    {
+      "text": "Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation",
+      "url": "https://arxiv.org/abs/2612.12990"
+    },
+    {
+      "text": "Optimization Dynamics Imprint Semantic Specificity in Contrastive Embedding Norms",
+      "url": "https://arxiv.org/abs/2606.30625"
+    }
+  ],
+  "lastUpdated": "2026-12-09T18:37:21Z"
+}
