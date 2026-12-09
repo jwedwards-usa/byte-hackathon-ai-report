@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "RTFB: California Bills AB 1 and SB 27",
+    "url": "https://www.lesswrong.com/posts/xeyGojtp65LQrxCiL/rtfb-california-bills-ab-1-and-sb-27"
+  },
+  "topStories": [
+    {
+      "text": "Fighting Fire with Fire: On the Feasibility of Protecting Exercises Against AI Cheating",
+      "url": "https://arxiv.org/abs/2608.01112"
+    },
+    {
+      "text": "MILLENNIUM EXPANDS ACCESS TO OPENAI MODELS AND EXPERTISE",
+      "url": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+      "text": "Should AI research be top secret? (I think it's probably a bad policy)",
+      "url": "https://www.lesswrong.com/posts/gAnhqd9CwqBhGaCbe/should-ai-research-be-top-secret-i-think-it-s-probably-a-bad"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+      "text": "JAILBREAKING LLMS VIA CALIBRATION",
+      "url": "https://arxiv.org/abs/2602.00619"
+    },
+    {
+      "text": "UNGUIDED AUTOMATIC JAILBREAKING",
+      "url": "https://arxiv.org/abs/2612.11264"
+    },
+    {
+      "text": "JAILBREAKING ROBOT CODING AGENTS VIA SEQUENTIAL DECOMPOSITION ATTACKS",
+      "url": "https://arxiv.org/abs/2612.08233"
+    },
+    {
+      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/"
+    },
+    {
+      "text": "The Subtle Art of Just Doing The Damn Thing",
+      "url": "https://www.lesswrong.com/posts/ZiertLYRGzyhgCPcX/the-subtle-art-of-just-doing-the-damn-thing"
+    },
+    {
+      "text": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+    },
+    {
+      "text": "OPENAI SAYS TUMBLER RIDGE SHOOTING SUSPECT TURNED TO GROK",
+      "url": "https://dailyai.com/2026/12/openai-says-tumbler-ridge-shooting-suspect-turned-to-grok/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Fixed-Key Typed Audit Programs for Reinterpretation-Resistant, Post-Seal Claim-Local Auditing of Sealed QA Tool-Agent Traces",
+      "url": "https://arxiv.org/abs/2610.00327"
+    },
+    {
+      "text": "Less Is More: Generating High-Impact Essay Feedback via Ranked LLM Revisions",
+      "url": "https://arxiv.org/abs/2612.11256"
+    },
+    {
+      "text": "Can AI Reduce Risk in Anticipatory Medium-Term Quantitative Trading?",
+      "url": "https://arxiv.org/abs/2612.08107"
+    },
+    {
+      "text": "Parallel Ledgers and Damaged Signs in a Digital Khipu Corpus: Detecting Inter-Museum Paired Khipus and Dark-Dye Breakage Bias Across 711 Records",
+      "url": "https://arxiv.org/abs/2612.08613"
+    },
+    {
+      "text": "The statistics of an abstaining seizure advisory system: chance levels and a Monte Carlo test for false reassurance",
+      "url": "https://arxiv.org/abs/2612.08439"
+    },
+    {
+      "text": "Train Without Orthogonalization, Infer With SVD: A Gradient Analysis of Rotation Representations",
+      "url": "https://arxiv.org/abs/2604.05414"
+    },
+    {
+      "text": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
+      "url": "https://arxiv.org/abs/2612.08402"
+    },
+    {
+      "text": "When keeping pace is not enough: An accounting framework for artificial intelligence catastrophic risk",
+      "url": "https://arxiv.org/abs/2612.08421"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Toward Safe Autonomous Robotic Endovascular Interventions using World Models",
+      "url": "https://arxiv.org/abs/2604.20151"
+    },
+    {
+      "text": "Lightweight Cybersickness Detection based on User-Specific Eye and Head Tracking Data in Virtual Reality",
+      "url": "https://arxiv.org/abs/2604.17158"
+    },
+    {
+      "text": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+      "url": "https://arxiv.org/abs/2612.10511"
+    },
+    {
+      "text": "Phase-Associative Memory: Sequence Modeling in Complex Hilbert Space",
+      "url": "https://arxiv.org/abs/2604.05030"
+    },
+    {
+      "text": "Generative Modeling under Non-Monotone MAR Missingness via Approximate Wasserstein Gradient Flows",
+      "url": "https://arxiv.org/abs/2604.04567"
+    },
+    {
+      "text": "CADS-Eval: A Quality Evaluation Framework for Chinese Ambient Digital Scribing",
+      "url": "https://arxiv.org/abs/2612.10545"
+    },
+    {
+      "text": "Representing Text for Continuous Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.08555"
+    },
+    {
+      "text": "VeriLing: A Linguistic Measurement Framework with a Formally Verified Core",
+      "url": "https://arxiv.org/abs/2612.08710"
+    }
+  ],
+  "lastUpdated": "2026-12-09T00:50:02Z"
+}
