@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Insight Is Compression: A Computational Account of Intuition and Insight",
+    "url": "https://www.lesswrong.com/posts/bSHaRZe8MTscZsoGa/insight-is-compression-a-computational-account-of-intuition"
+  },
+  "topStories": [
+    {
+      "text": "REVISING THE NIST TAXONOMY OF DEFENSES AGAINST PROMPT INJECTION AND JAILBREAKING: A SYSTEMATIC REVIEW",
+      "url": "https://arxiv.org/abs/2601.22240"
+    },
+    {
+      "text": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826"
+    },
+    {
+      "text": "Rare Events May Dominate Misalignment Risk Draft",
+      "url": "https://www.lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk-draft"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "url": "https://arxiv.org/abs/2612.11759"
+    },
+    {
+      "text": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+      "url": "https://arxiv.org/abs/2612.12564"
+    },
+    {
+      "text": "Anthropic bans using Claude to find new ways to break encryption",
+      "url": "https://dailyai.com/2026/12/anthropic-bans-using-claude-to-find-new-ways-to-break-encryption/"
+    },
+    {
+      "text": "Quality-Aware Fragile Watermarking for Tamper-Sensitive Verification of LLM Outputs",
+      "url": "https://arxiv.org/abs/2612.09855"
+    },
+    {
+      "text": "Can LLM Interviewers Hear What Is Not Said: A Benchmark and Human Interview Corpus for Deep Listening",
+      "url": "https://arxiv.org/abs/2612.12757"
+    },
+    {
+      "text": "From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools",
+      "url": "https://arxiv.org/abs/2612.12444"
+    },
+    {
+      "text": "Partial backpropagation for efficient neural network training and adaptation",
+      "url": "https://arxiv.org/abs/2612.11777"
+    },
+    {
+      "text": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+      "url": "https://arxiv.org/abs/2611.38036"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Beyond Static Sandboxing: Learned Capability Governance for Autonomous AI Agents",
+      "url": "https://arxiv.org/abs/2604.11839"
+    },
+    {
+      "text": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "url": "https://arxiv.org/abs/2612.13658"
+    },
+    {
+      "text": "Robustness in Foundation Models",
+      "url": "https://arxiv.org/abs/2612.12299"
+    },
+    {
+      "text": "Predictive Gains and Causal Exclusions",
+      "url": "https://arxiv.org/abs/2611.03861"
+    },
+    {
+      "text": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
+      "url": "https://arxiv.org/abs/2612.11756"
+    },
+    {
+      "text": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+      "url": "https://arxiv.org/abs/2612.13150"
+    },
+    {
+      "text": "Network Contention State Aware Dynamic Optimizer for Accelerator Collective Communication Libraries",
+      "url": "https://arxiv.org/abs/2611.10984"
+    },
+    {
+      "text": "Time reversal of Volterra generative diffusion models",
+      "url": "https://arxiv.org/abs/2612.12799"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Matryoshka Hash Representations for Model-Aware Compact Semantic Retrieval",
+      "url": "https://arxiv.org/abs/2609.07276"
+    },
+    {
+      "text": "Route Choice as Generative Modeling: On the Equivalence and Generalization of Logit Route Choice via Generative Flow Networks",
+      "url": "https://arxiv.org/abs/2612.12346"
+    },
+    {
+      "text": "Downstream Transfer of Scaling in Molecular Language Models",
+      "url": "https://arxiv.org/abs/2612.10613"
+    },
+    {
+      "text": "Versioned Transitive Dependency-Closure Binding and Operation-Time Effect Governance for Agent Skills: ClosureBound",
+      "url": "https://arxiv.org/abs/2609.05920"
+    },
+    {
+      "text": "Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection",
+      "url": "https://arxiv.org/abs/2612.10663"
+    },
+    {
+      "text": "EMPIRE: Explicit Manipulation Planning as a Learnable Intermediate Representation for Egocentric Hand-Motion Forecasting",
+      "url": "https://arxiv.org/abs/2608.22449"
+    },
+    {
+      "text": "Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing",
+      "url": "https://arxiv.org/abs/2612.12684"
+    },
+    {
+      "text": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+      "url": "https://arxiv.org/abs/2612.06002"
+    }
+  ],
+  "lastUpdated": "2026-12-09T09:41:30Z"
+}
