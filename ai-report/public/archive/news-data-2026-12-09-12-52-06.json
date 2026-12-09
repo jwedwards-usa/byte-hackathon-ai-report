@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Free Tier (or, Have You Been Outside Today?)",
+    "url": "https://www.lesswrong.com/posts/Kau93L5C5CXyuzvLm/free-tier-or-have-you-been-outside-today"
+  },
+  "topStories": [
+    {
+      "text": "What Is It Like to Be a Whirlpool?",
+      "url": "https://www.lesswrong.com/posts/XPsTFWZqzSj2G7emA/what-is-it-like-to-be-a-whirlpool-1"
+    },
+    {
+      "text": "Insight Is Compression: A Computational Account of Intuition and Insight",
+      "url": "https://www.lesswrong.com/posts/bSHaRZe8MTscZsoGa/insight-is-compression-a-computational-account-of-intuition"
+    },
+    {
+      "text": "Rare Events May Dominate Misalignment Risk",
+      "url": "https://www.lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Anthropic bans using Claude to find new ways to break encryption",
+      "url": "https://dailyai.com/2026/12/anthropic-bans-using-claude-to-find-new-ways-to-break-encryption/"
+    },
+    {
+      "text": "REVISING THE NIST TAXONOMY OF DEFENSES AGAINST PROMPT INJECTION AND JAILBREAKING: A SYSTEMATIC REVIEW",
+      "url": "https://arxiv.org/abs/2601.22240"
+    },
+    {
+      "text": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826"
+    },
+    {
+      "text": "MILLENNIUM EXPANDS ACCESS TO OPENAI MODELS AND EXPERTISE",
+      "url": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/"
+    },
+    {
+      "text": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.com/news/articles/cq33gp6jex61o"
+    },
+    {
+      "text": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "url": "https://arxiv.org/abs/2612.11759"
+    },
+    {
+      "text": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+      "url": "https://arxiv.org/abs/2612.12564"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
+      "url": "https://arxiv.org/abs/2612.12003"
+    },
+    {
+      "text": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+      "url": "https://arxiv.org/abs/2612.13341"
+    },
+    {
+      "text": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+      "url": "https://arxiv.org/abs/2612.11965"
+    },
+    {
+      "text": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "url": "https://arxiv.org/abs/2612.11766"
+    },
+    {
+      "text": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
+      "url": "https://arxiv.org/abs/2612.09551"
+    },
+    {
+      "text": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "url": "https://arxiv.org/abs/2612.07857"
+    },
+    {
+      "text": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+      "url": "https://arxiv.org/abs/2612.08034"
+    },
+    {
+      "text": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
+      "url": "https://arxiv.org/abs/2612.13513"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Unlocking Global Latent Workspaces at Scale for Naturalistic Multimodal Datasets",
+      "url": "https://arxiv.org/abs/2612.13190"
+    },
+    {
+      "text": "Discovering Circuits by Factorizing Weight-Activation Products",
+      "url": "https://arxiv.org/abs/2612.13196"
+    },
+    {
+      "text": "Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference",
+      "url": "https://arxiv.org/abs/2612.12334"
+    },
+    {
+      "text": "ReHedge: Replay-Enhanced Hedge for Active Learning Under Audited Annotation Budgets on Imbalanced Drifting Streams",
+      "url": "https://arxiv.org/abs/2612.13138"
+    },
+    {
+      "text": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "url": "https://arxiv.org/abs/2612.11856"
+    },
+    {
+      "text": "Temporal Causal Observability: Separating Persistent Causal State from Perceptual Access",
+      "url": "https://arxiv.org/abs/2612.13053"
+    },
+    {
+      "text": "Beyond Imputation: Rethinking Matrix Multiplication under Missing Data",
+      "url": "https://arxiv.org/abs/2612.13042"
+    },
+    {
+      "text": "Native Sparse Time Attention for High-Dimensional Multivariate Forecasting",
+      "url": "https://arxiv.org/abs/2612.13030"
+    }
+  ],
+  "lastUpdated": "2026-12-09T12:52:06Z"
+}
