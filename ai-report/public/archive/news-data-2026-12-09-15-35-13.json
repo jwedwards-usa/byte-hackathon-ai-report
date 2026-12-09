@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "What Is It Like to Be a Whirlpool?",
+    "url": "https://www.lesswrong.com/posts/XPsTFWZqzSj2G7emA/what-is-it-like-to-be-a-whirlpool-1"
+  },
+  "topStories": [
+    {
+      "text": "Insight Is Compression: A Computational Account of Intuition and Insight",
+      "url": "https://www.lesswrong.com/posts/bSHaRZe8MTscZsoGa/insight-is-compression-a-computational-account-of-intuition"
+    },
+    {
+      "text": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+    },
+    {
+      "text": "Free Tier (or, Have You Been Outside Today?)",
+      "url": "https://www.lesswrong.com/posts/Kau93L5C5CXyuzvLm/free-tier-or-have-you-been-outside-today"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826"
+    },
+    {
+      "text": "REVISING THE NIST TAXONOMY OF DEFENSES AGAINST PROMPT INJECTION AND JAILBREAKING: A SYSTEMATIC REVIEW",
+      "url": "https://arxiv.org/abs/2601.22240"
+    },
+    {
+      "text": "MILLENNIUM EXPANDS ACCESS TO OPENAI MODELS AND EXPERTISE",
+      "url": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/"
+    },
+    {
+      "text": "Rare Events May Dominate Misalignment Risk",
+      "url": "https://www.lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk"
+    },
+    {
+      "text": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "url": "https://arxiv.org/abs/2612.11759"
+    },
+    {
+      "text": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+      "url": "https://arxiv.org/abs/2612.12564"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.08889"
+    },
+    {
+      "text": "A Multi-modal Framework for Analyzing Factors of Advertisement Liking and Prediction of Purchase Intent Through Emotionomics",
+      "url": "https://arxiv.org/abs/2612.11783"
+    },
+    {
+      "text": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
+      "url": "https://arxiv.org/abs/2612.01540"
+    },
+    {
+      "text": "Gravis: Embodied-Native Pretraining for Generalizable World Action Models",
+      "url": "https://arxiv.org/abs/2611.40617"
+    },
+    {
+      "text": "How Much of a Retrieval Gain Is Noise?",
+      "url": "https://arxiv.org/abs/2612.10224"
+    },
+    {
+      "text": "Evolutionary AI Control: Population-Level Safety Under Reproduction, Heredity, and Selection",
+      "url": "https://arxiv.org/abs/2611.31312"
+    },
+    {
+      "text": "Repurposing Microcontroller Graphics Engines for Deep Learning Inference",
+      "url": "https://arxiv.org/abs/2612.10988"
+    },
+    {
+      "text": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+      "url": "https://arxiv.org/abs/2612.13150"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "The Statistical Complexity of Selective State-Space Models",
+      "url": "https://arxiv.org/abs/2612.11727"
+    },
+    {
+      "text": "Shortening Reasoning Traces in Quantized Models via Risk-Adaptive Probe Scheduling",
+      "url": "https://arxiv.org/abs/2612.12491"
+    },
+    {
+      "text": "DepM$^3$: Modality-Agnostic Mixture-of-Experts with Mamba for Depression Detection",
+      "url": "https://arxiv.org/abs/2612.12477"
+    },
+    {
+      "text": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "url": "https://arxiv.org/abs/2612.13675"
+    },
+    {
+      "text": "FalOTS: Orthogonal Target-Aware SAM for Federated Active Learning Under Global Class Imbalance",
+      "url": "https://arxiv.org/abs/2612.12503"
+    },
+    {
+      "text": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+      "url": "https://arxiv.org/abs/2612.02142"
+    },
+    {
+      "text": "Flexible Neurosymbolic Inference via Multiple Bayesian Network Factorizations",
+      "url": "https://arxiv.org/abs/2612.12455"
+    },
+    {
+      "text": "Match While Alive: A Survival View of On-Policy Trajectory Distillation",
+      "url": "https://arxiv.org/abs/2612.12553"
+    }
+  ],
+  "lastUpdated": "2026-12-09T15:35:13Z"
+}
