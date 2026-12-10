@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "The Stop AI Now (SAIN) Plan",
+    "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+  },
+  "topStories": [
+    {
+      "text": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
+      "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
+    },
+    {
+      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+      "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1sLWMT31xYP5tNMIQjWrrC/45e3d92cfa65dfc3ca9ad8fc8c376222/Ivory_paper_backdrop_with_charcoal_rays.png?w=1200\u0026q=80",
+        "alt": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Beyond \"ChatGPT Can Make Mistakes\": Designing Interventions to Support Metacognitive Monitoring in AI-Assisted Work",
+      "url": "https://arxiv.org/abs/2609.17065"
+    },
+    {
+      "text": "Fine-Tuning a Pretrained Actigraphy Transformer for Interpretable Mild Cognitive Impairment Classification",
+      "url": "https://arxiv.org/abs/2612.14511"
+    },
+    {
+      "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6HiV1bpwuuNBG44yDIwuZz/73b936380501d014c90f435f834497a4/Gemini_Generated_Image_i5amfri5amfri5am.jpeg?w=1200\u0026q=80",
+        "alt": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+    },
+    {
+      "text": "The Factorization Was the Circuit: Chinese Remainder Theorem in Transformers",
+      "url": "https://arxiv.org/abs/2612.14046"
+    },
+    {
+      "text": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
+      "url": "https://arxiv.org/abs/2612.03312"
+    },
+    {
+      "text": "TRY YOUR GOOGLE AI ULTRA PLAN IN ELIGIBLE CODING AGENTS",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "High-Fertility Languages Reason in Compressed, Load-Bearing Chains",
+      "url": "https://arxiv.org/abs/2612.13913"
+    },
+    {
+      "text": "ReCBM: Uncertainty-Gated Relational Reasoning for Concept Bottleneck Models",
+      "url": "https://arxiv.org/abs/2608.10004"
+    },
+    {
+      "text": "OpenFrogNano: Training 4B Coding Agents via Loop RL",
+      "url": "https://arxiv.org/abs/2612.14924"
+    },
+    {
+      "text": "Long-Horizon Forecasting of Complete Financial Statements with Forma",
+      "url": "https://arxiv.org/abs/2608.11327"
+    },
+    {
+      "text": "Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models",
+      "url": "https://arxiv.org/abs/2602.05897"
+    },
+    {
+      "text": "Targeted Linguistic Analysis of Sign Language Models with Minimal Translation Pairs",
+      "url": "https://arxiv.org/abs/2604.27232"
+    },
+    {
+      "text": "Verified Automation of Input/Output Logics with Constraints and Norm Preferences",
+      "url": "https://arxiv.org/abs/2612.14040"
+    },
+    {
+      "text": "Detection Is Not Localization: Identifiability-Guided Repair of Probabilistic Programs Written by Language Models",
+      "url": "https://arxiv.org/abs/2606.31630"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "h2-tsne: Linear-Time t-SNE via H$^2$ Matrix-Vector Multiplication",
+      "url": "https://arxiv.org/abs/2612.14547"
+    },
+    {
+      "text": "Certifiably Optimal D-Optimal Design via Submodular Branch-and-Bound",
+      "url": "https://arxiv.org/abs/2612.12148"
+    },
+    {
+      "text": "MUSS: A Multi-scale and Sequence-based Model for Single-cell Gene Regulation",
+      "url": "https://arxiv.org/abs/2611.08086"
+    },
+    {
+      "text": "Dynamic Discriminative Residual Experts for Continual Adversarial Defense",
+      "url": "https://arxiv.org/abs/2612.14569"
+    },
+    {
+      "text": "High-Probability Global Convergence of Stochastic PPO-Clip with Regularized Policy Objectives",
+      "url": "https://arxiv.org/abs/2612.14570"
+    },
+    {
+      "text": "What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation",
+      "url": "https://arxiv.org/abs/2612.15280"
+    },
+    {
+      "text": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "url": "https://arxiv.org/abs/2612.14607"
+    },
+    {
+      "text": "DNOF: Diverse Neural Oblique Forest for High Dimensional, Low Sample Size Tabular Learning",
+      "url": "https://arxiv.org/abs/2612.14618"
+    }
+  ],
+  "lastUpdated": "2026-12-10T09:30:46Z"
+}
