@@ -1,12 +1,22 @@
 {
   "mainHeadline": {
-    "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
   },
   "topStories": [
     {
-      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+      "text": "Analyzing SB 27: Keeping Human Control of AI Act",
+      "url": "https://www.lesswrong.com/posts/jQj69eHaJqww8Sfvu/analyzing-sb-27-keeping-human-control-of-ai-act"
+    },
+    {
+      "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6HiV1bpwuuNBG44yDIwuZz/73b936380501d014c90f435f834497a4/Gemini_Generated_Image_i5amfri5amfri5am.jpeg?w=1200\u0026q=80",
+        "alt": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+        "width": 600,
+        "height": 400
+      }
     },
     {
       "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
@@ -17,24 +27,24 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "How Will AIs Respond to Moral Uncertainty?",
-      "url": "https://www.lesswrong.com/posts/rdJqNS5tAt55bY9Xy/how-will-ais-respond-to-moral-uncertainty"
     }
   ],
   "leftColumn": [
     {
-      "text": "Exploring Perplexity and How to Pace the Frontier",
-      "url": "https://www.lesswrong.com/posts/DmhuPxLFGGuM2fkrZ/exploring-perplexity-and-how-to-pace-the-frontier"
+      "text": "TRY YOUR GOOGLE AI ULTRA PLAN IN ELIGIBLE CODING AGENTS",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
     },
     {
-      "text": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
     },
     {
-      "text": "What Is It Like to Be a Whirlpool?",
-      "url": "https://www.lesswrong.com/posts/XPsTFWZqzSj2G7emA/what-is-it-like-to-be-a-whirlpool-1"
+      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+    },
+    {
+      "text": "Should We Pause False Facts Science for the sake of Preserving Trust in Deals with AI?",
+      "url": "https://www.lesswrong.com/posts/vnmkLxww8oTtLLvZc/should-we-pause-false-facts-science-for-the-sake-of"
     },
     {
       "text": "REVISING THE NIST TAXONOMY OF DEFENSES AGAINST PROMPT INJECTION AND JAILBREAKING: A SYSTEMATIC REVIEW",
@@ -49,81 +59,77 @@
       "url": "https://openai.com/index/millennium-expands-openai-access"
     },
     {
-      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/"
-    },
-    {
-      "text": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
-      "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l"
+      "text": "How Will AIs Respond to Moral Uncertainty?",
+      "url": "https://www.lesswrong.com/posts/rdJqNS5tAt55bY9Xy/how-will-ais-respond-to-moral-uncertainty"
     }
   ],
   "centerColumn": [
     {
-      "text": "Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL",
-      "url": "https://arxiv.org/abs/2305.18258"
+      "text": "A comparison of two correlation losses and different strategies for Shallow and Deep Neural Networks",
+      "url": "https://arxiv.org/abs/2612.13378"
     },
     {
-      "text": "RankSentry: Certifying Close Comparisons in AI Leaderboards with FDR-Controlled Deployment Decisions",
-      "url": "https://arxiv.org/abs/2612.04061"
+      "text": "A Comparative Analysis of Few-Shot Learning Models for Text-Based Diagnosis of Crop Pests and Diseases in Ghana",
+      "url": "https://arxiv.org/abs/2612.11748"
     },
     {
-      "text": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
-      "url": "https://arxiv.org/abs/2612.10445"
+      "text": "Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset",
+      "url": "https://arxiv.org/abs/2612.12073"
     },
     {
-      "text": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
-      "url": "https://arxiv.org/abs/2612.12443"
+      "text": "Rearchitecting the KV Cache for On-CPU LLM Serving",
+      "url": "https://arxiv.org/abs/2612.12029"
     },
     {
-      "text": "Metropolis-Scale Road Network Datasets for Fine-Grained Urban Traffic Modeling",
-      "url": "https://arxiv.org/abs/2510.02278"
+      "text": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
+      "url": "https://arxiv.org/abs/2612.13513"
     },
     {
-      "text": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
-      "url": "https://arxiv.org/abs/2612.12367"
+      "text": "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
+      "url": "https://arxiv.org/abs/2612.12012"
     },
     {
-      "text": "When \"Agreed\" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation",
-      "url": "https://arxiv.org/abs/2612.12333"
+      "text": "AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation",
+      "url": "https://arxiv.org/abs/2612.11930"
     },
     {
-      "text": "Benchmarks as Measurement Instruments: Quantifying Signal and Noise for More Efficient AI Evaluations Under Distribution Shift",
-      "url": "https://arxiv.org/abs/2612.12308"
+      "text": "LLM Evaluation Discrepancies and How to Prevent Them",
+      "url": "https://arxiv.org/abs/2612.11906"
     }
   ],
   "rightColumn": [
     {
-      "text": "PAT: A Local Physical Agent That Teaches Its Own VLA",
-      "url": "https://arxiv.org/abs/2612.04896"
+      "text": "Let the Reranker Read the Judgment: Long Query-Focused Evidence and a Query-Adaptive Mixture of Experts for Legal Retrieval",
+      "url": "https://arxiv.org/abs/2612.11751"
     },
     {
-      "text": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-      "url": "https://arxiv.org/abs/2612.13667"
+      "text": "Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation",
+      "url": "https://arxiv.org/abs/2612.12990"
     },
     {
-      "text": "This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding",
-      "url": "https://arxiv.org/abs/2612.12179"
+      "text": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "url": "https://arxiv.org/abs/2612.11870"
     },
     {
-      "text": "When Early Offline Evaluation Rejects Better Conversion Models",
-      "url": "https://arxiv.org/abs/2612.13650"
+      "text": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "url": "https://arxiv.org/abs/2612.11856"
     },
     {
-      "text": "Noise Schedule Tuning for Flow Matching",
-      "url": "https://arxiv.org/abs/2612.13634"
+      "text": "Harmful Content Is Not Enough: Continuation Framing Moderates In-Context Emergent Misalignment",
+      "url": "https://arxiv.org/abs/2608.08212"
     },
     {
-      "text": "RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation",
-      "url": "https://arxiv.org/abs/2612.12107"
+      "text": "Synthetic-to-Real Ear Tag Detection and Reading for Swine Re-Identification and Long-Term Tracking",
+      "url": "https://arxiv.org/abs/2612.12321"
     },
     {
-      "text": "TimeH2O: A Foundation Model for Time Series Forecasting",
-      "url": "https://arxiv.org/abs/2612.13597"
+      "text": "Newer Is Not Always Better: The Joint Role of AdamW Moment Histories",
+      "url": "https://arxiv.org/abs/2612.11735"
     },
     {
-      "text": "How Predictable Is Expert Routing in MoE Models?",
-      "url": "https://arxiv.org/abs/2612.13265"
+      "text": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "url": "https://arxiv.org/abs/2612.11820"
     }
   ],
-  "lastUpdated": "2026-12-09T21:36:13Z"
+  "lastUpdated": "2026-12-10T01:07:48Z"
 }
