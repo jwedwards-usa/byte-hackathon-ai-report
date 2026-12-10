@@ -43,6 +43,10 @@
       "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
     },
     {
+      "text": "To Think or To Hide? That is the question. How well does CoT monitorability fare in looped transformers?",
+      "url": "https://www.lesswrong.com/posts/me7tuLpgXjGt89DqK/to-think-or-to-hide-that-is-the-question-how-well-does-cot"
+    },
+    {
       "text": "Should We Pause False Facts Science for the sake of Preserving Trust in Deals with AI?",
       "url": "https://www.lesswrong.com/posts/vnmkLxww8oTtLLvZc/should-we-pause-false-facts-science-for-the-sake-of"
     },
@@ -57,44 +61,40 @@
     {
       "text": "MILLENNIUM EXPANDS ACCESS TO OPENAI MODELS AND EXPERTISE",
       "url": "https://openai.com/index/millennium-expands-openai-access"
-    },
-    {
-      "text": "How Will AIs Respond to Moral Uncertainty?",
-      "url": "https://www.lesswrong.com/posts/rdJqNS5tAt55bY9Xy/how-will-ais-respond-to-moral-uncertainty"
     }
   ],
   "centerColumn": [
     {
-      "text": "A comparison of two correlation losses and different strategies for Shallow and Deep Neural Networks",
-      "url": "https://arxiv.org/abs/2612.13378"
-    },
-    {
-      "text": "A Comparative Analysis of Few-Shot Learning Models for Text-Based Diagnosis of Crop Pests and Diseases in Ghana",
-      "url": "https://arxiv.org/abs/2612.11748"
-    },
-    {
-      "text": "Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset",
-      "url": "https://arxiv.org/abs/2612.12073"
-    },
-    {
-      "text": "Rearchitecting the KV Cache for On-CPU LLM Serving",
-      "url": "https://arxiv.org/abs/2612.12029"
+      "text": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network",
+      "url": "https://arxiv.org/abs/2508.19308"
     },
     {
       "text": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
       "url": "https://arxiv.org/abs/2612.13513"
     },
     {
-      "text": "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
-      "url": "https://arxiv.org/abs/2612.12012"
+      "text": "Beyond Static Sandboxing: Learned Capability Governance for Autonomous AI Agents",
+      "url": "https://arxiv.org/abs/2604.11839"
     },
     {
-      "text": "AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation",
-      "url": "https://arxiv.org/abs/2612.11930"
+      "text": "A new strategy for model-free valid prediction of future insurance claims in supervised learning",
+      "url": "https://arxiv.org/abs/2601.21153"
     },
     {
-      "text": "LLM Evaluation Discrepancies and How to Prevent Them",
-      "url": "https://arxiv.org/abs/2612.11906"
+      "text": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "url": "https://arxiv.org/abs/2612.13658"
+    },
+    {
+      "text": "WebOperator: Action-Aware Tree Search for Autonomous Agents in Web Environment",
+      "url": "https://arxiv.org/abs/2512.12692"
+    },
+    {
+      "text": "Hyperbolic Embedding Layers for Language Modeling",
+      "url": "https://arxiv.org/abs/2612.13362"
+    },
+    {
+      "text": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+      "url": "https://arxiv.org/abs/2612.13341"
     }
   ],
   "rightColumn": [
@@ -103,33 +103,33 @@
       "url": "https://arxiv.org/abs/2612.11751"
     },
     {
+      "text": "SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking",
+      "url": "https://arxiv.org/abs/2612.12969"
+    },
+    {
+      "text": "Rethinking Radar 3D Perception: Representation Learning from Raw Spectra",
+      "url": "https://arxiv.org/abs/2611.12334"
+    },
+    {
+      "text": "Subspace Representations for Synthetic-to-Real Transfer in 3-D Surface Inspection",
+      "url": "https://arxiv.org/abs/2611.02744"
+    },
+    {
       "text": "Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation",
       "url": "https://arxiv.org/abs/2612.12990"
     },
     {
-      "text": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
-      "url": "https://arxiv.org/abs/2612.11870"
+      "text": "ReDence: A Hybrid Agentic and System One Model Framework for Rapid, Evidence-Grounded Detection of Social Engineering Scams",
+      "url": "https://arxiv.org/abs/2610.30963"
     },
     {
-      "text": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-      "url": "https://arxiv.org/abs/2612.11856"
+      "text": "DeepTopoClustering: Unsupervised Derivation of Surface Process Taxonomy from 4D Point Clouds for Topographic Monitoring",
+      "url": "https://arxiv.org/abs/2610.09860"
     },
     {
-      "text": "Harmful Content Is Not Enough: Continuation Framing Moderates In-Context Emergent Misalignment",
-      "url": "https://arxiv.org/abs/2608.08212"
-    },
-    {
-      "text": "Synthetic-to-Real Ear Tag Detection and Reading for Swine Re-Identification and Long-Term Tracking",
-      "url": "https://arxiv.org/abs/2612.12321"
-    },
-    {
-      "text": "Newer Is Not Always Better: The Joint Role of AdamW Moment Histories",
-      "url": "https://arxiv.org/abs/2612.11735"
-    },
-    {
-      "text": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "url": "https://arxiv.org/abs/2612.11820"
+      "text": "PROGRAMMING MODEL BEHAVIOR WITH METAGRADIENT-OPTIMIZED DATA",
+      "url": "https://arxiv.org/abs/2612.11947"
     }
   ],
-  "lastUpdated": "2026-12-10T01:07:48Z"
+  "lastUpdated": "2026-12-10T03:30:46Z"
 }
