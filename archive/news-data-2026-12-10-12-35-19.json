@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
+    "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
+  },
+  "topStories": [
+    {
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    },
+    {
+      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+      "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1sLWMT31xYP5tNMIQjWrrC/45e3d92cfa65dfc3ca9ad8fc8c376222/Ivory_paper_backdrop_with_charcoal_rays.png?w=1200\u0026q=80",
+        "alt": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6HiV1bpwuuNBG44yDIwuZz/73b936380501d014c90f435f834497a4/Gemini_Generated_Image_i5amfri5amfri5am.jpeg?w=1200\u0026q=80",
+        "alt": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+    },
+    {
+      "text": "Chronos vs. TimeGPT vs. Moirai: Which Foundation Model for Time Series Forecasting?",
+      "url": "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/"
+    },
+    {
+      "text": "TRY YOUR GOOGLE AI ULTRA PLAN IN ELIGIBLE CODING AGENTS",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "text": "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them",
+      "url": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/"
+    },
+    {
+      "text": "A free Chinese AI model now hacks as well as Claude did in June",
+      "url": "https://dailyai.com/2026/12/a-free-chinese-ai-model-now-hacks-as-well-as-claude-did-in-june/"
+    },
+    {
+      "text": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Linguistic Competence as Knowledge of Paradigms: Pattern-Structured Evaluation of LLMs",
+      "url": "https://arxiv.org/abs/2612.14835"
+    },
+    {
+      "text": "Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks",
+      "url": "https://arxiv.org/abs/2612.13817"
+    },
+    {
+      "text": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
+      "url": "https://arxiv.org/abs/2612.13864"
+    },
+    {
+      "text": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
+      "url": "https://arxiv.org/abs/2612.15051"
+    },
+    {
+      "text": "Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model",
+      "url": "https://arxiv.org/abs/2612.14880"
+    },
+    {
+      "text": "Separating Route Choice from Feasibility in Graph-Constrained Path Prediction",
+      "url": "https://arxiv.org/abs/2612.14134"
+    },
+    {
+      "text": "CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention",
+      "url": "https://arxiv.org/abs/2612.14070"
+    },
+    {
+      "text": "Learning the Shared Latent Structure of Cryo-EM Inverse Problems",
+      "url": "https://arxiv.org/abs/2610.22523"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+      "url": "https://arxiv.org/abs/2612.15110"
+    },
+    {
+      "text": "MARGIN: Margin-Aware Regularized Geometry for Imbalanced Vulnerability Detection",
+      "url": "https://arxiv.org/abs/2605.10240"
+    },
+    {
+      "text": "Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.15129"
+    },
+    {
+      "text": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
+      "url": "https://arxiv.org/abs/2612.15137"
+    },
+    {
+      "text": "SMT-Based Active Learning of Weighted Automata",
+      "url": "https://arxiv.org/abs/2605.07758"
+    },
+    {
+      "text": "SPIKE: Stable Physics-Informed Kernel Evolution Method for Solving Hyperbolic Conservation Laws",
+      "url": "https://arxiv.org/abs/2510.18266"
+    },
+    {
+      "text": "One-Shot Learning for k-SAT",
+      "url": "https://arxiv.org/abs/2502.07135"
+    },
+    {
+      "text": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.15218"
+    }
+  ],
+  "lastUpdated": "2026-12-10T12:35:19Z"
+}

@@ -1,12 +1,12 @@
 {
   "mainHeadline": {
-    "text": "The Stop AI Now (SAIN) Plan",
-    "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    "text": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
+    "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
   },
   "topStories": [
     {
-      "text": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
-      "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
     },
     {
       "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -24,14 +24,6 @@
     }
   ],
   "leftColumn": [
-    {
-      "text": "Beyond \"ChatGPT Can Make Mistakes\": Designing Interventions to Support Metacognitive Monitoring in AI-Assisted Work",
-      "url": "https://arxiv.org/abs/2609.17065"
-    },
-    {
-      "text": "Fine-Tuning a Pretrained Actigraphy Transformer for Interpretable Mild Cognitive Impairment Classification",
-      "url": "https://arxiv.org/abs/2612.14511"
-    },
     {
       "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
       "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
@@ -51,85 +43,93 @@
       "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
     },
     {
-      "text": "The Factorization Was the Circuit: Chinese Remainder Theorem in Transformers",
-      "url": "https://arxiv.org/abs/2612.14046"
-    },
-    {
-      "text": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
-      "url": "https://arxiv.org/abs/2612.03312"
+      "text": "Chronos vs. TimeGPT vs. Moirai: Which Foundation Model for Time Series Forecasting?",
+      "url": "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/"
     },
     {
       "text": "TRY YOUR GOOGLE AI ULTRA PLAN IN ELIGIBLE CODING AGENTS",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "text": "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them",
+      "url": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/"
+    },
+    {
+      "text": "A free Chinese AI model now hacks as well as Claude did in June",
+      "url": "https://dailyai.com/2026/12/a-free-chinese-ai-model-now-hacks-as-well-as-claude-did-in-june/"
+    },
+    {
+      "text": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
     }
   ],
   "centerColumn": [
     {
-      "text": "High-Fertility Languages Reason in Compressed, Load-Bearing Chains",
-      "url": "https://arxiv.org/abs/2612.13913"
+      "text": "Linguistic Competence as Knowledge of Paradigms: Pattern-Structured Evaluation of LLMs",
+      "url": "https://arxiv.org/abs/2612.14835"
     },
     {
-      "text": "ReCBM: Uncertainty-Gated Relational Reasoning for Concept Bottleneck Models",
-      "url": "https://arxiv.org/abs/2608.10004"
+      "text": "Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks",
+      "url": "https://arxiv.org/abs/2612.13817"
     },
     {
-      "text": "OpenFrogNano: Training 4B Coding Agents via Loop RL",
-      "url": "https://arxiv.org/abs/2612.14924"
+      "text": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
+      "url": "https://arxiv.org/abs/2612.13864"
     },
     {
-      "text": "Long-Horizon Forecasting of Complete Financial Statements with Forma",
-      "url": "https://arxiv.org/abs/2608.11327"
+      "text": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
+      "url": "https://arxiv.org/abs/2612.15051"
     },
     {
-      "text": "Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models",
-      "url": "https://arxiv.org/abs/2602.05897"
+      "text": "Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model",
+      "url": "https://arxiv.org/abs/2612.14880"
     },
     {
-      "text": "Targeted Linguistic Analysis of Sign Language Models with Minimal Translation Pairs",
-      "url": "https://arxiv.org/abs/2604.27232"
+      "text": "Separating Route Choice from Feasibility in Graph-Constrained Path Prediction",
+      "url": "https://arxiv.org/abs/2612.14134"
     },
     {
-      "text": "Verified Automation of Input/Output Logics with Constraints and Norm Preferences",
-      "url": "https://arxiv.org/abs/2612.14040"
+      "text": "CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention",
+      "url": "https://arxiv.org/abs/2612.14070"
     },
     {
-      "text": "Detection Is Not Localization: Identifiability-Guided Repair of Probabilistic Programs Written by Language Models",
-      "url": "https://arxiv.org/abs/2606.31630"
+      "text": "Learning the Shared Latent Structure of Cryo-EM Inverse Problems",
+      "url": "https://arxiv.org/abs/2610.22523"
     }
   ],
   "rightColumn": [
     {
-      "text": "h2-tsne: Linear-Time t-SNE via H$^2$ Matrix-Vector Multiplication",
-      "url": "https://arxiv.org/abs/2612.14547"
+      "text": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+      "url": "https://arxiv.org/abs/2612.15110"
     },
     {
-      "text": "Certifiably Optimal D-Optimal Design via Submodular Branch-and-Bound",
-      "url": "https://arxiv.org/abs/2612.12148"
+      "text": "MARGIN: Margin-Aware Regularized Geometry for Imbalanced Vulnerability Detection",
+      "url": "https://arxiv.org/abs/2605.10240"
     },
     {
-      "text": "MUSS: A Multi-scale and Sequence-based Model for Single-cell Gene Regulation",
-      "url": "https://arxiv.org/abs/2611.08086"
+      "text": "Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.15129"
     },
     {
-      "text": "Dynamic Discriminative Residual Experts for Continual Adversarial Defense",
-      "url": "https://arxiv.org/abs/2612.14569"
+      "text": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
+      "url": "https://arxiv.org/abs/2612.15137"
     },
     {
-      "text": "High-Probability Global Convergence of Stochastic PPO-Clip with Regularized Policy Objectives",
-      "url": "https://arxiv.org/abs/2612.14570"
+      "text": "SMT-Based Active Learning of Weighted Automata",
+      "url": "https://arxiv.org/abs/2605.07758"
     },
     {
-      "text": "What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation",
-      "url": "https://arxiv.org/abs/2612.15280"
+      "text": "SPIKE: Stable Physics-Informed Kernel Evolution Method for Solving Hyperbolic Conservation Laws",
+      "url": "https://arxiv.org/abs/2510.18266"
     },
     {
-      "text": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-      "url": "https://arxiv.org/abs/2612.14607"
+      "text": "One-Shot Learning for k-SAT",
+      "url": "https://arxiv.org/abs/2502.07135"
     },
     {
-      "text": "DNOF: Diverse Neural Oblique Forest for High Dimensional, Low Sample Size Tabular Learning",
-      "url": "https://arxiv.org/abs/2612.14618"
+      "text": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.15218"
     }
   ],
-  "lastUpdated": "2026-12-10T09:30:46Z"
+  "lastUpdated": "2026-12-10T12:35:19Z"
 }
