@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "The Stop AI Now (SAIN) Plan",
+    "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+  },
+  "topStories": [
+    {
+      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+      "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1sLWMT31xYP5tNMIQjWrrC/45e3d92cfa65dfc3ca9ad8fc8c376222/Ivory_paper_backdrop_with_charcoal_rays.png?w=1200\u0026q=80",
+        "alt": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Analyzing SB 27: Keeping Human Control of AI Act",
+      "url": "https://www.lesswrong.com/posts/jQj69eHaJqww8Sfvu/analyzing-sb-27-keeping-human-control-of-ai-act"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Beyond \"ChatGPT Can Make Mistakes\": Designing Interventions to Support Metacognitive Monitoring in AI-Assisted Work",
+      "url": "https://arxiv.org/abs/2609.17065"
+    },
+    {
+      "text": "Fine-Tuning a Pretrained Actigraphy Transformer for Interpretable Mild Cognitive Impairment Classification",
+      "url": "https://arxiv.org/abs/2612.14511"
+    },
+    {
+      "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6HiV1bpwuuNBG44yDIwuZz/73b936380501d014c90f435f834497a4/Gemini_Generated_Image_i5amfri5amfri5am.jpeg?w=1200\u0026q=80",
+        "alt": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+    },
+    {
+      "text": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
+      "url": "https://arxiv.org/abs/2612.03312"
+    },
+    {
+      "text": "The Factorization Was the Circuit: Chinese Remainder Theorem in Transformers",
+      "url": "https://arxiv.org/abs/2612.14046"
+    },
+    {
+      "text": "TRY YOUR GOOGLE AI ULTRA PLAN IN ELIGIBLE CODING AGENTS",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "MultiEcho: Paired Counterfactual Experiments for Interpreting Frozen World Models",
+      "url": "https://arxiv.org/abs/2609.33347"
+    },
+    {
+      "text": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
+      "url": "https://arxiv.org/abs/2612.13864"
+    },
+    {
+      "text": "Language Equality has a Price: A Systematic Investigation of Multi-turn LLM Performance for EU-24+",
+      "url": "https://arxiv.org/abs/2608.01395"
+    },
+    {
+      "text": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
+      "url": "https://arxiv.org/abs/2612.15332"
+    },
+    {
+      "text": "AI agents write the fastest GPU molecular dynamics engine",
+      "url": "https://arxiv.org/abs/2612.15283"
+    },
+    {
+      "text": "Cartridges at Scale: Training Modular KV Caches over Large Document Collections",
+      "url": "https://arxiv.org/abs/2606.04557"
+    },
+    {
+      "text": "Targeted Linguistic Analysis of Sign Language Models with Minimal Translation Pairs",
+      "url": "https://arxiv.org/abs/2604.27232"
+    },
+    {
+      "text": "Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks",
+      "url": "https://arxiv.org/abs/2612.13817"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Bernhard Riemann, the Imprecise Probabilist",
+      "url": "https://arxiv.org/abs/2612.15215"
+    },
+    {
+      "text": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
+      "url": "https://arxiv.org/abs/2612.15210"
+    },
+    {
+      "text": "LORE: Learning to Omit Redundant Experts",
+      "url": "https://arxiv.org/abs/2612.15200"
+    },
+    {
+      "text": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
+      "url": "https://arxiv.org/abs/2612.15178"
+    },
+    {
+      "text": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+      "url": "https://arxiv.org/abs/2612.15167"
+    },
+    {
+      "text": "MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens",
+      "url": "https://arxiv.org/abs/2612.15131"
+    },
+    {
+      "text": "Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction",
+      "url": "https://arxiv.org/abs/2612.14756"
+    },
+    {
+      "text": "Trust-Region Guided Selective Representation Transfer for Prompt-Based Continual Learning",
+      "url": "https://arxiv.org/abs/2612.14792"
+    }
+  ],
+  "lastUpdated": "2026-12-10T06:42:34Z"
+}
