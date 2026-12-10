@@ -5,6 +5,10 @@
   },
   "topStories": [
     {
+      "text": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
+      "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
+    },
+    {
       "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
     },
@@ -17,10 +21,6 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "Analyzing SB 27: Keeping Human Control of AI Act",
-      "url": "https://www.lesswrong.com/posts/jQj69eHaJqww8Sfvu/analyzing-sb-27-keeping-human-control-of-ai-act"
     }
   ],
   "leftColumn": [
@@ -51,12 +51,12 @@
       "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
     },
     {
-      "text": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
-      "url": "https://arxiv.org/abs/2612.03312"
-    },
-    {
       "text": "The Factorization Was the Circuit: Chinese Remainder Theorem in Transformers",
       "url": "https://arxiv.org/abs/2612.14046"
+    },
+    {
+      "text": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
+      "url": "https://arxiv.org/abs/2612.03312"
     },
     {
       "text": "TRY YOUR GOOGLE AI ULTRA PLAN IN ELIGIBLE CODING AGENTS",
@@ -65,71 +65,71 @@
   ],
   "centerColumn": [
     {
-      "text": "MultiEcho: Paired Counterfactual Experiments for Interpreting Frozen World Models",
-      "url": "https://arxiv.org/abs/2609.33347"
+      "text": "High-Fertility Languages Reason in Compressed, Load-Bearing Chains",
+      "url": "https://arxiv.org/abs/2612.13913"
     },
     {
-      "text": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
-      "url": "https://arxiv.org/abs/2612.13864"
+      "text": "ReCBM: Uncertainty-Gated Relational Reasoning for Concept Bottleneck Models",
+      "url": "https://arxiv.org/abs/2608.10004"
     },
     {
-      "text": "Language Equality has a Price: A Systematic Investigation of Multi-turn LLM Performance for EU-24+",
-      "url": "https://arxiv.org/abs/2608.01395"
+      "text": "OpenFrogNano: Training 4B Coding Agents via Loop RL",
+      "url": "https://arxiv.org/abs/2612.14924"
     },
     {
-      "text": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
-      "url": "https://arxiv.org/abs/2612.15332"
+      "text": "Long-Horizon Forecasting of Complete Financial Statements with Forma",
+      "url": "https://arxiv.org/abs/2608.11327"
     },
     {
-      "text": "AI agents write the fastest GPU molecular dynamics engine",
-      "url": "https://arxiv.org/abs/2612.15283"
-    },
-    {
-      "text": "Cartridges at Scale: Training Modular KV Caches over Large Document Collections",
-      "url": "https://arxiv.org/abs/2606.04557"
+      "text": "Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models",
+      "url": "https://arxiv.org/abs/2602.05897"
     },
     {
       "text": "Targeted Linguistic Analysis of Sign Language Models with Minimal Translation Pairs",
       "url": "https://arxiv.org/abs/2604.27232"
     },
     {
-      "text": "Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks",
-      "url": "https://arxiv.org/abs/2612.13817"
+      "text": "Verified Automation of Input/Output Logics with Constraints and Norm Preferences",
+      "url": "https://arxiv.org/abs/2612.14040"
+    },
+    {
+      "text": "Detection Is Not Localization: Identifiability-Guided Repair of Probabilistic Programs Written by Language Models",
+      "url": "https://arxiv.org/abs/2606.31630"
     }
   ],
   "rightColumn": [
     {
-      "text": "Bernhard Riemann, the Imprecise Probabilist",
-      "url": "https://arxiv.org/abs/2612.15215"
+      "text": "h2-tsne: Linear-Time t-SNE via H$^2$ Matrix-Vector Multiplication",
+      "url": "https://arxiv.org/abs/2612.14547"
     },
     {
-      "text": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
-      "url": "https://arxiv.org/abs/2612.15210"
+      "text": "Certifiably Optimal D-Optimal Design via Submodular Branch-and-Bound",
+      "url": "https://arxiv.org/abs/2612.12148"
     },
     {
-      "text": "LORE: Learning to Omit Redundant Experts",
-      "url": "https://arxiv.org/abs/2612.15200"
+      "text": "MUSS: A Multi-scale and Sequence-based Model for Single-cell Gene Regulation",
+      "url": "https://arxiv.org/abs/2611.08086"
     },
     {
-      "text": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
-      "url": "https://arxiv.org/abs/2612.15178"
+      "text": "Dynamic Discriminative Residual Experts for Continual Adversarial Defense",
+      "url": "https://arxiv.org/abs/2612.14569"
     },
     {
-      "text": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
-      "url": "https://arxiv.org/abs/2612.15167"
+      "text": "High-Probability Global Convergence of Stochastic PPO-Clip with Regularized Policy Objectives",
+      "url": "https://arxiv.org/abs/2612.14570"
     },
     {
-      "text": "MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens",
-      "url": "https://arxiv.org/abs/2612.15131"
+      "text": "What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation",
+      "url": "https://arxiv.org/abs/2612.15280"
     },
     {
-      "text": "Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction",
-      "url": "https://arxiv.org/abs/2612.14756"
+      "text": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "url": "https://arxiv.org/abs/2612.14607"
     },
     {
-      "text": "Trust-Region Guided Selective Representation Transfer for Prompt-Based Continual Learning",
-      "url": "https://arxiv.org/abs/2612.14792"
+      "text": "DNOF: Diverse Neural Oblique Forest for High Dimensional, Low Sample Size Tabular Learning",
+      "url": "https://arxiv.org/abs/2612.14618"
     }
   ],
-  "lastUpdated": "2026-12-10T06:42:34Z"
+  "lastUpdated": "2026-12-10T09:30:46Z"
 }
