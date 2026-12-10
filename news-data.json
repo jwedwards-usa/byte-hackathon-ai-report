@@ -47,89 +47,89 @@
       }
     },
     {
-      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-    },
-    {
       "text": "TRY YOUR GOOGLE AI ULTRA PLAN IN ELIGIBLE CODING AGENTS",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
     },
     {
       "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
     },
     {
-      "text": "Ask HN: Is \"automating science via AI\" just code for curing aging?",
-      "url": "https://news.ycombinator.com/item?id=50839323"
+      "text": "Fine-Tuning a Pretrained Actigraphy Transformer for Interpretable Mild Cognitive Impairment Classification",
+      "url": "https://arxiv.org/abs/2612.14511"
     }
   ],
   "centerColumn": [
     {
-      "text": "Vectaix C1: Compact Bilingual Chemistry Reasoning, Calibrated Verification, and Budget-Optimal Multi-Model Fusion",
-      "url": "https://arxiv.org/abs/2612.14710"
+      "text": "Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory",
+      "url": "https://arxiv.org/abs/2612.15265"
     },
     {
-      "text": "Linguistic Competence as Knowledge of Paradigms: Pattern-Structured Evaluation of LLMs",
-      "url": "https://arxiv.org/abs/2612.14835"
+      "text": "AI agents write the fastest GPU molecular dynamics engine",
+      "url": "https://arxiv.org/abs/2612.15283"
     },
     {
-      "text": "STRATA: Certified Per-Subpopulation Privacy Bounds for Long-Tail Vision under Differential Privacy",
-      "url": "https://arxiv.org/abs/2612.14300"
+      "text": "A Scheme-based Formalism for Explainable Argumentation in Decision Support Systems",
+      "url": "https://arxiv.org/abs/2612.14968"
     },
     {
-      "text": "Speech-FT: Merging Pre-trained And Fine-Tuned Speech Representation Models For Cross-Task Generalization",
-      "url": "https://arxiv.org/abs/2502.12672"
+      "text": "Separating Route Choice from Feasibility in Graph-Constrained Path Prediction",
+      "url": "https://arxiv.org/abs/2612.14134"
     },
     {
-      "text": "Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model",
-      "url": "https://arxiv.org/abs/2612.14880"
+      "text": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.14355"
     },
     {
-      "text": "Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks",
-      "url": "https://arxiv.org/abs/2612.13817"
+      "text": "CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention",
+      "url": "https://arxiv.org/abs/2612.14070"
     },
     {
-      "text": "ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training",
-      "url": "https://arxiv.org/abs/2612.14277"
+      "text": "One More Step Makes a Difference: Trajectory Shaping via In-Context Self-Guidance for LLM Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.14890"
     },
     {
-      "text": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
-      "url": "https://arxiv.org/abs/2612.13864"
+      "text": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
+      "url": "https://arxiv.org/abs/2612.13759"
     }
   ],
   "rightColumn": [
     {
-      "text": "Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes",
-      "url": "https://arxiv.org/abs/2611.38551"
+      "text": "GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks",
+      "url": "https://arxiv.org/abs/2612.15355"
     },
     {
-      "text": "The Polyak-{\\L}ojasiewicz Paper: A 10-Year Retrospective",
-      "url": "https://arxiv.org/abs/2611.17745"
+      "text": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+      "url": "https://arxiv.org/abs/2612.14021"
     },
     {
-      "text": "Tactus: Tactile \u0026 Pose Sensing Glove for Natural Dexterity Data Collection",
-      "url": "https://arxiv.org/abs/2610.39076"
+      "text": "Semigroup-Consistent Neural Operators for Long-Horizon Prediction",
+      "url": "https://arxiv.org/abs/2612.15344"
     },
     {
-      "text": "A New Gap Sequence for Shellsort: RL-Driven Algorithm Discovery Beyond $N^{4/3}$",
-      "url": "https://arxiv.org/abs/2609.29881"
+      "text": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
+      "url": "https://arxiv.org/abs/2612.15331"
     },
     {
-      "text": "Preserving Task Principles in Recursive Self-Play",
-      "url": "https://arxiv.org/abs/2612.14114"
+      "text": "Cotangent Caching: Fast and Certified Many-Cotangent Differentiation for Recurrent Language Models",
+      "url": "https://arxiv.org/abs/2612.15311"
     },
     {
-      "text": "Neuro-Geospatial Modelling of EEG Affective States Using Literature-Informed and Co-Registered Environmental Context",
-      "url": "https://arxiv.org/abs/2608.20807"
+      "text": "ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling",
+      "url": "https://arxiv.org/abs/2612.14085"
     },
     {
-      "text": "SCAPE: Scenario-Conditioned Simulation-Augmented Policy Evaluation",
-      "url": "https://arxiv.org/abs/2608.19425"
+      "text": "LORE: Learning to Omit Redundant Experts",
+      "url": "https://arxiv.org/abs/2612.15200"
     },
     {
-      "text": "Conformalized Rate-Adaptive Sensing",
-      "url": "https://arxiv.org/abs/2607.26887"
+      "text": "fpsketch: GPU-friendly min-max Tanimoto similarity for count fingerprints",
+      "url": "https://arxiv.org/abs/2612.15163"
     }
   ],
-  "lastUpdated": "2026-12-10T16:13:10Z"
+  "lastUpdated": "2026-12-10T18:31:20Z"
 }
