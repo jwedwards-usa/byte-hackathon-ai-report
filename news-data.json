@@ -1,9 +1,13 @@
 {
   "mainHeadline": {
-    "text": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
-    "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
+    "text": "AI #198: Introduction to Cryptography",
+    "url": "https://www.lesswrong.com/posts/5BfTgnT6RFFu6zN2z/ai-198-introduction-to-cryptography"
   },
   "topStories": [
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    },
     {
       "text": "The Stop AI Now (SAIN) Plan",
       "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
@@ -11,6 +15,12 @@
     {
       "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
+      "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
     },
     {
       "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
@@ -21,9 +31,11 @@
         "width": 600,
         "height": 400
       }
-    }
-  ],
-  "leftColumn": [
+    },
+    {
+      "text": "Staircase Model: An Empirical Analysis",
+      "url": "https://www.lesswrong.com/posts/MDfoftHbExKMBMEwc/staircase-model-an-empirical-analysis"
+    },
     {
       "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
       "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
@@ -39,97 +51,85 @@
       "url": "https://openai.com/index/violence-interventions-in-chatgpt"
     },
     {
-      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
-    },
-    {
-      "text": "Chronos vs. TimeGPT vs. Moirai: Which Foundation Model for Time Series Forecasting?",
-      "url": "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/"
-    },
-    {
       "text": "TRY YOUR GOOGLE AI ULTRA PLAN IN ELIGIBLE CODING AGENTS",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
     },
     {
-      "text": "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them",
-      "url": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/"
+      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
     },
     {
-      "text": "A free Chinese AI model now hacks as well as Claude did in June",
-      "url": "https://dailyai.com/2026/12/a-free-chinese-ai-model-now-hacks-as-well-as-claude-did-in-june/"
-    },
-    {
-      "text": "Quoting Claude Model 4",
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
+      "text": "Ask HN: Is \"automating science via AI\" just code for curing aging?",
+      "url": "https://news.ycombinator.com/item?id=50839323"
     }
   ],
   "centerColumn": [
+    {
+      "text": "Vectaix C1: Compact Bilingual Chemistry Reasoning, Calibrated Verification, and Budget-Optimal Multi-Model Fusion",
+      "url": "https://arxiv.org/abs/2612.14710"
+    },
     {
       "text": "Linguistic Competence as Knowledge of Paradigms: Pattern-Structured Evaluation of LLMs",
       "url": "https://arxiv.org/abs/2612.14835"
     },
     {
-      "text": "Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks",
-      "url": "https://arxiv.org/abs/2612.13817"
+      "text": "STRATA: Certified Per-Subpopulation Privacy Bounds for Long-Tail Vision under Differential Privacy",
+      "url": "https://arxiv.org/abs/2612.14300"
     },
     {
-      "text": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
-      "url": "https://arxiv.org/abs/2612.13864"
-    },
-    {
-      "text": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
-      "url": "https://arxiv.org/abs/2612.15051"
+      "text": "Speech-FT: Merging Pre-trained And Fine-Tuned Speech Representation Models For Cross-Task Generalization",
+      "url": "https://arxiv.org/abs/2502.12672"
     },
     {
       "text": "Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model",
       "url": "https://arxiv.org/abs/2612.14880"
     },
     {
-      "text": "Separating Route Choice from Feasibility in Graph-Constrained Path Prediction",
-      "url": "https://arxiv.org/abs/2612.14134"
+      "text": "Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks",
+      "url": "https://arxiv.org/abs/2612.13817"
     },
     {
-      "text": "CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention",
-      "url": "https://arxiv.org/abs/2612.14070"
+      "text": "ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training",
+      "url": "https://arxiv.org/abs/2612.14277"
     },
     {
-      "text": "Learning the Shared Latent Structure of Cryo-EM Inverse Problems",
-      "url": "https://arxiv.org/abs/2610.22523"
+      "text": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
+      "url": "https://arxiv.org/abs/2612.13864"
     }
   ],
   "rightColumn": [
     {
-      "text": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
-      "url": "https://arxiv.org/abs/2612.15110"
+      "text": "Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes",
+      "url": "https://arxiv.org/abs/2611.38551"
     },
     {
-      "text": "MARGIN: Margin-Aware Regularized Geometry for Imbalanced Vulnerability Detection",
-      "url": "https://arxiv.org/abs/2605.10240"
+      "text": "The Polyak-{\\L}ojasiewicz Paper: A 10-Year Retrospective",
+      "url": "https://arxiv.org/abs/2611.17745"
     },
     {
-      "text": "Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.15129"
+      "text": "Tactus: Tactile \u0026 Pose Sensing Glove for Natural Dexterity Data Collection",
+      "url": "https://arxiv.org/abs/2610.39076"
     },
     {
-      "text": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
-      "url": "https://arxiv.org/abs/2612.15137"
+      "text": "A New Gap Sequence for Shellsort: RL-Driven Algorithm Discovery Beyond $N^{4/3}$",
+      "url": "https://arxiv.org/abs/2609.29881"
     },
     {
-      "text": "SMT-Based Active Learning of Weighted Automata",
-      "url": "https://arxiv.org/abs/2605.07758"
+      "text": "Preserving Task Principles in Recursive Self-Play",
+      "url": "https://arxiv.org/abs/2612.14114"
     },
     {
-      "text": "SPIKE: Stable Physics-Informed Kernel Evolution Method for Solving Hyperbolic Conservation Laws",
-      "url": "https://arxiv.org/abs/2510.18266"
+      "text": "Neuro-Geospatial Modelling of EEG Affective States Using Literature-Informed and Co-Registered Environmental Context",
+      "url": "https://arxiv.org/abs/2608.20807"
     },
     {
-      "text": "One-Shot Learning for k-SAT",
-      "url": "https://arxiv.org/abs/2502.07135"
+      "text": "SCAPE: Scenario-Conditioned Simulation-Augmented Policy Evaluation",
+      "url": "https://arxiv.org/abs/2608.19425"
     },
     {
-      "text": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
-      "url": "https://arxiv.org/abs/2612.15218"
+      "text": "Conformalized Rate-Adaptive Sensing",
+      "url": "https://arxiv.org/abs/2607.26887"
     }
   ],
-  "lastUpdated": "2026-12-10T12:35:19Z"
+  "lastUpdated": "2026-12-10T16:13:10Z"
 }
