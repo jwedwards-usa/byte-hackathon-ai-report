@@ -19,6 +19,10 @@
   ],
   "leftColumn": [
     {
+      "text": "Seeing the future",
+      "url": "https://www.lesswrong.com/posts/ZadWkaJmAmDmL9xBJ/seeing-the-future"
+    },
+    {
       "text": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
       "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
     },
@@ -33,10 +37,6 @@
       }
     },
     {
-      "text": "Staircase Model: An Empirical Analysis",
-      "url": "https://www.lesswrong.com/posts/MDfoftHbExKMBMEwc/staircase-model-an-empirical-analysis"
-    },
-    {
       "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
       "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
       "image": {
@@ -45,6 +45,10 @@
         "width": 600,
         "height": 400
       }
+    },
+    {
+      "text": "Kept for Another Day",
+      "url": "https://www.lesswrong.com/posts/24JiW3bqzwAttAjrn/kept-for-another-day"
     },
     {
       "text": "TRY YOUR GOOGLE AI ULTRA PLAN IN ELIGIBLE CODING AGENTS",
@@ -57,79 +61,75 @@
     {
       "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
-    },
-    {
-      "text": "Fine-Tuning a Pretrained Actigraphy Transformer for Interpretable Mild Cognitive Impairment Classification",
-      "url": "https://arxiv.org/abs/2612.14511"
     }
   ],
   "centerColumn": [
     {
-      "text": "Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory",
-      "url": "https://arxiv.org/abs/2612.15265"
+      "text": "Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks",
+      "url": "https://arxiv.org/abs/2612.13817"
     },
     {
-      "text": "AI agents write the fastest GPU molecular dynamics engine",
-      "url": "https://arxiv.org/abs/2612.15283"
+      "text": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
+      "url": "https://arxiv.org/abs/2612.13864"
     },
     {
-      "text": "A Scheme-based Formalism for Explainable Argumentation in Decision Support Systems",
-      "url": "https://arxiv.org/abs/2612.14968"
+      "text": "Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance",
+      "url": "https://arxiv.org/abs/2612.14018"
     },
     {
-      "text": "Separating Route Choice from Feasibility in Graph-Constrained Path Prediction",
-      "url": "https://arxiv.org/abs/2612.14134"
-    },
-    {
-      "text": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
-      "url": "https://arxiv.org/abs/2612.14355"
-    },
-    {
-      "text": "CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention",
-      "url": "https://arxiv.org/abs/2612.14070"
-    },
-    {
-      "text": "One More Step Makes a Difference: Trajectory Shaping via In-Context Self-Guidance for LLM Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.14890"
+      "text": "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge",
+      "url": "https://arxiv.org/abs/2612.14117"
     },
     {
       "text": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
       "url": "https://arxiv.org/abs/2612.13759"
+    },
+    {
+      "text": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
+      "url": "https://arxiv.org/abs/2612.14219"
+    },
+    {
+      "text": "What Does a Frozen Encoder Cost? A Paired, In-Domain Test of Language Adaptation on Child Head-Camera Video",
+      "url": "https://arxiv.org/abs/2612.14144"
+    },
+    {
+      "text": "A unification of models related to the chain ladder",
+      "url": "https://arxiv.org/abs/2612.14162"
     }
   ],
   "rightColumn": [
     {
-      "text": "GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks",
-      "url": "https://arxiv.org/abs/2612.15355"
+      "text": "Sparrow: Resource-Efficient On-Device Learning from Limited Outcome Information",
+      "url": "https://arxiv.org/abs/2612.14958"
     },
     {
-      "text": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
-      "url": "https://arxiv.org/abs/2612.14021"
+      "text": "Nested Learning as a Clocked Neural ODE: Convergence and Sparse Updates",
+      "url": "https://arxiv.org/abs/2612.14959"
     },
     {
-      "text": "Semigroup-Consistent Neural Operators for Long-Horizon Prediction",
-      "url": "https://arxiv.org/abs/2612.15344"
+      "text": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+      "url": "https://arxiv.org/abs/2612.15110"
     },
     {
-      "text": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
-      "url": "https://arxiv.org/abs/2612.15331"
+      "text": "TreeSweeper: Expected Permutation Feature Importance for Decision Tree Ensembles",
+      "url": "https://arxiv.org/abs/2612.14985"
     },
     {
-      "text": "Cotangent Caching: Fast and Certified Many-Cotangent Differentiation for Recurrent Language Models",
-      "url": "https://arxiv.org/abs/2612.15311"
+      "text": "W3-PPG: A synchronized multimodal dataset of PPG and inertial signals from multiple wearable devices",
+      "url": "https://arxiv.org/abs/2612.15102"
     },
     {
-      "text": "ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling",
-      "url": "https://arxiv.org/abs/2612.14085"
+      "text": "Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design",
+      "url": "https://arxiv.org/abs/2612.15018"
     },
     {
-      "text": "LORE: Learning to Omit Redundant Experts",
-      "url": "https://arxiv.org/abs/2612.15200"
+      "text": "Heterogeneous Dose-Response Surface Estimation via Blockwise Decomposition under Limited Overlap",
+      "url": "https://arxiv.org/abs/2612.15032"
     },
     {
-      "text": "fpsketch: GPU-friendly min-max Tanimoto similarity for count fingerprints",
-      "url": "https://arxiv.org/abs/2612.15163"
+      "text": "Pot of Gold: Efficient and Performant Evolutionary Policy Mixtures for Deep Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.15047"
     }
   ],
-  "lastUpdated": "2026-12-10T18:31:20Z"
+  "lastUpdated": "2026-12-10T21:29:49Z"
 }
