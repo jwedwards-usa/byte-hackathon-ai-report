@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "AI #198: Introduction to Cryptography",
+    "url": "https://www.lesswrong.com/posts/5BfTgnT6RFFu6zN2z/ai-198-introduction-to-cryptography"
+  },
+  "topStories": [
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    },
+    {
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    },
+    {
+      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
+      "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
+    },
+    {
+      "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1sLWMT31xYP5tNMIQjWrrC/45e3d92cfa65dfc3ca9ad8fc8c376222/Ivory_paper_backdrop_with_charcoal_rays.png?w=1200\u0026q=80",
+        "alt": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Staircase Model: An Empirical Analysis",
+      "url": "https://www.lesswrong.com/posts/MDfoftHbExKMBMEwc/staircase-model-an-empirical-analysis"
+    },
+    {
+      "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6HiV1bpwuuNBG44yDIwuZz/73b936380501d014c90f435f834497a4/Gemini_Generated_Image_i5amfri5amfri5am.jpeg?w=1200\u0026q=80",
+        "alt": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "text": "TRY YOUR GOOGLE AI ULTRA PLAN IN ELIGIBLE CODING AGENTS",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+    },
+    {
+      "text": "Ask HN: Is \"automating science via AI\" just code for curing aging?",
+      "url": "https://news.ycombinator.com/item?id=50839323"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Vectaix C1: Compact Bilingual Chemistry Reasoning, Calibrated Verification, and Budget-Optimal Multi-Model Fusion",
+      "url": "https://arxiv.org/abs/2612.14710"
+    },
+    {
+      "text": "Linguistic Competence as Knowledge of Paradigms: Pattern-Structured Evaluation of LLMs",
+      "url": "https://arxiv.org/abs/2612.14835"
+    },
+    {
+      "text": "STRATA: Certified Per-Subpopulation Privacy Bounds for Long-Tail Vision under Differential Privacy",
+      "url": "https://arxiv.org/abs/2612.14300"
+    },
+    {
+      "text": "Speech-FT: Merging Pre-trained And Fine-Tuned Speech Representation Models For Cross-Task Generalization",
+      "url": "https://arxiv.org/abs/2502.12672"
+    },
+    {
+      "text": "Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model",
+      "url": "https://arxiv.org/abs/2612.14880"
+    },
+    {
+      "text": "Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks",
+      "url": "https://arxiv.org/abs/2612.13817"
+    },
+    {
+      "text": "ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training",
+      "url": "https://arxiv.org/abs/2612.14277"
+    },
+    {
+      "text": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
+      "url": "https://arxiv.org/abs/2612.13864"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes",
+      "url": "https://arxiv.org/abs/2611.38551"
+    },
+    {
+      "text": "The Polyak-{\\L}ojasiewicz Paper: A 10-Year Retrospective",
+      "url": "https://arxiv.org/abs/2611.17745"
+    },
+    {
+      "text": "Tactus: Tactile \u0026 Pose Sensing Glove for Natural Dexterity Data Collection",
+      "url": "https://arxiv.org/abs/2610.39076"
+    },
+    {
+      "text": "A New Gap Sequence for Shellsort: RL-Driven Algorithm Discovery Beyond $N^{4/3}$",
+      "url": "https://arxiv.org/abs/2609.29881"
+    },
+    {
+      "text": "Preserving Task Principles in Recursive Self-Play",
+      "url": "https://arxiv.org/abs/2612.14114"
+    },
+    {
+      "text": "Neuro-Geospatial Modelling of EEG Affective States Using Literature-Informed and Co-Registered Environmental Context",
+      "url": "https://arxiv.org/abs/2608.20807"
+    },
+    {
+      "text": "SCAPE: Scenario-Conditioned Simulation-Augmented Policy Evaluation",
+      "url": "https://arxiv.org/abs/2608.19425"
+    },
+    {
+      "text": "Conformalized Rate-Adaptive Sensing",
+      "url": "https://arxiv.org/abs/2607.26887"
+    }
+  ],
+  "lastUpdated": "2026-12-10T16:13:10Z"
+}
