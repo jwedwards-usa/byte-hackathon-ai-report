@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "AI #198: Introduction to Cryptography",
+    "url": "https://www.lesswrong.com/posts/5BfTgnT6RFFu6zN2z/ai-198-introduction-to-cryptography"
+  },
+  "topStories": [
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    },
+    {
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    },
+    {
+      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
+      "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
+    },
+    {
+      "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1sLWMT31xYP5tNMIQjWrrC/45e3d92cfa65dfc3ca9ad8fc8c376222/Ivory_paper_backdrop_with_charcoal_rays.png?w=1200\u0026q=80",
+        "alt": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Staircase Model: An Empirical Analysis",
+      "url": "https://www.lesswrong.com/posts/MDfoftHbExKMBMEwc/staircase-model-an-empirical-analysis"
+    },
+    {
+      "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6HiV1bpwuuNBG44yDIwuZz/73b936380501d014c90f435f834497a4/Gemini_Generated_Image_i5amfri5amfri5am.jpeg?w=1200\u0026q=80",
+        "alt": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "TRY YOUR GOOGLE AI ULTRA PLAN IN ELIGIBLE CODING AGENTS",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+    },
+    {
+      "text": "Fine-Tuning a Pretrained Actigraphy Transformer for Interpretable Mild Cognitive Impairment Classification",
+      "url": "https://arxiv.org/abs/2612.14511"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory",
+      "url": "https://arxiv.org/abs/2612.15265"
+    },
+    {
+      "text": "AI agents write the fastest GPU molecular dynamics engine",
+      "url": "https://arxiv.org/abs/2612.15283"
+    },
+    {
+      "text": "A Scheme-based Formalism for Explainable Argumentation in Decision Support Systems",
+      "url": "https://arxiv.org/abs/2612.14968"
+    },
+    {
+      "text": "Separating Route Choice from Feasibility in Graph-Constrained Path Prediction",
+      "url": "https://arxiv.org/abs/2612.14134"
+    },
+    {
+      "text": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.14355"
+    },
+    {
+      "text": "CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention",
+      "url": "https://arxiv.org/abs/2612.14070"
+    },
+    {
+      "text": "One More Step Makes a Difference: Trajectory Shaping via In-Context Self-Guidance for LLM Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.14890"
+    },
+    {
+      "text": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
+      "url": "https://arxiv.org/abs/2612.13759"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks",
+      "url": "https://arxiv.org/abs/2612.15355"
+    },
+    {
+      "text": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+      "url": "https://arxiv.org/abs/2612.14021"
+    },
+    {
+      "text": "Semigroup-Consistent Neural Operators for Long-Horizon Prediction",
+      "url": "https://arxiv.org/abs/2612.15344"
+    },
+    {
+      "text": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
+      "url": "https://arxiv.org/abs/2612.15331"
+    },
+    {
+      "text": "Cotangent Caching: Fast and Certified Many-Cotangent Differentiation for Recurrent Language Models",
+      "url": "https://arxiv.org/abs/2612.15311"
+    },
+    {
+      "text": "ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling",
+      "url": "https://arxiv.org/abs/2612.14085"
+    },
+    {
+      "text": "LORE: Learning to Omit Redundant Experts",
+      "url": "https://arxiv.org/abs/2612.15200"
+    },
+    {
+      "text": "fpsketch: GPU-friendly min-max Tanimoto similarity for count fingerprints",
+      "url": "https://arxiv.org/abs/2612.15163"
+    }
+  ],
+  "lastUpdated": "2026-12-10T18:31:20Z"
+}
