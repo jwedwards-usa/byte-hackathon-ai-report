@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+  },
+  "topStories": [
+    {
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    },
+    {
+      "text": "Can AI autonomously build monitors to oversee other AI agents?",
+      "url": "https://www.lesswrong.com/posts/DzN6SfhcaWvo4d3tn/can-ai-autonomously-build-monitors-to-oversee-other-ai"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Gaberil was the best-case scenario",
+      "url": "https://www.lesswrong.com/posts/7Shsn4LFSCfccA7gB/gaberil-was-the-best-case-scenario"
+    },
+    {
+      "text": "Anthropic drops Claude Duet waitlist, but not for the UK or Europe",
+      "url": "https://dailyai.com/2026/12/anthropic-drops-claude-duet-waitlist-but-not-for-the-uk-or-europe/"
+    },
+    {
+      "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6HiV1bpwuuNBG44yDIwuZz/73b936380501d014c90f435f834497a4/Gemini_Generated_Image_i5amfri5amfri5am.jpeg?w=1200\u0026q=80",
+        "alt": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "text": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+    },
+    {
+      "text": "OPENAI QUIETLY SETS UP ITS FIRST COMPANY IN MAINLAND CHINA",
+      "url": "https://dailyai.com/2026/12/openai-quietly-sets-up-its-first-company-in-mainland-china/"
+    },
+    {
+      "text": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+    },
+    {
+      "text": "Geometric and algebraic inference in humans and neural networks",
+      "url": "https://arxiv.org/abs/2611.00387"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+      "url": "https://arxiv.org/abs/2612.16143"
+    },
+    {
+      "text": "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms",
+      "url": "https://arxiv.org/abs/2612.16191"
+    },
+    {
+      "text": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+      "url": "https://arxiv.org/abs/2612.12933"
+    },
+    {
+      "text": "Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.12704"
+    },
+    {
+      "text": "Global kilometer-scale air pollution forecasts warn people whom coarse grids hide",
+      "url": "https://arxiv.org/abs/2610.25941"
+    },
+    {
+      "text": "May an AI Agent Be Epistemically Akratic? Higher-Order Evidence \u0026 the Limits of Self-Correction",
+      "url": "https://arxiv.org/abs/2611.14889"
+    },
+    {
+      "text": "Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights",
+      "url": "https://arxiv.org/abs/2611.28483"
+    },
+    {
+      "text": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
+      "url": "https://arxiv.org/abs/2612.16502"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Evaluation of Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations",
+      "url": "https://arxiv.org/abs/2612.15578"
+    },
+    {
+      "text": "Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study",
+      "url": "https://arxiv.org/abs/2612.15966"
+    },
+    {
+      "text": "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness",
+      "url": "https://arxiv.org/abs/2612.16829"
+    },
+    {
+      "text": "TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models",
+      "url": "https://arxiv.org/abs/2612.09098"
+    },
+    {
+      "text": "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
+      "url": "https://arxiv.org/abs/2612.16033"
+    },
+    {
+      "text": "CreSTAL: An In Silico Reinforcement Learning Environment for Targeted Materials Editing",
+      "url": "https://arxiv.org/abs/2612.16035"
+    },
+    {
+      "text": "STextGrad: Stable TextGrad for Open-Ended Generation via Textual Gradient Magnitudes and Batch Gradient Accumulation",
+      "url": "https://arxiv.org/abs/2612.16044"
+    },
+    {
+      "text": "Estimation and Inference for Matrix Factor Models with Unknown Loading Groups",
+      "url": "https://arxiv.org/abs/2612.15700"
+    }
+  ],
+  "lastUpdated": "2026-12-11T15:36:21Z"
+}
