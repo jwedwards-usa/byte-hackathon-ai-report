@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+  },
+  "topStories": [
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    },
+    {
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    },
+    {
+      "text": "Gaberil was the best-case scenario",
+      "url": "https://www.lesswrong.com/posts/7Shsn4LFSCfccA7gB/gaberil-was-the-best-case-scenario"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Anthropic drops Claude Duet waitlist, but not for the UK or Europe",
+      "url": "https://dailyai.com/2026/12/anthropic-drops-claude-duet-waitlist-but-not-for-the-uk-or-europe/"
+    },
+    {
+      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+      "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1sLWMT31xYP5tNMIQjWrrC/45e3d92cfa65dfc3ca9ad8fc8c376222/Ivory_paper_backdrop_with_charcoal_rays.png?w=1200\u0026q=80",
+        "alt": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6HiV1bpwuuNBG44yDIwuZz/73b936380501d014c90f435f834497a4/Gemini_Generated_Image_i5amfri5amfri5am.jpeg?w=1200\u0026q=80",
+        "alt": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+    },
+    {
+      "text": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+    },
+    {
+      "text": "Weight-burned ASICs: How AI will solve robotics sooner than you’d think",
+      "url": "https://www.lesswrong.com/posts/8RCjwSdKSrpBixDwC/weight-burned-asics-how-ai-will-solve-robotics-sooner-than"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Who explains the explanations? Correctness, Memory, Shape and Streams",
+      "url": "https://arxiv.org/abs/2612.15941"
+    },
+    {
+      "text": "Diagnose Before You Distill: Few-Step World-Action Models Without Training",
+      "url": "https://arxiv.org/abs/2612.17052"
+    },
+    {
+      "text": "Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls",
+      "url": "https://arxiv.org/abs/2612.17185"
+    },
+    {
+      "text": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "url": "https://arxiv.org/abs/2612.16045"
+    },
+    {
+      "text": "FarmDirect: Data-driven pricing and risk-adjusted allocation for Ghanaian tomato markets",
+      "url": "https://arxiv.org/abs/2612.15565"
+    },
+    {
+      "text": "A Trustworthy Fuzzy State-Space Framework for Explainable Data-Driven System Identification",
+      "url": "https://arxiv.org/abs/2612.15570"
+    },
+    {
+      "text": "Where Do Label-Free RL Gains Come From? A Reward Ladder for Open-Ended Post-Training",
+      "url": "https://arxiv.org/abs/2605.29009"
+    },
+    {
+      "text": "RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling",
+      "url": "https://arxiv.org/abs/2612.15876"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
+      "url": "https://arxiv.org/abs/2612.15994"
+    },
+    {
+      "text": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "url": "https://arxiv.org/abs/2612.15683"
+    },
+    {
+      "text": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+      "url": "https://arxiv.org/abs/2612.15968"
+    },
+    {
+      "text": "ARAL RGB+D: A Multi-View Surveillance Benchmark for Generalizable Action Recognition",
+      "url": "https://arxiv.org/abs/2612.15711"
+    },
+    {
+      "text": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+      "url": "https://arxiv.org/abs/2612.15715"
+    },
+    {
+      "text": "Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement",
+      "url": "https://arxiv.org/abs/2612.16722"
+    },
+    {
+      "text": "The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery",
+      "url": "https://arxiv.org/abs/2612.15742"
+    },
+    {
+      "text": "Personal Agent Market with Verification",
+      "url": "https://arxiv.org/abs/2612.15861"
+    }
+  ],
+  "lastUpdated": "2026-12-11T12:40:25Z"
+}
