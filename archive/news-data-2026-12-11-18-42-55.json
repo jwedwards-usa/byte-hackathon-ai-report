@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "The Nuclear Freeze movement offers an invaluable blueprint for AI safety",
+    "url": "https://www.lesswrong.com/posts/HtpZesgvFmEXmkBHu/the-nuclear-freeze-movement-offers-an-invaluable-blueprint"
+  },
+  "topStories": [
+    {
+      "text": "GPT-6 models can perform steganographic message passing without CoT",
+      "url": "https://www.lesswrong.com/posts/jxsCKKWtTAoqxwWKd/gpt-6-models-can-perform-steganographic-message-passing"
+    },
+    {
+      "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "text": "Ambitious mechanistic estimation",
+      "url": "https://www.lesswrong.com/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    },
+    {
+      "text": "Pivots, Warnings and Revealed Preferences",
+      "url": "https://www.lesswrong.com/posts/GWgDFrBrJtwWKRNQ8/pivots-warnings-and-revealed-preferences"
+    },
+    {
+      "text": "Red-Teaming Multi-Agent Attacks for Loss-of-Control Risks",
+      "url": "https://www.lesswrong.com/posts/Mm2HYL7dyYJg8fdYe/red-teaming-multi-agent-attacks-for-loss-of-control-risks-1"
+    },
+    {
+      "text": "LLM Obfuscation: \nCan inference hide training fingerprints captured via power monitoring? ",
+      "url": "https://www.lesswrong.com/posts/Cmafz3bXBewyCf9ce/llm-obfuscation-can-inference-hide-training-fingerprints"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    },
+    {
+      "text": "Anthropic drops Claude Duet waitlist, but not for the UK or Europe",
+      "url": "https://dailyai.com/2026/12/anthropic-drops-claude-duet-waitlist-but-not-for-the-uk-or-europe/"
+    },
+    {
+      "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6HiV1bpwuuNBG44yDIwuZz/73b936380501d014c90f435f834497a4/Gemini_Generated_Image_i5amfri5amfri5am.jpeg?w=1200\u0026q=80",
+        "alt": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Everything we know so far about Anthropic’s powerful, internal Model 7 ",
+      "url": "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/5igicOPo1u38JpCN2JknAm/0fa6e22363251f651d271be46dccb67d/Neon_CRT_signal_symphony.png?w=1200\u0026q=80",
+        "alt": "Everything we know so far about Anthropic’s powerful, internal Model 7 ",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.15592"
+    },
+    {
+      "text": "When Reasoning Overrides Seeing: Diagnosing Conflicts Between Visual Evidence and Reasoning Chains in Multimodal Judges",
+      "url": "https://arxiv.org/abs/2612.16726"
+    },
+    {
+      "text": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "url": "https://arxiv.org/abs/2612.15625"
+    },
+    {
+      "text": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "url": "https://arxiv.org/abs/2612.14080"
+    },
+    {
+      "text": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
+      "url": "https://arxiv.org/abs/2612.16742"
+    },
+    {
+      "text": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
+      "url": "https://arxiv.org/abs/2612.14150"
+    },
+    {
+      "text": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+      "url": "https://arxiv.org/abs/2612.16143"
+    },
+    {
+      "text": "GroovaScore: A Benchmark for Music Aesthetic Evaluation of Human-Created and AI-Generated Vocal and Instrumental Music",
+      "url": "https://arxiv.org/abs/2612.11348"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+      "url": "https://arxiv.org/abs/2612.16076"
+    },
+    {
+      "text": "WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather",
+      "url": "https://arxiv.org/abs/2612.16954"
+    },
+    {
+      "text": "RoCA: Recover-or-Calibrate Ambiguity-Aware Decoding for Hallucination Mitigation in Large Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.16296"
+    },
+    {
+      "text": "Outlier-Preserved Quantization for Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.16478"
+    },
+    {
+      "text": "Unknown Sources, Known Ancestors: Benchmarking Hierarchical Open-Set Synthetic Image Source Attribution",
+      "url": "https://arxiv.org/abs/2612.16110"
+    },
+    {
+      "text": "Beating Exhaustive Search for Degree-Bounded Abductive Reasoning",
+      "url": "https://arxiv.org/abs/2612.16815"
+    },
+    {
+      "text": "Causal Decomposition of Loyalty Expression and Concealment in Language Models",
+      "url": "https://arxiv.org/abs/2612.16482"
+    },
+    {
+      "text": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+      "url": "https://arxiv.org/abs/2612.16144"
+    }
+  ],
+  "lastUpdated": "2026-12-11T18:42:55Z"
+}
