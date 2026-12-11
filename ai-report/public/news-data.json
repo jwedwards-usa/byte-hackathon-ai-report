@@ -13,19 +13,11 @@
       "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
     },
     {
-      "text": "An Essay Containing My Contempt",
-      "url": "https://www.lesswrong.com/posts/HWzvs8FEXFE4Nvoug/an-essay-containing-my-contempt"
+      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
     }
   ],
   "leftColumn": [
-    {
-      "text": "University AI Safety Groups Should Prioritize Short-Timelines Initiatives",
-      "url": "https://www.lesswrong.com/posts/9YLj8Jrj8mn3Xm6d5/university-ai-safety-groups-should-prioritize-short"
-    },
-    {
-      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-    },
     {
       "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
       "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
@@ -41,89 +33,97 @@
       "url": "https://arxiv.org/abs/2611.00387"
     },
     {
-      "text": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
-      "url": "https://arxiv.org/abs/2612.15506"
+      "text": "An Essay Containing My Contempt",
+      "url": "https://www.lesswrong.com/posts/HWzvs8FEXFE4Nvoug/an-essay-containing-my-contempt"
     },
     {
-      "text": "Training nGPT",
-      "url": "https://arxiv.org/abs/2608.01284"
+      "text": "Learning Transition States and Reaction Barriers Efficiently through Uncertainty-Driven Dynamics with Machine Learning Interatomic Potentials",
+      "url": "https://arxiv.org/abs/2612.15586"
     },
     {
       "text": "Climate-Native Machine Learning for Annual Power Conversion Efficiency Forecasting of Organic Photovoltaic Donor Materials",
       "url": "https://arxiv.org/abs/2612.15493"
     },
     {
-      "text": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
-      "url": "https://arxiv.org/abs/2612.17067"
+      "text": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+      "url": "https://arxiv.org/abs/2612.16953"
+    },
+    {
+      "text": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "url": "https://arxiv.org/abs/2612.15506"
+    },
+    {
+      "text": "How to Train a Frontier LLM-based ASR Model",
+      "url": "https://arxiv.org/abs/2612.15931"
     }
   ],
   "centerColumn": [
     {
-      "text": "Benchmarking Discriminative Fine-Tuning vs. Generative In-Context Prompting for Nepali Named Entity Recognition on the EverestNER Corpus",
-      "url": "https://arxiv.org/abs/2612.16916"
+      "text": "PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation",
+      "url": "https://arxiv.org/abs/2612.16958"
     },
     {
-      "text": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models",
-      "url": "https://arxiv.org/abs/2612.15938"
+      "text": "AI for Parameter Selection in Sample-based Quantum Diagonalization",
+      "url": "https://arxiv.org/abs/2611.18307"
     },
     {
-      "text": "PACT: A Self-Explaining Scoring Function for Protein-Ligand Binding Affinity with Context-Dependent Interaction Terms",
-      "url": "https://arxiv.org/abs/2612.15593"
+      "text": "Where Do Label-Free RL Gains Come From? A Reward Ladder for Open-Ended Post-Training",
+      "url": "https://arxiv.org/abs/2605.29009"
     },
     {
       "text": "I've Seen Noise You People Wouldn't Believe: A Training-Free Quadtree-based Approach for Detecting AI-Generated Images",
       "url": "https://arxiv.org/abs/2612.16992"
     },
     {
-      "text": "May an AI Agent Be Epistemically Akratic? Higher-Order Evidence \u0026 the Limits of Self-Correction",
-      "url": "https://arxiv.org/abs/2611.14889"
+      "text": "How are linear representations learned? Exact solutions to the dynamics of abstraction",
+      "url": "https://arxiv.org/abs/2607.08843"
     },
     {
-      "text": "Global kilometer-scale air pollution forecasts warn people whom coarse grids hide",
-      "url": "https://arxiv.org/abs/2610.25941"
+      "text": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+      "url": "https://arxiv.org/abs/2612.17087"
     },
     {
-      "text": "HealDA v2: Scaling AI data assimilation until it outperforms its own training target",
-      "url": "https://arxiv.org/abs/2612.15734"
+      "text": "Cauchy-Riemann Regularization for Extrapolation and Structured Representations",
+      "url": "https://arxiv.org/abs/2612.17177"
     },
     {
-      "text": "How to Train Your Recommender: Ensuring Long-term Fairness",
-      "url": "https://arxiv.org/abs/2612.16045"
+      "text": "Length Generalisation Failure in Differentiable Stacks",
+      "url": "https://arxiv.org/abs/2612.16736"
     }
   ],
   "rightColumn": [
     {
-      "text": "A General Framework for Premise-Centric Evaluation of Argument Strength",
-      "url": "https://arxiv.org/abs/2612.16678"
+      "text": "Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version)",
+      "url": "https://arxiv.org/abs/2612.17213"
     },
     {
-      "text": "SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring",
-      "url": "https://arxiv.org/abs/2612.16459"
+      "text": "TrussOrbit: Edge-Orbit Sequence Modeling for Truss Metamaterial Inverse Design",
+      "url": "https://arxiv.org/abs/2612.16335"
     },
     {
-      "text": "Adaptive Fusion of Fuzzy and Crisp Regimes for Renewable-Energy Forecasting: A Neutrosophic Random Forest Framework",
-      "url": "https://arxiv.org/abs/2612.16700"
+      "text": "HyperLean: Beyond Isolated Proofs via Multi-Corpus Proof Hypergraphs",
+      "url": "https://arxiv.org/abs/2612.15368"
     },
     {
-      "text": "Emphasis Sensitivity in Speech Representations",
-      "url": "https://arxiv.org/abs/2508.11566"
+      "text": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "url": "https://arxiv.org/abs/2612.14607"
     },
     {
-      "text": "Scaling Exact Lifted Inference with Boundary Profile Decompositions",
-      "url": "https://arxiv.org/abs/2612.16720"
+      "text": "EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models",
+      "url": "https://arxiv.org/abs/2612.14455"
     },
     {
-      "text": "Operational Regimes in Non-Convex Optimization: A Multiplier-Based Taxonomy",
-      "url": "https://arxiv.org/abs/2609.00471"
+      "text": "SALE: Source-Aware Dynamic Pricing with Strategic Buyers",
+      "url": "https://arxiv.org/abs/2610.22516"
     },
     {
-      "text": "SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching",
-      "url": "https://arxiv.org/abs/2612.16613"
+      "text": "Coding2Anything: Code as an Interface for Generation",
+      "url": "https://arxiv.org/abs/2612.11844"
     },
     {
-      "text": "Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale",
-      "url": "https://arxiv.org/abs/2608.25735"
+      "text": "In-context classification: Calibration and noise in linear attention with softmax readout",
+      "url": "https://arxiv.org/abs/2610.17061"
     }
   ],
-  "lastUpdated": "2026-12-11T06:39:43Z"
+  "lastUpdated": "2026-12-11T09:37:13Z"
 }

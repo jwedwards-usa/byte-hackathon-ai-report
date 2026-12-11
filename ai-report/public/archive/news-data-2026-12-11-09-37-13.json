@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+  },
+  "topStories": [
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    },
+    {
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    },
+    {
+      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1sLWMT31xYP5tNMIQjWrrC/45e3d92cfa65dfc3ca9ad8fc8c376222/Ivory_paper_backdrop_with_charcoal_rays.png?w=1200\u0026q=80",
+        "alt": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Geometric and algebraic inference in humans and neural networks",
+      "url": "https://arxiv.org/abs/2611.00387"
+    },
+    {
+      "text": "An Essay Containing My Contempt",
+      "url": "https://www.lesswrong.com/posts/HWzvs8FEXFE4Nvoug/an-essay-containing-my-contempt"
+    },
+    {
+      "text": "Learning Transition States and Reaction Barriers Efficiently through Uncertainty-Driven Dynamics with Machine Learning Interatomic Potentials",
+      "url": "https://arxiv.org/abs/2612.15586"
+    },
+    {
+      "text": "Climate-Native Machine Learning for Annual Power Conversion Efficiency Forecasting of Organic Photovoltaic Donor Materials",
+      "url": "https://arxiv.org/abs/2612.15493"
+    },
+    {
+      "text": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+      "url": "https://arxiv.org/abs/2612.16953"
+    },
+    {
+      "text": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "url": "https://arxiv.org/abs/2612.15506"
+    },
+    {
+      "text": "How to Train a Frontier LLM-based ASR Model",
+      "url": "https://arxiv.org/abs/2612.15931"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation",
+      "url": "https://arxiv.org/abs/2612.16958"
+    },
+    {
+      "text": "AI for Parameter Selection in Sample-based Quantum Diagonalization",
+      "url": "https://arxiv.org/abs/2611.18307"
+    },
+    {
+      "text": "Where Do Label-Free RL Gains Come From? A Reward Ladder for Open-Ended Post-Training",
+      "url": "https://arxiv.org/abs/2605.29009"
+    },
+    {
+      "text": "I've Seen Noise You People Wouldn't Believe: A Training-Free Quadtree-based Approach for Detecting AI-Generated Images",
+      "url": "https://arxiv.org/abs/2612.16992"
+    },
+    {
+      "text": "How are linear representations learned? Exact solutions to the dynamics of abstraction",
+      "url": "https://arxiv.org/abs/2607.08843"
+    },
+    {
+      "text": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+      "url": "https://arxiv.org/abs/2612.17087"
+    },
+    {
+      "text": "Cauchy-Riemann Regularization for Extrapolation and Structured Representations",
+      "url": "https://arxiv.org/abs/2612.17177"
+    },
+    {
+      "text": "Length Generalisation Failure in Differentiable Stacks",
+      "url": "https://arxiv.org/abs/2612.16736"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version)",
+      "url": "https://arxiv.org/abs/2612.17213"
+    },
+    {
+      "text": "TrussOrbit: Edge-Orbit Sequence Modeling for Truss Metamaterial Inverse Design",
+      "url": "https://arxiv.org/abs/2612.16335"
+    },
+    {
+      "text": "HyperLean: Beyond Isolated Proofs via Multi-Corpus Proof Hypergraphs",
+      "url": "https://arxiv.org/abs/2612.15368"
+    },
+    {
+      "text": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "url": "https://arxiv.org/abs/2612.14607"
+    },
+    {
+      "text": "EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models",
+      "url": "https://arxiv.org/abs/2612.14455"
+    },
+    {
+      "text": "SALE: Source-Aware Dynamic Pricing with Strategic Buyers",
+      "url": "https://arxiv.org/abs/2610.22516"
+    },
+    {
+      "text": "Coding2Anything: Code as an Interface for Generation",
+      "url": "https://arxiv.org/abs/2612.11844"
+    },
+    {
+      "text": "In-context classification: Calibration and noise in linear attention with softmax readout",
+      "url": "https://arxiv.org/abs/2610.17061"
+    }
+  ],
+  "lastUpdated": "2026-12-11T09:37:13Z"
+}
