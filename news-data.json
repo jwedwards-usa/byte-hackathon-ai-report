@@ -5,19 +5,23 @@
   },
   "topStories": [
     {
-      "text": "The Stop AI Now (SAIN) Plan",
-      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
-    },
-    {
       "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
     },
     {
-      "text": "University AI Safety Groups Should Prioritize Short-Timelines Initiatives",
-      "url": "https://www.lesswrong.com/posts/9YLj8Jrj8mn3Xm6d5/university-ai-safety-groups-should-prioritize-short"
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    },
+    {
+      "text": "An Essay Containing My Contempt",
+      "url": "https://www.lesswrong.com/posts/HWzvs8FEXFE4Nvoug/an-essay-containing-my-contempt"
     }
   ],
   "leftColumn": [
+    {
+      "text": "University AI Safety Groups Should Prioritize Short-Timelines Initiatives",
+      "url": "https://www.lesswrong.com/posts/9YLj8Jrj8mn3Xm6d5/university-ai-safety-groups-should-prioritize-short"
+    },
     {
       "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
@@ -33,103 +37,93 @@
       }
     },
     {
-      "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
-      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6HiV1bpwuuNBG44yDIwuZz/73b936380501d014c90f435f834497a4/Gemini_Generated_Image_i5amfri5amfri5am.jpeg?w=1200\u0026q=80",
-        "alt": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
-        "width": 600,
-        "height": 400
-      }
+      "text": "Geometric and algebraic inference in humans and neural networks",
+      "url": "https://arxiv.org/abs/2611.00387"
     },
     {
-      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+      "text": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "url": "https://arxiv.org/abs/2612.15506"
     },
     {
-      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+      "text": "Training nGPT",
+      "url": "https://arxiv.org/abs/2608.01284"
     },
     {
-      "text": "Automated Monitor Researcher",
-      "url": "https://www.lesswrong.com/posts/StkNQJqrpQjzswHE2/automated-monitor-researcher-1"
+      "text": "Climate-Native Machine Learning for Annual Power Conversion Efficiency Forecasting of Organic Photovoltaic Donor Materials",
+      "url": "https://arxiv.org/abs/2612.15493"
     },
     {
-      "text": "Fine-Tuning a Pretrained Actigraphy Transformer for Interpretable Mild Cognitive Impairment Classification",
-      "url": "https://arxiv.org/abs/2612.14511"
-    },
-    {
-      "text": "Beyond \"ChatGPT Can Make Mistakes\": Designing Interventions to Support Metacognitive Monitoring in AI-Assisted Work",
-      "url": "https://arxiv.org/abs/2609.17065"
+      "text": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+      "url": "https://arxiv.org/abs/2612.17067"
     }
   ],
   "centerColumn": [
     {
-      "text": "Finite-Sample Limits of Clone-Invariant Game-Theoretic AI Evaluation",
-      "url": "https://arxiv.org/abs/2612.14727"
+      "text": "Benchmarking Discriminative Fine-Tuning vs. Generative In-Context Prompting for Nepali Named Entity Recognition on the EverestNER Corpus",
+      "url": "https://arxiv.org/abs/2612.16916"
     },
     {
-      "text": "What Does a Frozen Encoder Cost? A Paired, In-Domain Test of Language Adaptation on Child Head-Camera Video",
-      "url": "https://arxiv.org/abs/2612.14144"
+      "text": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models",
+      "url": "https://arxiv.org/abs/2612.15938"
     },
     {
-      "text": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
-      "url": "https://arxiv.org/abs/2612.14827"
+      "text": "PACT: A Self-Explaining Scoring Function for Protein-Ligand Binding Affinity with Context-Dependent Interaction Terms",
+      "url": "https://arxiv.org/abs/2612.15593"
     },
     {
-      "text": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
-      "url": "https://arxiv.org/abs/2612.13759"
+      "text": "I've Seen Noise You People Wouldn't Believe: A Training-Free Quadtree-based Approach for Detecting AI-Generated Images",
+      "url": "https://arxiv.org/abs/2612.16992"
     },
     {
-      "text": "LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation",
-      "url": "https://arxiv.org/abs/2612.14821"
+      "text": "May an AI Agent Be Epistemically Akratic? Higher-Order Evidence \u0026 the Limits of Self-Correction",
+      "url": "https://arxiv.org/abs/2611.14889"
     },
     {
-      "text": "Data Attribution Should Steer Pretraining",
-      "url": "https://arxiv.org/abs/2611.19698"
+      "text": "Global kilometer-scale air pollution forecasts warn people whom coarse grids hide",
+      "url": "https://arxiv.org/abs/2610.25941"
     },
     {
-      "text": "MoEWeaver: Efficient and Accurate MoE Inference on Resource-Constrained Devices",
-      "url": "https://arxiv.org/abs/2612.13719"
+      "text": "HealDA v2: Scaling AI data assimilation until it outperforms its own training target",
+      "url": "https://arxiv.org/abs/2612.15734"
     },
     {
-      "text": "Enabling Performant and Flexible Model-Internal Observability for LLM Inference",
-      "url": "https://arxiv.org/abs/2605.11093"
+      "text": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "url": "https://arxiv.org/abs/2612.16045"
     }
   ],
   "rightColumn": [
     {
-      "text": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
-      "url": "https://arxiv.org/abs/2612.15110"
+      "text": "A General Framework for Premise-Centric Evaluation of Argument Strength",
+      "url": "https://arxiv.org/abs/2612.16678"
     },
     {
-      "text": "LORE: Learning to Omit Redundant Experts",
-      "url": "https://arxiv.org/abs/2612.15200"
+      "text": "SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring",
+      "url": "https://arxiv.org/abs/2612.16459"
     },
     {
-      "text": "Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.15129"
+      "text": "Adaptive Fusion of Fuzzy and Crisp Regimes for Renewable-Energy Forecasting: A Neutrosophic Random Forest Framework",
+      "url": "https://arxiv.org/abs/2612.16700"
     },
     {
-      "text": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
-      "url": "https://arxiv.org/abs/2612.15137"
+      "text": "Emphasis Sensitivity in Speech Representations",
+      "url": "https://arxiv.org/abs/2508.11566"
     },
     {
-      "text": "fpsketch: GPU-friendly min-max Tanimoto similarity for count fingerprints",
-      "url": "https://arxiv.org/abs/2612.15163"
+      "text": "Scaling Exact Lifted Inference with Boundary Profile Decompositions",
+      "url": "https://arxiv.org/abs/2612.16720"
     },
     {
-      "text": "Agent Capability as a Resource: Feasibility-Oriented Neural Auction for Capability-aware Task Allocation in the Internet of Agents",
-      "url": "https://arxiv.org/abs/2612.14229"
+      "text": "Operational Regimes in Non-Convex Optimization: A Multiplier-Based Taxonomy",
+      "url": "https://arxiv.org/abs/2609.00471"
     },
     {
-      "text": "A Structure-Aware Gradient Conflict Mitigation Framework for Parameter Sharing in Multi-Agent Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.15094"
+      "text": "SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching",
+      "url": "https://arxiv.org/abs/2612.16613"
     },
     {
-      "text": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
-      "url": "https://arxiv.org/abs/2612.15218"
+      "text": "Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale",
+      "url": "https://arxiv.org/abs/2608.25735"
     }
   ],
-  "lastUpdated": "2026-12-11T03:47:43Z"
+  "lastUpdated": "2026-12-11T06:39:43Z"
 }
