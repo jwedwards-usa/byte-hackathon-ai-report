@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+  },
+  "topStories": [
+    {
+      "text": "University AI Safety Groups Should Prioritize Short-Timelines Initiatives",
+      "url": "https://www.lesswrong.com/posts/9YLj8Jrj8mn3Xm6d5/university-ai-safety-groups-should-prioritize-short"
+    },
+    {
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+      "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1sLWMT31xYP5tNMIQjWrrC/45e3d92cfa65dfc3ca9ad8fc8c376222/Ivory_paper_backdrop_with_charcoal_rays.png?w=1200\u0026q=80",
+        "alt": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "The Centered J-Lens",
+      "url": "https://www.lesswrong.com/posts/JCJWfr7t6sKy4cwWw/the-centered-j-lens-1"
+    },
+    {
+      "text": "Interpretability needs a model of natural data structure",
+      "url": "https://www.lesswrong.com/posts/BXLhEvq9cnQQLCN3M/interpretability-needs-a-model-of-natural-data-structure"
+    },
+    {
+      "text": "Seeing the future",
+      "url": "https://www.lesswrong.com/posts/ZadWkaJmAmDmL9xBJ/seeing-the-future"
+    },
+    {
+      "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6HiV1bpwuuNBG44yDIwuZz/73b936380501d014c90f435f834497a4/Gemini_Generated_Image_i5amfri5amfri5am.jpeg?w=1200\u0026q=80",
+        "alt": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Adaptive Policy Orchestration Across Temporal Boundaries in BVR Air-Combat Simulation",
+      "url": "https://arxiv.org/abs/2612.14393"
+    },
+    {
+      "text": "When a Teacher Contradicts Its Own Rules: Rule-Constrained On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2612.15222"
+    },
+    {
+      "text": "Activation Steering and the Dynamics of Language Model Sampling",
+      "url": "https://arxiv.org/abs/2612.15310"
+    },
+    {
+      "text": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
+      "url": "https://arxiv.org/abs/2612.15332"
+    },
+    {
+      "text": "ReCBM: Uncertainty-Gated Relational Reasoning for Concept Bottleneck Models",
+      "url": "https://arxiv.org/abs/2608.10004"
+    },
+    {
+      "text": "Learning the Shared Latent Structure of Cryo-EM Inverse Problems",
+      "url": "https://arxiv.org/abs/2610.22523"
+    },
+    {
+      "text": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "url": "https://arxiv.org/abs/2612.15424"
+    },
+    {
+      "text": "Linguistic Competence as Knowledge of Paradigms: Pattern-Structured Evaluation of LLMs",
+      "url": "https://arxiv.org/abs/2612.14835"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
+      "url": "https://arxiv.org/abs/2612.14993"
+    },
+    {
+      "text": "Dynamic Discriminative Residual Experts for Continual Adversarial Defense",
+      "url": "https://arxiv.org/abs/2612.14569"
+    },
+    {
+      "text": "High-Probability Global Convergence of Stochastic PPO-Clip with Regularized Policy Objectives",
+      "url": "https://arxiv.org/abs/2612.14570"
+    },
+    {
+      "text": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "url": "https://arxiv.org/abs/2612.14607"
+    },
+    {
+      "text": "DNOF: Diverse Neural Oblique Forest for High Dimensional, Low Sample Size Tabular Learning",
+      "url": "https://arxiv.org/abs/2612.14618"
+    },
+    {
+      "text": "Measured Intervention Value Depends on the Evaluation Setting: Attribution in Discriminative VLM Hallucination Benchmarks",
+      "url": "https://arxiv.org/abs/2612.14640"
+    },
+    {
+      "text": "Closed-Upper-Half-Plane Mode Stability for the Linearized Einstein--Maxwell Equations on Subextremal Kerr--Newman Black Holes",
+      "url": "https://arxiv.org/abs/2612.14297"
+    },
+    {
+      "text": "From Local Scores to Local Laws: Limits and Guarantees of Temporal Locality in Video Diffusion",
+      "url": "https://arxiv.org/abs/2612.14941"
+    }
+  ],
+  "lastUpdated": "2026-12-11T00:52:10Z"
+}

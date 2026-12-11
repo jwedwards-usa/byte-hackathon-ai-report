@@ -1,30 +1,26 @@
 {
   "mainHeadline": {
-    "text": "AI #198: Introduction to Cryptography",
-    "url": "https://www.lesswrong.com/posts/5BfTgnT6RFFu6zN2z/ai-198-introduction-to-cryptography"
+    "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
   },
   "topStories": [
     {
-      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+      "text": "University AI Safety Groups Should Prioritize Short-Timelines Initiatives",
+      "url": "https://www.lesswrong.com/posts/9YLj8Jrj8mn3Xm6d5/university-ai-safety-groups-should-prioritize-short"
     },
     {
       "text": "The Stop AI Now (SAIN) Plan",
       "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
     },
     {
-      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
     }
   ],
   "leftColumn": [
     {
-      "text": "Seeing the future",
-      "url": "https://www.lesswrong.com/posts/ZadWkaJmAmDmL9xBJ/seeing-the-future"
-    },
-    {
-      "text": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
-      "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1"
+      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
     },
     {
       "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
@@ -37,6 +33,18 @@
       }
     },
     {
+      "text": "The Centered J-Lens",
+      "url": "https://www.lesswrong.com/posts/JCJWfr7t6sKy4cwWw/the-centered-j-lens-1"
+    },
+    {
+      "text": "Interpretability needs a model of natural data structure",
+      "url": "https://www.lesswrong.com/posts/BXLhEvq9cnQQLCN3M/interpretability-needs-a-model-of-natural-data-structure"
+    },
+    {
+      "text": "Seeing the future",
+      "url": "https://www.lesswrong.com/posts/ZadWkaJmAmDmL9xBJ/seeing-the-future"
+    },
+    {
       "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
       "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
       "image": {
@@ -45,14 +53,6 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "Kept for Another Day",
-      "url": "https://www.lesswrong.com/posts/24JiW3bqzwAttAjrn/kept-for-another-day"
-    },
-    {
-      "text": "TRY YOUR GOOGLE AI ULTRA PLAN IN ELIGIBLE CODING AGENTS",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
     },
     {
       "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
@@ -65,71 +65,71 @@
   ],
   "centerColumn": [
     {
-      "text": "Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks",
-      "url": "https://arxiv.org/abs/2612.13817"
+      "text": "Adaptive Policy Orchestration Across Temporal Boundaries in BVR Air-Combat Simulation",
+      "url": "https://arxiv.org/abs/2612.14393"
     },
     {
-      "text": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
-      "url": "https://arxiv.org/abs/2612.13864"
+      "text": "When a Teacher Contradicts Its Own Rules: Rule-Constrained On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2612.15222"
     },
     {
-      "text": "Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance",
-      "url": "https://arxiv.org/abs/2612.14018"
+      "text": "Activation Steering and the Dynamics of Language Model Sampling",
+      "url": "https://arxiv.org/abs/2612.15310"
     },
     {
-      "text": "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge",
-      "url": "https://arxiv.org/abs/2612.14117"
+      "text": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
+      "url": "https://arxiv.org/abs/2612.15332"
     },
     {
-      "text": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
-      "url": "https://arxiv.org/abs/2612.13759"
+      "text": "ReCBM: Uncertainty-Gated Relational Reasoning for Concept Bottleneck Models",
+      "url": "https://arxiv.org/abs/2608.10004"
     },
     {
-      "text": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
-      "url": "https://arxiv.org/abs/2612.14219"
+      "text": "Learning the Shared Latent Structure of Cryo-EM Inverse Problems",
+      "url": "https://arxiv.org/abs/2610.22523"
     },
     {
-      "text": "What Does a Frozen Encoder Cost? A Paired, In-Domain Test of Language Adaptation on Child Head-Camera Video",
-      "url": "https://arxiv.org/abs/2612.14144"
+      "text": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "url": "https://arxiv.org/abs/2612.15424"
     },
     {
-      "text": "A unification of models related to the chain ladder",
-      "url": "https://arxiv.org/abs/2612.14162"
+      "text": "Linguistic Competence as Knowledge of Paradigms: Pattern-Structured Evaluation of LLMs",
+      "url": "https://arxiv.org/abs/2612.14835"
     }
   ],
   "rightColumn": [
     {
-      "text": "Sparrow: Resource-Efficient On-Device Learning from Limited Outcome Information",
-      "url": "https://arxiv.org/abs/2612.14958"
+      "text": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
+      "url": "https://arxiv.org/abs/2612.14993"
     },
     {
-      "text": "Nested Learning as a Clocked Neural ODE: Convergence and Sparse Updates",
-      "url": "https://arxiv.org/abs/2612.14959"
+      "text": "Dynamic Discriminative Residual Experts for Continual Adversarial Defense",
+      "url": "https://arxiv.org/abs/2612.14569"
     },
     {
-      "text": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
-      "url": "https://arxiv.org/abs/2612.15110"
+      "text": "High-Probability Global Convergence of Stochastic PPO-Clip with Regularized Policy Objectives",
+      "url": "https://arxiv.org/abs/2612.14570"
     },
     {
-      "text": "TreeSweeper: Expected Permutation Feature Importance for Decision Tree Ensembles",
-      "url": "https://arxiv.org/abs/2612.14985"
+      "text": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "url": "https://arxiv.org/abs/2612.14607"
     },
     {
-      "text": "W3-PPG: A synchronized multimodal dataset of PPG and inertial signals from multiple wearable devices",
-      "url": "https://arxiv.org/abs/2612.15102"
+      "text": "DNOF: Diverse Neural Oblique Forest for High Dimensional, Low Sample Size Tabular Learning",
+      "url": "https://arxiv.org/abs/2612.14618"
     },
     {
-      "text": "Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design",
-      "url": "https://arxiv.org/abs/2612.15018"
+      "text": "Measured Intervention Value Depends on the Evaluation Setting: Attribution in Discriminative VLM Hallucination Benchmarks",
+      "url": "https://arxiv.org/abs/2612.14640"
     },
     {
-      "text": "Heterogeneous Dose-Response Surface Estimation via Blockwise Decomposition under Limited Overlap",
-      "url": "https://arxiv.org/abs/2612.15032"
+      "text": "Closed-Upper-Half-Plane Mode Stability for the Linearized Einstein--Maxwell Equations on Subextremal Kerr--Newman Black Holes",
+      "url": "https://arxiv.org/abs/2612.14297"
     },
     {
-      "text": "Pot of Gold: Efficient and Performant Evolutionary Policy Mixtures for Deep Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.15047"
+      "text": "From Local Scores to Local Laws: Limits and Guarantees of Temporal Locality in Video Diffusion",
+      "url": "https://arxiv.org/abs/2612.14941"
     }
   ],
-  "lastUpdated": "2026-12-10T21:29:49Z"
+  "lastUpdated": "2026-12-11T00:52:10Z"
 }
