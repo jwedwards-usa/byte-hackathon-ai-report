@@ -5,16 +5,16 @@
   },
   "topStories": [
     {
-      "text": "University AI Safety Groups Should Prioritize Short-Timelines Initiatives",
-      "url": "https://www.lesswrong.com/posts/9YLj8Jrj8mn3Xm6d5/university-ai-safety-groups-should-prioritize-short"
-    },
-    {
       "text": "The Stop AI Now (SAIN) Plan",
       "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
     },
     {
       "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    },
+    {
+      "text": "University AI Safety Groups Should Prioritize Short-Timelines Initiatives",
+      "url": "https://www.lesswrong.com/posts/9YLj8Jrj8mn3Xm6d5/university-ai-safety-groups-should-prioritize-short"
     }
   ],
   "leftColumn": [
@@ -33,18 +33,6 @@
       }
     },
     {
-      "text": "The Centered J-Lens",
-      "url": "https://www.lesswrong.com/posts/JCJWfr7t6sKy4cwWw/the-centered-j-lens-1"
-    },
-    {
-      "text": "Interpretability needs a model of natural data structure",
-      "url": "https://www.lesswrong.com/posts/BXLhEvq9cnQQLCN3M/interpretability-needs-a-model-of-natural-data-structure"
-    },
-    {
-      "text": "Seeing the future",
-      "url": "https://www.lesswrong.com/posts/ZadWkaJmAmDmL9xBJ/seeing-the-future"
-    },
-    {
       "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
       "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
       "image": {
@@ -61,75 +49,87 @@
     {
       "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+    },
+    {
+      "text": "Automated Monitor Researcher",
+      "url": "https://www.lesswrong.com/posts/StkNQJqrpQjzswHE2/automated-monitor-researcher-1"
+    },
+    {
+      "text": "Fine-Tuning a Pretrained Actigraphy Transformer for Interpretable Mild Cognitive Impairment Classification",
+      "url": "https://arxiv.org/abs/2612.14511"
+    },
+    {
+      "text": "Beyond \"ChatGPT Can Make Mistakes\": Designing Interventions to Support Metacognitive Monitoring in AI-Assisted Work",
+      "url": "https://arxiv.org/abs/2609.17065"
     }
   ],
   "centerColumn": [
     {
-      "text": "Adaptive Policy Orchestration Across Temporal Boundaries in BVR Air-Combat Simulation",
-      "url": "https://arxiv.org/abs/2612.14393"
+      "text": "Finite-Sample Limits of Clone-Invariant Game-Theoretic AI Evaluation",
+      "url": "https://arxiv.org/abs/2612.14727"
     },
     {
-      "text": "When a Teacher Contradicts Its Own Rules: Rule-Constrained On-Policy Distillation",
-      "url": "https://arxiv.org/abs/2612.15222"
+      "text": "What Does a Frozen Encoder Cost? A Paired, In-Domain Test of Language Adaptation on Child Head-Camera Video",
+      "url": "https://arxiv.org/abs/2612.14144"
     },
     {
-      "text": "Activation Steering and the Dynamics of Language Model Sampling",
-      "url": "https://arxiv.org/abs/2612.15310"
+      "text": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+      "url": "https://arxiv.org/abs/2612.14827"
     },
     {
-      "text": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
-      "url": "https://arxiv.org/abs/2612.15332"
+      "text": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
+      "url": "https://arxiv.org/abs/2612.13759"
     },
     {
-      "text": "ReCBM: Uncertainty-Gated Relational Reasoning for Concept Bottleneck Models",
-      "url": "https://arxiv.org/abs/2608.10004"
+      "text": "LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation",
+      "url": "https://arxiv.org/abs/2612.14821"
     },
     {
-      "text": "Learning the Shared Latent Structure of Cryo-EM Inverse Problems",
-      "url": "https://arxiv.org/abs/2610.22523"
+      "text": "Data Attribution Should Steer Pretraining",
+      "url": "https://arxiv.org/abs/2611.19698"
     },
     {
-      "text": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
-      "url": "https://arxiv.org/abs/2612.15424"
+      "text": "MoEWeaver: Efficient and Accurate MoE Inference on Resource-Constrained Devices",
+      "url": "https://arxiv.org/abs/2612.13719"
     },
     {
-      "text": "Linguistic Competence as Knowledge of Paradigms: Pattern-Structured Evaluation of LLMs",
-      "url": "https://arxiv.org/abs/2612.14835"
+      "text": "Enabling Performant and Flexible Model-Internal Observability for LLM Inference",
+      "url": "https://arxiv.org/abs/2605.11093"
     }
   ],
   "rightColumn": [
     {
-      "text": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
-      "url": "https://arxiv.org/abs/2612.14993"
+      "text": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+      "url": "https://arxiv.org/abs/2612.15110"
     },
     {
-      "text": "Dynamic Discriminative Residual Experts for Continual Adversarial Defense",
-      "url": "https://arxiv.org/abs/2612.14569"
+      "text": "LORE: Learning to Omit Redundant Experts",
+      "url": "https://arxiv.org/abs/2612.15200"
     },
     {
-      "text": "High-Probability Global Convergence of Stochastic PPO-Clip with Regularized Policy Objectives",
-      "url": "https://arxiv.org/abs/2612.14570"
+      "text": "Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.15129"
     },
     {
-      "text": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-      "url": "https://arxiv.org/abs/2612.14607"
+      "text": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
+      "url": "https://arxiv.org/abs/2612.15137"
     },
     {
-      "text": "DNOF: Diverse Neural Oblique Forest for High Dimensional, Low Sample Size Tabular Learning",
-      "url": "https://arxiv.org/abs/2612.14618"
+      "text": "fpsketch: GPU-friendly min-max Tanimoto similarity for count fingerprints",
+      "url": "https://arxiv.org/abs/2612.15163"
     },
     {
-      "text": "Measured Intervention Value Depends on the Evaluation Setting: Attribution in Discriminative VLM Hallucination Benchmarks",
-      "url": "https://arxiv.org/abs/2612.14640"
+      "text": "Agent Capability as a Resource: Feasibility-Oriented Neural Auction for Capability-aware Task Allocation in the Internet of Agents",
+      "url": "https://arxiv.org/abs/2612.14229"
     },
     {
-      "text": "Closed-Upper-Half-Plane Mode Stability for the Linearized Einstein--Maxwell Equations on Subextremal Kerr--Newman Black Holes",
-      "url": "https://arxiv.org/abs/2612.14297"
+      "text": "A Structure-Aware Gradient Conflict Mitigation Framework for Parameter Sharing in Multi-Agent Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.15094"
     },
     {
-      "text": "From Local Scores to Local Laws: Limits and Guarantees of Temporal Locality in Video Diffusion",
-      "url": "https://arxiv.org/abs/2612.14941"
+      "text": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.15218"
     }
   ],
-  "lastUpdated": "2026-12-11T00:52:10Z"
+  "lastUpdated": "2026-12-11T03:47:43Z"
 }
