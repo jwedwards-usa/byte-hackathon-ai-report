@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "The Nuclear Freeze movement offers an invaluable blueprint for AI safety",
+    "url": "https://www.lesswrong.com/posts/HtpZesgvFmEXmkBHu/the-nuclear-freeze-movement-offers-an-invaluable-blueprint"
+  },
+  "topStories": [
+    {
+      "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "text": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/15KzHgEpg5K6OdWZsUIQZ3/9646a5fd7d2a3bb62e710e2d405c7f17/Emerald_Command_Bridge_Under_Stellar_Watch.png?w=1200\u0026q=80",
+        "alt": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "GPT-6 models can perform steganographic message passing without CoT",
+      "url": "https://www.lesswrong.com/posts/jxsCKKWtTAoqxwWKd/gpt-6-models-can-perform-steganographic-message-passing"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Ambitious mechanistic estimation",
+      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
+    },
+    {
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    },
+    {
+      "text": "Health insurer Curative spends more than twice as much on Anthropic and OpenAI as it expects to save by dropping software like Salesforce — and says it's growing with fewer hires",
+      "url": "https://venturebeat.com/technology/health-insurer-curative-spends-more-than-twice-as-much-on-anthropic-and-openai-as-it-expects-to-save-by-dropping-software-like-salesforce-and-says-its-growing-with-fewer-hires",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6Lh28D9D2tpjBykq9veQdr/c2ba38a43cec67dc3c16323f90d89c8a/Gemini_Generated_Image_q9le6pq9le6pq9le.jpeg?w=1200\u0026q=80",
+        "alt": "Health insurer Curative spends more than twice as much on Anthropic and OpenAI as it expects to save by dropping software like Salesforce — and says it's growing with fewer hires",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+      "text": "Pivots, Warnings and Revealed Preferences",
+      "url": "https://www.lesswrong.com/posts/GWgDFrBrJtwWKRNQ8/pivots-warnings-and-revealed-preferences"
+    },
+    {
+      "text": "Red-Teaming Multi-Agent Attacks for Loss-of-Control Risks",
+      "url": "https://www.lesswrong.com/posts/Mm2HYL7dyYJg8fdYe/red-teaming-multi-agent-attacks-for-loss-of-control-risks-1"
+    },
+    {
+      "text": "LLM Obfuscation: \nCan inference hide training fingerprints captured via power monitoring? ",
+      "url": "https://www.lesswrong.com/posts/Cmafz3bXBewyCf9ce/llm-obfuscation-can-inference-hide-training-fingerprints"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Benchmarking Discriminative Fine-Tuning vs. Generative In-Context Prompting for Nepali Named Entity Recognition on the EverestNER Corpus",
+      "url": "https://arxiv.org/abs/2612.16916"
+    },
+    {
+      "text": "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms",
+      "url": "https://arxiv.org/abs/2612.16191"
+    },
+    {
+      "text": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+      "url": "https://arxiv.org/abs/2612.16143"
+    },
+    {
+      "text": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "url": "https://arxiv.org/abs/2612.16045"
+    },
+    {
+      "text": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.15873"
+    },
+    {
+      "text": "Performant Generative AI with Quantum Priors",
+      "url": "https://arxiv.org/abs/2612.15807"
+    },
+    {
+      "text": "HellingerIEP: Stable Domain Adaptation under Contaminated Covariate Shift",
+      "url": "https://arxiv.org/abs/2612.15735"
+    },
+    {
+      "text": "ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models",
+      "url": "https://arxiv.org/abs/2612.16079"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Real-Time VLAs with World Model Foresight",
+      "url": "https://arxiv.org/abs/2612.17132"
+    },
+    {
+      "text": "OmniMoE: An Efficient MoE by Orchestrating Atomic Experts at Scale",
+      "url": "https://arxiv.org/abs/2602.05711"
+    },
+    {
+      "text": "Jamming Utilization: An Evaluation Hazard in Learned Frequency-Hopping Receivers",
+      "url": "https://arxiv.org/abs/2612.16376"
+    },
+    {
+      "text": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+      "url": "https://arxiv.org/abs/2612.16389"
+    },
+    {
+      "text": "Cross-Measuring the Topics and Characters of Othello via Dynamic Networks",
+      "url": "https://arxiv.org/abs/2612.16836"
+    },
+    {
+      "text": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.16438"
+    },
+    {
+      "text": "Near-Miss Detection Verification with Retrieval-Augmented Vision Language Models",
+      "url": "https://arxiv.org/abs/2612.16462"
+    },
+    {
+      "text": "SafeDecontam: Risk-Controlled Benchmark Decontamination",
+      "url": "https://arxiv.org/abs/2612.15610"
+    }
+  ],
+  "lastUpdated": "2026-12-11T21:33:51Z"
+}
