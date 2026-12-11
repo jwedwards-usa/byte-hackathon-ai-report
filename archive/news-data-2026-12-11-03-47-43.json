@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+  },
+  "topStories": [
+    {
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    },
+    {
+      "text": "University AI Safety Groups Should Prioritize Short-Timelines Initiatives",
+      "url": "https://www.lesswrong.com/posts/9YLj8Jrj8mn3Xm6d5/university-ai-safety-groups-should-prioritize-short"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+      "text": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1sLWMT31xYP5tNMIQjWrrC/45e3d92cfa65dfc3ca9ad8fc8c376222/Ivory_paper_backdrop_with_charcoal_rays.png?w=1200\u0026q=80",
+        "alt": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees ",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6HiV1bpwuuNBG44yDIwuZz/73b936380501d014c90f435f834497a4/Gemini_Generated_Image_i5amfri5amfri5am.jpeg?w=1200\u0026q=80",
+        "alt": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "text": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/"
+    },
+    {
+      "text": "Automated Monitor Researcher",
+      "url": "https://www.lesswrong.com/posts/StkNQJqrpQjzswHE2/automated-monitor-researcher-1"
+    },
+    {
+      "text": "Fine-Tuning a Pretrained Actigraphy Transformer for Interpretable Mild Cognitive Impairment Classification",
+      "url": "https://arxiv.org/abs/2612.14511"
+    },
+    {
+      "text": "Beyond \"ChatGPT Can Make Mistakes\": Designing Interventions to Support Metacognitive Monitoring in AI-Assisted Work",
+      "url": "https://arxiv.org/abs/2609.17065"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Finite-Sample Limits of Clone-Invariant Game-Theoretic AI Evaluation",
+      "url": "https://arxiv.org/abs/2612.14727"
+    },
+    {
+      "text": "What Does a Frozen Encoder Cost? A Paired, In-Domain Test of Language Adaptation on Child Head-Camera Video",
+      "url": "https://arxiv.org/abs/2612.14144"
+    },
+    {
+      "text": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+      "url": "https://arxiv.org/abs/2612.14827"
+    },
+    {
+      "text": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
+      "url": "https://arxiv.org/abs/2612.13759"
+    },
+    {
+      "text": "LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation",
+      "url": "https://arxiv.org/abs/2612.14821"
+    },
+    {
+      "text": "Data Attribution Should Steer Pretraining",
+      "url": "https://arxiv.org/abs/2611.19698"
+    },
+    {
+      "text": "MoEWeaver: Efficient and Accurate MoE Inference on Resource-Constrained Devices",
+      "url": "https://arxiv.org/abs/2612.13719"
+    },
+    {
+      "text": "Enabling Performant and Flexible Model-Internal Observability for LLM Inference",
+      "url": "https://arxiv.org/abs/2605.11093"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+      "url": "https://arxiv.org/abs/2612.15110"
+    },
+    {
+      "text": "LORE: Learning to Omit Redundant Experts",
+      "url": "https://arxiv.org/abs/2612.15200"
+    },
+    {
+      "text": "Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.15129"
+    },
+    {
+      "text": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
+      "url": "https://arxiv.org/abs/2612.15137"
+    },
+    {
+      "text": "fpsketch: GPU-friendly min-max Tanimoto similarity for count fingerprints",
+      "url": "https://arxiv.org/abs/2612.15163"
+    },
+    {
+      "text": "Agent Capability as a Resource: Feasibility-Oriented Neural Auction for Capability-aware Task Allocation in the Internet of Agents",
+      "url": "https://arxiv.org/abs/2612.14229"
+    },
+    {
+      "text": "A Structure-Aware Gradient Conflict Mitigation Framework for Parameter Sharing in Multi-Agent Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.15094"
+    },
+    {
+      "text": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.15218"
+    }
+  ],
+  "lastUpdated": "2026-12-11T03:47:43Z"
+}
