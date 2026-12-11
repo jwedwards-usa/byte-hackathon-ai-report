@@ -1,26 +1,42 @@
 {
   "mainHeadline": {
-    "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    "text": "The Nuclear Freeze movement offers an invaluable blueprint for AI safety",
+    "url": "https://www.lesswrong.com/posts/HtpZesgvFmEXmkBHu/the-nuclear-freeze-movement-offers-an-invaluable-blueprint"
   },
   "topStories": [
+    {
+      "text": "GPT-6 models can perform steganographic message passing without CoT",
+      "url": "https://www.lesswrong.com/posts/jxsCKKWtTAoqxwWKd/gpt-6-models-can-perform-steganographic-message-passing"
+    },
+    {
+      "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "text": "Ambitious mechanistic estimation",
+      "url": "https://www.lesswrong.com/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
+    }
+  ],
+  "leftColumn": [
     {
       "text": "The Stop AI Now (SAIN) Plan",
       "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
     },
     {
-      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+      "text": "Pivots, Warnings and Revealed Preferences",
+      "url": "https://www.lesswrong.com/posts/GWgDFrBrJtwWKRNQ8/pivots-warnings-and-revealed-preferences"
     },
     {
-      "text": "Can AI autonomously build monitors to oversee other AI agents?",
-      "url": "https://www.lesswrong.com/posts/DzN6SfhcaWvo4d3tn/can-ai-autonomously-build-monitors-to-oversee-other-ai"
-    }
-  ],
-  "leftColumn": [
+      "text": "Red-Teaming Multi-Agent Attacks for Loss-of-Control Risks",
+      "url": "https://www.lesswrong.com/posts/Mm2HYL7dyYJg8fdYe/red-teaming-multi-agent-attacks-for-loss-of-control-risks-1"
+    },
     {
-      "text": "Gaberil was the best-case scenario",
-      "url": "https://www.lesswrong.com/posts/7Shsn4LFSCfccA7gB/gaberil-was-the-best-case-scenario"
+      "text": "LLM Obfuscation: \nCan inference hide training fingerprints captured via power monitoring? ",
+      "url": "https://www.lesswrong.com/posts/Cmafz3bXBewyCf9ce/llm-obfuscation-can-inference-hide-training-fingerprints"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
     },
     {
       "text": "Anthropic drops Claude Duet waitlist, but not for the UK or Europe",
@@ -37,93 +53,83 @@
       }
     },
     {
-      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-    },
-    {
-      "text": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
-    },
-    {
-      "text": "OPENAI QUIETLY SETS UP ITS FIRST COMPANY IN MAINLAND CHINA",
-      "url": "https://dailyai.com/2026/12/openai-quietly-sets-up-its-first-company-in-mainland-china/"
-    },
-    {
-      "text": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
-    },
-    {
-      "text": "Geometric and algebraic inference in humans and neural networks",
-      "url": "https://arxiv.org/abs/2611.00387"
+      "text": "Everything we know so far about Anthropic’s powerful, internal Model 7 ",
+      "url": "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/5igicOPo1u38JpCN2JknAm/0fa6e22363251f651d271be46dccb67d/Neon_CRT_signal_symphony.png?w=1200\u0026q=80",
+        "alt": "Everything we know so far about Anthropic’s powerful, internal Model 7 ",
+        "width": 600,
+        "height": 400
+      }
     }
   ],
   "centerColumn": [
+    {
+      "text": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.15592"
+    },
+    {
+      "text": "When Reasoning Overrides Seeing: Diagnosing Conflicts Between Visual Evidence and Reasoning Chains in Multimodal Judges",
+      "url": "https://arxiv.org/abs/2612.16726"
+    },
+    {
+      "text": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "url": "https://arxiv.org/abs/2612.15625"
+    },
+    {
+      "text": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "url": "https://arxiv.org/abs/2612.14080"
+    },
+    {
+      "text": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
+      "url": "https://arxiv.org/abs/2612.16742"
+    },
+    {
+      "text": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
+      "url": "https://arxiv.org/abs/2612.14150"
+    },
     {
       "text": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
       "url": "https://arxiv.org/abs/2612.16143"
     },
     {
-      "text": "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms",
-      "url": "https://arxiv.org/abs/2612.16191"
-    },
-    {
-      "text": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
-      "url": "https://arxiv.org/abs/2612.12933"
-    },
-    {
-      "text": "Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning",
-      "url": "https://arxiv.org/abs/2612.12704"
-    },
-    {
-      "text": "Global kilometer-scale air pollution forecasts warn people whom coarse grids hide",
-      "url": "https://arxiv.org/abs/2610.25941"
-    },
-    {
-      "text": "May an AI Agent Be Epistemically Akratic? Higher-Order Evidence \u0026 the Limits of Self-Correction",
-      "url": "https://arxiv.org/abs/2611.14889"
-    },
-    {
-      "text": "Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights",
-      "url": "https://arxiv.org/abs/2611.28483"
-    },
-    {
-      "text": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
-      "url": "https://arxiv.org/abs/2612.16502"
+      "text": "GroovaScore: A Benchmark for Music Aesthetic Evaluation of Human-Created and AI-Generated Vocal and Instrumental Music",
+      "url": "https://arxiv.org/abs/2612.11348"
     }
   ],
   "rightColumn": [
     {
-      "text": "Evaluation of Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations",
-      "url": "https://arxiv.org/abs/2612.15578"
+      "text": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+      "url": "https://arxiv.org/abs/2612.16076"
     },
     {
-      "text": "Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study",
-      "url": "https://arxiv.org/abs/2612.15966"
+      "text": "WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather",
+      "url": "https://arxiv.org/abs/2612.16954"
     },
     {
-      "text": "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness",
-      "url": "https://arxiv.org/abs/2612.16829"
+      "text": "RoCA: Recover-or-Calibrate Ambiguity-Aware Decoding for Hallucination Mitigation in Large Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.16296"
     },
     {
-      "text": "TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models",
-      "url": "https://arxiv.org/abs/2612.09098"
+      "text": "Outlier-Preserved Quantization for Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.16478"
     },
     {
-      "text": "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
-      "url": "https://arxiv.org/abs/2612.16033"
+      "text": "Unknown Sources, Known Ancestors: Benchmarking Hierarchical Open-Set Synthetic Image Source Attribution",
+      "url": "https://arxiv.org/abs/2612.16110"
     },
     {
-      "text": "CreSTAL: An In Silico Reinforcement Learning Environment for Targeted Materials Editing",
-      "url": "https://arxiv.org/abs/2612.16035"
+      "text": "Beating Exhaustive Search for Degree-Bounded Abductive Reasoning",
+      "url": "https://arxiv.org/abs/2612.16815"
     },
     {
-      "text": "STextGrad: Stable TextGrad for Open-Ended Generation via Textual Gradient Magnitudes and Batch Gradient Accumulation",
-      "url": "https://arxiv.org/abs/2612.16044"
+      "text": "Causal Decomposition of Loyalty Expression and Concealment in Language Models",
+      "url": "https://arxiv.org/abs/2612.16482"
     },
     {
-      "text": "Estimation and Inference for Matrix Factor Models with Unknown Loading Groups",
-      "url": "https://arxiv.org/abs/2612.15700"
+      "text": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+      "url": "https://arxiv.org/abs/2612.16144"
     }
   ],
-  "lastUpdated": "2026-12-11T15:36:21Z"
+  "lastUpdated": "2026-12-11T18:42:55Z"
 }
