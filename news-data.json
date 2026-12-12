@@ -5,6 +5,10 @@
   },
   "topStories": [
     {
+      "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
+    },
+    {
       "text": "Open problems for technical researchers thinking about AI policy",
       "url": "https://www.lesswrong.com/posts/agwwaJsF9RSAppRtR/open-problems-for-technical-researchers-thinking-about-ai"
     },
@@ -17,13 +21,13 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "Ambitious mechanistic estimation",
-      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
     }
   ],
   "leftColumn": [
+    {
+      "text": "Ambitious mechanistic estimation",
+      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
+    },
     {
       "text": "GPT-6.3 Astra",
       "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
@@ -51,85 +55,81 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
     },
     {
-      "text": "Base Model Reversion - Can you really recover a base model from its chat model?",
-      "url": "https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model"
+      "text": "Geometric and algebraic inference in humans and neural networks",
+      "url": "https://arxiv.org/abs/2611.00387"
     },
     {
-      "text": "Study on Anthropic’s site says AI could beat top humans by 2028",
-      "url": "https://dailyai.com/2026/12/study-on-anthropics-site-says-ai-could-beat-top-humans-by-2028/"
-    },
-    {
-      "text": "Analytical Lenses for Large-Scale Multi-Agent Systems",
-      "url": "https://www.lesswrong.com/posts/FxtvCTsTeADcT8XgH/analytical-lenses-for-large-scale-multi-agent-systems"
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
     }
   ],
   "centerColumn": [
+    {
+      "text": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
+      "url": "https://arxiv.org/abs/2612.16375"
+    },
+    {
+      "text": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+      "url": "https://arxiv.org/abs/2612.16278"
+    },
     {
       "text": "Multi-Level Drift Consolidation for Prompt-Based Domain-Incremental Recognition",
       "url": "https://arxiv.org/abs/2612.15751"
     },
     {
-      "text": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
-      "url": "https://arxiv.org/abs/2612.17326"
+      "text": "Optimal Privacy Budget Allocation for Hierarchical Data Release and Downstream Fairness",
+      "url": "https://arxiv.org/abs/2505.10871"
     },
     {
-      "text": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
-      "url": "https://arxiv.org/abs/2612.17312"
+      "text": "Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering",
+      "url": "https://arxiv.org/abs/2612.17191"
     },
     {
-      "text": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
-      "url": "https://arxiv.org/abs/2612.14150"
+      "text": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "url": "https://arxiv.org/abs/2612.14080"
     },
     {
-      "text": "What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization",
-      "url": "https://arxiv.org/abs/2610.19731"
+      "text": "Embodied AI with Foundation Models for Mobile Service Robots: A Systematic Review",
+      "url": "https://arxiv.org/abs/2505.20503"
     },
     {
       "text": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
       "url": "https://arxiv.org/abs/2612.15892"
-    },
-    {
-      "text": "Event-VStream: Event-Driven Real-Time Understanding for Long Video Streams",
-      "url": "https://arxiv.org/abs/2601.15655"
-    },
-    {
-      "text": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
-      "url": "https://arxiv.org/abs/2612.15899"
     }
   ],
   "rightColumn": [
     {
-      "text": "ARAL RGB+D: A Multi-View Surveillance Benchmark for Generalizable Action Recognition",
-      "url": "https://arxiv.org/abs/2612.15711"
+      "text": "CreSTAL: An In Silico Reinforcement Learning Environment for Targeted Materials Editing",
+      "url": "https://arxiv.org/abs/2612.16035"
+    },
+    {
+      "text": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.17024"
+    },
+    {
+      "text": "Online Generative Hyper-Heuristics for Non-Stationary Perturbative Search Using Large Language Models",
+      "url": "https://arxiv.org/abs/2603.13344"
+    },
+    {
+      "text": "Agent Traffic as a 6G Workload: A Two-Level Empirical Characterization from Real Platform Telemetry",
+      "url": "https://arxiv.org/abs/2612.15561"
+    },
+    {
+      "text": "Fraud Detection in a Pharmaceutical Company Using a Multi-Source Machine-Learning Framework",
+      "url": "https://arxiv.org/abs/2612.15535"
     },
     {
       "text": "The Composition Band: Where Language Models Turn Context into Abstraction",
       "url": "https://arxiv.org/abs/2603.29735"
     },
     {
-      "text": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-      "url": "https://arxiv.org/abs/2612.17324"
+      "text": "SAFE-TTA: Selective Agreement-Aware Fusion for Enhanced Test-Time Augmentation",
+      "url": "https://arxiv.org/abs/2612.17013"
     },
     {
-      "text": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
-      "url": "https://arxiv.org/abs/2612.15683"
-    },
-    {
-      "text": "Learning Zero-Shot Coordination via a Scalable Two-Stage Coordination Shaping Framework",
-      "url": "https://arxiv.org/abs/2605.15400"
-    },
-    {
-      "text": "Dual-Path Vision Token Routing: Decoupling Visual and Textual Depth in Multimodal Decoders",
-      "url": "https://arxiv.org/abs/2606.09131"
-    },
-    {
-      "text": "When do prophets profit in prediction markets?",
-      "url": "https://arxiv.org/abs/2607.06166"
-    },
-    {
-      "text": "402Pilot: An x402 Decision Layer for Autonomous Agent Micropayments",
-      "url": "https://arxiv.org/abs/2608.01341"
+      "text": "Formalizing all indexed mathematics as a benchmark for general reasoning, with the example of implementing dilatations of categories",
+      "url": "https://arxiv.org/abs/2606.03835"
     }
   ],
-  "lastUpdated": "2026-12-12T12:38:18Z"
+  "lastUpdated": "2026-12-12T15:32:51Z"
 }
