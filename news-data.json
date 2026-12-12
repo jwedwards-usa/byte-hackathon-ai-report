@@ -1,34 +1,26 @@
 {
   "mainHeadline": {
-    "text": "Decision layers in LLMs",
-    "url": "https://www.lesswrong.com/posts/jorjAyedpfN4fgBLM/decision-layers-in-llms"
+    "text": "Open problems for technical researchers thinking about AI policy",
+    "url": "https://www.lesswrong.com/posts/agwwaJsF9RSAppRtR/open-problems-for-technical-researchers-thinking-about-ai"
   },
   "topStories": [
     {
-      "text": "Open problems for technical researchers thinking about AI policy",
-      "url": "https://www.lesswrong.com/posts/agwwaJsF9RSAppRtR/open-problems-for-technical-researchers-thinking-about-ai"
+      "text": "Decision layers in LLMs",
+      "url": "https://www.lesswrong.com/posts/jorjAyedpfN4fgBLM/decision-layers-in-llms"
     },
     {
       "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
     },
     {
-      "text": "The Stop AI Now (SAIN) Plan",
-      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
     }
   ],
   "leftColumn": [
     {
-      "text": "GPT-6.3 Astra",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
-    },
-    {
-      "text": "Anthropic's \"Alignment Continuity\" Argument is Very Dangerous",
-      "url": "https://www.lesswrong.com/posts/gZZeGawgnCFDtiiBq/anthropic-s-alignment-continuity-argument-is-very-dangerous"
-    },
-    {
-      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+      "text": "Geometric and algebraic inference in humans and neural networks",
+      "url": "https://arxiv.org/abs/2611.00387"
     },
     {
       "text": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
@@ -45,91 +37,93 @@
       "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
     },
     {
-      "text": "Health insurer Curative spends more than twice as much on Anthropic and OpenAI as it expects to save by dropping software like Salesforce — and says it's growing with fewer hires",
-      "url": "https://venturebeat.com/technology/health-insurer-curative-spends-more-than-twice-as-much-on-anthropic-and-openai-as-it-expects-to-save-by-dropping-software-like-salesforce-and-says-its-growing-with-fewer-hires",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6Lh28D9D2tpjBykq9veQdr/c2ba38a43cec67dc3c16323f90d89c8a/Gemini_Generated_Image_q9le6pq9le6pq9le.jpeg?w=1200\u0026q=80",
-        "alt": "Health insurer Curative spends more than twice as much on Anthropic and OpenAI as it expects to save by dropping software like Salesforce — and says it's growing with fewer hires",
-        "width": 600,
-        "height": 400
-      }
+      "text": "Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.17026"
     },
     {
-      "text": "OpenAI’s GPT-6.3 Astra cracks known Chrome bugs 90% of the time",
-      "url": "https://dailyai.com/2026/12/openais-gpt-6-3-astra-cracks-known-chrome-bugs-90-of-the-time/"
+      "text": "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning",
+      "url": "https://arxiv.org/abs/2612.17175"
     },
     {
-      "text": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+      "text": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+      "url": "https://arxiv.org/abs/2612.17067"
+    },
+    {
+      "text": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+      "url": "https://arxiv.org/abs/2612.16953"
+    },
+    {
+      "text": "Training nGPT",
+      "url": "https://arxiv.org/abs/2608.01284"
     }
   ],
   "centerColumn": [
-    {
-      "text": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
-      "url": "https://arxiv.org/abs/2612.15929"
-    },
-    {
-      "text": "Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection",
-      "url": "https://arxiv.org/abs/2612.17143"
-    },
-    {
-      "text": "Inter-domain Inference for Gaussian Process Variational Autoencoders",
-      "url": "https://arxiv.org/abs/2612.15755"
-    },
-    {
-      "text": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
-      "url": "https://arxiv.org/abs/2612.15896"
-    },
     {
       "text": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
       "url": "https://arxiv.org/abs/2612.17312"
     },
     {
-      "text": "Cost-Aware Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents",
-      "url": "https://arxiv.org/abs/2612.16358"
+      "text": "Balanced Prompt Adaptation against Entropy-Induced Collapse for Episodic Test-Time Binary Segmentation",
+      "url": "https://arxiv.org/abs/2609.21743"
     },
     {
-      "text": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
-      "url": "https://arxiv.org/abs/2612.16375"
+      "text": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
+      "url": "https://arxiv.org/abs/2612.16502"
     },
     {
-      "text": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
-      "url": "https://arxiv.org/abs/2612.15628"
+      "text": "From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG",
+      "url": "https://arxiv.org/abs/2612.16401"
+    },
+    {
+      "text": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "url": "https://arxiv.org/abs/2612.16045"
+    },
+    {
+      "text": "Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering",
+      "url": "https://arxiv.org/abs/2612.17191"
+    },
+    {
+      "text": "Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights",
+      "url": "https://arxiv.org/abs/2611.28483"
+    },
+    {
+      "text": "Gender-Aware Explainable AI for Parkinson's Disease Detection from Speech: A Speaker-Level Re-evaluation with Bias Mitigation",
+      "url": "https://arxiv.org/abs/2612.16370"
     }
   ],
   "rightColumn": [
     {
-      "text": "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness",
-      "url": "https://arxiv.org/abs/2612.16829"
+      "text": "The Tie That Wasn't: How Weighting and Sample Composition Change Prompt Rankings in Supportive Dialogue",
+      "url": "https://arxiv.org/abs/2611.41241"
     },
     {
-      "text": "Early Hallucination Detection in Small Language Models via Confidence Trajectories",
-      "url": "https://arxiv.org/abs/2612.16213"
+      "text": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.16438"
     },
     {
-      "text": "Differentiable renewal networks for learning interpretable non-Markovian dynamics",
-      "url": "https://arxiv.org/abs/2612.16195"
+      "text": "Real-Time VLAs with World Model Foresight",
+      "url": "https://arxiv.org/abs/2612.17132"
     },
     {
-      "text": "When do prophets profit in prediction markets?",
-      "url": "https://arxiv.org/abs/2607.06166"
+      "text": "Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version)",
+      "url": "https://arxiv.org/abs/2612.17213"
     },
     {
-      "text": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
-      "url": "https://arxiv.org/abs/2612.16864"
+      "text": "Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis",
+      "url": "https://arxiv.org/abs/2612.09697"
     },
     {
-      "text": "EchoPath: Execution-Level Replayable Memory for GUI Agents",
-      "url": "https://arxiv.org/abs/2609.16635"
+      "text": "Beyond Reconstruction: A Multi-Level Benchmark with SVG-Specific Quality Metrics for Image-to-SVG Generation",
+      "url": "https://arxiv.org/abs/2612.16386"
     },
     {
-      "text": "Multidimensional Scaling by Stochastic Gradient Descent",
-      "url": "https://arxiv.org/abs/2612.16898"
+      "text": "LORE: Learning to Omit Redundant Experts",
+      "url": "https://arxiv.org/abs/2612.15200"
     },
     {
-      "text": "HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting",
-      "url": "https://arxiv.org/abs/2612.16952"
+      "text": "Boosting Driving World Models with LiDAR Supervision",
+      "url": "https://arxiv.org/abs/2612.17126"
     }
   ],
-  "lastUpdated": "2026-12-12T03:31:21Z"
+  "lastUpdated": "2026-12-12T06:35:25Z"
 }
