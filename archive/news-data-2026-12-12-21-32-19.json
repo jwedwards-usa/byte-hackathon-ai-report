@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Alignment: Fake It Until You Make It",
+    "url": "https://www.lesswrong.com/posts/vyf8mjzZnZohMHqzG/alignment-fake-it-until-you-make-it"
+  },
+  "topStories": [
+    {
+      "text": "Finding doom loops in agents’ memory in the AI Village",
+      "url": "https://www.lesswrong.com/posts/X9amGuLn7mHrivfDQ/finding-doom-loops-in-agents-memory-in-the-ai-village"
+    },
+    {
+      "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "text": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "A Somewhat Optimistic Outlook on AI",
+      "url": "https://www.lesswrong.com/posts/2SnqGyvJdbsEt87DD/a-somewhat-optimistic-outlook-on-ai"
+    },
+    {
+      "text": "Have AIs built new mathematical theories? Have humans, recently?",
+      "url": "https://www.lesswrong.com/posts/rWy7PogxomwyYnqHn/have-ais-built-new-mathematical-theories-have-humans"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI misses its November targets, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-misses-its-november-targets-plus-4-more/"
+    },
+    {
+      "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
+    },
+    {
+      "text": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    },
+    {
+      "text": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/15KzHgEpg5K6OdWZsUIQZ3/9646a5fd7d2a3bb62e710e2d405c7f17/Emerald_Command_Bridge_Under_Stellar_Watch.png?w=1200\u0026q=80",
+        "alt": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Ambitious mechanistic estimation",
+      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
+    },
+    {
+      "text": "A No-Coincidence Principle for Local Search",
+      "url": "https://www.lesswrong.com/posts/P6hHY3hfTCnFf2w6b/a-no-coincidence-principle-for-local-search"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
+      "url": "https://arxiv.org/abs/2612.15928"
+    },
+    {
+      "text": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models",
+      "url": "https://arxiv.org/abs/2612.15938"
+    },
+    {
+      "text": "Multi-Objective Constraint Inference using Inverse reinforcement learning",
+      "url": "https://arxiv.org/abs/2605.06951"
+    },
+    {
+      "text": "Where Do Label-Free RL Gains Come From? A Reward Ladder for Open-Ended Post-Training",
+      "url": "https://arxiv.org/abs/2605.29009"
+    },
+    {
+      "text": "Geometry-Aware Post-Hoc Uncertainty Quantification in Operator Learning",
+      "url": "https://arxiv.org/abs/2606.17513"
+    },
+    {
+      "text": "WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation",
+      "url": "https://arxiv.org/abs/2608.09298"
+    },
+    {
+      "text": "Kalman Delta Networks: Uncertainty-aware Associative Memory",
+      "url": "https://arxiv.org/abs/2609.07816"
+    },
+    {
+      "text": "Balanced Prompt Adaptation against Entropy-Induced Collapse for Episodic Test-Time Binary Segmentation",
+      "url": "https://arxiv.org/abs/2609.21743"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Dual-Path Vision Token Routing: Decoupling Visual and Textual Depth in Multimodal Decoders",
+      "url": "https://arxiv.org/abs/2606.09131"
+    },
+    {
+      "text": "When do prophets profit in prediction markets?",
+      "url": "https://arxiv.org/abs/2607.06166"
+    },
+    {
+      "text": "402Pilot: An x402 Decision Layer for Autonomous Agent Micropayments",
+      "url": "https://arxiv.org/abs/2608.01341"
+    },
+    {
+      "text": "Unknown Sources, Known Ancestors: Benchmarking Hierarchical Open-Set Synthetic Image Source Attribution",
+      "url": "https://arxiv.org/abs/2612.16110"
+    },
+    {
+      "text": "LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning",
+      "url": "https://arxiv.org/abs/2608.13344"
+    },
+    {
+      "text": "Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration",
+      "url": "https://arxiv.org/abs/2608.19701"
+    },
+    {
+      "text": "Credo: Extracting Reusable Primitives for Agentic Workflows",
+      "url": "https://arxiv.org/abs/2608.27790"
+    },
+    {
+      "text": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+      "url": "https://arxiv.org/abs/2612.16144"
+    }
+  ],
+  "lastUpdated": "2026-12-12T21:32:19Z"
+}
