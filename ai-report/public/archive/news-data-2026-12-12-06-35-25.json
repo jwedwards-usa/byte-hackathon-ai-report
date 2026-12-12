@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Open problems for technical researchers thinking about AI policy",
+    "url": "https://www.lesswrong.com/posts/agwwaJsF9RSAppRtR/open-problems-for-technical-researchers-thinking-about-ai"
+  },
+  "topStories": [
+    {
+      "text": "Decision layers in LLMs",
+      "url": "https://www.lesswrong.com/posts/jorjAyedpfN4fgBLM/decision-layers-in-llms"
+    },
+    {
+      "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Geometric and algebraic inference in humans and neural networks",
+      "url": "https://arxiv.org/abs/2611.00387"
+    },
+    {
+      "text": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/15KzHgEpg5K6OdWZsUIQZ3/9646a5fd7d2a3bb62e710e2d405c7f17/Emerald_Command_Bridge_Under_Stellar_Watch.png?w=1200\u0026q=80",
+        "alt": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Ambitious mechanistic estimation",
+      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
+    },
+    {
+      "text": "Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.17026"
+    },
+    {
+      "text": "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning",
+      "url": "https://arxiv.org/abs/2612.17175"
+    },
+    {
+      "text": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+      "url": "https://arxiv.org/abs/2612.17067"
+    },
+    {
+      "text": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+      "url": "https://arxiv.org/abs/2612.16953"
+    },
+    {
+      "text": "Training nGPT",
+      "url": "https://arxiv.org/abs/2608.01284"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+      "url": "https://arxiv.org/abs/2612.17312"
+    },
+    {
+      "text": "Balanced Prompt Adaptation against Entropy-Induced Collapse for Episodic Test-Time Binary Segmentation",
+      "url": "https://arxiv.org/abs/2609.21743"
+    },
+    {
+      "text": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
+      "url": "https://arxiv.org/abs/2612.16502"
+    },
+    {
+      "text": "From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG",
+      "url": "https://arxiv.org/abs/2612.16401"
+    },
+    {
+      "text": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "url": "https://arxiv.org/abs/2612.16045"
+    },
+    {
+      "text": "Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering",
+      "url": "https://arxiv.org/abs/2612.17191"
+    },
+    {
+      "text": "Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights",
+      "url": "https://arxiv.org/abs/2611.28483"
+    },
+    {
+      "text": "Gender-Aware Explainable AI for Parkinson's Disease Detection from Speech: A Speaker-Level Re-evaluation with Bias Mitigation",
+      "url": "https://arxiv.org/abs/2612.16370"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "The Tie That Wasn't: How Weighting and Sample Composition Change Prompt Rankings in Supportive Dialogue",
+      "url": "https://arxiv.org/abs/2611.41241"
+    },
+    {
+      "text": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.16438"
+    },
+    {
+      "text": "Real-Time VLAs with World Model Foresight",
+      "url": "https://arxiv.org/abs/2612.17132"
+    },
+    {
+      "text": "Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version)",
+      "url": "https://arxiv.org/abs/2612.17213"
+    },
+    {
+      "text": "Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis",
+      "url": "https://arxiv.org/abs/2612.09697"
+    },
+    {
+      "text": "Beyond Reconstruction: A Multi-Level Benchmark with SVG-Specific Quality Metrics for Image-to-SVG Generation",
+      "url": "https://arxiv.org/abs/2612.16386"
+    },
+    {
+      "text": "LORE: Learning to Omit Redundant Experts",
+      "url": "https://arxiv.org/abs/2612.15200"
+    },
+    {
+      "text": "Boosting Driving World Models with LiDAR Supervision",
+      "url": "https://arxiv.org/abs/2612.17126"
+    }
+  ],
+  "lastUpdated": "2026-12-12T06:35:25Z"
+}
