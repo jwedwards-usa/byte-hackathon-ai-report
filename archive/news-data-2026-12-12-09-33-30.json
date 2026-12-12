@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Decision layers in LLMs",
+    "url": "https://www.lesswrong.com/posts/jorjAyedpfN4fgBLM/decision-layers-in-llms"
+  },
+  "topStories": [
+    {
+      "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "text": "Geometric and algebraic inference in humans and neural networks",
+      "url": "https://arxiv.org/abs/2611.00387"
+    },
+    {
+      "text": "Open problems for technical researchers thinking about AI policy",
+      "url": "https://www.lesswrong.com/posts/agwwaJsF9RSAppRtR/open-problems-for-technical-researchers-thinking-about-ai"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/15KzHgEpg5K6OdWZsUIQZ3/9646a5fd7d2a3bb62e710e2d405c7f17/Emerald_Command_Bridge_Under_Stellar_Watch.png?w=1200\u0026q=80",
+        "alt": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Ambitious mechanistic estimation",
+      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
+    },
+    {
+      "text": "Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.17026"
+    },
+    {
+      "text": "Training nGPT",
+      "url": "https://arxiv.org/abs/2608.01284"
+    },
+    {
+      "text": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+      "url": "https://arxiv.org/abs/2612.17067"
+    },
+    {
+      "text": "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning",
+      "url": "https://arxiv.org/abs/2612.17175"
+    },
+    {
+      "text": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+      "url": "https://arxiv.org/abs/2612.16953"
+    },
+    {
+      "text": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Accurate Battery Health Estimation with Uncertainty Awareness",
+      "url": "https://arxiv.org/abs/2612.17076"
+    },
+    {
+      "text": "Cost-Aware Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents",
+      "url": "https://arxiv.org/abs/2612.16358"
+    },
+    {
+      "text": "A Theoretical Perspective on Denoising Diffusion Probabilistic Models: The Denoising Process as an Exact Reverse-Time Diffusion",
+      "url": "https://arxiv.org/abs/2611.39256"
+    },
+    {
+      "text": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "url": "https://arxiv.org/abs/2612.14080"
+    },
+    {
+      "text": "Where Do Label-Free RL Gains Come From? A Reward Ladder for Open-Ended Post-Training",
+      "url": "https://arxiv.org/abs/2605.29009"
+    },
+    {
+      "text": "Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.02370"
+    },
+    {
+      "text": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "url": "https://arxiv.org/abs/2612.16045"
+    },
+    {
+      "text": "When Can One Medical Term Stand for Another?Sense and Substitution in a Language Model Audit of WHO-MeSH Pairs",
+      "url": "https://arxiv.org/abs/2612.17121"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Ask Before You Guess: Using Belief Rule Bases of Expert Knowledge to Warm Start EMO",
+      "url": "https://arxiv.org/abs/2612.16759"
+    },
+    {
+      "text": "The Tie That Wasn't: How Weighting and Sample Composition Change Prompt Rankings in Supportive Dialogue",
+      "url": "https://arxiv.org/abs/2611.41241"
+    },
+    {
+      "text": "Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement",
+      "url": "https://arxiv.org/abs/2612.16722"
+    },
+    {
+      "text": "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction",
+      "url": "https://arxiv.org/abs/2612.16721"
+    },
+    {
+      "text": "HiModSHAP: Hierarchical Multimodal SHAP for Exact Cross-Modal Interactions of Any Order",
+      "url": "https://arxiv.org/abs/2612.16715"
+    },
+    {
+      "text": "Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis",
+      "url": "https://arxiv.org/abs/2612.09697"
+    },
+    {
+      "text": "Quantum Memory beyond Classical Bounds for Long-Context Language Models",
+      "url": "https://arxiv.org/abs/2612.16703"
+    },
+    {
+      "text": "ELOCK: Elite Locking in Maximum-Likelihood Gaussian Estimation-of-Distribution Algorithms",
+      "url": "https://arxiv.org/abs/2612.16647"
+    }
+  ],
+  "lastUpdated": "2026-12-12T09:33:30Z"
+}
