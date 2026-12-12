@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "Decision layers in LLMs",
+    "url": "https://www.lesswrong.com/posts/jorjAyedpfN4fgBLM/decision-layers-in-llms"
+  },
+  "topStories": [
+    {
+      "text": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/15KzHgEpg5K6OdWZsUIQZ3/9646a5fd7d2a3bb62e710e2d405c7f17/Emerald_Command_Bridge_Under_Stellar_Watch.png?w=1200\u0026q=80",
+        "alt": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "text": "The Stop AI Now (SAIN) Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    },
+    {
+      "text": "Anthropic's \"Alignment Continuity\" Argument is Very Dangerous",
+      "url": "https://www.lesswrong.com/posts/gZZeGawgnCFDtiiBq/anthropic-s-alignment-continuity-argument-is-very-dangerous"
+    },
+    {
+      "text": "Health insurer Curative spends more than twice as much on Anthropic and OpenAI as it expects to save by dropping software like Salesforce — and says it's growing with fewer hires",
+      "url": "https://venturebeat.com/technology/health-insurer-curative-spends-more-than-twice-as-much-on-anthropic-and-openai-as-it-expects-to-save-by-dropping-software-like-salesforce-and-says-its-growing-with-fewer-hires",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6Lh28D9D2tpjBykq9veQdr/c2ba38a43cec67dc3c16323f90d89c8a/Gemini_Generated_Image_q9le6pq9le6pq9le.jpeg?w=1200\u0026q=80",
+        "alt": "Health insurer Curative spends more than twice as much on Anthropic and OpenAI as it expects to save by dropping software like Salesforce — and says it's growing with fewer hires",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI’s GPT-6.3 Astra cracks known Chrome bugs 90% of the time",
+      "url": "https://dailyai.com/2026/12/openais-gpt-6-3-astra-cracks-known-chrome-bugs-90-of-the-time/"
+    },
+    {
+      "text": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI counts ChatGPT’s water use, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-counts-chatgpts-water-use-plus-4-more/"
+    },
+    {
+      "text": "Ambitious mechanistic estimation",
+      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
+    },
+    {
+      "text": "Anthropic drops Claude Duet waitlist, but not for the UK or Europe",
+      "url": "https://dailyai.com/2026/12/anthropic-drops-claude-duet-waitlist-but-not-for-the-uk-or-europe/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Length Generalisation Failure in Differentiable Stacks",
+      "url": "https://arxiv.org/abs/2612.16736"
+    },
+    {
+      "text": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "url": "https://arxiv.org/abs/2612.17326"
+    },
+    {
+      "text": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
+      "url": "https://arxiv.org/abs/2612.15628"
+    },
+    {
+      "text": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
+      "url": "https://arxiv.org/abs/2612.16742"
+    },
+    {
+      "text": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
+      "url": "https://arxiv.org/abs/2612.14150"
+    },
+    {
+      "text": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+      "url": "https://arxiv.org/abs/2612.12933"
+    },
+    {
+      "text": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "url": "https://arxiv.org/abs/2612.14080"
+    },
+    {
+      "text": "Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching",
+      "url": "https://arxiv.org/abs/2612.16273"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Revisiting Landmarks: Learning from Previous Plans to Generalize over Problem Instances",
+      "url": "https://arxiv.org/abs/2508.21564"
+    },
+    {
+      "text": "CARE-OPD: CAlibrated Reward Extrapolation for Multi-Teacher On-Policy Distillation of Flow-Matching Models",
+      "url": "https://arxiv.org/abs/2612.16783"
+    },
+    {
+      "text": "Agent Traffic as a 6G Workload: A Two-Level Empirical Characterization from Real Platform Telemetry",
+      "url": "https://arxiv.org/abs/2612.15561"
+    },
+    {
+      "text": "Fraud Detection in a Pharmaceutical Company Using a Multi-Source Machine-Learning Framework",
+      "url": "https://arxiv.org/abs/2612.15535"
+    },
+    {
+      "text": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "url": "https://arxiv.org/abs/2612.17324"
+    },
+    {
+      "text": "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness",
+      "url": "https://arxiv.org/abs/2612.16829"
+    },
+    {
+      "text": "Hold with a Plate, Act with Two Digits: An Asymmetric Hand for Supported Dexterity",
+      "url": "https://arxiv.org/abs/2612.16065"
+    },
+    {
+      "text": "Formalizing all indexed mathematics as a benchmark for general reasoning, with the example of implementing dilatations of categories",
+      "url": "https://arxiv.org/abs/2606.03835"
+    }
+  ],
+  "lastUpdated": "2026-12-12T00:50:00Z"
+}
