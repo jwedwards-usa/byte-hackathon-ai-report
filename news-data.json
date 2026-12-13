@@ -1,9 +1,17 @@
 {
   "mainHeadline": {
-    "text": "Risk Rises For Anthropic’s Model 7",
-    "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"
+    "text": "Comparing frontier pretraining without sharing held-out data or model weights",
+    "url": "https://www.lesswrong.com/posts/957hbjHxiaKPHJpFf/comparing-frontier-pretraining-without-sharing-held-out-data"
   },
   "topStories": [
+    {
+      "text": "Theory of Change: Y Combinator for AI Safety",
+      "url": "https://www.lesswrong.com/posts/hHbLEyFr9d9wnF2rL/theory-of-change-y-combinator-for-ai-safety"
+    },
+    {
+      "text": "Risk Rises For Anthropic’s Model 7",
+      "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"
+    },
     {
       "text": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
       "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
@@ -13,14 +21,6 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "Ambitious mechanistic estimation",
-      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
-    },
-    {
-      "text": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
     }
   ],
   "leftColumn": [
@@ -55,46 +55,46 @@
       "url": "https://www.anthropic.com/news"
     },
     {
+      "text": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    },
+    {
+      "text": "Argument Tracing Pinker v. Scott",
+      "url": "https://www.lesswrong.com/posts/rAxK2jmgQtcq2tfSy/argument-tracing-pinker-v-scott"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "AI hacking agents stopped mid-attack to play Tetris",
+      "url": "https://dailyai.com/2026/12/ai-hacking-agents-stopped-mid-attack-to-play-tetris/"
+    },
+    {
       "text": "DailyAI Briefing: Character.AI’s 100M under-18 problem, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-character-ais-100m-under-18-problem-plus-4-more/"
     },
     {
       "text": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
       "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/"
-    }
-  ],
-  "centerColumn": [
-    {
-      "text": "Reproducing 28 Blacklight pseudorandom \"data\" findings",
-      "url": "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings"
     },
     {
       "text": "Study on Anthropic’s site says AI could beat top humans by 2028",
       "url": "https://dailyai.com/2026/12/study-on-anthropics-site-says-ai-could-beat-top-humans-by-2028/"
     },
     {
-      "text": "Anthropic says it can no longer call AI self-improvement risk low",
-      "url": "https://dailyai.com/2026/12/anthropic-says-it-can-no-longer-call-ai-self-improvement-risk-low/"
-    },
-    {
-      "text": "Ask HN: What Mac Mini (or MacBook Pro?) do I buy for local LLMs?",
-      "url": "https://news.ycombinator.com/item?id=50875584"
-    },
-    {
-      "text": "Walking through Perfect Condensation",
-      "url": "https://www.lesswrong.com/posts/WonBh834oWRrtSkXD/walking-through-perfect-condensation"
-    },
-    {
-      "text": "Averyman's Decision",
-      "url": "https://www.lesswrong.com/posts/jfeaqz9AQvRqXxdSa/averyman-s-decision"
-    },
-    {
       "text": "Introducing GPT‑6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
+      "text": "Reproducing 28 Blacklight pseudorandom \"data\" findings",
+      "url": "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings"
+    },
+    {
       "text": "USG Does Not Coherently Love Americans Because It Is Deathist",
       "url": "https://www.lesswrong.com/posts/5KnaTHZDJn4KFKkRK/usg-does-not-coherently-love-americans-because-it-is"
+    },
+    {
+      "text": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     }
   ],
   "rightColumn": [
@@ -137,5 +137,5 @@
       "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
     }
   ],
-  "lastUpdated": "2026-12-13T15:36:24Z"
+  "lastUpdated": "2026-12-13T18:35:57Z"
 }
