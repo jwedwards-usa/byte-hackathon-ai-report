@@ -1,13 +1,9 @@
 {
   "mainHeadline": {
-    "text": "Alignment: Fake It Until You Make It",
-    "url": "https://www.lesswrong.com/posts/vyf8mjzZnZohMHqzG/alignment-fake-it-until-you-make-it"
+    "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+    "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
   },
   "topStories": [
-    {
-      "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
-      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
-    },
     {
       "text": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
       "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
@@ -21,13 +17,13 @@
     {
       "text": "Ambitious mechanistic estimation",
       "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "OpenAI’s new water and power numbers are missing the big picture",
       "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
-    },
+    }
+  ],
+  "leftColumn": [
     {
       "text": "GPT-6.3 Astra",
       "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
@@ -55,6 +51,10 @@
       "url": "https://www.anthropic.com/news"
     },
     {
+      "text": "2026 in AI, by the numbers",
+      "url": "https://dailyai.com/2026/12/2026-in-ai-by-the-numbers/"
+    },
+    {
       "text": "You Don't Have to Be an AI Doomer to Work on AI Safety",
       "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-have-to-be-an-ai-doomer-to-work-on-ai-safety"
     },
@@ -65,8 +65,12 @@
   ],
   "centerColumn": [
     {
-      "text": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+      "text": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+    },
+    {
+      "text": "Walking through Perfect Condensation",
+      "url": "https://www.lesswrong.com/posts/WonBh834oWRrtSkXD/walking-through-perfect-condensation"
     },
     {
       "text": "Averyman's Decision",
@@ -77,10 +81,6 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
-      "text": "Four not-quite-breakthroughs that will shape 2027",
-      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
-    },
-    {
       "text": "USG Does Not Coherently Love Americans Because It Is Deathist",
       "url": "https://www.lesswrong.com/posts/5KnaTHZDJn4KFKkRK/usg-does-not-coherently-love-americans-because-it-is"
     },
@@ -89,12 +89,12 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     },
     {
-      "text": "Eliezer Yudkowsky and the Spirit of Cooperation",
-      "url": "https://www.lesswrong.com/posts/LGND5zfw8gbxY9nkv/eliezer-yudkowsky-and-the-spirit-of-cooperation"
-    },
-    {
       "text": "AI hacking stepped out of the lab this week. What we know so far",
       "url": "https://dailyai.com/2026/12/ai-hacking-stepped-out-of-the-lab-this-week-what-we-know-so-far/"
+    },
+    {
+      "text": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
     }
   ],
   "rightColumn": [
@@ -111,10 +111,6 @@
       "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
     },
     {
-      "text": "I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases",
-      "url": "https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/"
-    },
-    {
       "text": "Parenting tip: You have to try a bite",
       "url": "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite"
     },
@@ -129,7 +125,11 @@
     {
       "text": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+    },
+    {
+      "text": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
     }
   ],
-  "lastUpdated": "2026-12-13T09:29:22Z"
+  "lastUpdated": "2026-12-13T12:37:23Z"
 }
