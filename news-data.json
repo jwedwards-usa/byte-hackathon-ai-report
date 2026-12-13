@@ -5,19 +5,13 @@
   },
   "topStories": [
     {
-      "text": "Finding doom loops in agents’ memory in the AI Village",
-      "url": "https://www.lesswrong.com/posts/X9amGuLn7mHrivfDQ/finding-doom-loops-in-agents-memory-in-the-ai-village"
-    },
-    {
       "text": "You Don't Need to Be a Doomer to Work on AI Safety",
       "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-need-to-be-a-doomer-to-work-on-ai-safety"
     },
     {
       "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
       "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
       "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
@@ -27,10 +21,16 @@
         "width": 600,
         "height": 400
       }
-    },
+    }
+  ],
+  "leftColumn": [
     {
       "text": "Ambitious mechanistic estimation",
       "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
+    },
+    {
+      "text": "Astra-6 and GLM-5.3 don't suppress monitoring, and GLM-5.3 shows lots of eval awareness: an attempt at replicating an OAI incident",
+      "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/astra-6-and-glm-5-3-don-t-suppress-monitoring-and-glm-5-3"
     },
     {
       "text": "OpenAI’s new water and power numbers are missing the big picture",
@@ -65,39 +65,47 @@
   ],
   "centerColumn": [
     {
-      "text": "Multi-Objective Constraint Inference using Inverse reinforcement learning",
-      "url": "https://arxiv.org/abs/2605.06951"
+      "text": "Kalman Delta Networks: Uncertainty-aware Associative Memory",
+      "url": "https://arxiv.org/abs/2609.07816"
     },
     {
-      "text": "PrT-Flow: Probability-Tractable Flow Matching for Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2610.17667"
+      "text": "WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation",
+      "url": "https://arxiv.org/abs/2608.09298"
     },
     {
-      "text": "Controlled Memory Interference in Continual LLM Agents",
-      "url": "https://arxiv.org/abs/2608.07622"
+      "text": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "url": "https://arxiv.org/abs/2612.15625"
     },
     {
       "text": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
       "url": "https://arxiv.org/abs/2612.15892"
     },
     {
-      "text": "I've Seen Noise You People Wouldn't Believe: A Training-Free Quadtree-based Approach for Detecting AI-Generated Images",
-      "url": "https://arxiv.org/abs/2612.16992"
+      "text": "Geometry-Aware Post-Hoc Uncertainty Quantification in Operator Learning",
+      "url": "https://arxiv.org/abs/2606.17513"
     },
     {
       "text": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
       "url": "https://arxiv.org/abs/2612.15899"
     },
     {
-      "text": "What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization",
-      "url": "https://arxiv.org/abs/2610.19731"
+      "text": "Where Do Label-Free RL Gains Come From? A Reward Ladder for Open-Ended Post-Training",
+      "url": "https://arxiv.org/abs/2605.29009"
     },
     {
-      "text": "Benchmarking Mechanistic Reasoning in Qualitative Physics",
-      "url": "https://arxiv.org/abs/2609.34636"
+      "text": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+      "url": "https://arxiv.org/abs/2612.15896"
     }
   ],
   "rightColumn": [
+    {
+      "text": "Formalizing all indexed mathematics as a benchmark for general reasoning, with the example of implementing dilatations of categories",
+      "url": "https://arxiv.org/abs/2606.03835"
+    },
+    {
+      "text": "Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding",
+      "url": "https://arxiv.org/abs/2612.16148"
+    },
     {
       "text": "A Survey of Multimodal Large Language Models from a Data-Centric Perspective",
       "url": "https://arxiv.org/abs/2405.16640"
@@ -107,29 +115,21 @@
       "url": "https://arxiv.org/abs/2508.21564"
     },
     {
-      "text": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-      "url": "https://arxiv.org/abs/2612.17284"
+      "text": "Actions Have Consequences: Policy Causality in MDPs",
+      "url": "https://arxiv.org/abs/2612.16628"
     },
     {
-      "text": "Real-Time VLAs with World Model Foresight",
-      "url": "https://arxiv.org/abs/2612.17132"
+      "text": "Fraud Detection in a Pharmaceutical Company Using a Multi-Source Machine-Learning Framework",
+      "url": "https://arxiv.org/abs/2612.15535"
     },
     {
-      "text": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
-      "url": "https://arxiv.org/abs/2612.17128"
+      "text": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
+      "url": "https://arxiv.org/abs/2612.16618"
     },
     {
       "text": "Online Generative Hyper-Heuristics for Non-Stationary Perturbative Search Using Large Language Models",
       "url": "https://arxiv.org/abs/2603.13344"
-    },
-    {
-      "text": "Boosting Driving World Models with LiDAR Supervision",
-      "url": "https://arxiv.org/abs/2612.17126"
-    },
-    {
-      "text": "Predictive Dual Ascent for Safe Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.17100"
     }
   ],
-  "lastUpdated": "2026-12-13T00:59:09Z"
+  "lastUpdated": "2026-12-13T03:37:25Z"
 }
