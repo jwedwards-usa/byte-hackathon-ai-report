@@ -25,10 +25,6 @@
   ],
   "leftColumn": [
     {
-      "text": "An attempt at replicating the OAI monitor-suppression incident",
-      "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression"
-    },
-    {
       "text": "OpenAI’s new water and power numbers are missing the big picture",
       "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
     },
@@ -61,12 +57,16 @@
     {
       "text": "You Don't Have to Be an AI Doomer to Work on AI Safety",
       "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-have-to-be-an-ai-doomer-to-work-on-ai-safety"
+    },
+    {
+      "text": "A Somewhat Optimistic Outlook on AI",
+      "url": "https://www.lesswrong.com/posts/2SnqGyvJdbsEt87DD/a-somewhat-optimistic-outlook-on-ai"
     }
   ],
   "centerColumn": [
     {
-      "text": "Billy Goat Farm Dandling",
-      "url": "https://www.lesswrong.com/posts/JzpBpT6FqqvMr7WdL/billy-goat-farm-dandling"
+      "text": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
     },
     {
       "text": "Averyman's Decision",
@@ -81,10 +81,6 @@
       "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
     },
     {
-      "text": "Parenting tip: You have to try a bite",
-      "url": "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite"
-    },
-    {
       "text": "USG Does Not Coherently Love Americans Because It Is Deathist",
       "url": "https://www.lesswrong.com/posts/5KnaTHZDJn4KFKkRK/usg-does-not-coherently-love-americans-because-it-is"
     },
@@ -95,9 +91,17 @@
     {
       "text": "Eliezer Yudkowsky and the Spirit of Cooperation",
       "url": "https://www.lesswrong.com/posts/LGND5zfw8gbxY9nkv/eliezer-yudkowsky-and-the-spirit-of-cooperation"
+    },
+    {
+      "text": "AI hacking stepped out of the lab this week. What we know so far",
+      "url": "https://dailyai.com/2026/12/ai-hacking-stepped-out-of-the-lab-this-week-what-we-know-so-far/"
     }
   ],
   "rightColumn": [
+    {
+      "text": "Many top AI researchers couldn’t get US clearance, sources say",
+      "url": "https://dailyai.com/2026/12/many-top-ai-researchers-couldnt-get-us-clearance-sources-say/"
+    },
     {
       "text": "DailyAI Briefing: Australia blames AI for a wave of hacks, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-australia-blames-ai-for-a-wave-of-hacks-plus-4-more/"
@@ -111,12 +115,8 @@
       "url": "https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/"
     },
     {
-      "text": "After outcry, Chamberlain decides it doesn’t own your data",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
-    },
-    {
-      "text": "Unpatched critical vulnerabilities in orjson",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+      "text": "Parenting tip: You have to try a bite",
+      "url": "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite"
     },
     {
       "text": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -131,5 +131,5 @@
       "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
     }
   ],
-  "lastUpdated": "2026-12-13T06:45:14Z"
+  "lastUpdated": "2026-12-13T09:29:22Z"
 }
