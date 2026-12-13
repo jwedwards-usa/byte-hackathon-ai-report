@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "Alignment: Fake It Until You Make It",
+    "url": "https://www.lesswrong.com/posts/vyf8mjzZnZohMHqzG/alignment-fake-it-until-you-make-it"
+  },
+  "topStories": [
+    {
+      "text": "You Don't Need to Be a Doomer to Work on AI Safety",
+      "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-need-to-be-a-doomer-to-work-on-ai-safety"
+    },
+    {
+      "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
+    },
+    {
+      "text": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/15KzHgEpg5K6OdWZsUIQZ3/9646a5fd7d2a3bb62e710e2d405c7f17/Emerald_Command_Bridge_Under_Stellar_Watch.png?w=1200\u0026q=80",
+        "alt": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Ambitious mechanistic estimation",
+      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
+    },
+    {
+      "text": "Astra-6 and GLM-5.3 don't suppress monitoring, and GLM-5.3 shows lots of eval awareness: an attempt at replicating an OAI incident",
+      "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/astra-6-and-glm-5-3-don-t-suppress-monitoring-and-glm-5-3"
+    },
+    {
+      "text": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    },
+    {
+      "text": "Geometric and algebraic inference in humans and neural networks",
+      "url": "https://arxiv.org/abs/2611.00387"
+    },
+    {
+      "text": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    },
+    {
+      "text": "Health insurer Curative spends more than twice as much on Anthropic and OpenAI as it expects to save by dropping software like Salesforce — and says it's growing with fewer hires",
+      "url": "https://venturebeat.com/technology/health-insurer-curative-spends-more-than-twice-as-much-on-anthropic-and-openai-as-it-expects-to-save-by-dropping-software-like-salesforce-and-says-its-growing-with-fewer-hires",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6Lh28D9D2tpjBykq9veQdr/c2ba38a43cec67dc3c16323f90d89c8a/Gemini_Generated_Image_q9le6pq9le6pq9le.jpeg?w=1200\u0026q=80",
+        "alt": "Health insurer Curative spends more than twice as much on Anthropic and OpenAI as it expects to save by dropping software like Salesforce — and says it's growing with fewer hires",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI’s GPT-6.3 Astra cracks known Chrome bugs 90% of the time",
+      "url": "https://dailyai.com/2026/12/openais-gpt-6-3-astra-cracks-known-chrome-bugs-90-of-the-time/"
+    },
+    {
+      "text": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Kalman Delta Networks: Uncertainty-aware Associative Memory",
+      "url": "https://arxiv.org/abs/2609.07816"
+    },
+    {
+      "text": "WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation",
+      "url": "https://arxiv.org/abs/2608.09298"
+    },
+    {
+      "text": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "url": "https://arxiv.org/abs/2612.15625"
+    },
+    {
+      "text": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
+      "url": "https://arxiv.org/abs/2612.15892"
+    },
+    {
+      "text": "Geometry-Aware Post-Hoc Uncertainty Quantification in Operator Learning",
+      "url": "https://arxiv.org/abs/2606.17513"
+    },
+    {
+      "text": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
+      "url": "https://arxiv.org/abs/2612.15899"
+    },
+    {
+      "text": "Where Do Label-Free RL Gains Come From? A Reward Ladder for Open-Ended Post-Training",
+      "url": "https://arxiv.org/abs/2605.29009"
+    },
+    {
+      "text": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+      "url": "https://arxiv.org/abs/2612.15896"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Formalizing all indexed mathematics as a benchmark for general reasoning, with the example of implementing dilatations of categories",
+      "url": "https://arxiv.org/abs/2606.03835"
+    },
+    {
+      "text": "Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding",
+      "url": "https://arxiv.org/abs/2612.16148"
+    },
+    {
+      "text": "A Survey of Multimodal Large Language Models from a Data-Centric Perspective",
+      "url": "https://arxiv.org/abs/2405.16640"
+    },
+    {
+      "text": "Revisiting Landmarks: Learning from Previous Plans to Generalize over Problem Instances",
+      "url": "https://arxiv.org/abs/2508.21564"
+    },
+    {
+      "text": "Actions Have Consequences: Policy Causality in MDPs",
+      "url": "https://arxiv.org/abs/2612.16628"
+    },
+    {
+      "text": "Fraud Detection in a Pharmaceutical Company Using a Multi-Source Machine-Learning Framework",
+      "url": "https://arxiv.org/abs/2612.15535"
+    },
+    {
+      "text": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
+      "url": "https://arxiv.org/abs/2612.16618"
+    },
+    {
+      "text": "Online Generative Hyper-Heuristics for Non-Stationary Perturbative Search Using Large Language Models",
+      "url": "https://arxiv.org/abs/2603.13344"
+    }
+  ],
+  "lastUpdated": "2026-12-13T03:37:25Z"
+}
