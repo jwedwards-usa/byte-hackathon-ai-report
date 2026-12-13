@@ -5,10 +5,6 @@
   },
   "topStories": [
     {
-      "text": "You Don't Need to Be a Doomer to Work on AI Safety",
-      "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-need-to-be-a-doomer-to-work-on-ai-safety"
-    },
-    {
       "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
       "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
     },
@@ -21,24 +17,20 @@
         "width": 600,
         "height": 400
       }
+    },
+    {
+      "text": "Ambitious mechanistic estimation",
+      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
     }
   ],
   "leftColumn": [
     {
-      "text": "Ambitious mechanistic estimation",
-      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
-    },
-    {
-      "text": "Astra-6 and GLM-5.3 don't suppress monitoring, and GLM-5.3 shows lots of eval awareness: an attempt at replicating an OAI incident",
-      "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/astra-6-and-glm-5-3-don-t-suppress-monitoring-and-glm-5-3"
+      "text": "An attempt at replicating the OAI monitor-suppression incident",
+      "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression"
     },
     {
       "text": "OpenAI’s new water and power numbers are missing the big picture",
       "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
-    },
-    {
-      "text": "Geometric and algebraic inference in humans and neural networks",
-      "url": "https://arxiv.org/abs/2611.00387"
     },
     {
       "text": "GPT-6.3 Astra",
@@ -61,75 +53,83 @@
     {
       "text": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "You Don't Have to Be an AI Doomer to Work on AI Safety",
+      "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-have-to-be-an-ai-doomer-to-work-on-ai-safety"
     }
   ],
   "centerColumn": [
     {
-      "text": "Kalman Delta Networks: Uncertainty-aware Associative Memory",
-      "url": "https://arxiv.org/abs/2609.07816"
+      "text": "Billy Goat Farm Dandling",
+      "url": "https://www.lesswrong.com/posts/JzpBpT6FqqvMr7WdL/billy-goat-farm-dandling"
     },
     {
-      "text": "WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation",
-      "url": "https://arxiv.org/abs/2608.09298"
+      "text": "Averyman's Decision",
+      "url": "https://www.lesswrong.com/posts/jfeaqz9AQvRqXxdSa/averyman-s-decision"
     },
     {
-      "text": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "url": "https://arxiv.org/abs/2612.15625"
+      "text": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
-      "text": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
-      "url": "https://arxiv.org/abs/2612.15892"
+      "text": "Four not-quite-breakthroughs that will shape 2027",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
     },
     {
-      "text": "Geometry-Aware Post-Hoc Uncertainty Quantification in Operator Learning",
-      "url": "https://arxiv.org/abs/2606.17513"
+      "text": "Parenting tip: You have to try a bite",
+      "url": "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite"
     },
     {
-      "text": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
-      "url": "https://arxiv.org/abs/2612.15899"
+      "text": "USG Does Not Coherently Love Americans Because It Is Deathist",
+      "url": "https://www.lesswrong.com/posts/5KnaTHZDJn4KFKkRK/usg-does-not-coherently-love-americans-because-it-is"
     },
     {
-      "text": "Where Do Label-Free RL Gains Come From? A Reward Ladder for Open-Ended Post-Training",
-      "url": "https://arxiv.org/abs/2605.29009"
+      "text": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     },
     {
-      "text": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
-      "url": "https://arxiv.org/abs/2612.15896"
+      "text": "Eliezer Yudkowsky and the Spirit of Cooperation",
+      "url": "https://www.lesswrong.com/posts/LGND5zfw8gbxY9nkv/eliezer-yudkowsky-and-the-spirit-of-cooperation"
     }
   ],
   "rightColumn": [
     {
-      "text": "Formalizing all indexed mathematics as a benchmark for general reasoning, with the example of implementing dilatations of categories",
-      "url": "https://arxiv.org/abs/2606.03835"
+      "text": "DailyAI Briefing: Australia blames AI for a wave of hacks, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-australia-blames-ai-for-a-wave-of-hacks-plus-4-more/"
     },
     {
-      "text": "Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding",
-      "url": "https://arxiv.org/abs/2612.16148"
+      "text": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
     },
     {
-      "text": "A Survey of Multimodal Large Language Models from a Data-Centric Perspective",
-      "url": "https://arxiv.org/abs/2405.16640"
+      "text": "I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases",
+      "url": "https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/"
     },
     {
-      "text": "Revisiting Landmarks: Learning from Previous Plans to Generalize over Problem Instances",
-      "url": "https://arxiv.org/abs/2508.21564"
+      "text": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
     },
     {
-      "text": "Actions Have Consequences: Policy Causality in MDPs",
-      "url": "https://arxiv.org/abs/2612.16628"
+      "text": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
     },
     {
-      "text": "Fraud Detection in a Pharmaceutical Company Using a Multi-Source Machine-Learning Framework",
-      "url": "https://arxiv.org/abs/2612.15535"
+      "text": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
     },
     {
-      "text": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
-      "url": "https://arxiv.org/abs/2612.16618"
+      "text": "A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products",
+      "url": "https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/"
     },
     {
-      "text": "Online Generative Hyper-Heuristics for Non-Stationary Perturbative Search Using Large Language Models",
-      "url": "https://arxiv.org/abs/2603.13344"
+      "text": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
     }
   ],
-  "lastUpdated": "2026-12-13T03:37:25Z"
+  "lastUpdated": "2026-12-13T06:45:14Z"
 }
