@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "Alignment: Fake It Until You Make It",
+    "url": "https://www.lesswrong.com/posts/vyf8mjzZnZohMHqzG/alignment-fake-it-until-you-make-it"
+  },
+  "topStories": [
+    {
+      "text": "Finding doom loops in agents’ memory in the AI Village",
+      "url": "https://www.lesswrong.com/posts/X9amGuLn7mHrivfDQ/finding-doom-loops-in-agents-memory-in-the-ai-village"
+    },
+    {
+      "text": "You Don't Need to Be a Doomer to Work on AI Safety",
+      "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-need-to-be-a-doomer-to-work-on-ai-safety"
+    },
+    {
+      "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/15KzHgEpg5K6OdWZsUIQZ3/9646a5fd7d2a3bb62e710e2d405c7f17/Emerald_Command_Bridge_Under_Stellar_Watch.png?w=1200\u0026q=80",
+        "alt": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Ambitious mechanistic estimation",
+      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"
+    },
+    {
+      "text": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    },
+    {
+      "text": "Geometric and algebraic inference in humans and neural networks",
+      "url": "https://arxiv.org/abs/2611.00387"
+    },
+    {
+      "text": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    },
+    {
+      "text": "Health insurer Curative spends more than twice as much on Anthropic and OpenAI as it expects to save by dropping software like Salesforce — and says it's growing with fewer hires",
+      "url": "https://venturebeat.com/technology/health-insurer-curative-spends-more-than-twice-as-much-on-anthropic-and-openai-as-it-expects-to-save-by-dropping-software-like-salesforce-and-says-its-growing-with-fewer-hires",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/6Lh28D9D2tpjBykq9veQdr/c2ba38a43cec67dc3c16323f90d89c8a/Gemini_Generated_Image_q9le6pq9le6pq9le.jpeg?w=1200\u0026q=80",
+        "alt": "Health insurer Curative spends more than twice as much on Anthropic and OpenAI as it expects to save by dropping software like Salesforce — and says it's growing with fewer hires",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OpenAI’s GPT-6.3 Astra cracks known Chrome bugs 90% of the time",
+      "url": "https://dailyai.com/2026/12/openais-gpt-6-3-astra-cracks-known-chrome-bugs-90-of-the-time/"
+    },
+    {
+      "text": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Multi-Objective Constraint Inference using Inverse reinforcement learning",
+      "url": "https://arxiv.org/abs/2605.06951"
+    },
+    {
+      "text": "PrT-Flow: Probability-Tractable Flow Matching for Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2610.17667"
+    },
+    {
+      "text": "Controlled Memory Interference in Continual LLM Agents",
+      "url": "https://arxiv.org/abs/2608.07622"
+    },
+    {
+      "text": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
+      "url": "https://arxiv.org/abs/2612.15892"
+    },
+    {
+      "text": "I've Seen Noise You People Wouldn't Believe: A Training-Free Quadtree-based Approach for Detecting AI-Generated Images",
+      "url": "https://arxiv.org/abs/2612.16992"
+    },
+    {
+      "text": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
+      "url": "https://arxiv.org/abs/2612.15899"
+    },
+    {
+      "text": "What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization",
+      "url": "https://arxiv.org/abs/2610.19731"
+    },
+    {
+      "text": "Benchmarking Mechanistic Reasoning in Qualitative Physics",
+      "url": "https://arxiv.org/abs/2609.34636"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "A Survey of Multimodal Large Language Models from a Data-Centric Perspective",
+      "url": "https://arxiv.org/abs/2405.16640"
+    },
+    {
+      "text": "Revisiting Landmarks: Learning from Previous Plans to Generalize over Problem Instances",
+      "url": "https://arxiv.org/abs/2508.21564"
+    },
+    {
+      "text": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "url": "https://arxiv.org/abs/2612.17284"
+    },
+    {
+      "text": "Real-Time VLAs with World Model Foresight",
+      "url": "https://arxiv.org/abs/2612.17132"
+    },
+    {
+      "text": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
+      "url": "https://arxiv.org/abs/2612.17128"
+    },
+    {
+      "text": "Online Generative Hyper-Heuristics for Non-Stationary Perturbative Search Using Large Language Models",
+      "url": "https://arxiv.org/abs/2603.13344"
+    },
+    {
+      "text": "Boosting Driving World Models with LiDAR Supervision",
+      "url": "https://arxiv.org/abs/2612.17126"
+    },
+    {
+      "text": "Predictive Dual Ascent for Safe Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.17100"
+    }
+  ],
+  "lastUpdated": "2026-12-13T00:59:09Z"
+}
