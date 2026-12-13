@@ -1,7 +1,7 @@
 {
   "mainHeadline": {
-    "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
-    "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
+    "text": "Risk Rises For Anthropic’s Model 7",
+    "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"
   },
   "topStories": [
     {
@@ -24,6 +24,10 @@
     }
   ],
   "leftColumn": [
+    {
+      "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
+    },
     {
       "text": "GPT-6.3 Astra",
       "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
@@ -51,22 +55,30 @@
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "2026 in AI, by the numbers",
-      "url": "https://dailyai.com/2026/12/2026-in-ai-by-the-numbers/"
+      "text": "DailyAI Briefing: Character.AI’s 100M under-18 problem, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-character-ais-100m-under-18-problem-plus-4-more/"
     },
     {
-      "text": "You Don't Have to Be an AI Doomer to Work on AI Safety",
-      "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-have-to-be-an-ai-doomer-to-work-on-ai-safety"
-    },
-    {
-      "text": "A Somewhat Optimistic Outlook on AI",
-      "url": "https://www.lesswrong.com/posts/2SnqGyvJdbsEt87DD/a-somewhat-optimistic-outlook-on-ai"
+      "text": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
+      "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/"
     }
   ],
   "centerColumn": [
     {
-      "text": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+      "text": "Reproducing 28 Blacklight pseudorandom \"data\" findings",
+      "url": "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings"
+    },
+    {
+      "text": "Study on Anthropic’s site says AI could beat top humans by 2028",
+      "url": "https://dailyai.com/2026/12/study-on-anthropics-site-says-ai-could-beat-top-humans-by-2028/"
+    },
+    {
+      "text": "Anthropic says it can no longer call AI self-improvement risk low",
+      "url": "https://dailyai.com/2026/12/anthropic-says-it-can-no-longer-call-ai-self-improvement-risk-low/"
+    },
+    {
+      "text": "Ask HN: What Mac Mini (or MacBook Pro?) do I buy for local LLMs?",
+      "url": "https://news.ycombinator.com/item?id=50875584"
     },
     {
       "text": "Walking through Perfect Condensation",
@@ -83,32 +95,38 @@
     {
       "text": "USG Does Not Coherently Love Americans Because It Is Deathist",
       "url": "https://www.lesswrong.com/posts/5KnaTHZDJn4KFKkRK/usg-does-not-coherently-love-americans-because-it-is"
-    },
-    {
-      "text": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-    },
+    }
+  ],
+  "rightColumn": [
     {
       "text": "AI hacking stepped out of the lab this week. What we know so far",
       "url": "https://dailyai.com/2026/12/ai-hacking-stepped-out-of-the-lab-this-week-what-we-know-so-far/"
     },
     {
-      "text": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
-    }
-  ],
-  "rightColumn": [
+      "text": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+    },
+    {
+      "text": "Trump orders an AI push on cyber defence as state hacks spread",
+      "url": "https://dailyai.com/2026/12/trump-orders-an-ai-push-on-cyber-defence-as-state-hacks-spread/"
+    },
+    {
+      "text": "Maryland declares a state of emergency over AI-linked hacks",
+      "url": "https://dailyai.com/2026/12/maryland-declares-a-state-of-emergency-over-ai-linked-hacks/"
+    },
+    {
+      "text": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says — and Microsoft hasn't confirmed a fix",
+      "url": "https://venturebeat.com/security/an-ai-agent-exploited-a-power-bi-report-server-zero-day-zscaler-says-and-microsoft-hasnt-confirmed-a-fix",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1HbRXFOqOjAoKkGl6bOna6/f97e39553cd2a804a7947a8265262a89/Gemini_Generated_Image_ie9t7xie9t7xie9t.jpeg?w=1200\u0026q=80",
+        "alt": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says — and Microsoft hasn't confirmed a fix",
+        "width": 600,
+        "height": 400
+      }
+    },
     {
       "text": "Many top AI researchers couldn’t get US clearance, sources say",
       "url": "https://dailyai.com/2026/12/many-top-ai-researchers-couldnt-get-us-clearance-sources-say/"
-    },
-    {
-      "text": "DailyAI Briefing: Australia blames AI for a wave of hacks, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-australia-blames-ai-for-a-wave-of-hacks-plus-4-more/"
-    },
-    {
-      "text": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
     },
     {
       "text": "Parenting tip: You have to try a bite",
@@ -117,19 +135,7 @@
     {
       "text": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
       "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
-    },
-    {
-      "text": "A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products",
-      "url": "https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/"
-    },
-    {
-      "text": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
-    },
-    {
-      "text": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
     }
   ],
-  "lastUpdated": "2026-12-13T12:37:23Z"
+  "lastUpdated": "2026-12-13T15:36:24Z"
 }
