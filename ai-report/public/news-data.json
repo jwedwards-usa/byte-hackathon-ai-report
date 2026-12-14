@@ -1,64 +1,78 @@
 {
   "mainHeadline": {
-    "text": "Comparing frontier pretraining without sharing held-out data or model weights",
-    "url": "https://www.lesswrong.com/posts/957hbjHxiaKPHJpFf/comparing-frontier-pretraining-without-sharing-held-out-data"
+    "text": "Right now is more different than ever",
+    "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
   },
   "topStories": [
     {
+      "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "text": "Comparing frontier pretraining without sharing held-out data or model weights",
+      "url": "https://www.lesswrong.com/posts/957hbjHxiaKPHJpFf/comparing-frontier-pretraining-without-sharing-held-out-data"
+    },
+    {
       "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
       "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
-    },
-    {
-      "text": "GPT-6.3 Astra",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
-    },
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
     }
   ],
   "leftColumn": [
     {
-      "text": "Risk Rises For Anthropic’s Model 7",
-      "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "You Don't Have to Be an AI Doomer to Work on AI Safety",
-      "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-have-to-be-an-ai-doomer-to-work-on-ai-safety"
+      "text": "Risk Rises For Anthropic’s Model 7",
+      "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"
     },
     {
       "text": "OpenAI’s new water and power numbers are missing the big picture",
       "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
     },
     {
-      "text": "In an experiment, experts sided with AI 86% of the time — even when its preferences were randomly assigned",
-      "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned"
-    },
-    {
-      "text": "An attempt at replicating the OAI monitor-suppression incident",
-      "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression"
+      "text": "Show HN: Fragment Shaders with GPT Astra 6.3",
+      "url": "https://twitter.com/gokayfem/status/2132155118778757339"
     },
     {
       "text": "DailyAI Briefing: OpenAI misses its November targets, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-misses-its-november-targets-plus-4-more/"
     },
     {
+      "text": "AI-generated pipelines can pass a demo and still put production data at risk",
+      "url": "https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/3KtH0Ln4PApL8BZTyAArIF/8311381901375ef73adfe6f1d4a1014e/u7277289442_Lighter._More_colorful._--ar_169_--edit_httpss.mj_2d998e23-14e1-4384-8736-ac1cf11116fb_0.png?w=1200\u0026q=80",
+        "alt": "AI-generated pipelines can pass a demo and still put production data at risk",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
       "text": "China’s leaders warn of an AI bubble, starting with America’s",
       "url": "https://dailyai.com/2026/12/chinas-leaders-warn-of-an-ai-bubble-starting-with-americas/"
     },
     {
-      "text": "AI hacking agents stopped mid-attack to play Tetris",
-      "url": "https://dailyai.com/2026/12/ai-hacking-agents-stopped-mid-attack-to-play-tetris/"
+      "text": "An attempt at replicating the OAI monitor-suppression incident",
+      "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression"
     }
   ],
   "centerColumn": [
     {
-      "text": "Study on Anthropic’s site says AI could beat top humans by 2028",
-      "url": "https://dailyai.com/2026/12/study-on-anthropics-site-says-ai-could-beat-top-humans-by-2028/"
+      "text": "In an experiment, experts sided with AI 86% of the time — even when its preferences were randomly assigned",
+      "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned"
     },
     {
-      "text": "Argument Tracing Pinker v. Scott",
-      "url": "https://www.lesswrong.com/posts/rAxK2jmgQtcq2tfSy/argument-tracing-pinker-v-scott"
+      "text": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+    },
+    {
+      "text": "AI hacking agents stopped mid-attack to play Tetris",
+      "url": "https://dailyai.com/2026/12/ai-hacking-agents-stopped-mid-attack-to-play-tetris/"
+    },
+    {
+      "text": "DailyAI Briefing: Character.AI’s 100M under-18 problem, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-character-ais-100m-under-18-problem-plus-4-more/"
     },
     {
       "text": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
@@ -69,27 +83,15 @@
       "url": "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings"
     },
     {
-      "text": "USG Does Not Coherently Love Americans Because It Is Deathist",
-      "url": "https://www.lesswrong.com/posts/5KnaTHZDJn4KFKkRK/usg-does-not-coherently-love-americans-because-it-is"
-    },
-    {
       "text": "Walking through Perfect Condensation",
       "url": "https://www.lesswrong.com/posts/WonBh834oWRrtSkXD/walking-through-perfect-condensation"
     },
     {
-      "text": "Billy Goat Farm Dandling",
-      "url": "https://www.lesswrong.com/posts/JzpBpT6FqqvMr7WdL/billy-goat-farm-dandling"
-    },
-    {
-      "text": "datasette-auth-atproto 0.1",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+      "text": "USG Does Not Coherently Love Americans Because It Is Deathist",
+      "url": "https://www.lesswrong.com/posts/5KnaTHZDJn4KFKkRK/usg-does-not-coherently-love-americans-because-it-is"
     }
   ],
   "rightColumn": [
-    {
-      "text": "AI hacking stepped out of the lab this week. What we know so far",
-      "url": "https://dailyai.com/2026/12/ai-hacking-stepped-out-of-the-lab-this-week-what-we-know-so-far/"
-    },
     {
       "text": "AI fan films have none of their low-budget predecessors’ human charm",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
@@ -111,13 +113,17 @@
       "url": "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite"
     },
     {
-      "text": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+      "text": "Billy Goat Farm Dandling",
+      "url": "https://www.lesswrong.com/posts/JzpBpT6FqqvMr7WdL/billy-goat-farm-dandling"
     },
     {
-      "text": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+      "text": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+    },
+    {
+      "text": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
     }
   ],
-  "lastUpdated": "2026-12-13T21:32:47Z"
+  "lastUpdated": "2026-12-14T00:52:54Z"
 }
