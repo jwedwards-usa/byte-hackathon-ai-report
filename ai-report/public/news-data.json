@@ -31,10 +31,6 @@
       "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
     },
     {
-      "text": "Show HN: Fragment Shaders with GPT Astra 6.3",
-      "url": "https://twitter.com/gokayfem/status/2132155118778757339"
-    },
-    {
       "text": "DailyAI Briefing: OpenAI misses its November targets, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-misses-its-november-targets-plus-4-more/"
     },
@@ -49,22 +45,26 @@
       }
     },
     {
-      "text": "China’s leaders warn of an AI bubble, starting with America’s",
-      "url": "https://dailyai.com/2026/12/chinas-leaders-warn-of-an-ai-bubble-starting-with-americas/"
-    },
-    {
       "text": "An attempt at replicating the OAI monitor-suppression incident",
       "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression"
+    },
+    {
+      "text": "Study on Anthropic’s site says AI could beat top humans by 2028",
+      "url": "https://dailyai.com/2026/12/study-on-anthropics-site-says-ai-could-beat-top-humans-by-2028/"
+    },
+    {
+      "text": "Modeling a Multi-Belled Rotary Cornet",
+      "url": "https://www.lesswrong.com/posts/iBrfksHYjDMTfjLs4/modeling-a-multi-belled-rotary-cornet"
     }
   ],
   "centerColumn": [
     {
-      "text": "In an experiment, experts sided with AI 86% of the time — even when its preferences were randomly assigned",
-      "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned"
-    },
-    {
       "text": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+    },
+    {
+      "text": "China’s leaders warn of an AI bubble, starting with America’s",
+      "url": "https://dailyai.com/2026/12/chinas-leaders-warn-of-an-ai-bubble-starting-with-americas/"
     },
     {
       "text": "AI hacking agents stopped mid-attack to play Tetris",
@@ -93,6 +93,10 @@
   ],
   "rightColumn": [
     {
+      "text": "AI hacking stepped out of the lab this week. What we know so far",
+      "url": "https://dailyai.com/2026/12/ai-hacking-stepped-out-of-the-lab-this-week-what-we-know-so-far/"
+    },
+    {
       "text": "AI fan films have none of their low-budget predecessors’ human charm",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
     },
@@ -109,10 +113,6 @@
       "url": "https://dailyai.com/2026/12/maryland-declares-a-state-of-emergency-over-ai-linked-hacks/"
     },
     {
-      "text": "Parenting tip: You have to try a bite",
-      "url": "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite"
-    },
-    {
       "text": "Billy Goat Farm Dandling",
       "url": "https://www.lesswrong.com/posts/JzpBpT6FqqvMr7WdL/billy-goat-farm-dandling"
     },
@@ -125,5 +125,5 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
     }
   ],
-  "lastUpdated": "2026-12-14T00:52:54Z"
+  "lastUpdated": "2026-12-14T03:33:05Z"
 }
