@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "An Unsupervised Analysis of AI Safety Research",
+    "url": "https://www.lesswrong.com/posts/k6osyXsothfitiiHZ/an-unsupervised-analysis-of-ai-safety-research"
+  },
+  "topStories": [
+    {
+      "text": "No Neuralese Needed: Monitors Ignore Misalignment in Plain English",
+      "url": "https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain"
+    },
+    {
+      "text": "SOUTH KOREA LAUNCHES FREE STATE AI TO TAKE ON CHATGPT",
+      "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
+    },
+    {
+      "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
+      "url": "https://arxiv.org/abs/2606.18698"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Right now is more different than ever",
+      "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
+    },
+    {
+      "text": "Advanced AI Service Provisioning in O-RAN through LLM Engine Integration",
+      "url": "https://arxiv.org/abs/2605.23809"
+    },
+    {
+      "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "text": "Comparing frontier pretraining without sharing held-out data or model weights",
+      "url": "https://www.lesswrong.com/posts/957hbjHxiaKPHJpFf/comparing-frontier-pretraining-without-sharing-held-out-data"
+    },
+    {
+      "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer",
+      "url": "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/"
+    },
+    {
+      "text": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "An End-to-End \"Perception-Decision\" UAV Penetration Strategy Network Based on a Depth Camera",
+      "url": "https://arxiv.org/abs/2612.17379"
+    },
+    {
+      "text": "Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams",
+      "url": "https://arxiv.org/abs/2612.17509"
+    },
+    {
+      "text": "Regional Language and Artificial Intelligence in the Era of Digital Transformation: Position Paper on the Future of Regional Language Research",
+      "url": "https://arxiv.org/abs/2612.18607"
+    },
+    {
+      "text": "TinyML: Applications, Algorithms, Co-design and Implementations",
+      "url": "https://arxiv.org/abs/2612.17399"
+    },
+    {
+      "text": "Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules",
+      "url": "https://arxiv.org/abs/2612.17412"
+    },
+    {
+      "text": "Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs",
+      "url": "https://arxiv.org/abs/2612.18209"
+    },
+    {
+      "text": "Operational HPC lessons learnt training the Tessera geospatial foundation model series",
+      "url": "https://arxiv.org/abs/2612.17421"
+    },
+    {
+      "text": "Evaluation Choices Account for the Reported Edge of an LLM Trading Pipeline",
+      "url": "https://arxiv.org/abs/2612.17389"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "On-Device Adaptation of Whisper to East African Accented English for an Offline Personal Assistant",
+      "url": "https://arxiv.org/abs/2612.17480"
+    },
+    {
+      "text": "Robust Lithology Identification Across Unseen Wells and Missing Log Curves via Missingness-Explicit Dual-View Fusion",
+      "url": "https://arxiv.org/abs/2612.18221"
+    },
+    {
+      "text": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation",
+      "url": "https://arxiv.org/abs/2612.17733"
+    },
+    {
+      "text": "A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis",
+      "url": "https://arxiv.org/abs/2612.18241"
+    },
+    {
+      "text": "Dual-Mode Low-Rank Learner with Bridge-Prototype Ensemble for Vision-Language Class-Incremental Learning",
+      "url": "https://arxiv.org/abs/2609.36759"
+    },
+    {
+      "text": "Multi-Stream Residuals Carry Their Own Bias",
+      "url": "https://arxiv.org/abs/2612.18878"
+    },
+    {
+      "text": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+      "url": "https://arxiv.org/abs/2612.18291"
+    },
+    {
+      "text": "K\\=om\\=e: 3D Self-Supervision at City Scale",
+      "url": "https://arxiv.org/abs/2608.29426"
+    }
+  ],
+  "lastUpdated": "2026-12-14T12:35:44Z"
+}
