@@ -1,129 +1,123 @@
 {
   "mainHeadline": {
-    "text": "Right now is more different than ever",
-    "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
+    "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
+    "url": "https://arxiv.org/abs/2606.18698"
   },
   "topStories": [
     {
-      "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      "text": "Advanced AI Service Provisioning in O-RAN through LLM Engine Integration",
+      "url": "https://arxiv.org/abs/2605.23809"
     },
     {
-      "text": "Comparing frontier pretraining without sharing held-out data or model weights",
-      "url": "https://www.lesswrong.com/posts/957hbjHxiaKPHJpFf/comparing-frontier-pretraining-without-sharing-held-out-data"
+      "text": "Artificial Intelligence and Machine Learning in Emergency Evacuation Systems: State-of-Art, Challenges and Opportunities",
+      "url": "https://arxiv.org/abs/2612.17814"
     },
     {
-      "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
-      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
+      "text": "A diffusion model based on quantum-channel corruption: Application to oral cancer images",
+      "url": "https://arxiv.org/abs/2612.18757"
     }
   ],
   "leftColumn": [
     {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
+      "text": "TAILOR: Tailoring Tree Ensembles with LLM-Elicited Tail Priors",
+      "url": "https://arxiv.org/abs/2612.18315"
     },
     {
-      "text": "Risk Rises For Anthropic’s Model 7",
-      "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"
+      "text": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+      "url": "https://arxiv.org/abs/2612.18973"
     },
     {
-      "text": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      "text": "Right now is more different than ever",
+      "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
     },
     {
-      "text": "DailyAI Briefing: OpenAI misses its November targets, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-misses-its-november-targets-plus-4-more/"
+      "text": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+      "url": "https://arxiv.org/abs/2612.17823"
     },
     {
-      "text": "AI-generated pipelines can pass a demo and still put production data at risk",
-      "url": "https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/3KtH0Ln4PApL8BZTyAArIF/8311381901375ef73adfe6f1d4a1014e/u7277289442_Lighter._More_colorful._--ar_169_--edit_httpss.mj_2d998e23-14e1-4384-8736-ac1cf11116fb_0.png?w=1200\u0026q=80",
-        "alt": "AI-generated pipelines can pass a demo and still put production data at risk",
-        "width": 600,
-        "height": 400
-      }
+      "text": "Explainability of Large Language Models: Opportunities and Challenges toward Generating Trustworthy Explanations",
+      "url": "https://arxiv.org/abs/2510.17256"
     },
     {
-      "text": "An attempt at replicating the OAI monitor-suppression incident",
-      "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression"
+      "text": "On the Computational Complexity of Explaining Graph Neural Networks",
+      "url": "https://arxiv.org/abs/2612.18457"
     },
     {
-      "text": "Study on Anthropic’s site says AI could beat top humans by 2028",
-      "url": "https://dailyai.com/2026/12/study-on-anthropics-site-says-ai-could-beat-top-humans-by-2028/"
+      "text": "One-Layer Transformers Provably Learn In-Context K-Nearest Neighbor Prediction with Chain-of-Thought",
+      "url": "https://arxiv.org/abs/2610.16798"
     },
     {
-      "text": "Modeling a Multi-Belled Rotary Cornet",
-      "url": "https://www.lesswrong.com/posts/iBrfksHYjDMTfjLs4/modeling-a-multi-belled-rotary-cornet"
+      "text": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+      "url": "https://arxiv.org/abs/2612.17799"
     }
   ],
   "centerColumn": [
     {
-      "text": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+      "text": "User Satisfaction with a Production-Grade Generative AI Copilot in Well Construction: Evidence from a PLS-SEM Field Study",
+      "url": "https://arxiv.org/abs/2612.18750"
     },
     {
-      "text": "China’s leaders warn of an AI bubble, starting with America’s",
-      "url": "https://dailyai.com/2026/12/chinas-leaders-warn-of-an-ai-bubble-starting-with-americas/"
+      "text": "Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams",
+      "url": "https://arxiv.org/abs/2612.17509"
     },
     {
-      "text": "AI hacking agents stopped mid-attack to play Tetris",
-      "url": "https://dailyai.com/2026/12/ai-hacking-agents-stopped-mid-attack-to-play-tetris/"
+      "text": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "url": "https://arxiv.org/abs/2612.17637"
     },
     {
-      "text": "DailyAI Briefing: Character.AI’s 100M under-18 problem, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-character-ais-100m-under-18-problem-plus-4-more/"
+      "text": "Detecting memorization in jet generative models with neural scaling laws",
+      "url": "https://arxiv.org/abs/2612.17524"
     },
     {
-      "text": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
-      "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/"
+      "text": "ReFigBench: Benchmarking Scientific Figure Reconstruction as Editable PowerPoint Artifacts",
+      "url": "https://arxiv.org/abs/2609.18844"
     },
     {
-      "text": "Reproducing 28 Blacklight pseudorandom \"data\" findings",
-      "url": "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings"
+      "text": "An End-to-End \"Perception-Decision\" UAV Penetration Strategy Network Based on a Depth Camera",
+      "url": "https://arxiv.org/abs/2612.17379"
     },
     {
-      "text": "Walking through Perfect Condensation",
-      "url": "https://www.lesswrong.com/posts/WonBh834oWRrtSkXD/walking-through-perfect-condensation"
+      "text": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
+      "url": "https://arxiv.org/abs/2612.18618"
     },
     {
-      "text": "USG Does Not Coherently Love Americans Because It Is Deathist",
-      "url": "https://www.lesswrong.com/posts/5KnaTHZDJn4KFKkRK/usg-does-not-coherently-love-americans-because-it-is"
+      "text": "The Agreement Trap in Human-AI Decision-Making",
+      "url": "https://arxiv.org/abs/2612.17588"
     }
   ],
   "rightColumn": [
     {
-      "text": "AI hacking stepped out of the lab this week. What we know so far",
-      "url": "https://dailyai.com/2026/12/ai-hacking-stepped-out-of-the-lab-this-week-what-we-know-so-far/"
+      "text": "Robust Lithology Identification Across Unseen Wells and Missing Log Curves via Missingness-Explicit Dual-View Fusion",
+      "url": "https://arxiv.org/abs/2612.18221"
     },
     {
-      "text": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+      "text": "MONA: Model-Oriented iNstruction Data Curation via Latent Capability Analysis",
+      "url": "https://arxiv.org/abs/2510.00040"
     },
     {
-      "text": "Claude Destroyed the Culture of My Bakery",
-      "url": "https://leehanchung.github.io/blogs/2026/12/12/claude-code-bakery/"
+      "text": "A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis",
+      "url": "https://arxiv.org/abs/2612.18241"
     },
     {
-      "text": "Trump orders an AI push on cyber defence as state hacks spread",
-      "url": "https://dailyai.com/2026/12/trump-orders-an-ai-push-on-cyber-defence-as-state-hacks-spread/"
+      "text": "Towards Few-Shot Sign Language Recognition",
+      "url": "https://arxiv.org/abs/2612.18177"
     },
     {
-      "text": "Maryland declares a state of emergency over AI-linked hacks",
-      "url": "https://dailyai.com/2026/12/maryland-declares-a-state-of-emergency-over-ai-linked-hacks/"
+      "text": "Divided Attention: Unsupervised Multi-Object Discovery with Contextually Separated Slots",
+      "url": "https://arxiv.org/abs/2304.01430"
     },
     {
-      "text": "Billy Goat Farm Dandling",
-      "url": "https://www.lesswrong.com/posts/JzpBpT6FqqvMr7WdL/billy-goat-farm-dandling"
+      "text": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+      "url": "https://arxiv.org/abs/2612.18291"
     },
     {
-      "text": "datasette-auth-atproto 0.1",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+      "text": "DRPAD: A Dynamic-Aware and Robust Paradigm for Time Series Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.18168"
     },
     {
-      "text": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      "text": "PERLE : A Rule-Based Interpretable Approach for Detecting Peer Effects",
+      "url": "https://arxiv.org/abs/2612.18335"
     }
   ],
-  "lastUpdated": "2026-12-14T03:33:05Z"
+  "lastUpdated": "2026-12-14T06:51:52Z"
 }

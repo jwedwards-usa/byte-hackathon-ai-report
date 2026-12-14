@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
+    "url": "https://arxiv.org/abs/2606.18698"
+  },
+  "topStories": [
+    {
+      "text": "Advanced AI Service Provisioning in O-RAN through LLM Engine Integration",
+      "url": "https://arxiv.org/abs/2605.23809"
+    },
+    {
+      "text": "Artificial Intelligence and Machine Learning in Emergency Evacuation Systems: State-of-Art, Challenges and Opportunities",
+      "url": "https://arxiv.org/abs/2612.17814"
+    },
+    {
+      "text": "A diffusion model based on quantum-channel corruption: Application to oral cancer images",
+      "url": "https://arxiv.org/abs/2612.18757"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "TAILOR: Tailoring Tree Ensembles with LLM-Elicited Tail Priors",
+      "url": "https://arxiv.org/abs/2612.18315"
+    },
+    {
+      "text": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+      "url": "https://arxiv.org/abs/2612.18973"
+    },
+    {
+      "text": "Right now is more different than ever",
+      "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
+    },
+    {
+      "text": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+      "url": "https://arxiv.org/abs/2612.17823"
+    },
+    {
+      "text": "Explainability of Large Language Models: Opportunities and Challenges toward Generating Trustworthy Explanations",
+      "url": "https://arxiv.org/abs/2510.17256"
+    },
+    {
+      "text": "On the Computational Complexity of Explaining Graph Neural Networks",
+      "url": "https://arxiv.org/abs/2612.18457"
+    },
+    {
+      "text": "One-Layer Transformers Provably Learn In-Context K-Nearest Neighbor Prediction with Chain-of-Thought",
+      "url": "https://arxiv.org/abs/2610.16798"
+    },
+    {
+      "text": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+      "url": "https://arxiv.org/abs/2612.17799"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "User Satisfaction with a Production-Grade Generative AI Copilot in Well Construction: Evidence from a PLS-SEM Field Study",
+      "url": "https://arxiv.org/abs/2612.18750"
+    },
+    {
+      "text": "Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams",
+      "url": "https://arxiv.org/abs/2612.17509"
+    },
+    {
+      "text": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "url": "https://arxiv.org/abs/2612.17637"
+    },
+    {
+      "text": "Detecting memorization in jet generative models with neural scaling laws",
+      "url": "https://arxiv.org/abs/2612.17524"
+    },
+    {
+      "text": "ReFigBench: Benchmarking Scientific Figure Reconstruction as Editable PowerPoint Artifacts",
+      "url": "https://arxiv.org/abs/2609.18844"
+    },
+    {
+      "text": "An End-to-End \"Perception-Decision\" UAV Penetration Strategy Network Based on a Depth Camera",
+      "url": "https://arxiv.org/abs/2612.17379"
+    },
+    {
+      "text": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
+      "url": "https://arxiv.org/abs/2612.18618"
+    },
+    {
+      "text": "The Agreement Trap in Human-AI Decision-Making",
+      "url": "https://arxiv.org/abs/2612.17588"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Robust Lithology Identification Across Unseen Wells and Missing Log Curves via Missingness-Explicit Dual-View Fusion",
+      "url": "https://arxiv.org/abs/2612.18221"
+    },
+    {
+      "text": "MONA: Model-Oriented iNstruction Data Curation via Latent Capability Analysis",
+      "url": "https://arxiv.org/abs/2510.00040"
+    },
+    {
+      "text": "A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis",
+      "url": "https://arxiv.org/abs/2612.18241"
+    },
+    {
+      "text": "Towards Few-Shot Sign Language Recognition",
+      "url": "https://arxiv.org/abs/2612.18177"
+    },
+    {
+      "text": "Divided Attention: Unsupervised Multi-Object Discovery with Contextually Separated Slots",
+      "url": "https://arxiv.org/abs/2304.01430"
+    },
+    {
+      "text": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+      "url": "https://arxiv.org/abs/2612.18291"
+    },
+    {
+      "text": "DRPAD: A Dynamic-Aware and Robust Paradigm for Time Series Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.18168"
+    },
+    {
+      "text": "PERLE : A Rule-Based Interpretable Approach for Detecting Peer Effects",
+      "url": "https://arxiv.org/abs/2612.18335"
+    }
+  ],
+  "lastUpdated": "2026-12-14T06:51:52Z"
+}
