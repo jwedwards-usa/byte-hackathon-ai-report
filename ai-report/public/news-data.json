@@ -1,7 +1,7 @@
 {
   "mainHeadline": {
-    "text": "[Looking For Feedback!] An Early Copy Of My Book On Open Science Research Labs \u0026 Ecosystem",
-    "url": "https://www.lesswrong.com/posts/pvurCnnFi3BfFaL59/looking-for-feedback-an-early-copy-of-my-book-on-open"
+    "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
   },
   "topStories": [
     {
@@ -9,115 +9,121 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026"
     },
     {
-      "text": "The AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
-    },
-    {
-      "text": "Perverse Learning: Training a Reward Hacker to Not Train a Reward Hacker ",
-      "url": "https://www.lesswrong.com/posts/WdHrZ893QRFwDBc3q/perverse-learning-training-a-reward-hacker-to-not-train-a"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
+      "text": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+      "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/3dIVmvbgv852Dw6ZxG5xaB/f8719d314216f72040dfb86830c80f71/Papercraft_Skydiver_Over_a_Rippled_Ocean.png?w=1200\u0026q=80",
+        "alt": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+        "width": 600,
+        "height": 400
+      }
     },
     {
       "text": "SOUTH KOREA LAUNCHES FREE STATE AI TO TAKE ON CHATGPT",
       "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
-    },
+    }
+  ],
+  "leftColumn": [
     {
       "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
       "url": "https://arxiv.org/abs/2606.18698"
-    },
-    {
-      "text": "Google’s free Gemini agent can log in, shop and phone for you",
-      "url": "https://dailyai.com/2026/12/google-free-gemini-agent-log-in-shop-phone/"
-    },
-    {
-      "text": "Astra 6.3: The System Card",
-      "url": "https://www.lesswrong.com/posts/pTsHTTc5FtYzcn7RB/astra-6-3-the-system-card"
     },
     {
       "text": "Gemini AI is getting a Muse-like agentic makeover",
       "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
     },
     {
-      "text": "OpenAI posts proofs of abc and Riemann. An MIT check mostly passes",
-      "url": "https://dailyai.com/2026/12/openai-abc-riemann-proofs-mit-lean-check/"
-    },
-    {
       "text": "Advanced AI Service Provisioning in O-RAN through LLM Engine Integration",
       "url": "https://arxiv.org/abs/2605.23809"
+    },
+    {
+      "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Don't get sick during Crunch Time! (i.e. Tessa's recs on Illness Prevention)",
+      "url": "https://www.lesswrong.com/posts/CJG8Not7asxJDNvFR/don-t-get-sick-during-crunch-time-i-e-tessa-s-recs-on"
+    },
+    {
+      "text": "CoT Controllability Findings Don't Survive Better Prompting",
+      "url": "https://www.lesswrong.com/posts/C45eJKFjYxhz8wakb/cot-controllability-findings-don-t-survive-better-prompting"
+    },
+    {
+      "text": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
     }
   ],
   "centerColumn": [
     {
-      "text": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
-      "url": "https://arxiv.org/abs/2612.17637"
+      "text": "Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review",
+      "url": "https://arxiv.org/abs/2612.17494"
+    },
+    {
+      "text": "Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams",
+      "url": "https://arxiv.org/abs/2612.17509"
+    },
+    {
+      "text": "Detecting memorization in jet generative models with neural scaling laws",
+      "url": "https://arxiv.org/abs/2612.17524"
     },
     {
       "text": "The Agreement Trap in Human-AI Decision-Making",
       "url": "https://arxiv.org/abs/2612.17588"
     },
     {
-      "text": "Regional Language and Artificial Intelligence in the Era of Digital Transformation: Position Paper on the Future of Regional Language Research",
-      "url": "https://arxiv.org/abs/2612.18607"
+      "text": "Certified Semi-Infinite Peak-Constrained Least-Squares Design via Mahalanobis Band Screening",
+      "url": "https://arxiv.org/abs/2612.17456"
     },
     {
-      "text": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "url": "https://arxiv.org/abs/2612.17446"
+      "text": "Operational HPC lessons learnt training the Tessera geospatial foundation model series",
+      "url": "https://arxiv.org/abs/2612.17421"
     },
     {
-      "text": "UFST: Uncertainty-Guided View Fusion via Evidential Routing for Spatial Domain Identification",
-      "url": "https://arxiv.org/abs/2612.18600"
+      "text": "Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules",
+      "url": "https://arxiv.org/abs/2612.17412"
     },
     {
-      "text": "Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry",
-      "url": "https://arxiv.org/abs/2612.17606"
-    },
-    {
-      "text": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
-      "url": "https://arxiv.org/abs/2612.12367"
-    },
-    {
-      "text": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
-      "url": "https://arxiv.org/abs/2612.06903"
+      "text": "TinyML: Applications, Algorithms, Co-design and Implementations",
+      "url": "https://arxiv.org/abs/2612.17399"
     }
   ],
   "rightColumn": [
-    {
-      "text": "Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark",
-      "url": "https://arxiv.org/abs/2612.18423"
-    },
     {
       "text": "An Epistemic First-Order Modal Logic for Actual Causality",
       "url": "https://arxiv.org/abs/2612.18425"
     },
     {
-      "text": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
-      "url": "https://arxiv.org/abs/2612.17453"
+      "text": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "url": "https://arxiv.org/abs/2612.17425"
     },
     {
-      "text": "Capacity-Aware Residential Incentive-Based Demand Response through Appliance-Level Load Coordination",
-      "url": "https://arxiv.org/abs/2612.17430"
+      "text": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "url": "https://arxiv.org/abs/2612.17422"
     },
     {
-      "text": "Towards reliable label-free performance estimation under distribution shift",
-      "url": "https://arxiv.org/abs/2612.18660"
+      "text": "Discovering Hidden Dynamics and Reconstructing Continuous-time Evolution of Black-box Systems from Endpoint-only Observations",
+      "url": "https://arxiv.org/abs/2612.18727"
     },
     {
-      "text": "TREK: Benchmarking Reaction-Level Transition-State Ensemble Recovery",
-      "url": "https://arxiv.org/abs/2612.18647"
+      "text": "Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates",
+      "url": "https://arxiv.org/abs/2612.17949"
     },
     {
-      "text": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "url": "https://arxiv.org/abs/2612.17451"
+      "text": "Corrector-Based Diffusion Posterior Sampling",
+      "url": "https://arxiv.org/abs/2612.18747"
     },
     {
-      "text": "Privacy and Release Size in Synthetic Data: Optimal Disclosure Power",
-      "url": "https://arxiv.org/abs/2612.18601"
+      "text": "When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective",
+      "url": "https://arxiv.org/abs/2612.17944"
+    },
+    {
+      "text": "Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits",
+      "url": "https://arxiv.org/abs/2612.17940"
     }
   ],
-  "lastUpdated": "2026-12-14T18:36:19Z"
+  "lastUpdated": "2026-12-14T21:37:23Z"
 }
