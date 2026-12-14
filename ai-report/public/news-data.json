@@ -1,20 +1,20 @@
 {
   "mainHeadline": {
-    "text": "An Unsupervised Analysis of AI Safety Research",
-    "url": "https://www.lesswrong.com/posts/k6osyXsothfitiiHZ/an-unsupervised-analysis-of-ai-safety-research"
+    "text": "[Looking For Feedback!] An Early Copy Of My Book On Open Science Research Labs \u0026 Ecosystem",
+    "url": "https://www.lesswrong.com/posts/pvurCnnFi3BfFaL59/looking-for-feedback-an-early-copy-of-my-book-on-open"
   },
   "topStories": [
     {
-      "text": "No Neuralese Needed: Monitors Ignore Misalignment in Plain English",
-      "url": "https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain"
+      "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "text": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
     },
     {
       "text": "Perverse Learning: Training a Reward Hacker to Not Train a Reward Hacker ",
       "url": "https://www.lesswrong.com/posts/WdHrZ893QRFwDBc3q/perverse-learning-training-a-reward-hacker-to-not-train-a"
-    },
-    {
-      "text": "SOUTH KOREA LAUNCHES FREE STATE AI TO TAKE ON CHATGPT",
-      "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
     }
   ],
   "leftColumn": [
@@ -23,101 +23,101 @@
       "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
     },
     {
+      "text": "SOUTH KOREA LAUNCHES FREE STATE AI TO TAKE ON CHATGPT",
+      "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
+    },
+    {
       "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
       "url": "https://arxiv.org/abs/2606.18698"
     },
     {
-      "text": "Right now is more different than ever",
-      "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
+      "text": "Google’s free Gemini agent can log in, shop and phone for you",
+      "url": "https://dailyai.com/2026/12/google-free-gemini-agent-log-in-shop-phone/"
     },
     {
-      "text": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+      "text": "Astra 6.3: The System Card",
+      "url": "https://www.lesswrong.com/posts/pTsHTTc5FtYzcn7RB/astra-6-3-the-system-card"
     },
     {
-      "text": "DeepSeek trained its new model partly on Huawei chips",
-      "url": "https://dailyai.com/2026/12/deepseek-v4-1-flash-1214-huawei-ascend-nvidia/"
-    },
-    {
-      "text": "Update: I'm joining HFT for... moral reasons?",
-      "url": "https://www.lesswrong.com/posts/7Xs3g37BK7f6xZjzD/update-i-m-joining-hft-for-moral-reasons"
+      "text": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
     },
     {
       "text": "OpenAI posts proofs of abc and Riemann. An MIT check mostly passes",
       "url": "https://dailyai.com/2026/12/openai-abc-riemann-proofs-mit-lean-check/"
     },
     {
-      "text": "Against Asserted Analogies in Krier's \"Intelligence as a Resource\"",
-      "url": "https://www.lesswrong.com/posts/sRufKxctypPGyvKYu/against-asserted-analogies-in-krier-s-intelligence-as-a"
+      "text": "Advanced AI Service Provisioning in O-RAN through LLM Engine Integration",
+      "url": "https://arxiv.org/abs/2605.23809"
     }
   ],
   "centerColumn": [
     {
-      "text": "DADR: Dependence-Aware Drafting and Revision for Sampling Text from Masked Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.18366"
+      "text": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "url": "https://arxiv.org/abs/2612.17637"
     },
     {
-      "text": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
-      "url": "https://arxiv.org/abs/2612.18618"
+      "text": "The Agreement Trap in Human-AI Decision-Making",
+      "url": "https://arxiv.org/abs/2612.17588"
     },
     {
-      "text": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search",
-      "url": "https://arxiv.org/abs/2612.17692"
+      "text": "Regional Language and Artificial Intelligence in the Era of Digital Transformation: Position Paper on the Future of Regional Language Research",
+      "url": "https://arxiv.org/abs/2612.18607"
     },
     {
-      "text": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
-      "url": "https://arxiv.org/abs/2612.18550"
+      "text": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "url": "https://arxiv.org/abs/2612.17446"
     },
     {
-      "text": "Theorem-Proving Agent over Abstract Syntax Tree",
-      "url": "https://arxiv.org/abs/2607.16372"
+      "text": "UFST: Uncertainty-Guided View Fusion via Evidential Routing for Spatial Domain Identification",
+      "url": "https://arxiv.org/abs/2612.18600"
     },
     {
-      "text": "Many Accounts, One Malicious Goal: Catching Split-Up LLM Attacks Across Unlinked Accounts",
-      "url": "https://arxiv.org/abs/2612.17753"
+      "text": "Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry",
+      "url": "https://arxiv.org/abs/2612.17606"
     },
     {
-      "text": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.18769"
+      "text": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+      "url": "https://arxiv.org/abs/2612.12367"
     },
     {
-      "text": "Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models",
-      "url": "https://arxiv.org/abs/2612.18001"
+      "text": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+      "url": "https://arxiv.org/abs/2612.06903"
     }
   ],
   "rightColumn": [
     {
-      "text": "Sharper Regret Bounds for Time-Varying Gaussian Process Bandits with Constant Exploration",
-      "url": "https://arxiv.org/abs/2608.18863"
+      "text": "Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark",
+      "url": "https://arxiv.org/abs/2612.18423"
     },
     {
-      "text": "GALA: Generation-Aware Cross-Modal Alignment for Text-to-Time-Series Synthesis",
-      "url": "https://arxiv.org/abs/2608.13741"
+      "text": "An Epistemic First-Order Modal Logic for Actual Causality",
+      "url": "https://arxiv.org/abs/2612.18425"
     },
     {
-      "text": "Token-Level Evidential Support Is Linearly Decodable from the Residual Stream",
-      "url": "https://arxiv.org/abs/2612.18702"
+      "text": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "url": "https://arxiv.org/abs/2612.17453"
     },
     {
-      "text": "Tractable Probabilistic Datalog Using Low-Rank Tensor Factorizations",
-      "url": "https://arxiv.org/abs/2612.18704"
+      "text": "Capacity-Aware Residential Incentive-Based Demand Response through Appliance-Level Load Coordination",
+      "url": "https://arxiv.org/abs/2612.17430"
     },
     {
-      "text": "AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation",
-      "url": "https://arxiv.org/abs/2612.18712"
+      "text": "Towards reliable label-free performance estimation under distribution shift",
+      "url": "https://arxiv.org/abs/2612.18660"
     },
     {
-      "text": "On a joint simultaneous learning of relevant feature subsets and subspaces in regression-like problems",
-      "url": "https://arxiv.org/abs/2607.28080"
+      "text": "TREK: Benchmarking Reaction-Level Transition-State Ensemble Recovery",
+      "url": "https://arxiv.org/abs/2612.18647"
     },
     {
-      "text": "Trajectory-Regularized Stochastic Optimal Control via KL Divergence",
-      "url": "https://arxiv.org/abs/2607.22201"
+      "text": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "url": "https://arxiv.org/abs/2612.17451"
     },
     {
-      "text": "Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions",
-      "url": "https://arxiv.org/abs/2612.17625"
+      "text": "Privacy and Release Size in Synthetic Data: Optimal Disclosure Power",
+      "url": "https://arxiv.org/abs/2612.18601"
     }
   ],
-  "lastUpdated": "2026-12-14T15:28:16Z"
+  "lastUpdated": "2026-12-14T18:36:19Z"
 }
