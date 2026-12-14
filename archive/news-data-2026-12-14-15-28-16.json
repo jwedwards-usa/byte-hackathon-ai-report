@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "An Unsupervised Analysis of AI Safety Research",
+    "url": "https://www.lesswrong.com/posts/k6osyXsothfitiiHZ/an-unsupervised-analysis-of-ai-safety-research"
+  },
+  "topStories": [
+    {
+      "text": "No Neuralese Needed: Monitors Ignore Misalignment in Plain English",
+      "url": "https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain"
+    },
+    {
+      "text": "Perverse Learning: Training a Reward Hacker to Not Train a Reward Hacker ",
+      "url": "https://www.lesswrong.com/posts/WdHrZ893QRFwDBc3q/perverse-learning-training-a-reward-hacker-to-not-train-a"
+    },
+    {
+      "text": "SOUTH KOREA LAUNCHES FREE STATE AI TO TAKE ON CHATGPT",
+      "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
+    },
+    {
+      "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
+      "url": "https://arxiv.org/abs/2606.18698"
+    },
+    {
+      "text": "Right now is more different than ever",
+      "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
+    },
+    {
+      "text": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+    },
+    {
+      "text": "DeepSeek trained its new model partly on Huawei chips",
+      "url": "https://dailyai.com/2026/12/deepseek-v4-1-flash-1214-huawei-ascend-nvidia/"
+    },
+    {
+      "text": "Update: I'm joining HFT for... moral reasons?",
+      "url": "https://www.lesswrong.com/posts/7Xs3g37BK7f6xZjzD/update-i-m-joining-hft-for-moral-reasons"
+    },
+    {
+      "text": "OpenAI posts proofs of abc and Riemann. An MIT check mostly passes",
+      "url": "https://dailyai.com/2026/12/openai-abc-riemann-proofs-mit-lean-check/"
+    },
+    {
+      "text": "Against Asserted Analogies in Krier's \"Intelligence as a Resource\"",
+      "url": "https://www.lesswrong.com/posts/sRufKxctypPGyvKYu/against-asserted-analogies-in-krier-s-intelligence-as-a"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "DADR: Dependence-Aware Drafting and Revision for Sampling Text from Masked Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.18366"
+    },
+    {
+      "text": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
+      "url": "https://arxiv.org/abs/2612.18618"
+    },
+    {
+      "text": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search",
+      "url": "https://arxiv.org/abs/2612.17692"
+    },
+    {
+      "text": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+      "url": "https://arxiv.org/abs/2612.18550"
+    },
+    {
+      "text": "Theorem-Proving Agent over Abstract Syntax Tree",
+      "url": "https://arxiv.org/abs/2607.16372"
+    },
+    {
+      "text": "Many Accounts, One Malicious Goal: Catching Split-Up LLM Attacks Across Unlinked Accounts",
+      "url": "https://arxiv.org/abs/2612.17753"
+    },
+    {
+      "text": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.18769"
+    },
+    {
+      "text": "Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models",
+      "url": "https://arxiv.org/abs/2612.18001"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Sharper Regret Bounds for Time-Varying Gaussian Process Bandits with Constant Exploration",
+      "url": "https://arxiv.org/abs/2608.18863"
+    },
+    {
+      "text": "GALA: Generation-Aware Cross-Modal Alignment for Text-to-Time-Series Synthesis",
+      "url": "https://arxiv.org/abs/2608.13741"
+    },
+    {
+      "text": "Token-Level Evidential Support Is Linearly Decodable from the Residual Stream",
+      "url": "https://arxiv.org/abs/2612.18702"
+    },
+    {
+      "text": "Tractable Probabilistic Datalog Using Low-Rank Tensor Factorizations",
+      "url": "https://arxiv.org/abs/2612.18704"
+    },
+    {
+      "text": "AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation",
+      "url": "https://arxiv.org/abs/2612.18712"
+    },
+    {
+      "text": "On a joint simultaneous learning of relevant feature subsets and subspaces in regression-like problems",
+      "url": "https://arxiv.org/abs/2607.28080"
+    },
+    {
+      "text": "Trajectory-Regularized Stochastic Optimal Control via KL Divergence",
+      "url": "https://arxiv.org/abs/2607.22201"
+    },
+    {
+      "text": "Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions",
+      "url": "https://arxiv.org/abs/2612.17625"
+    }
+  ],
+  "lastUpdated": "2026-12-14T15:28:16Z"
+}
