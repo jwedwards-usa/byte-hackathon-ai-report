@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "No Neuralese Needed: Monitors Ignore Misalignment in Plain English",
+    "url": "https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain"
+  },
+  "topStories": [
+    {
+      "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
+      "url": "https://arxiv.org/abs/2606.18698"
+    },
+    {
+      "text": "Advanced AI Service Provisioning in O-RAN through LLM Engine Integration",
+      "url": "https://arxiv.org/abs/2605.23809"
+    },
+    {
+      "text": "Artificial Intelligence and Machine Learning in Emergency Evacuation Systems: State-of-Art, Challenges and Opportunities",
+      "url": "https://arxiv.org/abs/2612.17814"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "A diffusion model based on quantum-channel corruption: Application to oral cancer images",
+      "url": "https://arxiv.org/abs/2612.18757"
+    },
+    {
+      "text": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+      "url": "https://arxiv.org/abs/2612.18973"
+    },
+    {
+      "text": "TAILOR: Tailoring Tree Ensembles with LLM-Elicited Tail Priors",
+      "url": "https://arxiv.org/abs/2612.18315"
+    },
+    {
+      "text": "Right now is more different than ever",
+      "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
+    },
+    {
+      "text": "ET$^5$: Efficient Initialization for Linearizing Vision Transformers with Test-Time Training",
+      "url": "https://arxiv.org/abs/2612.17844"
+    },
+    {
+      "text": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+      "url": "https://arxiv.org/abs/2612.18321"
+    },
+    {
+      "text": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+      "url": "https://arxiv.org/abs/2612.17823"
+    },
+    {
+      "text": "The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient",
+      "url": "https://arxiv.org/abs/2612.17722"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Fair Top-List Aggregation via Algebraic Methods",
+      "url": "https://arxiv.org/abs/2612.18103"
+    },
+    {
+      "text": "Behavioral Assurance for Socially Deployed AI Agents",
+      "url": "https://arxiv.org/abs/2611.19564"
+    },
+    {
+      "text": "An End-to-End \"Perception-Decision\" UAV Penetration Strategy Network Based on a Depth Camera",
+      "url": "https://arxiv.org/abs/2612.17379"
+    },
+    {
+      "text": "PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints",
+      "url": "https://arxiv.org/abs/2612.18951"
+    },
+    {
+      "text": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
+      "url": "https://arxiv.org/abs/2612.18998"
+    },
+    {
+      "text": "TinyML: Applications, Algorithms, Co-design and Implementations",
+      "url": "https://arxiv.org/abs/2612.17399"
+    },
+    {
+      "text": "Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules",
+      "url": "https://arxiv.org/abs/2612.17412"
+    },
+    {
+      "text": "Regional Language and Artificial Intelligence in the Era of Digital Transformation: Position Paper on the Future of Regional Language Research",
+      "url": "https://arxiv.org/abs/2612.18607"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Robust Lithology Identification Across Unseen Wells and Missing Log Curves via Missingness-Explicit Dual-View Fusion",
+      "url": "https://arxiv.org/abs/2612.18221"
+    },
+    {
+      "text": "MotifRole-Diff: Risk-Optimal Role-Aware Corruption for Masked Molecular Graph Diffusion",
+      "url": "https://arxiv.org/abs/2607.21634"
+    },
+    {
+      "text": "A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis",
+      "url": "https://arxiv.org/abs/2612.18241"
+    },
+    {
+      "text": "Translating Research to Slides: Audience-Grounded Presentation Generation via Verifiable Transduction Graphs",
+      "url": "https://arxiv.org/abs/2612.18405"
+    },
+    {
+      "text": "AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models",
+      "url": "https://arxiv.org/abs/2612.18411"
+    },
+    {
+      "text": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+      "url": "https://arxiv.org/abs/2612.18291"
+    },
+    {
+      "text": "Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark",
+      "url": "https://arxiv.org/abs/2612.18423"
+    },
+    {
+      "text": "PERLE : A Rule-Based Interpretable Approach for Detecting Peer Effects",
+      "url": "https://arxiv.org/abs/2612.18335"
+    }
+  ],
+  "lastUpdated": "2026-12-14T09:39:45Z"
+}
