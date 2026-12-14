@@ -1,76 +1,68 @@
 {
   "mainHeadline": {
-    "text": "No Neuralese Needed: Monitors Ignore Misalignment in Plain English",
-    "url": "https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain"
+    "text": "An Unsupervised Analysis of AI Safety Research",
+    "url": "https://www.lesswrong.com/posts/k6osyXsothfitiiHZ/an-unsupervised-analysis-of-ai-safety-research"
   },
   "topStories": [
     {
+      "text": "No Neuralese Needed: Monitors Ignore Misalignment in Plain English",
+      "url": "https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain"
+    },
+    {
+      "text": "SOUTH KOREA LAUNCHES FREE STATE AI TO TAKE ON CHATGPT",
+      "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
+    },
+    {
       "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
       "url": "https://arxiv.org/abs/2606.18698"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Right now is more different than ever",
+      "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
     },
     {
       "text": "Advanced AI Service Provisioning in O-RAN through LLM Engine Integration",
       "url": "https://arxiv.org/abs/2605.23809"
     },
     {
-      "text": "Artificial Intelligence and Machine Learning in Emergency Evacuation Systems: State-of-Art, Challenges and Opportunities",
-      "url": "https://arxiv.org/abs/2612.17814"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "A diffusion model based on quantum-channel corruption: Application to oral cancer images",
-      "url": "https://arxiv.org/abs/2612.18757"
+      "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
     },
     {
-      "text": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
-      "url": "https://arxiv.org/abs/2612.18973"
+      "text": "Comparing frontier pretraining without sharing held-out data or model weights",
+      "url": "https://www.lesswrong.com/posts/957hbjHxiaKPHJpFf/comparing-frontier-pretraining-without-sharing-held-out-data"
     },
     {
-      "text": "TAILOR: Tailoring Tree Ensembles with LLM-Elicited Tail Priors",
-      "url": "https://arxiv.org/abs/2612.18315"
+      "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
     },
     {
-      "text": "Right now is more different than ever",
-      "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "ET$^5$: Efficient Initialization for Linearizing Vision Transformers with Test-Time Training",
-      "url": "https://arxiv.org/abs/2612.17844"
+      "text": "Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer",
+      "url": "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/"
     },
     {
-      "text": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
-      "url": "https://arxiv.org/abs/2612.18321"
-    },
-    {
-      "text": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
-      "url": "https://arxiv.org/abs/2612.17823"
-    },
-    {
-      "text": "The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient",
-      "url": "https://arxiv.org/abs/2612.17722"
+      "text": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
     }
   ],
   "centerColumn": [
-    {
-      "text": "Fair Top-List Aggregation via Algebraic Methods",
-      "url": "https://arxiv.org/abs/2612.18103"
-    },
-    {
-      "text": "Behavioral Assurance for Socially Deployed AI Agents",
-      "url": "https://arxiv.org/abs/2611.19564"
-    },
     {
       "text": "An End-to-End \"Perception-Decision\" UAV Penetration Strategy Network Based on a Depth Camera",
       "url": "https://arxiv.org/abs/2612.17379"
     },
     {
-      "text": "PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints",
-      "url": "https://arxiv.org/abs/2612.18951"
+      "text": "Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams",
+      "url": "https://arxiv.org/abs/2612.17509"
     },
     {
-      "text": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
-      "url": "https://arxiv.org/abs/2612.18998"
+      "text": "Regional Language and Artificial Intelligence in the Era of Digital Transformation: Position Paper on the Future of Regional Language Research",
+      "url": "https://arxiv.org/abs/2612.18607"
     },
     {
       "text": "TinyML: Applications, Algorithms, Co-design and Implementations",
@@ -81,43 +73,51 @@
       "url": "https://arxiv.org/abs/2612.17412"
     },
     {
-      "text": "Regional Language and Artificial Intelligence in the Era of Digital Transformation: Position Paper on the Future of Regional Language Research",
-      "url": "https://arxiv.org/abs/2612.18607"
+      "text": "Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs",
+      "url": "https://arxiv.org/abs/2612.18209"
+    },
+    {
+      "text": "Operational HPC lessons learnt training the Tessera geospatial foundation model series",
+      "url": "https://arxiv.org/abs/2612.17421"
+    },
+    {
+      "text": "Evaluation Choices Account for the Reported Edge of an LLM Trading Pipeline",
+      "url": "https://arxiv.org/abs/2612.17389"
     }
   ],
   "rightColumn": [
+    {
+      "text": "On-Device Adaptation of Whisper to East African Accented English for an Offline Personal Assistant",
+      "url": "https://arxiv.org/abs/2612.17480"
+    },
     {
       "text": "Robust Lithology Identification Across Unseen Wells and Missing Log Curves via Missingness-Explicit Dual-View Fusion",
       "url": "https://arxiv.org/abs/2612.18221"
     },
     {
-      "text": "MotifRole-Diff: Risk-Optimal Role-Aware Corruption for Masked Molecular Graph Diffusion",
-      "url": "https://arxiv.org/abs/2607.21634"
+      "text": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation",
+      "url": "https://arxiv.org/abs/2612.17733"
     },
     {
       "text": "A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis",
       "url": "https://arxiv.org/abs/2612.18241"
     },
     {
-      "text": "Translating Research to Slides: Audience-Grounded Presentation Generation via Verifiable Transduction Graphs",
-      "url": "https://arxiv.org/abs/2612.18405"
+      "text": "Dual-Mode Low-Rank Learner with Bridge-Prototype Ensemble for Vision-Language Class-Incremental Learning",
+      "url": "https://arxiv.org/abs/2609.36759"
     },
     {
-      "text": "AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models",
-      "url": "https://arxiv.org/abs/2612.18411"
+      "text": "Multi-Stream Residuals Carry Their Own Bias",
+      "url": "https://arxiv.org/abs/2612.18878"
     },
     {
       "text": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
       "url": "https://arxiv.org/abs/2612.18291"
     },
     {
-      "text": "Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark",
-      "url": "https://arxiv.org/abs/2612.18423"
-    },
-    {
-      "text": "PERLE : A Rule-Based Interpretable Approach for Detecting Peer Effects",
-      "url": "https://arxiv.org/abs/2612.18335"
+      "text": "K\\=om\\=e: 3D Self-Supervision at City Scale",
+      "url": "https://arxiv.org/abs/2608.29426"
     }
   ],
-  "lastUpdated": "2026-12-14T09:39:45Z"
+  "lastUpdated": "2026-12-14T12:35:44Z"
 }
