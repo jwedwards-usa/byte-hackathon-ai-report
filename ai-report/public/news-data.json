@@ -9,115 +9,115 @@
       "url": "https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain"
     },
     {
+      "text": "Perverse Learning: Training a Reward Hacker to Not Train a Reward Hacker ",
+      "url": "https://www.lesswrong.com/posts/WdHrZ893QRFwDBc3q/perverse-learning-training-a-reward-hacker-to-not-train-a"
+    },
+    {
       "text": "SOUTH KOREA LAUNCHES FREE STATE AI TO TAKE ON CHATGPT",
       "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
     },
     {
       "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
       "url": "https://arxiv.org/abs/2606.18698"
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "Right now is more different than ever",
       "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever"
     },
     {
-      "text": "Advanced AI Service Provisioning in O-RAN through LLM Engine Integration",
-      "url": "https://arxiv.org/abs/2605.23809"
+      "text": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
     },
     {
-      "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      "text": "DeepSeek trained its new model partly on Huawei chips",
+      "url": "https://dailyai.com/2026/12/deepseek-v4-1-flash-1214-huawei-ascend-nvidia/"
     },
     {
-      "text": "Comparing frontier pretraining without sharing held-out data or model weights",
-      "url": "https://www.lesswrong.com/posts/957hbjHxiaKPHJpFf/comparing-frontier-pretraining-without-sharing-held-out-data"
+      "text": "Update: I'm joining HFT for... moral reasons?",
+      "url": "https://www.lesswrong.com/posts/7Xs3g37BK7f6xZjzD/update-i-m-joining-hft-for-moral-reasons"
     },
     {
-      "text": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
-      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations"
+      "text": "OpenAI posts proofs of abc and Riemann. An MIT check mostly passes",
+      "url": "https://dailyai.com/2026/12/openai-abc-riemann-proofs-mit-lean-check/"
     },
     {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
-    },
-    {
-      "text": "Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer",
-      "url": "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/"
-    },
-    {
-      "text": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+      "text": "Against Asserted Analogies in Krier's \"Intelligence as a Resource\"",
+      "url": "https://www.lesswrong.com/posts/sRufKxctypPGyvKYu/against-asserted-analogies-in-krier-s-intelligence-as-a"
     }
   ],
   "centerColumn": [
     {
-      "text": "An End-to-End \"Perception-Decision\" UAV Penetration Strategy Network Based on a Depth Camera",
-      "url": "https://arxiv.org/abs/2612.17379"
+      "text": "DADR: Dependence-Aware Drafting and Revision for Sampling Text from Masked Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.18366"
     },
     {
-      "text": "Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams",
-      "url": "https://arxiv.org/abs/2612.17509"
+      "text": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
+      "url": "https://arxiv.org/abs/2612.18618"
     },
     {
-      "text": "Regional Language and Artificial Intelligence in the Era of Digital Transformation: Position Paper on the Future of Regional Language Research",
-      "url": "https://arxiv.org/abs/2612.18607"
+      "text": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search",
+      "url": "https://arxiv.org/abs/2612.17692"
     },
     {
-      "text": "TinyML: Applications, Algorithms, Co-design and Implementations",
-      "url": "https://arxiv.org/abs/2612.17399"
+      "text": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+      "url": "https://arxiv.org/abs/2612.18550"
     },
     {
-      "text": "Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules",
-      "url": "https://arxiv.org/abs/2612.17412"
+      "text": "Theorem-Proving Agent over Abstract Syntax Tree",
+      "url": "https://arxiv.org/abs/2607.16372"
     },
     {
-      "text": "Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs",
-      "url": "https://arxiv.org/abs/2612.18209"
+      "text": "Many Accounts, One Malicious Goal: Catching Split-Up LLM Attacks Across Unlinked Accounts",
+      "url": "https://arxiv.org/abs/2612.17753"
     },
     {
-      "text": "Operational HPC lessons learnt training the Tessera geospatial foundation model series",
-      "url": "https://arxiv.org/abs/2612.17421"
+      "text": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.18769"
     },
     {
-      "text": "Evaluation Choices Account for the Reported Edge of an LLM Trading Pipeline",
-      "url": "https://arxiv.org/abs/2612.17389"
+      "text": "Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models",
+      "url": "https://arxiv.org/abs/2612.18001"
     }
   ],
   "rightColumn": [
     {
-      "text": "On-Device Adaptation of Whisper to East African Accented English for an Offline Personal Assistant",
-      "url": "https://arxiv.org/abs/2612.17480"
+      "text": "Sharper Regret Bounds for Time-Varying Gaussian Process Bandits with Constant Exploration",
+      "url": "https://arxiv.org/abs/2608.18863"
     },
     {
-      "text": "Robust Lithology Identification Across Unseen Wells and Missing Log Curves via Missingness-Explicit Dual-View Fusion",
-      "url": "https://arxiv.org/abs/2612.18221"
+      "text": "GALA: Generation-Aware Cross-Modal Alignment for Text-to-Time-Series Synthesis",
+      "url": "https://arxiv.org/abs/2608.13741"
     },
     {
-      "text": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation",
-      "url": "https://arxiv.org/abs/2612.17733"
+      "text": "Token-Level Evidential Support Is Linearly Decodable from the Residual Stream",
+      "url": "https://arxiv.org/abs/2612.18702"
     },
     {
-      "text": "A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis",
-      "url": "https://arxiv.org/abs/2612.18241"
+      "text": "Tractable Probabilistic Datalog Using Low-Rank Tensor Factorizations",
+      "url": "https://arxiv.org/abs/2612.18704"
     },
     {
-      "text": "Dual-Mode Low-Rank Learner with Bridge-Prototype Ensemble for Vision-Language Class-Incremental Learning",
-      "url": "https://arxiv.org/abs/2609.36759"
+      "text": "AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation",
+      "url": "https://arxiv.org/abs/2612.18712"
     },
     {
-      "text": "Multi-Stream Residuals Carry Their Own Bias",
-      "url": "https://arxiv.org/abs/2612.18878"
+      "text": "On a joint simultaneous learning of relevant feature subsets and subspaces in regression-like problems",
+      "url": "https://arxiv.org/abs/2607.28080"
     },
     {
-      "text": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
-      "url": "https://arxiv.org/abs/2612.18291"
+      "text": "Trajectory-Regularized Stochastic Optimal Control via KL Divergence",
+      "url": "https://arxiv.org/abs/2607.22201"
     },
     {
-      "text": "K\\=om\\=e: 3D Self-Supervision at City Scale",
-      "url": "https://arxiv.org/abs/2608.29426"
+      "text": "Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions",
+      "url": "https://arxiv.org/abs/2612.17625"
     }
   ],
-  "lastUpdated": "2026-12-14T12:35:44Z"
+  "lastUpdated": "2026-12-14T15:28:16Z"
 }
