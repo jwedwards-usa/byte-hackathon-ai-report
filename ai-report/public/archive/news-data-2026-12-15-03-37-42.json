@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Basic properties of distillation seem under-researched in AI safety",
+    "url": "https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai"
+  },
+  "topStories": [
+    {
+      "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+      "text": "Dissociated Reasoning: RL Can Make a Model's Answer Contradict Its Own Chain of Thought",
+      "url": "https://www.lesswrong.com/posts/YRPpy5X5ABMF3QAGY/dissociated-reasoning-rl-can-make-a-model-s-answer-1"
+    },
+    {
+      "text": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "California's 2026 AI safety report: an explainer ",
+      "url": "https://www.lesswrong.com/posts/EBFqm8QtN7haGYypQ/california-s-2026-ai-safety-report-an-explainer"
+    },
+    {
+      "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "text": "An AI Pause May Require the US to Abandon Strategic Containment of China",
+      "url": "https://www.lesswrong.com/posts/di6heYenqw55ZBZzm/an-ai-pause-may-require-the-us-to-abandon-strategic"
+    },
+    {
+      "text": "SOUTH KOREA LAUNCHES FREE STATE AI TO TAKE ON CHATGPT",
+      "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
+    },
+    {
+      "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
+      "url": "https://arxiv.org/abs/2606.18698"
+    },
+    {
+      "text": "Recursive Self-Accumulation",
+      "url": "https://www.lesswrong.com/posts/Dwfd5SGqXbdpAwanG/recursive-self-accumulation"
+    },
+    {
+      "text": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+      "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/3dIVmvbgv852Dw6ZxG5xaB/f8719d314216f72040dfb86830c80f71/Papercraft_Skydiver_Over_a_Rippled_Ocean.png?w=1200\u0026q=80",
+        "alt": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Advanced AI Service Provisioning in O-RAN through LLM Engine Integration",
+      "url": "https://arxiv.org/abs/2605.23809"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Do Language Models Know Which Constraints Belong Together?",
+      "url": "https://arxiv.org/abs/2611.05726"
+    },
+    {
+      "text": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.17732"
+    },
+    {
+      "text": "Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry",
+      "url": "https://arxiv.org/abs/2612.17606"
+    },
+    {
+      "text": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "url": "https://arxiv.org/abs/2612.17637"
+    },
+    {
+      "text": "The Agreement Trap in Human-AI Decision-Making",
+      "url": "https://arxiv.org/abs/2612.17588"
+    },
+    {
+      "text": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "url": "https://arxiv.org/abs/2612.17446"
+    },
+    {
+      "text": "RGB vs. Landmark Based Deep Learning for Word Level ASL Recognition",
+      "url": "https://arxiv.org/abs/2612.17634"
+    },
+    {
+      "text": "HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents",
+      "url": "https://arxiv.org/abs/2612.17878"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models",
+      "url": "https://arxiv.org/abs/2612.18252"
+    },
+    {
+      "text": "A Galois-Inspired Box Geometry for Ordered Semantic Relation",
+      "url": "https://arxiv.org/abs/2612.18548"
+    },
+    {
+      "text": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "url": "https://arxiv.org/abs/2612.17422"
+    },
+    {
+      "text": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics",
+      "url": "https://arxiv.org/abs/2612.18259"
+    },
+    {
+      "text": "Identifiability Limits and Native Signal Preservation inPhysics-Based Pre-Contrast MRI Synthesis",
+      "url": "https://arxiv.org/abs/2612.18309"
+    },
+    {
+      "text": "Thermodynamic Approach and Saddle-Dominated Capacity of the LSE Dense Associative Memory",
+      "url": "https://arxiv.org/abs/2612.18354"
+    },
+    {
+      "text": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+      "url": "https://arxiv.org/abs/2612.18323"
+    },
+    {
+      "text": "Beyond Behavioral Similarity: DecisionCentered Evaluation of Student Simulation",
+      "url": "https://arxiv.org/abs/2612.17355"
+    }
+  ],
+  "lastUpdated": "2026-12-15T03:37:42Z"
+}
