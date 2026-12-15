@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Manifund's Big Nonprofits Post (2026)",
+    "url": "https://www.lesswrong.com/posts/t7WcapHR6rpnjpw4C/manifund-s-big-nonprofits-post-2026"
+  },
+  "topStories": [
+    {
+      "text": "Problem with ZK Inference in AI safety",
+      "url": "https://www.lesswrong.com/posts/iSw5EiMKZWAaakBMW/problem-with-zk-inference-in-ai-safety-1"
+    },
+    {
+      "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+      "text": "Almost Everybody Likes Astra 6.3",
+      "url": "https://www.lesswrong.com/posts/FiHzJqqnqzy7bqndZ/almost-everybody-likes-astra-6-3"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Trump rejects global AI rules as OpenAI asks for a federal AI agency",
+      "url": "https://dailyai.com/2026/12/trump-g20-superintelligence-openai-federal-ai-agency/"
+    },
+    {
+      "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "text": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+    },
+    {
+      "text": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "text": "The drunk lens: inducing disinhibition in language models (interim report)",
+      "url": "https://www.lesswrong.com/posts/o4WkH36PtLBw7ZX4v/the-drunk-lens-inducing-disinhibition-in-language-models-1"
+    },
+    {
+      "text": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+    },
+    {
+      "text": "Anthropic now runs about 8 AI agents for every employee",
+      "url": "https://dailyai.com/2026/12/anthropic-43000-ai-agents-5300-employees/"
+    },
+    {
+      "text": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
+      "url": "https://arxiv.org/abs/2612.20402"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Adaptive gain learning in score-driven filters: eligibility traces and quasi-traces",
+      "url": "https://arxiv.org/abs/2612.21960"
+    },
+    {
+      "text": "Dynamical Kernel Attention: Unifying Positional Encodings via Robust State Estimation",
+      "url": "https://arxiv.org/abs/2610.24026"
+    },
+    {
+      "text": "Revealed Preferences of Language-Model Bidders",
+      "url": "https://arxiv.org/abs/2612.20659"
+    },
+    {
+      "text": "Pneuma: A Large-Scale Real-World Time Series Benchmark for Commercial Aircraft Predictive Maintenance",
+      "url": "https://arxiv.org/abs/2610.37563"
+    },
+    {
+      "text": "Novelty and Correctness: Task-Aligned Uncertainty Estimation in Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.22008"
+    },
+    {
+      "text": "InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure?",
+      "url": "https://arxiv.org/abs/2612.20437"
+    },
+    {
+      "text": "Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model",
+      "url": "https://arxiv.org/abs/2612.22012"
+    },
+    {
+      "text": "MuFASA - A Domain-Independent Framework for Rapid Prototyping of Multimodal Sensor Fusion Systems",
+      "url": "https://arxiv.org/abs/2612.22045"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Do Reasoning Models Learn When to Revise, or Only How Often?",
+      "url": "https://arxiv.org/abs/2612.21468"
+    },
+    {
+      "text": "Causal Bayesian Optimization with Mechanism-Adaptive Kernel Ensembles",
+      "url": "https://arxiv.org/abs/2612.21483"
+    },
+    {
+      "text": "Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance",
+      "url": "https://arxiv.org/abs/2612.10336"
+    },
+    {
+      "text": "Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery",
+      "url": "https://arxiv.org/abs/2612.21499"
+    },
+    {
+      "text": "EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.04849"
+    },
+    {
+      "text": "Attention Spoils Recurrence: Reversing Memory Roles in Hybrid Language Models",
+      "url": "https://arxiv.org/abs/2612.21548"
+    },
+    {
+      "text": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models",
+      "url": "https://arxiv.org/abs/2612.03928"
+    },
+    {
+      "text": "FastCWM: Streaming Code World Models That Learn from Their Own Renders",
+      "url": "https://arxiv.org/abs/2612.01144"
+    }
+  ],
+  "lastUpdated": "2026-12-15T18:55:06Z"
+}
