@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Basic properties of distillation seem under-researched in AI safety",
+    "url": "https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai"
+  },
+  "topStories": [
+    {
+      "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+      "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "text": "Dissociated Reasoning: RL Can Make a Model's Answer Contradict Its Own Chain of Thought",
+      "url": "https://www.lesswrong.com/posts/YRPpy5X5ABMF3QAGY/dissociated-reasoning-rl-can-make-a-model-s-answer-1"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+    },
+    {
+      "text": "Recursive Self-Accumulation",
+      "url": "https://www.lesswrong.com/posts/Dwfd5SGqXbdpAwanG/recursive-self-accumulation"
+    },
+    {
+      "text": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+      "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/3dIVmvbgv852Dw6ZxG5xaB/f8719d314216f72040dfb86830c80f71/Papercraft_Skydiver_Over_a_Rippled_Ocean.png?w=1200\u0026q=80",
+        "alt": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "How we learned to control trains",
+      "url": "https://www.lesswrong.com/posts/DhoNHicdaeGzdxXjh/how-we-learned-to-control-trains"
+    },
+    {
+      "text": "SOUTH KOREA LAUNCHES FREE STATE AI TO TAKE ON CHATGPT",
+      "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
+    },
+    {
+      "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
+      "url": "https://arxiv.org/abs/2606.18698"
+    },
+    {
+      "text": "Advanced AI Service Provisioning in O-RAN through LLM Engine Integration",
+      "url": "https://arxiv.org/abs/2605.23809"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams",
+      "url": "https://arxiv.org/abs/2612.17509"
+    },
+    {
+      "text": "Detecting memorization in jet generative models with neural scaling laws",
+      "url": "https://arxiv.org/abs/2612.17524"
+    },
+    {
+      "text": "The Agreement Trap in Human-AI Decision-Making",
+      "url": "https://arxiv.org/abs/2612.17588"
+    },
+    {
+      "text": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+      "url": "https://arxiv.org/abs/2612.17965"
+    },
+    {
+      "text": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
+      "url": "https://arxiv.org/abs/2612.18618"
+    },
+    {
+      "text": "How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists",
+      "url": "https://arxiv.org/abs/2612.17801"
+    },
+    {
+      "text": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.17732"
+    },
+    {
+      "text": "Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review",
+      "url": "https://arxiv.org/abs/2612.17494"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Token-Level Evidential Support Is Linearly Decodable from the Residual Stream",
+      "url": "https://arxiv.org/abs/2612.18702"
+    },
+    {
+      "text": "Tractable Probabilistic Datalog Using Low-Rank Tensor Factorizations",
+      "url": "https://arxiv.org/abs/2612.18704"
+    },
+    {
+      "text": "AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation",
+      "url": "https://arxiv.org/abs/2612.18712"
+    },
+    {
+      "text": "Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design",
+      "url": "https://arxiv.org/abs/2612.18909"
+    },
+    {
+      "text": "Multi-Stream Residuals Carry Their Own Bias",
+      "url": "https://arxiv.org/abs/2612.18878"
+    },
+    {
+      "text": "FHT: Federated Hoeffding Trees for Distributed Stream Mining",
+      "url": "https://arxiv.org/abs/2612.18877"
+    },
+    {
+      "text": "Balancing Stability and Expressivity in Reservoir Computing",
+      "url": "https://arxiv.org/abs/2612.18872"
+    },
+    {
+      "text": "Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding",
+      "url": "https://arxiv.org/abs/2612.18853"
+    }
+  ],
+  "lastUpdated": "2026-12-15T00:47:20Z"
+}

@@ -1,12 +1,30 @@
 {
   "mainHeadline": {
-    "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    "text": "Basic properties of distillation seem under-researched in AI safety",
+    "url": "https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai"
   },
   "topStories": [
     {
+      "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
       "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "text": "Dissociated Reasoning: RL Can Make a Model's Answer Contradict Its Own Chain of Thought",
+      "url": "https://www.lesswrong.com/posts/YRPpy5X5ABMF3QAGY/dissociated-reasoning-rl-can-make-a-model-s-answer-1"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+    },
+    {
+      "text": "Recursive Self-Accumulation",
+      "url": "https://www.lesswrong.com/posts/Dwfd5SGqXbdpAwanG/recursive-self-accumulation"
     },
     {
       "text": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
@@ -19,49 +37,27 @@
       }
     },
     {
+      "text": "How we learned to control trains",
+      "url": "https://www.lesswrong.com/posts/DhoNHicdaeGzdxXjh/how-we-learned-to-control-trains"
+    },
+    {
       "text": "SOUTH KOREA LAUNCHES FREE STATE AI TO TAKE ON CHATGPT",
       "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
       "url": "https://arxiv.org/abs/2606.18698"
-    },
-    {
-      "text": "Gemini AI is getting a Muse-like agentic makeover",
-      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
     },
     {
       "text": "Advanced AI Service Provisioning in O-RAN through LLM Engine Integration",
       "url": "https://arxiv.org/abs/2605.23809"
     },
     {
-      "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
-    },
-    {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
-    },
-    {
-      "text": "Don't get sick during Crunch Time! (i.e. Tessa's recs on Illness Prevention)",
-      "url": "https://www.lesswrong.com/posts/CJG8Not7asxJDNvFR/don-t-get-sick-during-crunch-time-i-e-tessa-s-recs-on"
-    },
-    {
-      "text": "CoT Controllability Findings Don't Survive Better Prompting",
-      "url": "https://www.lesswrong.com/posts/C45eJKFjYxhz8wakb/cot-controllability-findings-don-t-survive-better-prompting"
-    },
-    {
-      "text": "The AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
     }
   ],
   "centerColumn": [
-    {
-      "text": "Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review",
-      "url": "https://arxiv.org/abs/2612.17494"
-    },
     {
       "text": "Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams",
       "url": "https://arxiv.org/abs/2612.17509"
@@ -75,55 +71,59 @@
       "url": "https://arxiv.org/abs/2612.17588"
     },
     {
-      "text": "Certified Semi-Infinite Peak-Constrained Least-Squares Design via Mahalanobis Band Screening",
-      "url": "https://arxiv.org/abs/2612.17456"
+      "text": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+      "url": "https://arxiv.org/abs/2612.17965"
     },
     {
-      "text": "Operational HPC lessons learnt training the Tessera geospatial foundation model series",
-      "url": "https://arxiv.org/abs/2612.17421"
+      "text": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
+      "url": "https://arxiv.org/abs/2612.18618"
     },
     {
-      "text": "Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules",
-      "url": "https://arxiv.org/abs/2612.17412"
+      "text": "How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists",
+      "url": "https://arxiv.org/abs/2612.17801"
     },
     {
-      "text": "TinyML: Applications, Algorithms, Co-design and Implementations",
-      "url": "https://arxiv.org/abs/2612.17399"
+      "text": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.17732"
+    },
+    {
+      "text": "Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review",
+      "url": "https://arxiv.org/abs/2612.17494"
     }
   ],
   "rightColumn": [
     {
-      "text": "An Epistemic First-Order Modal Logic for Actual Causality",
-      "url": "https://arxiv.org/abs/2612.18425"
+      "text": "Token-Level Evidential Support Is Linearly Decodable from the Residual Stream",
+      "url": "https://arxiv.org/abs/2612.18702"
     },
     {
-      "text": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "url": "https://arxiv.org/abs/2612.17425"
+      "text": "Tractable Probabilistic Datalog Using Low-Rank Tensor Factorizations",
+      "url": "https://arxiv.org/abs/2612.18704"
     },
     {
-      "text": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "url": "https://arxiv.org/abs/2612.17422"
+      "text": "AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation",
+      "url": "https://arxiv.org/abs/2612.18712"
     },
     {
-      "text": "Discovering Hidden Dynamics and Reconstructing Continuous-time Evolution of Black-box Systems from Endpoint-only Observations",
-      "url": "https://arxiv.org/abs/2612.18727"
+      "text": "Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design",
+      "url": "https://arxiv.org/abs/2612.18909"
     },
     {
-      "text": "Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates",
-      "url": "https://arxiv.org/abs/2612.17949"
+      "text": "Multi-Stream Residuals Carry Their Own Bias",
+      "url": "https://arxiv.org/abs/2612.18878"
     },
     {
-      "text": "Corrector-Based Diffusion Posterior Sampling",
-      "url": "https://arxiv.org/abs/2612.18747"
+      "text": "FHT: Federated Hoeffding Trees for Distributed Stream Mining",
+      "url": "https://arxiv.org/abs/2612.18877"
     },
     {
-      "text": "When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective",
-      "url": "https://arxiv.org/abs/2612.17944"
+      "text": "Balancing Stability and Expressivity in Reservoir Computing",
+      "url": "https://arxiv.org/abs/2612.18872"
     },
     {
-      "text": "Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits",
-      "url": "https://arxiv.org/abs/2612.17940"
+      "text": "Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding",
+      "url": "https://arxiv.org/abs/2612.18853"
     }
   ],
-  "lastUpdated": "2026-12-14T21:37:23Z"
+  "lastUpdated": "2026-12-15T00:47:20Z"
 }
