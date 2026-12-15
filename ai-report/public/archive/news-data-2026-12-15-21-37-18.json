@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "COMPARING ANTHROPIC'S AND OPENAI'S AI R\u0026D METRICS",
+    "url": "https://www.lesswrong.com/posts/3grY53336L3BNDycD/comparing-anthropic-s-and-openai-s-ai-r-and-d-metrics"
+  },
+  "topStories": [
+    {
+      "text": "Manifund's Big Nonprofits Post (2026)",
+      "url": "https://www.lesswrong.com/posts/t7WcapHR6rpnjpw4C/manifund-s-big-nonprofits-post-2026"
+    },
+    {
+      "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+      "text": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The drunk lens: inducing disinhibition in language models (interim report)",
+      "url": "https://www.lesswrong.com/posts/o4WkH36PtLBw7ZX4v/the-drunk-lens-inducing-disinhibition-in-language-models-1"
+    },
+    {
+      "text": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+    },
+    {
+      "text": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
+      "url": "https://arxiv.org/abs/2612.20402"
+    },
+    {
+      "text": "Keep in mind: Can LLMs imagine object relations without speaking?",
+      "url": "https://arxiv.org/abs/2612.19642"
+    },
+    {
+      "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "text": "Concrete TAIS problems to hand-off to AIs: red-team blue-team games as a promising problem type",
+      "url": "https://www.lesswrong.com/posts/Ny2MqGYXDxKfJAFdY/concrete-tais-problems-to-hand-off-to-ais-red-team-blue-team"
+    },
+    {
+      "text": "Russian recruiters used Claude to lure African men into the war",
+      "url": "https://dailyai.com/2026/12/russia-recruitment-ai-claude-anthropic-openai-meta-ukraine/"
+    },
+    {
+      "text": "Trump rejects global AI rules as OpenAI asks for a federal AI agency",
+      "url": "https://dailyai.com/2026/12/trump-g20-superintelligence-openai-federal-ai-agency/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Scaling Closed-Loop Feature Channel Configuration with LLMs",
+      "url": "https://arxiv.org/abs/2607.20516"
+    },
+    {
+      "text": "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale",
+      "url": "https://arxiv.org/abs/2612.19621"
+    },
+    {
+      "text": "Reinforcement Learning for Robotics and Control Systems: Algorithms, Training Regimes, and Deployment Readiness",
+      "url": "https://arxiv.org/abs/2510.21758"
+    },
+    {
+      "text": "VeriChain-FL: Decentralized federated learning via verifiable computation and consensus",
+      "url": "https://arxiv.org/abs/2612.19644"
+    },
+    {
+      "text": "Mamba-3D as Masked Autoencoders for Accurate and Data-Efficient Analysis of Medical Ultrasound Videos",
+      "url": "https://arxiv.org/abs/2503.20258"
+    },
+    {
+      "text": "Adaptive Supervision of Coding Agents for Test Generation",
+      "url": "https://arxiv.org/abs/2607.08983"
+    },
+    {
+      "text": "HistoGym: A Reinforcement Learning Environment for Histopathological Image Analysis",
+      "url": "https://arxiv.org/abs/2408.08847"
+    },
+    {
+      "text": "Collective Alignment in LLM Multi-Agent Systems: Disentangling Bias from Cooperation via Statistical Physics",
+      "url": "https://arxiv.org/abs/2605.10528"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+      "url": "https://arxiv.org/abs/2612.16433"
+    },
+    {
+      "text": "Beyond Teacher Preference: Adapting On-Policy Distillation to Student Capability",
+      "url": "https://arxiv.org/abs/2612.21617"
+    },
+    {
+      "text": "MemoryPSI: Rethinking Capacity in Lightweight 3D Medical Image Segmentation",
+      "url": "https://arxiv.org/abs/2612.14732"
+    },
+    {
+      "text": "Forget-Set-Free Offline Reinforcement Unlearning via Reducing Reward-Conditional Correlation",
+      "url": "https://arxiv.org/abs/2612.21388"
+    },
+    {
+      "text": "Calibrated concept profiles: making the reading of a model's neurons a measurement",
+      "url": "https://arxiv.org/abs/2611.09196"
+    },
+    {
+      "text": "Benchmarking Multilingual Document Understanding in Vision-Language Models",
+      "url": "https://arxiv.org/abs/2611.14758"
+    },
+    {
+      "text": "ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts",
+      "url": "https://arxiv.org/abs/2612.21412"
+    },
+    {
+      "text": "Offline Reinforcement Unlearning via Relative Advantage Function",
+      "url": "https://arxiv.org/abs/2612.21416"
+    }
+  ],
+  "lastUpdated": "2026-12-15T21:37:18Z"
+}
