@@ -1,23 +1,35 @@
 {
   "mainHeadline": {
-    "text": "Basic properties of distillation seem under-researched in AI safety",
-    "url": "https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai"
+    "text": "AI is more than doubling output across mathematics",
+    "url": "https://www.lesswrong.com/posts/ZgDLx9mekbiDcnsLX/ai-is-more-than-doubling-output-across-mathematics"
   },
   "topStories": [
     {
-      "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+      "text": "OpenAI’s Skydive drives your Mac by voice, but not in the UK or EU",
+      "url": "https://dailyai.com/2026/12/openai-skydive-mac-voice-not-uk-eu/"
     },
     {
-      "text": "Dissociated Reasoning: RL Can Make a Model's Answer Contradict Its Own Chain of Thought",
-      "url": "https://www.lesswrong.com/posts/YRPpy5X5ABMF3QAGY/dissociated-reasoning-rl-can-make-a-model-s-answer-1"
+      "text": "LLM Agents Are Measurably Unreliable: 68% of the Time, It Works Every Time",
+      "url": "https://www.lesswrong.com/posts/sxsbAqaJFoqbFgFaM/llm-agents-are-measurably-unreliable-68-of-the-time-it-works"
+    },
+    {
+      "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The Algolanche",
+      "url": "https://www.lesswrong.com/posts/RyRgXfJyyfaDWnhgd/the-algolanche"
+    },
+    {
+      "text": "Basic properties of distillation seem under-researched in AI safety",
+      "url": "https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai"
     },
     {
       "text": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
       "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "California's 2026 AI safety report: an explainer ",
       "url": "https://www.lesswrong.com/posts/EBFqm8QtN7haGYypQ/california-s-2026-ai-safety-report-an-explainer"
@@ -27,20 +39,8 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026"
     },
     {
-      "text": "An AI Pause May Require the US to Abandon Strategic Containment of China",
-      "url": "https://www.lesswrong.com/posts/di6heYenqw55ZBZzm/an-ai-pause-may-require-the-us-to-abandon-strategic"
-    },
-    {
       "text": "SOUTH KOREA LAUNCHES FREE STATE AI TO TAKE ON CHATGPT",
       "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
-    },
-    {
-      "text": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
-      "url": "https://arxiv.org/abs/2606.18698"
-    },
-    {
-      "text": "Recursive Self-Accumulation",
-      "url": "https://www.lesswrong.com/posts/Dwfd5SGqXbdpAwanG/recursive-self-accumulation"
     },
     {
       "text": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
@@ -53,77 +53,83 @@
       }
     },
     {
-      "text": "Advanced AI Service Provisioning in O-RAN through LLM Engine Integration",
-      "url": "https://arxiv.org/abs/2605.23809"
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
     }
   ],
   "centerColumn": [
     {
-      "text": "Do Language Models Know Which Constraints Belong Together?",
-      "url": "https://arxiv.org/abs/2611.05726"
+      "text": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
     },
     {
-      "text": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.17732"
+      "text": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/"
     },
     {
-      "text": "Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry",
-      "url": "https://arxiv.org/abs/2612.17606"
+      "text": "Google’s free Gemini agent can log in, shop and phone for you",
+      "url": "https://dailyai.com/2026/12/google-free-gemini-agent-log-in-shop-phone/"
     },
     {
-      "text": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
-      "url": "https://arxiv.org/abs/2612.17637"
+      "text": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive"
     },
     {
-      "text": "The Agreement Trap in Human-AI Decision-Making",
-      "url": "https://arxiv.org/abs/2612.17588"
+      "text": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
     },
     {
-      "text": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "url": "https://arxiv.org/abs/2612.17446"
+      "text": "DeepSeek trained its new model partly on Huawei chips",
+      "url": "https://dailyai.com/2026/12/deepseek-v4-1-flash-1214-huawei-ascend-nvidia/"
     },
     {
-      "text": "RGB vs. Landmark Based Deep Learning for Word Level ASL Recognition",
-      "url": "https://arxiv.org/abs/2612.17634"
+      "text": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding"
     },
     {
-      "text": "HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents",
-      "url": "https://arxiv.org/abs/2612.17878"
+      "text": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
     }
   ],
   "rightColumn": [
     {
-      "text": "DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models",
-      "url": "https://arxiv.org/abs/2612.18252"
+      "text": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "image": {
+        "src": "https://substackcdn.com/image/fetch/$s_!qqG5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5840615-0010-4a1a-bf17-d942c4cda7e7_1024x768.png",
+        "alt": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+        "width": 600,
+        "height": 400
+      }
     },
     {
-      "text": "A Galois-Inspired Box Geometry for Ordered Semantic Relation",
-      "url": "https://arxiv.org/abs/2612.18548"
+      "text": "Amodei says no model is too dangerous. His own report is less sure",
+      "url": "https://dailyai.com/2026/12/amodei-no-model-too-dangerous-model-7-report/"
     },
     {
-      "text": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "url": "https://arxiv.org/abs/2612.17422"
+      "text": "China’s leaders warn of an AI bubble, starting with America’s",
+      "url": "https://dailyai.com/2026/12/chinas-leaders-warn-of-an-ai-bubble-starting-with-americas/"
     },
     {
-      "text": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics",
-      "url": "https://arxiv.org/abs/2612.18259"
+      "text": "AI hacking agents stopped mid-attack to play Tetris",
+      "url": "https://dailyai.com/2026/12/ai-hacking-agents-stopped-mid-attack-to-play-tetris/"
     },
     {
-      "text": "Identifiability Limits and Native Signal Preservation inPhysics-Based Pre-Contrast MRI Synthesis",
-      "url": "https://arxiv.org/abs/2612.18309"
+      "text": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
+      "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/"
     },
     {
-      "text": "Thermodynamic Approach and Saddle-Dominated Capacity of the LSE Dense Associative Memory",
-      "url": "https://arxiv.org/abs/2612.18354"
+      "text": "Multi-Model Serving, Routing, and Adapters",
+      "url": "https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/"
     },
     {
-      "text": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
-      "url": "https://arxiv.org/abs/2612.18323"
+      "text": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
     },
     {
-      "text": "Beyond Behavioral Similarity: DecisionCentered Evaluation of Student Simulation",
-      "url": "https://arxiv.org/abs/2612.17355"
+      "text": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
     }
   ],
-  "lastUpdated": "2026-12-15T03:37:42Z"
+  "lastUpdated": "2026-12-15T06:38:49Z"
 }
