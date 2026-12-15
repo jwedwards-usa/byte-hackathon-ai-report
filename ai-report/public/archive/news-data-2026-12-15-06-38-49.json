@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "AI is more than doubling output across mathematics",
+    "url": "https://www.lesswrong.com/posts/ZgDLx9mekbiDcnsLX/ai-is-more-than-doubling-output-across-mathematics"
+  },
+  "topStories": [
+    {
+      "text": "OpenAI’s Skydive drives your Mac by voice, but not in the UK or EU",
+      "url": "https://dailyai.com/2026/12/openai-skydive-mac-voice-not-uk-eu/"
+    },
+    {
+      "text": "LLM Agents Are Measurably Unreliable: 68% of the Time, It Works Every Time",
+      "url": "https://www.lesswrong.com/posts/sxsbAqaJFoqbFgFaM/llm-agents-are-measurably-unreliable-68-of-the-time-it-works"
+    },
+    {
+      "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The Algolanche",
+      "url": "https://www.lesswrong.com/posts/RyRgXfJyyfaDWnhgd/the-algolanche"
+    },
+    {
+      "text": "Basic properties of distillation seem under-researched in AI safety",
+      "url": "https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai"
+    },
+    {
+      "text": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+    },
+    {
+      "text": "California's 2026 AI safety report: an explainer ",
+      "url": "https://www.lesswrong.com/posts/EBFqm8QtN7haGYypQ/california-s-2026-ai-safety-report-an-explainer"
+    },
+    {
+      "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "text": "SOUTH KOREA LAUNCHES FREE STATE AI TO TAKE ON CHATGPT",
+      "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
+    },
+    {
+      "text": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+      "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/3dIVmvbgv852Dw6ZxG5xaB/f8719d314216f72040dfb86830c80f71/Papercraft_Skydiver_Over_a_Rippled_Ocean.png?w=1200\u0026q=80",
+        "alt": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+    },
+    {
+      "text": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/"
+    },
+    {
+      "text": "Google’s free Gemini agent can log in, shop and phone for you",
+      "url": "https://dailyai.com/2026/12/google-free-gemini-agent-log-in-shop-phone/"
+    },
+    {
+      "text": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive"
+    },
+    {
+      "text": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+    },
+    {
+      "text": "DeepSeek trained its new model partly on Huawei chips",
+      "url": "https://dailyai.com/2026/12/deepseek-v4-1-flash-1214-huawei-ascend-nvidia/"
+    },
+    {
+      "text": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding"
+    },
+    {
+      "text": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "image": {
+        "src": "https://substackcdn.com/image/fetch/$s_!qqG5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5840615-0010-4a1a-bf17-d942c4cda7e7_1024x768.png",
+        "alt": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Amodei says no model is too dangerous. His own report is less sure",
+      "url": "https://dailyai.com/2026/12/amodei-no-model-too-dangerous-model-7-report/"
+    },
+    {
+      "text": "China’s leaders warn of an AI bubble, starting with America’s",
+      "url": "https://dailyai.com/2026/12/chinas-leaders-warn-of-an-ai-bubble-starting-with-americas/"
+    },
+    {
+      "text": "AI hacking agents stopped mid-attack to play Tetris",
+      "url": "https://dailyai.com/2026/12/ai-hacking-agents-stopped-mid-attack-to-play-tetris/"
+    },
+    {
+      "text": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
+      "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/"
+    },
+    {
+      "text": "Multi-Model Serving, Routing, and Adapters",
+      "url": "https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/"
+    },
+    {
+      "text": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
+    },
+    {
+      "text": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
+    }
+  ],
+  "lastUpdated": "2026-12-15T06:38:49Z"
+}
