@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "AI is more than doubling output across mathematics",
+    "url": "https://www.lesswrong.com/posts/ZgDLx9mekbiDcnsLX/ai-is-more-than-doubling-output-across-mathematics"
+  },
+  "topStories": [
+    {
+      "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+      "text": "Keep in mind: Can LLMs imagine object relations without speaking?",
+      "url": "https://arxiv.org/abs/2612.19642"
+    },
+    {
+      "text": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
+      "url": "https://arxiv.org/abs/2612.20402"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The Algolanche",
+      "url": "https://www.lesswrong.com/posts/RyRgXfJyyfaDWnhgd/the-algolanche"
+    },
+    {
+      "text": "Basic properties of distillation seem under-researched in AI safety",
+      "url": "https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai"
+    },
+    {
+      "text": "OpenAI’s Skydive drives your Mac by voice, but not in the UK or EU",
+      "url": "https://dailyai.com/2026/12/openai-skydive-mac-voice-not-uk-eu/"
+    },
+    {
+      "text": "LLM Agents Are Measurably Unreliable: 68% of the Time, It Works Every Time",
+      "url": "https://www.lesswrong.com/posts/sxsbAqaJFoqbFgFaM/llm-agents-are-measurably-unreliable-68-of-the-time-it-works"
+    },
+    {
+      "text": "BREAKING CHAINS WITH TREES: MODEL-PARALLEL DEEP LEARNING WITH $\\MATHCAL{O}(\\LOG N)$ TIME COMPLEXITY",
+      "url": "https://arxiv.org/abs/2606.21497"
+    },
+    {
+      "text": "Inferring continuous cognitive traits from limited neuroimaging data using pairwise convolutional neural networks",
+      "url": "https://arxiv.org/abs/2610.27668"
+    },
+    {
+      "text": "Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading",
+      "url": "https://arxiv.org/abs/2612.19943"
+    },
+    {
+      "text": "QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference",
+      "url": "https://arxiv.org/abs/2611.33806"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "EvoEngineer: Mastering Automated CUDA Kernel Code Evolution with Large Language Models",
+      "url": "https://arxiv.org/abs/2510.03760"
+    },
+    {
+      "text": "IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection",
+      "url": "https://arxiv.org/abs/2611.37092"
+    },
+    {
+      "text": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+      "url": "https://arxiv.org/abs/2611.36857"
+    },
+    {
+      "text": "Scientist World: Grow a Research World for AI-Scientists",
+      "url": "https://arxiv.org/abs/2611.08478"
+    },
+    {
+      "text": "Replay for LLM Continual Learning with Multi-Teacher On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2611.02746"
+    },
+    {
+      "text": "Snowball: A Scalable All-to-All Ising Machine with Dual-Mode Markov Chain Monte Carlo Spin Selection and Group-Parallel Spin Updates for Fast Combinatorial Optimization",
+      "url": "https://arxiv.org/abs/2601.21058"
+    },
+    {
+      "text": "When Do Typed Decision Models Work in Transportation? Evidence from Travel Choice and Traffic Signal Control",
+      "url": "https://arxiv.org/abs/2611.22926"
+    },
+    {
+      "text": "Beyond Language Comprehension: Evaluating Linguistic and Literary Competence of Large Language Models in Punjabi Using UGC-NET Examinations",
+      "url": "https://arxiv.org/abs/2612.19185"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Supersonic fracture proved from the interatomic potential",
+      "url": "https://arxiv.org/abs/2612.19381"
+    },
+    {
+      "text": "Attention Spoils Recurrence: Reversing Memory Roles in Hybrid Language Models",
+      "url": "https://arxiv.org/abs/2612.21548"
+    },
+    {
+      "text": "LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models",
+      "url": "https://arxiv.org/abs/2612.19204"
+    },
+    {
+      "text": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
+      "url": "https://arxiv.org/abs/2612.19202"
+    },
+    {
+      "text": "PatchMend: Backbone-Preserving Representation Adaptation for PatchTST under Block Missingness",
+      "url": "https://arxiv.org/abs/2612.21592"
+    },
+    {
+      "text": "Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding",
+      "url": "https://arxiv.org/abs/2612.21852"
+    },
+    {
+      "text": "Scalable Binary Attribution via Dual-Shell Optimization and Trajectory Readout",
+      "url": "https://arxiv.org/abs/2612.21602"
+    },
+    {
+      "text": "SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation",
+      "url": "https://arxiv.org/abs/2612.21630"
+    }
+  ],
+  "lastUpdated": "2026-12-15T09:37:14Z"
+}
