@@ -1,23 +1,31 @@
 {
   "mainHeadline": {
-    "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    "text": "Problem with ZK Inference in AI safety",
+    "url": "https://www.lesswrong.com/posts/iSw5EiMKZWAaakBMW/problem-with-zk-inference-in-ai-safety-1"
   },
   "topStories": [
     {
+      "text": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+      "text": "Almost Everybody Likes Astra 6.3",
+      "url": "https://www.lesswrong.com/posts/FiHzJqqnqzy7bqndZ/almost-everybody-likes-astra-6-3"
+    },
+    {
       "text": "AI is more than doubling output across mathematics",
       "url": "https://www.lesswrong.com/posts/ZgDLx9mekbiDcnsLX/ai-is-more-than-doubling-output-across-mathematics"
-    },
+    }
+  ],
+  "leftColumn": [
     {
       "text": "Basic properties of distillation seem under-researched in AI safety",
       "url": "https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai"
     },
     {
-      "text": "OPENAI SAYS IT WON’T LET AI BUILD ITS OWN SUCCESSORS",
-      "url": "https://dailyai.com/2026/12/openai-no-recursive-self-improvement-human-understanding/"
-    }
-  ],
-  "leftColumn": [
+      "text": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+    },
     {
       "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026"
@@ -25,6 +33,10 @@
     {
       "text": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
       "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+    },
+    {
+      "text": "Anthropic now runs about 8 AI agents for every employee",
+      "url": "https://dailyai.com/2026/12/anthropic-43000-ai-agents-5300-employees/"
     },
     {
       "text": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
@@ -37,87 +49,75 @@
     {
       "text": "The Algolanche",
       "url": "https://www.lesswrong.com/posts/RyRgXfJyyfaDWnhgd/the-algolanche"
-    },
-    {
-      "text": "OpenAI’s Skydive drives your Mac by voice, but not in the UK or EU",
-      "url": "https://dailyai.com/2026/12/openai-skydive-mac-voice-not-uk-eu/"
-    },
-    {
-      "text": "LLM Agents Are Measurably Unreliable: 68% of the Time, It Works Every Time",
-      "url": "https://www.lesswrong.com/posts/sxsbAqaJFoqbFgFaM/llm-agents-are-measurably-unreliable-68-of-the-time-it-works"
-    },
-    {
-      "text": "BREAKING CHAINS WITH TREES: MODEL-PARALLEL DEEP LEARNING WITH $\\MATHCAL{O}(\\LOG N)$ TIME COMPLEXITY",
-      "url": "https://arxiv.org/abs/2606.21497"
     }
   ],
   "centerColumn": [
     {
-      "text": "Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark",
-      "url": "https://arxiv.org/abs/2612.22551"
+      "text": "Reinforcement Learning for Robotics and Control Systems: Algorithms, Training Regimes, and Deployment Readiness",
+      "url": "https://arxiv.org/abs/2510.21758"
     },
     {
-      "text": "Cinematic Source Separation with Dialogue-Driven Sidechain Ducking",
-      "url": "https://arxiv.org/abs/2612.22588"
+      "text": "Scaling Closed-Loop Feature Channel Configuration with LLMs",
+      "url": "https://arxiv.org/abs/2607.20516"
     },
     {
-      "text": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
-      "url": "https://arxiv.org/abs/2612.22688"
+      "text": "Revealed Preferences of Language-Model Bidders",
+      "url": "https://arxiv.org/abs/2612.20659"
     },
     {
-      "text": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
-      "url": "https://arxiv.org/abs/2612.22913"
+      "text": "Combining Linguistic Priors and Semantic Constraints for Low-Resource Swahili Speech Recognition",
+      "url": "https://arxiv.org/abs/2612.21339"
     },
     {
-      "text": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
-      "url": "https://arxiv.org/abs/2604.05018"
+      "text": "Amortized Two-Level Implicit Neural Representations for Terrain Storage and Analysis",
+      "url": "https://arxiv.org/abs/2612.20351"
     },
     {
-      "text": "Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR",
-      "url": "https://arxiv.org/abs/2612.22800"
+      "text": "Mamba-3D as Masked Autoencoders for Accurate and Data-Efficient Analysis of Medical Ultrasound Videos",
+      "url": "https://arxiv.org/abs/2503.20258"
     },
     {
-      "text": "Probing the Preferences of a Language Model: Integrating Verbal and Behavioral Tests of AI Welfare",
-      "url": "https://arxiv.org/abs/2509.07961"
+      "text": "HistoGym: A Reinforcement Learning Environment for Histopathological Image Analysis",
+      "url": "https://arxiv.org/abs/2408.08847"
     },
     {
-      "text": "Coupling Domain Knowledge with Task Demands in Synthetic Supervision for Adapting Large Language Models",
-      "url": "https://arxiv.org/abs/2603.09231"
+      "text": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+      "url": "https://arxiv.org/abs/2612.12933"
     }
   ],
   "rightColumn": [
     {
-      "text": "Beyond Unimodality: Length-Minimizing Ordinal Conformal Prediction Sets with Controlled Fragmentation",
-      "url": "https://arxiv.org/abs/2612.20524"
+      "text": "A Literature-Derived, Process-Resolved Dataset of Steel Mechanical Properties with per-Value Provenance",
+      "url": "https://arxiv.org/abs/2612.21805"
     },
     {
-      "text": "Generalized Graph Structure Learning",
-      "url": "https://arxiv.org/abs/2612.20523"
+      "text": "Terminal and Periodic Extrapolation in Gradient Descent",
+      "url": "https://arxiv.org/abs/2612.21818"
     },
     {
-      "text": "Blind False Data Injection Attacks on Power System State Estimation: From DC Cycle Spaces to AC Cycle Manifolds",
-      "url": "https://arxiv.org/abs/2609.10631"
+      "text": "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework",
+      "url": "https://arxiv.org/abs/2612.22279"
     },
     {
-      "text": "Amortized Opacity Marginalization Improves C/O Interval Calibration for Brown-Dwarf Retrievals",
-      "url": "https://arxiv.org/abs/2609.01665"
+      "text": "Diagonal State Space Models Are Rational Dictionaries: Closed-Form Orthogonalization Removes Kernel-Bank Collapse",
+      "url": "https://arxiv.org/abs/2612.21828"
     },
     {
-      "text": "Resting-State NMF Suppression for Unsupervised Eigenvector-based MI Onset Detection in EEG",
-      "url": "https://arxiv.org/abs/2612.22359"
+      "text": "Learning Sample-Specific View Reliability for Multi-View Clustering under View Imbalance",
+      "url": "https://arxiv.org/abs/2612.21832"
     },
     {
-      "text": "Your VLM Knows the Objects It Won't Mention: Recovering Omission in a Single Pass while Reducing Hallucination",
-      "url": "https://arxiv.org/abs/2608.21819"
+      "text": "Dual-Coordinate Temporal Evidence Calibration for Multivariate Time-Series Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.21861"
     },
     {
-      "text": "S-SURE: Recovering Multiple Forgotten Samples from Noisy Machine Unlearning",
-      "url": "https://arxiv.org/abs/2612.20490"
+      "text": "What Repeats Is Heritable: Finding Latent Phenotypes in Image Embeddings of Replicated Field Trials",
+      "url": "https://arxiv.org/abs/2612.21888"
     },
     {
-      "text": "Swarms as Hot Molecules: A Thermodynamics of Agentic Communication",
-      "url": "https://arxiv.org/abs/2612.21331"
+      "text": "Transferable Adversarial Attacks via Evidence-Augmented Gradient Construction",
+      "url": "https://arxiv.org/abs/2612.19225"
     }
   ],
-  "lastUpdated": "2026-12-15T12:35:11Z"
+  "lastUpdated": "2026-12-15T15:27:44Z"
 }
