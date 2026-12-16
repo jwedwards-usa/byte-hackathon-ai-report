@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "MY STATEMENT FOR RHODE ISLAND V. OPENAI",
+    "url": "https://www.lesswrong.com/posts/BMpoqyJzzE2vbiBxr/my-statement-for-rhode-island-v-openai"
+  },
+  "topStories": [
+    {
+      "text": "Obstacles to Scalable Oversight",
+      "url": "https://www.lesswrong.com/posts/aGrH2awzv57tZxCze/obstacles-to-scalable-oversight-1"
+    },
+    {
+      "text": "Some weird things about chips: part 2",
+      "url": "https://www.lesswrong.com/posts/rkWE9rsbjn2MnwEAN/some-weird-things-about-chips-part-2"
+    },
+    {
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
+      "url": "https://arxiv.org/abs/2612.24624"
+    },
+    {
+      "text": "More Or Less Than You Could Ever Want To Know About The Ring From Lord Of The Rings As A Metaphor For Our Relationship With AI (MOLTYCEWTKATRFLOTRAAMFORWAI)",
+      "url": "https://www.lesswrong.com/posts/LwmJm6snDCKcYw3SB/more-or-less-than-you-could-ever-want-to-know-about-the-ring"
+    },
+    {
+      "text": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators",
+      "url": "https://arxiv.org/abs/2612.24649"
+    },
+    {
+      "text": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
+      "url": "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1TMRDhBlnui06bUXPIIEff/dc9808c15258a0fe2b7697841b2b99d8/Papercraft_city_with_restored_rooftop_logos.png?w=1200\u0026q=80",
+        "alt": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "GOOGLE’S NEW GEMINI VOICE MODEL TALKS WHILE YOU TALK",
+      "url": "https://dailyai.com/2026/12/google-gemini-live-duplex-1-full-duplex-voice/"
+    },
+    {
+      "text": "OPENAI THINKS AI AGENTS NEED TO GET SIMPLER",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    },
+    {
+      "text": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+      "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/4iRuX3oCrXvZsGVjJPqmkx/a2ebd4bc5ca7e13b01ef9aa25c232ec8/Retro_CRT_neon_G_with_padlock.png?w=1200\u0026q=80",
+        "alt": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Activation-Steered Personas in Task-Oriented LLM Agent Simulations",
+      "url": "https://arxiv.org/abs/2612.25072"
+    },
+    {
+      "text": "An Adaptive EEG Learning Framework for Early Mild Cognitive Impairment Detection Using Knowledge Distillation",
+      "url": "https://arxiv.org/abs/2612.23001"
+    },
+    {
+      "text": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+      "url": "https://arxiv.org/abs/2612.25095"
+    },
+    {
+      "text": "META-LEARNING ADAPTATIONS FOR PRETRAINED LANGUAGE MODELS",
+      "url": "https://arxiv.org/abs/2612.23287"
+    },
+    {
+      "text": "AI-assisted Validation of Inverter-based Resource Dynamic Models: The AIMS Model Quality Testing Framework",
+      "url": "https://arxiv.org/abs/2612.22971"
+    },
+    {
+      "text": "MIA: Runtime-Reconfigurable Access to Model Internals in LLM Inference Engines",
+      "url": "https://arxiv.org/abs/2612.22967"
+    },
+    {
+      "text": "PegasusAI Studio: Legible Cyberinfrastructure for AI-Assisted Scientific Workflows",
+      "url": "https://arxiv.org/abs/2611.13309"
+    },
+    {
+      "text": "Accelerated Predictive Coding Networks via Direct Kolen-Pollack Feedback Alignment",
+      "url": "https://arxiv.org/abs/2602.15571"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Rollout or Routine? A Frozen V-JEPA Predictor versus Workflow Priors for Surgical Step Anticipation",
+      "url": "https://arxiv.org/abs/2612.23371"
+    },
+    {
+      "text": "What If Recommender Systems Were Circuits?",
+      "url": "https://arxiv.org/abs/2612.22996"
+    },
+    {
+      "text": "Complete Conflict-Based Search for Multi-Agent Path Finding",
+      "url": "https://arxiv.org/abs/2612.24166"
+    },
+    {
+      "text": "Pushdown Is Not Free: A Small-Scale Measurement of Storage-Side PII Redaction in Text-Cleaning Pipelines",
+      "url": "https://arxiv.org/abs/2612.22970"
+    },
+    {
+      "text": "Reasoning Geometry Guides Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.24136"
+    },
+    {
+      "text": "Redescription of Spatial Representations for Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.24115"
+    },
+    {
+      "text": "FinOps over Heterogeneous Systems: Enabling Agentic Workflows via GraphQL",
+      "url": "https://arxiv.org/abs/2612.22973"
+    },
+    {
+      "text": "Distributional Safety for Autonomous Driving via Neural Control Barrier Functions",
+      "url": "https://arxiv.org/abs/2612.23407"
+    }
+  ],
+  "lastUpdated": "2026-12-16T21:59:38Z"
+}
