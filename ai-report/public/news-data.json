@@ -9,19 +9,15 @@
       "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
     },
     {
-      "text": "OpenAI says its heaviest business users now run 8x ahead of the rest",
-      "url": "https://dailyai.com/2026/12/openai-enterprise-signals-frontier-firms-agents-76-percent/"
-    },
-    {
       "text": "Building a taxonomy around the “RL fried” personality in models",
       "url": "https://www.lesswrong.com/posts/pk3EFL7Bc2ggatzzR/building-a-taxonomy-around-the-rl-fried-personality-in"
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "ChatGPT’s Skydive is a wild vision of the AI computer future",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
-    },
+    }
+  ],
+  "leftColumn": [
     {
       "text": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
       "url": "https://arxiv.org/abs/2612.24624"
@@ -37,8 +33,8 @@
       }
     },
     {
-      "text": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-      "url": "https://www.lesswrong.com/posts/ehK3em3HxLe4TGGpi/dario-amodei-downplays-misalignment-and-existential-ai-risks"
+      "text": "GOOGLE’S GEMINI TITANIUM FOUND 100+ ZERO-DAYS IN 48 HOURS",
+      "url": "https://dailyai.com/2026/12/google-gemini-titanium-cyber-model-zero-days/"
     },
     {
       "text": "OpenAI’s GPT-6 Cyber rewrites its exploit while it attacks",
@@ -53,77 +49,81 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026"
     },
     {
-      "text": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+      "text": "OPENAI THINKS AI AGENTS NEED TO GET SIMPLER",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    },
+    {
+      "text": "Brain-Anchored Interpretability: The Brain as a Reference Case for AI Consciousness",
+      "url": "https://www.lesswrong.com/posts/Qq2DAAWcxh3hPAP3H/brain-anchored-interpretability-the-brain-as-a-reference"
     }
   ],
   "centerColumn": [
     {
-      "text": "A multi-region AIS dataset with temporally aligned maritime context for vessel trajectory forecasting",
-      "url": "https://arxiv.org/abs/2612.23444"
+      "text": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://arxiv.org/abs/2612.25063"
     },
     {
-      "text": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
-      "url": "https://arxiv.org/abs/2612.23541"
+      "text": "Robust Deep Prototype Classifiers via Lipschitz Training",
+      "url": "https://arxiv.org/abs/2611.09327"
     },
     {
-      "text": "Auto-Formulating Dynamic Programming Problems with Large Language Models",
-      "url": "https://arxiv.org/abs/2507.11737"
+      "text": "Sentience Engineering: How to Stop Worrying About AI Consciousness",
+      "url": "https://arxiv.org/abs/2612.25026"
     },
     {
-      "text": "Counting Under Disagreement: Dollar-Weighted Measurement, Selective Machine Labelling and Budgeted Human Review from Disagreeing AI Readers of Administrative Text",
-      "url": "https://arxiv.org/abs/2611.13215"
+      "text": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+      "url": "https://arxiv.org/abs/2612.24958"
     },
     {
-      "text": "QIFSXAI-CGM: Reliability-Aware Quantum-Inspired Feature Selection for Glucose Estimation and Glycemic State Classification from Multimodal Wearable Signals",
-      "url": "https://arxiv.org/abs/2612.23494"
+      "text": "The Label Defines the Timescale: Trait-State Limits of Temporal-Aggregate Learning",
+      "url": "https://arxiv.org/abs/2608.01587"
     },
     {
-      "text": "Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials",
-      "url": "https://arxiv.org/abs/2612.23428"
+      "text": "Names Without Mandates: Who Answers When Machines Act in Someone's Name, from AI Agents to Robots and Autonomous Vehicles",
+      "url": "https://arxiv.org/abs/2612.23936"
     },
     {
-      "text": "Knowing What You Know: A Trait Theory of Reviewer Value in Human-AI Cognitive Systems",
-      "url": "https://arxiv.org/abs/2611.24932"
+      "text": "Deep learning for community-scale emulation of hurricane-driven coastal flooding with generalized stratified sampling",
+      "url": "https://arxiv.org/abs/2612.23256"
     },
     {
-      "text": "META-LEARNING ADAPTATIONS FOR PRETRAINED LANGUAGE MODELS",
-      "url": "https://arxiv.org/abs/2612.23287"
+      "text": "BRUSH: Bottleneck Retrieval Using Stain-level Human-interpretable concepts",
+      "url": "https://arxiv.org/abs/2612.23259"
     }
   ],
   "rightColumn": [
     {
-      "text": "Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents",
-      "url": "https://arxiv.org/abs/2612.24607"
+      "text": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "url": "https://arxiv.org/abs/2612.25099"
     },
     {
-      "text": "Seeing Between the Lines: Measuring Visual Similarity from Text Alone",
-      "url": "https://arxiv.org/abs/2612.23330"
+      "text": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+      "url": "https://arxiv.org/abs/2612.25108"
     },
     {
-      "text": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
-      "url": "https://arxiv.org/abs/2612.23324"
+      "text": "InDIM: Compact Encoders for Indian Languages",
+      "url": "https://arxiv.org/abs/2612.23664"
     },
     {
-      "text": "Testable knowledge from past evaluations guides anomaly detector selection across processes",
-      "url": "https://arxiv.org/abs/2612.24635"
+      "text": "A lag-variance criterion for target network shaping: From linear critic-target dynamics to deep reinforcement learning",
+      "url": "https://arxiv.org/abs/2612.23064"
     },
     {
-      "text": "Tractability of Multi-Scale Mereological Relations",
-      "url": "https://arxiv.org/abs/2612.23278"
+      "text": "ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow",
+      "url": "https://arxiv.org/abs/2612.23665"
     },
     {
-      "text": "Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions",
-      "url": "https://arxiv.org/abs/2612.23274"
+      "text": "Pushdown Is Not Free: A Small-Scale Measurement of Storage-Side PII Redaction in Text-Cleaning Pipelines",
+      "url": "https://arxiv.org/abs/2612.22970"
     },
     {
-      "text": "Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review",
-      "url": "https://arxiv.org/abs/2612.23208"
+      "text": "Macro, a virtual cell model for predicting perturbation responses across cellular contexts",
+      "url": "https://arxiv.org/abs/2612.21315"
     },
     {
-      "text": "T$^2$-Cache: Selective Procedural Memory Intervention for Search Agents",
-      "url": "https://arxiv.org/abs/2612.24730"
+      "text": "TutorForge: Learning to Assist, Not to Tell---A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma",
+      "url": "https://arxiv.org/abs/2612.24061"
     }
   ],
-  "lastUpdated": "2026-12-16T15:33:46Z"
+  "lastUpdated": "2026-12-16T18:35:50Z"
 }
