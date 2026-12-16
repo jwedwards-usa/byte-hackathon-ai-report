@@ -1,16 +1,16 @@
 {
   "mainHeadline": {
-    "text": "Current Research Threads in Agent Foundations at Resolution",
-    "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    "text": "Trying to review AI safety-related posts and their impact",
+    "url": "https://www.lesswrong.com/posts/NcCuyFQiLqDC3JDss/trying-to-review-ai-safety-related-posts-and-their-impact"
   },
   "topStories": [
     {
-      "text": "Extreme Power Concentration is Beginning",
-      "url": "https://www.lesswrong.com/posts/gaBXooDbw7PHPPhup/extreme-power-concentration-is-beginning"
-    },
-    {
       "text": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
       "url": "https://arxiv.org/abs/2612.24624"
+    },
+    {
+      "text": "OpenAI’s GPT-6 Cyber rewrites its exploit while it attacks",
+      "url": "https://dailyai.com/2026/12/openai-gpt-6-cyber-dynamic-exploit-nginx/"
     },
     {
       "text": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators",
@@ -19,12 +19,12 @@
   ],
   "leftColumn": [
     {
-      "text": "Anthropic finds AI lifting productivity but not yet costing jobs",
-      "url": "https://dailyai.com/2026/12/anthropic-economic-index-productivity-jobs-december/"
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
     },
     {
-      "text": "BREAKING THE ORCHESTRATION MONOCULTURE: TRAINING GENERALIZABLE LLM AGENTS VIA MULTI-ORCHESTRATION RL",
-      "url": "https://arxiv.org/abs/2612.24687"
+      "text": "Extreme Power Concentration is Beginning",
+      "url": "https://www.lesswrong.com/posts/gaBXooDbw7PHPPhup/extreme-power-concentration-is-beginning"
     },
     {
       "text": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
@@ -35,8 +35,8 @@
       "url": "https://arxiv.org/abs/2608.01388"
     },
     {
-      "text": "What's in \"a science of x\"?",
-      "url": "https://www.lesswrong.com/posts/Gg27z8JagAgByHHux/what-s-in-a-science-of-x"
+      "text": "BREAKING THE ORCHESTRATION MONOCULTURE: TRAINING GENERALIZABLE LLM AGENTS VIA MULTI-ORCHESTRATION RL",
+      "url": "https://arxiv.org/abs/2612.24687"
     },
     {
       "text": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
@@ -49,81 +49,81 @@
       }
     },
     {
-      "text": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
-      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+      "text": "Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review",
+      "url": "https://arxiv.org/abs/2408.14491"
     },
     {
-      "text": "Lean is the True Winner in the Millennium Prize Saga",
-      "url": "https://www.lesswrong.com/posts/qYKLRLbwygF8vCu2r/lean-is-the-true-winner-in-the-millennium-prize-saga"
+      "text": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "url": "https://arxiv.org/abs/2612.22966"
     }
   ],
   "centerColumn": [
     {
-      "text": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
-      "url": "https://arxiv.org/abs/2612.24920"
+      "text": "In-Context Skill Libraries (ICSL): A Framework Study for Training-Free Skill Learning from Raw Experiences",
+      "url": "https://arxiv.org/abs/2612.23799"
+    },
+    {
+      "text": "A multi-sequence MRI foundation model for rectal cancer assessment",
+      "url": "https://arxiv.org/abs/2612.23765"
     },
     {
       "text": "HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents",
       "url": "https://arxiv.org/abs/2612.17878"
     },
     {
-      "text": "AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout",
-      "url": "https://arxiv.org/abs/2612.24915"
-    },
-    {
-      "text": "Pareto Frontier of LLM Test-Time Compute: Adaptive Rollouts and Voting Under Token Budgets",
-      "url": "https://arxiv.org/abs/2612.23018"
-    },
-    {
-      "text": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
-      "url": "https://arxiv.org/abs/2612.08291"
-    },
-    {
       "text": "Belief Probes Can Read Outdated Photographs Too: A False-Photograph Control for Story-Level Belief Decoding in LLMs",
       "url": "https://arxiv.org/abs/2612.24521"
     },
     {
-      "text": "How Programmers Express Emotions About Coding Agents: An Exploratory Analysis of Comments on Critical YouTube Videos",
-      "url": "https://arxiv.org/abs/2612.23300"
+      "text": "Towards identifying possible fault-tolerant advantage of quantum linear system algorithms in terms of space, time and energy",
+      "url": "https://arxiv.org/abs/2502.11239"
     },
     {
-      "text": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
-      "url": "https://arxiv.org/abs/2612.24820"
+      "text": "Specifying Reward Functions for RL Without Environment Sampling",
+      "url": "https://arxiv.org/abs/2609.15544"
+    },
+    {
+      "text": "Towards Lexical-Diversity-Centric Language Resources",
+      "url": "https://arxiv.org/abs/2612.24446"
+    },
+    {
+      "text": "Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports",
+      "url": "https://arxiv.org/abs/2610.20417"
     }
   ],
   "rightColumn": [
     {
-      "text": "Securing Autonomous Vehicle Systems via Twin-Aware Federated Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2607.08137"
+      "text": "OpCredit: Operation-Aware Policy Learning for Agentic Knowledge Graph Question Answering",
+      "url": "https://arxiv.org/abs/2610.21345"
     },
     {
-      "text": "FinOps over Heterogeneous Systems: Enabling Agentic Workflows via GraphQL",
-      "url": "https://arxiv.org/abs/2612.22973"
+      "text": "A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation",
+      "url": "https://arxiv.org/abs/2612.24164"
     },
     {
-      "text": "RadarTwin: Scene-Specific mmWave Radar Simulation and Learning for Mobile Indoor Perception",
-      "url": "https://arxiv.org/abs/2606.28396"
+      "text": "Smoothed Online Learning with Strongly Convex Losses",
+      "url": "https://arxiv.org/abs/2612.24094"
     },
     {
-      "text": "Cascade-Balanced Optimization: Learning to Interact with Rules for E-commerce Relevance Modeling",
-      "url": "https://arxiv.org/abs/2612.22992"
+      "text": "From Label Smoothing to Label Relaxation",
+      "url": "https://arxiv.org/abs/2612.24085"
     },
     {
-      "text": "RoSC: Robust Semantic Communication for Cross-Modal Retrieval",
-      "url": "https://arxiv.org/abs/2612.22995"
+      "text": "How Feedback Granularity Shapes Sample Thresholds for Average Precision",
+      "url": "https://arxiv.org/abs/2612.24073"
     },
     {
-      "text": "How abundant are good interpolators?",
-      "url": "https://arxiv.org/abs/2606.06469"
+      "text": "MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data",
+      "url": "https://arxiv.org/abs/2612.24072"
     },
     {
-      "text": "Self-Supervised Channel Charting from RSRP-Only Measurements of Commodity 5G Terminals",
-      "url": "https://arxiv.org/abs/2612.23003"
+      "text": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+      "url": "https://arxiv.org/abs/2612.23041"
     },
     {
-      "text": "Dynamic Treatment on Networks",
-      "url": "https://arxiv.org/abs/2605.06564"
+      "text": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.25069"
     }
   ],
-  "lastUpdated": "2026-12-16T06:34:39Z"
+  "lastUpdated": "2026-12-16T09:29:04Z"
 }
