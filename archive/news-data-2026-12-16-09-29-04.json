@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Trying to review AI safety-related posts and their impact",
+    "url": "https://www.lesswrong.com/posts/NcCuyFQiLqDC3JDss/trying-to-review-ai-safety-related-posts-and-their-impact"
+  },
+  "topStories": [
+    {
+      "text": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
+      "url": "https://arxiv.org/abs/2612.24624"
+    },
+    {
+      "text": "OpenAI’s GPT-6 Cyber rewrites its exploit while it attacks",
+      "url": "https://dailyai.com/2026/12/openai-gpt-6-cyber-dynamic-exploit-nginx/"
+    },
+    {
+      "text": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators",
+      "url": "https://arxiv.org/abs/2612.24649"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    },
+    {
+      "text": "Extreme Power Concentration is Beginning",
+      "url": "https://www.lesswrong.com/posts/gaBXooDbw7PHPPhup/extreme-power-concentration-is-beginning"
+    },
+    {
+      "text": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+      "url": "https://arxiv.org/abs/2612.23052"
+    },
+    {
+      "text": "Why Formal Monitors Fail: Attack Distribution Entropy as a Coverage Bound for LTL-Based LLM Agent Safety",
+      "url": "https://arxiv.org/abs/2608.01388"
+    },
+    {
+      "text": "BREAKING THE ORCHESTRATION MONOCULTURE: TRAINING GENERALIZABLE LLM AGENTS VIA MULTI-ORCHESTRATION RL",
+      "url": "https://arxiv.org/abs/2612.24687"
+    },
+    {
+      "text": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
+      "url": "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1TMRDhBlnui06bUXPIIEff/dc9808c15258a0fe2b7697841b2b99d8/Papercraft_city_with_restored_rooftop_logos.png?w=1200\u0026q=80",
+        "alt": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review",
+      "url": "https://arxiv.org/abs/2408.14491"
+    },
+    {
+      "text": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "url": "https://arxiv.org/abs/2612.22966"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "In-Context Skill Libraries (ICSL): A Framework Study for Training-Free Skill Learning from Raw Experiences",
+      "url": "https://arxiv.org/abs/2612.23799"
+    },
+    {
+      "text": "A multi-sequence MRI foundation model for rectal cancer assessment",
+      "url": "https://arxiv.org/abs/2612.23765"
+    },
+    {
+      "text": "HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents",
+      "url": "https://arxiv.org/abs/2612.17878"
+    },
+    {
+      "text": "Belief Probes Can Read Outdated Photographs Too: A False-Photograph Control for Story-Level Belief Decoding in LLMs",
+      "url": "https://arxiv.org/abs/2612.24521"
+    },
+    {
+      "text": "Towards identifying possible fault-tolerant advantage of quantum linear system algorithms in terms of space, time and energy",
+      "url": "https://arxiv.org/abs/2502.11239"
+    },
+    {
+      "text": "Specifying Reward Functions for RL Without Environment Sampling",
+      "url": "https://arxiv.org/abs/2609.15544"
+    },
+    {
+      "text": "Towards Lexical-Diversity-Centric Language Resources",
+      "url": "https://arxiv.org/abs/2612.24446"
+    },
+    {
+      "text": "Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports",
+      "url": "https://arxiv.org/abs/2610.20417"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "OpCredit: Operation-Aware Policy Learning for Agentic Knowledge Graph Question Answering",
+      "url": "https://arxiv.org/abs/2610.21345"
+    },
+    {
+      "text": "A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation",
+      "url": "https://arxiv.org/abs/2612.24164"
+    },
+    {
+      "text": "Smoothed Online Learning with Strongly Convex Losses",
+      "url": "https://arxiv.org/abs/2612.24094"
+    },
+    {
+      "text": "From Label Smoothing to Label Relaxation",
+      "url": "https://arxiv.org/abs/2612.24085"
+    },
+    {
+      "text": "How Feedback Granularity Shapes Sample Thresholds for Average Precision",
+      "url": "https://arxiv.org/abs/2612.24073"
+    },
+    {
+      "text": "MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data",
+      "url": "https://arxiv.org/abs/2612.24072"
+    },
+    {
+      "text": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+      "url": "https://arxiv.org/abs/2612.23041"
+    },
+    {
+      "text": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.25069"
+    }
+  ],
+  "lastUpdated": "2026-12-16T09:29:04Z"
+}
