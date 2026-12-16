@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Trying to review AI safety-related posts and their impact",
+    "url": "https://www.lesswrong.com/posts/NcCuyFQiLqDC3JDss/trying-to-review-ai-safety-related-posts-and-their-impact"
+  },
+  "topStories": [
+    {
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    },
+    {
+      "text": "Building a taxonomy around the “RL fried” personality in models",
+      "url": "https://www.lesswrong.com/posts/pk3EFL7Bc2ggatzzR/building-a-taxonomy-around-the-rl-fried-personality-in"
+    },
+    {
+      "text": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
+      "url": "https://arxiv.org/abs/2612.24624"
+    },
+    {
+      "text": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
+      "url": "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1TMRDhBlnui06bUXPIIEff/dc9808c15258a0fe2b7697841b2b99d8/Papercraft_city_with_restored_rooftop_logos.png?w=1200\u0026q=80",
+        "alt": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "GOOGLE’S GEMINI TITANIUM FOUND 100+ ZERO-DAYS IN 48 HOURS",
+      "url": "https://dailyai.com/2026/12/google-gemini-titanium-cyber-model-zero-days/"
+    },
+    {
+      "text": "OpenAI’s GPT-6 Cyber rewrites its exploit while it attacks",
+      "url": "https://dailyai.com/2026/12/openai-gpt-6-cyber-dynamic-exploit-nginx/"
+    },
+    {
+      "text": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators",
+      "url": "https://arxiv.org/abs/2612.24649"
+    },
+    {
+      "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "text": "OPENAI THINKS AI AGENTS NEED TO GET SIMPLER",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    },
+    {
+      "text": "Brain-Anchored Interpretability: The Brain as a Reference Case for AI Consciousness",
+      "url": "https://www.lesswrong.com/posts/Qq2DAAWcxh3hPAP3H/brain-anchored-interpretability-the-brain-as-a-reference"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://arxiv.org/abs/2612.25063"
+    },
+    {
+      "text": "Robust Deep Prototype Classifiers via Lipschitz Training",
+      "url": "https://arxiv.org/abs/2611.09327"
+    },
+    {
+      "text": "Sentience Engineering: How to Stop Worrying About AI Consciousness",
+      "url": "https://arxiv.org/abs/2612.25026"
+    },
+    {
+      "text": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+      "url": "https://arxiv.org/abs/2612.24958"
+    },
+    {
+      "text": "The Label Defines the Timescale: Trait-State Limits of Temporal-Aggregate Learning",
+      "url": "https://arxiv.org/abs/2608.01587"
+    },
+    {
+      "text": "Names Without Mandates: Who Answers When Machines Act in Someone's Name, from AI Agents to Robots and Autonomous Vehicles",
+      "url": "https://arxiv.org/abs/2612.23936"
+    },
+    {
+      "text": "Deep learning for community-scale emulation of hurricane-driven coastal flooding with generalized stratified sampling",
+      "url": "https://arxiv.org/abs/2612.23256"
+    },
+    {
+      "text": "BRUSH: Bottleneck Retrieval Using Stain-level Human-interpretable concepts",
+      "url": "https://arxiv.org/abs/2612.23259"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "url": "https://arxiv.org/abs/2612.25099"
+    },
+    {
+      "text": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+      "url": "https://arxiv.org/abs/2612.25108"
+    },
+    {
+      "text": "InDIM: Compact Encoders for Indian Languages",
+      "url": "https://arxiv.org/abs/2612.23664"
+    },
+    {
+      "text": "A lag-variance criterion for target network shaping: From linear critic-target dynamics to deep reinforcement learning",
+      "url": "https://arxiv.org/abs/2612.23064"
+    },
+    {
+      "text": "ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow",
+      "url": "https://arxiv.org/abs/2612.23665"
+    },
+    {
+      "text": "Pushdown Is Not Free: A Small-Scale Measurement of Storage-Side PII Redaction in Text-Cleaning Pipelines",
+      "url": "https://arxiv.org/abs/2612.22970"
+    },
+    {
+      "text": "Macro, a virtual cell model for predicting perturbation responses across cellular contexts",
+      "url": "https://arxiv.org/abs/2612.21315"
+    },
+    {
+      "text": "TutorForge: Learning to Assist, Not to Tell---A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma",
+      "url": "https://arxiv.org/abs/2612.24061"
+    }
+  ],
+  "lastUpdated": "2026-12-16T18:35:50Z"
+}
