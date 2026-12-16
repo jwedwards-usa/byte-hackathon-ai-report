@@ -1,12 +1,38 @@
 {
   "mainHeadline": {
     "text": "Current Research Threads in Agent Foundations at Resolution",
-    "url": "https://www.lesswrong.com/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
   },
   "topStories": [
     {
-      "text": "COMPARING ANTHROPIC'S AND OPENAI'S AI R\u0026D METRICS",
-      "url": "https://www.lesswrong.com/posts/3grY53336L3BNDycD/comparing-anthropic-s-and-openai-s-ai-r-and-d-metrics"
+      "text": "Extreme Power Concentration is Beginning",
+      "url": "https://www.lesswrong.com/posts/gaBXooDbw7PHPPhup/extreme-power-concentration-is-beginning"
+    },
+    {
+      "text": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
+      "url": "https://arxiv.org/abs/2612.24624"
+    },
+    {
+      "text": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators",
+      "url": "https://arxiv.org/abs/2612.24649"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Anthropic finds AI lifting productivity but not yet costing jobs",
+      "url": "https://dailyai.com/2026/12/anthropic-economic-index-productivity-jobs-december/"
+    },
+    {
+      "text": "BREAKING THE ORCHESTRATION MONOCULTURE: TRAINING GENERALIZABLE LLM AGENTS VIA MULTI-ORCHESTRATION RL",
+      "url": "https://arxiv.org/abs/2612.24687"
+    },
+    {
+      "text": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+      "url": "https://arxiv.org/abs/2612.23052"
+    },
+    {
+      "text": "Why Formal Monitors Fail: Attack Distribution Entropy as a Coverage Bound for LTL-Based LLM Agent Safety",
+      "url": "https://arxiv.org/abs/2608.01388"
     },
     {
       "text": "What's in \"a science of x\"?",
@@ -21,109 +47,83 @@
         "width": 600,
         "height": 400
       }
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
       "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
     },
     {
-      "text": "Anti-globalism, Trump, and AI guardrails",
-      "url": "https://www.lesswrong.com/posts/jbrhaefdtEkJMxXmt/anti-globalism-trump-and-ai-guardrails"
-    },
-    {
-      "text": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
-      "url": "https://arxiv.org/abs/2612.20402"
-    },
-    {
-      "text": "Keep in mind: Can LLMs imagine object relations without speaking?",
-      "url": "https://arxiv.org/abs/2612.19642"
-    },
-    {
-      "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026"
-    },
-    {
-      "text": "You Don't Look a Day Over Whatever Claude Says",
-      "url": "https://www.lesswrong.com/posts/LvwwE3k9iCe4b5s5t/you-don-t-look-a-day-over-whatever-claude-says"
-    },
-    {
-      "text": "MAGIA: An Open-Source Mesh-of-Tiles Platform for Edge Physical AI",
-      "url": "https://arxiv.org/abs/2612.21166"
-    },
-    {
-      "text": "BREAKING CHAINS WITH TREES: MODEL-PARALLEL DEEP LEARNING WITH $\\MATHCAL{O}(\\LOG N)$ TIME COMPLEXITY",
-      "url": "https://arxiv.org/abs/2606.21497"
+      "text": "Lean is the True Winner in the Millennium Prize Saga",
+      "url": "https://www.lesswrong.com/posts/qYKLRLbwygF8vCu2r/lean-is-the-true-winner-in-the-millennium-prize-saga"
     }
   ],
   "centerColumn": [
     {
-      "text": "Path-Aligned Constraint Equivariance",
-      "url": "https://arxiv.org/abs/2611.22873"
+      "text": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
+      "url": "https://arxiv.org/abs/2612.24920"
     },
     {
-      "text": "Improved Elastic Weight Consolidation as an Optimization Constraint for Continual Learning",
-      "url": "https://arxiv.org/abs/2611.16039"
+      "text": "HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents",
+      "url": "https://arxiv.org/abs/2612.17878"
     },
     {
-      "text": "Rethinking In-Context Learning for Emotion Recognition in Conversations: From Prompting to Demonstration-Augmented Instruction Tuning",
-      "url": "https://arxiv.org/abs/2508.11889"
+      "text": "AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout",
+      "url": "https://arxiv.org/abs/2612.24915"
     },
     {
-      "text": "ARD-Review: Generating Accurate, Reasonable, and Diverse AI Peer Reviews",
-      "url": "https://arxiv.org/abs/2612.19869"
+      "text": "Pareto Frontier of LLM Test-Time Compute: Adaptive Rollouts and Voting Under Token Budgets",
+      "url": "https://arxiv.org/abs/2612.23018"
     },
     {
-      "text": "IHBench: Evaluating Post-Interruption Recovery in Voice Agents with Structured Workflows",
-      "url": "https://arxiv.org/abs/2606.19595"
+      "text": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.08291"
     },
     {
-      "text": "Importance is not influence: separating what matters from what is favourable in explainable AI",
-      "url": "https://arxiv.org/abs/2612.21883"
+      "text": "Belief Probes Can Read Outdated Photographs Too: A False-Photograph Control for Story-Level Belief Decoding in LLMs",
+      "url": "https://arxiv.org/abs/2612.24521"
     },
     {
-      "text": "When Does Self-Consuming Training Match the Clean PAC Rate?",
-      "url": "https://arxiv.org/abs/2612.20411"
+      "text": "How Programmers Express Emotions About Coding Agents: An Exploratory Analysis of Comments on Critical YouTube Videos",
+      "url": "https://arxiv.org/abs/2612.23300"
     },
     {
-      "text": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
-      "url": "https://arxiv.org/abs/2612.22688"
+      "text": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
+      "url": "https://arxiv.org/abs/2612.24820"
     }
   ],
   "rightColumn": [
     {
-      "text": "HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting",
-      "url": "https://arxiv.org/abs/2612.16952"
+      "text": "Securing Autonomous Vehicle Systems via Twin-Aware Federated Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2607.08137"
     },
     {
-      "text": "Optimal Crystal Flow for Fast and Reliable Crystal Generation",
-      "url": "https://arxiv.org/abs/2612.15987"
+      "text": "FinOps over Heterogeneous Systems: Enabling Agentic Workflows via GraphQL",
+      "url": "https://arxiv.org/abs/2612.22973"
     },
     {
-      "text": "Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework",
-      "url": "https://arxiv.org/abs/2612.14697"
+      "text": "RadarTwin: Scene-Specific mmWave Radar Simulation and Learning for Mobile Indoor Perception",
+      "url": "https://arxiv.org/abs/2606.28396"
     },
     {
-      "text": "Swarms as Hot Molecules: A Thermodynamics of Agentic Communication",
-      "url": "https://arxiv.org/abs/2612.21331"
+      "text": "Cascade-Balanced Optimization: Learning to Interact with Rules for E-commerce Relevance Modeling",
+      "url": "https://arxiv.org/abs/2612.22992"
     },
     {
-      "text": "Which Way Does the Bias Go? The Implied Objectives of Reward-Dependent Sampling in RLVR",
-      "url": "https://arxiv.org/abs/2612.14065"
+      "text": "RoSC: Robust Semantic Communication for Cross-Modal Retrieval",
+      "url": "https://arxiv.org/abs/2612.22995"
     },
     {
-      "text": "RouteNAM: Source-Attributed Additive Probabilistic Forecasting on Dynamic Graphs",
-      "url": "https://arxiv.org/abs/2612.12883"
+      "text": "How abundant are good interpolators?",
+      "url": "https://arxiv.org/abs/2606.06469"
     },
     {
-      "text": "Structured Category-wise Selective On-Policy Distillation",
-      "url": "https://arxiv.org/abs/2612.21381"
+      "text": "Self-Supervised Channel Charting from RSRP-Only Measurements of Commodity 5G Terminals",
+      "url": "https://arxiv.org/abs/2612.23003"
     },
     {
-      "text": "Adaptive Continuum-Armed Bandits under H\\\"older Gap Drift",
-      "url": "https://arxiv.org/abs/2612.11488"
+      "text": "Dynamic Treatment on Networks",
+      "url": "https://arxiv.org/abs/2605.06564"
     }
   ],
-  "lastUpdated": "2026-12-16T03:35:35Z"
+  "lastUpdated": "2026-12-16T06:34:39Z"
 }
