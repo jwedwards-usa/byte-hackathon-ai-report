@@ -1,9 +1,17 @@
 {
   "mainHeadline": {
-    "text": "COMPARING ANTHROPIC'S AND OPENAI'S AI R\u0026D METRICS",
-    "url": "https://www.lesswrong.com/posts/3grY53336L3BNDycD/comparing-anthropic-s-and-openai-s-ai-r-and-d-metrics"
+    "text": "Current Research Threads in Agent Foundations at Resolution",
+    "url": "https://www.lesswrong.com/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
   },
   "topStories": [
+    {
+      "text": "COMPARING ANTHROPIC'S AND OPENAI'S AI R\u0026D METRICS",
+      "url": "https://www.lesswrong.com/posts/3grY53336L3BNDycD/comparing-anthropic-s-and-openai-s-ai-r-and-d-metrics"
+    },
+    {
+      "text": "What's in \"a science of x\"?",
+      "url": "https://www.lesswrong.com/posts/Gg27z8JagAgByHHux/what-s-in-a-science-of-x"
+    },
     {
       "text": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
       "url": "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models",
@@ -13,117 +21,109 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "Manifund's Big Nonprofits Post (2026)",
-      "url": "https://www.lesswrong.com/posts/t7WcapHR6rpnjpw4C/manifund-s-big-nonprofits-post-2026"
-    },
-    {
-      "text": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
-      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
     }
   ],
   "leftColumn": [
     {
-      "text": "Keep in mind: Can LLMs imagine object relations without speaking?",
-      "url": "https://arxiv.org/abs/2612.19642"
+      "text": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+    },
+    {
+      "text": "Anti-globalism, Trump, and AI guardrails",
+      "url": "https://www.lesswrong.com/posts/jbrhaefdtEkJMxXmt/anti-globalism-trump-and-ai-guardrails"
     },
     {
       "text": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
       "url": "https://arxiv.org/abs/2612.20402"
     },
     {
+      "text": "Keep in mind: Can LLMs imagine object relations without speaking?",
+      "url": "https://arxiv.org/abs/2612.19642"
+    },
+    {
       "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026"
     },
     {
-      "text": "Concrete TAIS problems to hand-off to AIs: red-team blue-team games as a promising problem type",
-      "url": "https://www.lesswrong.com/posts/Ny2MqGYXDxKfJAFdY/concrete-tais-problems-to-hand-off-to-ais-red-team-blue-team"
+      "text": "You Don't Look a Day Over Whatever Claude Says",
+      "url": "https://www.lesswrong.com/posts/LvwwE3k9iCe4b5s5t/you-don-t-look-a-day-over-whatever-claude-says"
     },
     {
-      "text": "Russian recruiters used Claude to lure African men into the war",
-      "url": "https://dailyai.com/2026/12/russia-recruitment-ai-claude-anthropic-openai-meta-ukraine/"
+      "text": "MAGIA: An Open-Source Mesh-of-Tiles Platform for Edge Physical AI",
+      "url": "https://arxiv.org/abs/2612.21166"
     },
     {
-      "text": "Physics-Informed Transformer for Cross-Turbine Wind Power Forecasting: Enhancing Generalisability through Embedded Physical Constraints",
-      "url": "https://arxiv.org/abs/2612.21183"
-    },
-    {
-      "text": "P$^3$GPT: A Dynamic Penetration Path Planning Framework for Cybersecurity Assessment Driven by LLMs",
-      "url": "https://arxiv.org/abs/2612.20711"
-    },
-    {
-      "text": "QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference",
-      "url": "https://arxiv.org/abs/2611.33806"
+      "text": "BREAKING CHAINS WITH TREES: MODEL-PARALLEL DEEP LEARNING WITH $\\MATHCAL{O}(\\LOG N)$ TIME COMPLEXITY",
+      "url": "https://arxiv.org/abs/2606.21497"
     }
   ],
   "centerColumn": [
     {
-      "text": "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale",
-      "url": "https://arxiv.org/abs/2612.19621"
+      "text": "Path-Aligned Constraint Equivariance",
+      "url": "https://arxiv.org/abs/2611.22873"
     },
     {
-      "text": "VeriChain-FL: Decentralized federated learning via verifiable computation and consensus",
-      "url": "https://arxiv.org/abs/2612.19644"
+      "text": "Improved Elastic Weight Consolidation as an Optimization Constraint for Continual Learning",
+      "url": "https://arxiv.org/abs/2611.16039"
     },
     {
-      "text": "Can Sparse Attention Prove What It Keeps? Coarse-to-Fine Mass Bounds for Memory-Constrained Long-Context Inference",
-      "url": "https://arxiv.org/abs/2612.21620"
+      "text": "Rethinking In-Context Learning for Emotion Recognition in Conversations: From Prompting to Demonstration-Augmented Instruction Tuning",
+      "url": "https://arxiv.org/abs/2508.11889"
     },
     {
-      "text": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
-      "url": "https://arxiv.org/abs/2612.19734"
+      "text": "ARD-Review: Generating Accurate, Reasonable, and Diverse AI Peer Reviews",
+      "url": "https://arxiv.org/abs/2612.19869"
     },
     {
-      "text": "Novelty and Correctness: Task-Aligned Uncertainty Estimation in Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.22008"
+      "text": "IHBench: Evaluating Post-Interruption Recovery in Voice Agents with Structured Workflows",
+      "url": "https://arxiv.org/abs/2606.19595"
     },
     {
-      "text": "Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model",
-      "url": "https://arxiv.org/abs/2612.22012"
+      "text": "Importance is not influence: separating what matters from what is favourable in explainable AI",
+      "url": "https://arxiv.org/abs/2612.21883"
     },
     {
-      "text": "Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision",
-      "url": "https://arxiv.org/abs/2612.19729"
+      "text": "When Does Self-Consuming Training Match the Clean PAC Rate?",
+      "url": "https://arxiv.org/abs/2612.20411"
     },
     {
-      "text": "SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation",
-      "url": "https://arxiv.org/abs/2612.19718"
+      "text": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+      "url": "https://arxiv.org/abs/2612.22688"
     }
   ],
   "rightColumn": [
     {
-      "text": "MF-EDA: Joining Membership Functions to Adapt the Number of Distributions in Gaussian EDAs",
-      "url": "https://arxiv.org/abs/2611.30436"
+      "text": "HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting",
+      "url": "https://arxiv.org/abs/2612.16952"
     },
     {
-      "text": "ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts",
-      "url": "https://arxiv.org/abs/2612.21412"
+      "text": "Optimal Crystal Flow for Fast and Reliable Crystal Generation",
+      "url": "https://arxiv.org/abs/2612.15987"
     },
     {
-      "text": "Offline Reinforcement Unlearning via Relative Advantage Function",
-      "url": "https://arxiv.org/abs/2612.21416"
+      "text": "Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework",
+      "url": "https://arxiv.org/abs/2612.14697"
     },
     {
-      "text": "SN-EDA: Skew-Normal Estimation of Distribution Algorithms",
-      "url": "https://arxiv.org/abs/2611.26938"
+      "text": "Swarms as Hot Molecules: A Thermodynamics of Agentic Communication",
+      "url": "https://arxiv.org/abs/2612.21331"
     },
     {
-      "text": "Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience",
-      "url": "https://arxiv.org/abs/2611.26420"
+      "text": "Which Way Does the Bias Go? The Implied Objectives of Reward-Dependent Sampling in RLVR",
+      "url": "https://arxiv.org/abs/2612.14065"
     },
     {
-      "text": "HalluProbe: Exploiting VLM Hallucinations for Backdoor Detection",
-      "url": "https://arxiv.org/abs/2611.19868"
+      "text": "RouteNAM: Source-Attributed Additive Probabilistic Forecasting on Dynamic Graphs",
+      "url": "https://arxiv.org/abs/2612.12883"
     },
     {
-      "text": "Do Reasoning Models Learn When to Revise, or Only How Often?",
-      "url": "https://arxiv.org/abs/2612.21468"
+      "text": "Structured Category-wise Selective On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2612.21381"
     },
     {
-      "text": "Causal Bayesian Optimization with Mechanism-Adaptive Kernel Ensembles",
-      "url": "https://arxiv.org/abs/2612.21483"
+      "text": "Adaptive Continuum-Armed Bandits under H\\\"older Gap Drift",
+      "url": "https://arxiv.org/abs/2612.11488"
     }
   ],
-  "lastUpdated": "2026-12-16T00:45:52Z"
+  "lastUpdated": "2026-12-16T03:35:35Z"
 }
