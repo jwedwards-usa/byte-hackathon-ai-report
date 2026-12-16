@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Trying to review AI safety-related posts and their impact",
+    "url": "https://www.lesswrong.com/posts/NcCuyFQiLqDC3JDss/trying-to-review-ai-safety-related-posts-and-their-impact"
+  },
+  "topStories": [
+    {
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    },
+    {
+      "text": "OpenAI says its heaviest business users now run 8x ahead of the rest",
+      "url": "https://dailyai.com/2026/12/openai-enterprise-signals-frontier-firms-agents-76-percent/"
+    },
+    {
+      "text": "Building a taxonomy around the “RL fried” personality in models",
+      "url": "https://www.lesswrong.com/posts/pk3EFL7Bc2ggatzzR/building-a-taxonomy-around-the-rl-fried-personality-in"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+    },
+    {
+      "text": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
+      "url": "https://arxiv.org/abs/2612.24624"
+    },
+    {
+      "text": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
+      "url": "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1TMRDhBlnui06bUXPIIEff/dc9808c15258a0fe2b7697841b2b99d8/Papercraft_city_with_restored_rooftop_logos.png?w=1200\u0026q=80",
+        "alt": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+      "url": "https://www.lesswrong.com/posts/ehK3em3HxLe4TGGpi/dario-amodei-downplays-misalignment-and-existential-ai-risks"
+    },
+    {
+      "text": "OpenAI’s GPT-6 Cyber rewrites its exploit while it attacks",
+      "url": "https://dailyai.com/2026/12/openai-gpt-6-cyber-dynamic-exploit-nginx/"
+    },
+    {
+      "text": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators",
+      "url": "https://arxiv.org/abs/2612.24649"
+    },
+    {
+      "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "text": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "A multi-region AIS dataset with temporally aligned maritime context for vessel trajectory forecasting",
+      "url": "https://arxiv.org/abs/2612.23444"
+    },
+    {
+      "text": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+      "url": "https://arxiv.org/abs/2612.23541"
+    },
+    {
+      "text": "Auto-Formulating Dynamic Programming Problems with Large Language Models",
+      "url": "https://arxiv.org/abs/2507.11737"
+    },
+    {
+      "text": "Counting Under Disagreement: Dollar-Weighted Measurement, Selective Machine Labelling and Budgeted Human Review from Disagreeing AI Readers of Administrative Text",
+      "url": "https://arxiv.org/abs/2611.13215"
+    },
+    {
+      "text": "QIFSXAI-CGM: Reliability-Aware Quantum-Inspired Feature Selection for Glucose Estimation and Glycemic State Classification from Multimodal Wearable Signals",
+      "url": "https://arxiv.org/abs/2612.23494"
+    },
+    {
+      "text": "Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials",
+      "url": "https://arxiv.org/abs/2612.23428"
+    },
+    {
+      "text": "Knowing What You Know: A Trait Theory of Reviewer Value in Human-AI Cognitive Systems",
+      "url": "https://arxiv.org/abs/2611.24932"
+    },
+    {
+      "text": "META-LEARNING ADAPTATIONS FOR PRETRAINED LANGUAGE MODELS",
+      "url": "https://arxiv.org/abs/2612.23287"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.24607"
+    },
+    {
+      "text": "Seeing Between the Lines: Measuring Visual Similarity from Text Alone",
+      "url": "https://arxiv.org/abs/2612.23330"
+    },
+    {
+      "text": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
+      "url": "https://arxiv.org/abs/2612.23324"
+    },
+    {
+      "text": "Testable knowledge from past evaluations guides anomaly detector selection across processes",
+      "url": "https://arxiv.org/abs/2612.24635"
+    },
+    {
+      "text": "Tractability of Multi-Scale Mereological Relations",
+      "url": "https://arxiv.org/abs/2612.23278"
+    },
+    {
+      "text": "Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions",
+      "url": "https://arxiv.org/abs/2612.23274"
+    },
+    {
+      "text": "Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review",
+      "url": "https://arxiv.org/abs/2612.23208"
+    },
+    {
+      "text": "T$^2$-Cache: Selective Procedural Memory Intervention for Search Agents",
+      "url": "https://arxiv.org/abs/2612.24730"
+    }
+  ],
+  "lastUpdated": "2026-12-16T15:33:46Z"
+}
