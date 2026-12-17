@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "MY STATEMENT FOR RHODE ISLAND V. OPENAI",
+    "url": "https://www.lesswrong.com/posts/BMpoqyJzzE2vbiBxr/my-statement-for-rhode-island-v-openai"
+  },
+  "topStories": [
+    {
+      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
+        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "https://arxiv.org/abs/2612.27198"
+    },
+    {
+      "text": "AI Safety Research Futarchy: A Brief Follow-Up",
+      "url": "https://www.lesswrong.com/posts/R2mWrAjrAgiQGDndy/ai-safety-research-futarchy-a-brief-follow-up"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    },
+    {
+      "text": "how it feels to be alive in the singularity",
+      "url": "https://www.lesswrong.com/posts/c9qEH3SRHdhjaJSno/how-it-feels-to-be-alive-in-the-singularity"
+    },
+    {
+      "text": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
+      "url": "https://arxiv.org/abs/2612.25547"
+    },
+    {
+      "text": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.12436"
+    },
+    {
+      "text": "Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers",
+      "url": "https://arxiv.org/abs/2612.25899"
+    },
+    {
+      "text": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
+      "url": "https://arxiv.org/abs/2612.25630"
+    },
+    {
+      "text": "Fundamentals of Topological Deep Learning: Domains, Operators, and Architectures",
+      "url": "https://arxiv.org/abs/2612.26624"
+    },
+    {
+      "text": "Generative Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2612.26960"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
+      "url": "https://arxiv.org/abs/2612.27016"
+    },
+    {
+      "text": "Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery",
+      "url": "https://arxiv.org/abs/2606.02011"
+    },
+    {
+      "text": "Sufficient Explanations in Databases and their Connections to Database Repairs",
+      "url": "https://arxiv.org/abs/2511.15623"
+    },
+    {
+      "text": "Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models",
+      "url": "https://arxiv.org/abs/2612.26721"
+    },
+    {
+      "text": "Mutual Information Constrained Chernoff Bottleneck",
+      "url": "https://arxiv.org/abs/2609.37994"
+    },
+    {
+      "text": "Washout-free synchronization, parameter estimation and uncertainty quantification of echo state networks",
+      "url": "https://arxiv.org/abs/2611.20112"
+    },
+    {
+      "text": "CORTEX: Role and Context Aware Explanations for AI-Driven Security Operations Centers",
+      "url": "https://arxiv.org/abs/2503.02065"
+    },
+    {
+      "text": "Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability",
+      "url": "https://arxiv.org/abs/2612.26537"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Gauge Freedom as a Numerical Design Variable",
+      "url": "https://arxiv.org/abs/2612.26990"
+    },
+    {
+      "text": "Approximation Regret for Combinatorial Bandits via Feasible Linearizations",
+      "url": "https://arxiv.org/abs/2612.26992"
+    },
+    {
+      "text": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.26994"
+    },
+    {
+      "text": "Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries",
+      "url": "https://arxiv.org/abs/2612.26997"
+    },
+    {
+      "text": "Real-World Deployment and Evaluation of Roadside Infrastructure-Enabled C-V2X Hazard Warning and Speed Advisory System on Rural Roadways: A Case Study",
+      "url": "https://arxiv.org/abs/2612.25487"
+    },
+    {
+      "text": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+      "url": "https://arxiv.org/abs/2612.27035"
+    },
+    {
+      "text": "Saturn: the frontier time-series foundation model for physical systems",
+      "url": "https://arxiv.org/abs/2612.23735"
+    },
+    {
+      "text": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.22921"
+    }
+  ],
+  "lastUpdated": "2026-12-17T06:32:41Z"
+}

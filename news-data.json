@@ -5,10 +5,6 @@
   },
   "topStories": [
     {
-      "text": "Obstacles to Scalable Oversight",
-      "url": "https://www.lesswrong.com/posts/aGrH2awzv57tZxCze/obstacles-to-scalable-oversight-1"
-    },
-    {
       "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
       "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
       "image": {
@@ -19,117 +15,115 @@
       }
     },
     {
-      "text": "When could AI survive without us?",
-      "url": "https://www.lesswrong.com/posts/ss4oaakiXLe4trqsn/when-could-ai-survive-without-us"
+      "text": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "https://arxiv.org/abs/2612.27198"
+    },
+    {
+      "text": "AI Safety Research Futarchy: A Brief Follow-Up",
+      "url": "https://www.lesswrong.com/posts/R2mWrAjrAgiQGDndy/ai-safety-research-futarchy-a-brief-follow-up"
     }
   ],
   "leftColumn": [
-    {
-      "text": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
-      "url": "https://arxiv.org/abs/2612.24624"
-    },
     {
       "text": "Current Research Threads in Agent Foundations at Resolution",
       "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
     },
     {
-      "text": "Some weird things about chips: part 2",
-      "url": "https://www.lesswrong.com/posts/rkWE9rsbjn2MnwEAN/some-weird-things-about-chips-part-2"
+      "text": "how it feels to be alive in the singularity",
+      "url": "https://www.lesswrong.com/posts/c9qEH3SRHdhjaJSno/how-it-feels-to-be-alive-in-the-singularity"
     },
     {
-      "text": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators",
-      "url": "https://arxiv.org/abs/2612.24649"
+      "text": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
+      "url": "https://arxiv.org/abs/2612.25547"
     },
     {
-      "text": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
-      "url": "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1TMRDhBlnui06bUXPIIEff/dc9808c15258a0fe2b7697841b2b99d8/Papercraft_city_with_restored_rooftop_logos.png?w=1200\u0026q=80",
-        "alt": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
-        "width": 600,
-        "height": 400
-      }
+      "text": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.12436"
     },
     {
-      "text": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+      "text": "Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers",
+      "url": "https://arxiv.org/abs/2612.25899"
     },
     {
-      "text": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
-      "url": "https://arxiv.org/abs/2612.23052"
+      "text": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
+      "url": "https://arxiv.org/abs/2612.25630"
     },
     {
-      "text": "Why Formal Monitors Fail: Attack Distribution Entropy as a Coverage Bound for LTL-Based LLM Agent Safety",
-      "url": "https://arxiv.org/abs/2608.01388"
+      "text": "Fundamentals of Topological Deep Learning: Domains, Operators, and Architectures",
+      "url": "https://arxiv.org/abs/2612.26624"
+    },
+    {
+      "text": "Generative Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2612.26960"
     }
   ],
   "centerColumn": [
     {
-      "text": "Whitened-Core Adaptation: Reinvesting Compression Savings as Trainable Capacity",
-      "url": "https://arxiv.org/abs/2605.02829"
+      "text": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
+      "url": "https://arxiv.org/abs/2612.27016"
     },
     {
-      "text": "B-PAC: Training Ten Million Logic Gates Without Real Numbers",
-      "url": "https://arxiv.org/abs/2612.23184"
+      "text": "Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery",
+      "url": "https://arxiv.org/abs/2606.02011"
     },
     {
-      "text": "On-premises machine translation of Japanese medical lecture slides into English: a blinded comparison with cloud-based services and human translation",
-      "url": "https://arxiv.org/abs/2612.23587"
+      "text": "Sufficient Explanations in Databases and their Connections to Database Repairs",
+      "url": "https://arxiv.org/abs/2511.15623"
     },
     {
-      "text": "Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription",
-      "url": "https://arxiv.org/abs/2612.19422"
+      "text": "Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models",
+      "url": "https://arxiv.org/abs/2612.26721"
     },
     {
-      "text": "Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization",
-      "url": "https://arxiv.org/abs/2612.23217"
+      "text": "Mutual Information Constrained Chernoff Bottleneck",
+      "url": "https://arxiv.org/abs/2609.37994"
     },
     {
-      "text": "The Curse of Helpfulness: An Inverse-Scaling Trend in Robustness to Distractor Instructions via DistractionIF",
-      "url": "https://arxiv.org/abs/2605.29491"
+      "text": "Washout-free synchronization, parameter estimation and uncertainty quantification of echo state networks",
+      "url": "https://arxiv.org/abs/2611.20112"
     },
     {
-      "text": "SoloSpec: Turning Any LLM into Its Own Diffusion Drafter",
-      "url": "https://arxiv.org/abs/2612.23239"
+      "text": "CORTEX: Role and Context Aware Explanations for AI-Driven Security Operations Centers",
+      "url": "https://arxiv.org/abs/2503.02065"
     },
     {
-      "text": "AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains",
-      "url": "https://arxiv.org/abs/2612.23252"
+      "text": "Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability",
+      "url": "https://arxiv.org/abs/2612.26537"
     }
   ],
   "rightColumn": [
     {
-      "text": "DraftForge: Dimensioned Engineering Drawings to CadQuery",
-      "url": "https://arxiv.org/abs/2612.23643"
+      "text": "Gauge Freedom as a Numerical Design Variable",
+      "url": "https://arxiv.org/abs/2612.26990"
     },
     {
-      "text": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.23623"
+      "text": "Approximation Regret for Combinatorial Bandits via Feasible Linearizations",
+      "url": "https://arxiv.org/abs/2612.26992"
     },
     {
-      "text": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.25069"
+      "text": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.26994"
     },
     {
-      "text": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
-      "url": "https://arxiv.org/abs/2612.23073"
+      "text": "Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries",
+      "url": "https://arxiv.org/abs/2612.26997"
     },
     {
-      "text": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
-      "url": "https://arxiv.org/abs/2612.25099"
+      "text": "Real-World Deployment and Evaluation of Roadside Infrastructure-Enabled C-V2X Hazard Warning and Speed Advisory System on Rural Roadways: A Case Study",
+      "url": "https://arxiv.org/abs/2612.25487"
     },
     {
-      "text": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
-      "url": "https://arxiv.org/abs/2612.25108"
+      "text": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+      "url": "https://arxiv.org/abs/2612.27035"
     },
     {
-      "text": "NLS: Native Local Search for Asymmetric Routing via Learned Guidance",
-      "url": "https://arxiv.org/abs/2612.23542"
+      "text": "Saturn: the frontier time-series foundation model for physical systems",
+      "url": "https://arxiv.org/abs/2612.23735"
     },
     {
-      "text": "Using Metareasoning for Strategy Guidance during Troubleshooting",
-      "url": "https://arxiv.org/abs/2612.23505"
+      "text": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.22921"
     }
   ],
-  "lastUpdated": "2026-12-17T03:39:44Z"
+  "lastUpdated": "2026-12-17T06:32:41Z"
 }
