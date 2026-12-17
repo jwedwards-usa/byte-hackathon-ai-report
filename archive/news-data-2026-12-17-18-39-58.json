@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "AI #199: Lighting a Fire",
+    "url": "https://www.lesswrong.com/posts/3eXoQDGrpjY8xfkZi/ai-199-lighting-a-fire"
+  },
+  "topStories": [
+    {
+      "text": "Sunlight Fund, 4 weeks in",
+      "url": "https://www.lesswrong.com/posts/xPerFCDkQskDgcoCs/sunlight-fund-4-weeks-in"
+    },
+    {
+      "text": "Anthropic offers $100m to test hundreds of Claude’s biology ideas",
+      "url": "https://dailyai.com/2026/12/anthropic-claude-conjectures-biology-100m-grants/"
+    },
+    {
+      "text": "Advantage Hacking: Group-Relative RL May Reinforce Sabotage and Spite",
+      "url": "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Does Constitutional Character\nTraining Generalize Across Personas?",
+      "url": "https://www.lesswrong.com/posts/NnrzzYEgdRDtzbB4k/does-constitutional-character-training-generalize-across"
+    },
+    {
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    },
+    {
+      "text": "Follow-up: ex-OpenAI and Anthropic staff say safety rules were bent",
+      "url": "https://dailyai.com/2026/12/openai-anthropic-former-researchers-sworn-statements-safety/"
+    },
+    {
+      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
+        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+    },
+    {
+      "text": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report"
+    },
+    {
+      "text": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+    },
+    {
+      "text": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "https://arxiv.org/abs/2612.27198"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+      "url": "https://arxiv.org/abs/2612.26854"
+    },
+    {
+      "text": "DSpruce: Shortlist-Restricted Serial Correction for Parallel Block Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.25909"
+    },
+    {
+      "text": "Catch the Ghost: The Analysis Integrity Framework for Multi-Layer Verification of AI-Generated Threat Intelligence",
+      "url": "https://arxiv.org/abs/2612.25989"
+    },
+    {
+      "text": "Looking One Row Ahead: Posterior Uncertainty within Tabular Foundation Models",
+      "url": "https://arxiv.org/abs/2612.26375"
+    },
+    {
+      "text": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
+      "url": "https://arxiv.org/abs/2612.26359"
+    },
+    {
+      "text": "Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2612.26283"
+    },
+    {
+      "text": "DJSCC-DiVeQ: Differentiable Hard Quantization for Constellation-Constrained Semantic Image Transmission",
+      "url": "https://arxiv.org/abs/2612.26169"
+    },
+    {
+      "text": "SNAP-BBDM: Surface-Guided Native-Resolution Anchored Patching for Brownian Bridge OCT-to-OCTA Translation",
+      "url": "https://arxiv.org/abs/2612.25921"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Surviving the Delay Cliff in Continuous Control RL: When Smooth Open-Loop Smith Prediction Beats Recurrent Policies and Neural Filtering",
+      "url": "https://arxiv.org/abs/2612.25689"
+    },
+    {
+      "text": "OpenSafeIntent: A Diagnostic Benchmark for Intent-Calibrated Safe Completion",
+      "url": "https://arxiv.org/abs/2607.02047"
+    },
+    {
+      "text": "Frozen RNA Foundation Models Already Generalize: On-Policy Iterative Refinement with Vizsla",
+      "url": "https://arxiv.org/abs/2612.25654"
+    },
+    {
+      "text": "Alignment Modulo Prompt Baselines: Learning Best-of-$k$ Selection from One Reward Bit",
+      "url": "https://arxiv.org/abs/2612.26595"
+    },
+    {
+      "text": "Length-Sensitive Sample Compression for Finite VC Classes",
+      "url": "https://arxiv.org/abs/2612.25653"
+    },
+    {
+      "text": "Learning a Hidden Index Beyond Input-Aware Feature Spans",
+      "url": "https://arxiv.org/abs/2612.25634"
+    },
+    {
+      "text": "In search of a definition of importance: Do attributions capture it?",
+      "url": "https://arxiv.org/abs/2612.25620"
+    },
+    {
+      "text": "NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome",
+      "url": "https://arxiv.org/abs/2612.26301"
+    }
+  ],
+  "lastUpdated": "2026-12-17T18:39:58Z"
+}
