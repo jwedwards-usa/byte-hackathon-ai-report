@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "RSI-too-soon \u0026 more web estimation problems with AI trials",
+    "url": "https://www.lesswrong.com/posts/zrhjpdzSqBHxxREdf/rsi-too-soon-and-more-web-estimation-problems-with-ai-trials"
+  },
+  "topStories": [
+    {
+      "text": "Why I like input controls for pacing AI development",
+      "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
+    },
+    {
+      "text": "AI #199: Lighting a Fire",
+      "url": "https://www.lesswrong.com/posts/3eXoQDGrpjY8xfkZi/ai-199-lighting-a-fire"
+    },
+    {
+      "text": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
+      "url": "https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+      "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2wg9cWb1bCZAvYocPbAUg1/0d72f2f08d9db34fcabd6db6d0760b82/Gemini_Generated_Image_87e9b6b8cedd2377.jpeg?w=1200\u0026q=80",
+        "alt": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    },
+    {
+      "text": "To adapt an AI model to a small device, keep its training notes concise",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
+    },
+    {
+      "text": "Sunlight Fund, 4 weeks in",
+      "url": "https://www.lesswrong.com/posts/xPerFCDkQskDgcoCs/sunlight-fund-4-weeks-in"
+    },
+    {
+      "text": "Anthropic offers $100m to test hundreds of Claude’s biology ideas",
+      "url": "https://dailyai.com/2026/12/anthropic-claude-conjectures-biology-100m-grants/"
+    },
+    {
+      "text": "Follow-up: ex-OpenAI and Anthropic staff say safety rules were bent",
+      "url": "https://dailyai.com/2026/12/openai-anthropic-former-researchers-sworn-statements-safety/"
+    },
+    {
+      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
+        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design",
+      "url": "https://arxiv.org/abs/2612.25718"
+    },
+    {
+      "text": "Induced Correlation Mixture-of-Experts in Federated Fusion",
+      "url": "https://arxiv.org/abs/2612.25509"
+    },
+    {
+      "text": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+      "url": "https://arxiv.org/abs/2612.25745"
+    },
+    {
+      "text": "Libra: Unleashing GPU Heterogeneity for High-Performance Sparse Matrix Multiplication",
+      "url": "https://arxiv.org/abs/2506.22714"
+    },
+    {
+      "text": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
+      "url": "https://arxiv.org/abs/2612.27016"
+    },
+    {
+      "text": "The Agreement Trap in Human-AI Decision-Making",
+      "url": "https://arxiv.org/abs/2612.17588"
+    },
+    {
+      "text": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+      "url": "https://arxiv.org/abs/2612.25399"
+    },
+    {
+      "text": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+      "url": "https://arxiv.org/abs/2612.19411"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Alignment Modulo Prompt Baselines: Learning Best-of-$k$ Selection from One Reward Bit",
+      "url": "https://arxiv.org/abs/2612.26595"
+    },
+    {
+      "text": "OVERTONE: Decoupling Block-Diffusion Proposals from Evolving Autoregressive Backbones",
+      "url": "https://arxiv.org/abs/2612.25785"
+    },
+    {
+      "text": "Numeral Base Determines the Fourier Features of Language Models",
+      "url": "https://arxiv.org/abs/2612.25743"
+    },
+    {
+      "text": "Learned Rotations for Low-Bandwidth Pipeline-Parallel GRPO",
+      "url": "https://arxiv.org/abs/2612.25732"
+    },
+    {
+      "text": "AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?",
+      "url": "https://arxiv.org/abs/2612.25206"
+    },
+    {
+      "text": "Severe Sepsis Mortality Prediction with Relevance Vector Machines",
+      "url": "https://arxiv.org/abs/2612.26640"
+    },
+    {
+      "text": "Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series",
+      "url": "https://arxiv.org/abs/2612.26644"
+    },
+    {
+      "text": "In search of a definition of importance: Do attributions capture it?",
+      "url": "https://arxiv.org/abs/2612.25620"
+    }
+  ],
+  "lastUpdated": "2026-12-17T21:25:20Z"
+}
