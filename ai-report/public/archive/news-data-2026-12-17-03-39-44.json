@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "MY STATEMENT FOR RHODE ISLAND V. OPENAI",
+    "url": "https://www.lesswrong.com/posts/BMpoqyJzzE2vbiBxr/my-statement-for-rhode-island-v-openai"
+  },
+  "topStories": [
+    {
+      "text": "Obstacles to Scalable Oversight",
+      "url": "https://www.lesswrong.com/posts/aGrH2awzv57tZxCze/obstacles-to-scalable-oversight-1"
+    },
+    {
+      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
+        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "When could AI survive without us?",
+      "url": "https://www.lesswrong.com/posts/ss4oaakiXLe4trqsn/when-could-ai-survive-without-us"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
+      "url": "https://arxiv.org/abs/2612.24624"
+    },
+    {
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    },
+    {
+      "text": "Some weird things about chips: part 2",
+      "url": "https://www.lesswrong.com/posts/rkWE9rsbjn2MnwEAN/some-weird-things-about-chips-part-2"
+    },
+    {
+      "text": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators",
+      "url": "https://arxiv.org/abs/2612.24649"
+    },
+    {
+      "text": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
+      "url": "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1TMRDhBlnui06bUXPIIEff/dc9808c15258a0fe2b7697841b2b99d8/Papercraft_city_with_restored_rooftop_logos.png?w=1200\u0026q=80",
+        "alt": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models ",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+    },
+    {
+      "text": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+      "url": "https://arxiv.org/abs/2612.23052"
+    },
+    {
+      "text": "Why Formal Monitors Fail: Attack Distribution Entropy as a Coverage Bound for LTL-Based LLM Agent Safety",
+      "url": "https://arxiv.org/abs/2608.01388"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Whitened-Core Adaptation: Reinvesting Compression Savings as Trainable Capacity",
+      "url": "https://arxiv.org/abs/2605.02829"
+    },
+    {
+      "text": "B-PAC: Training Ten Million Logic Gates Without Real Numbers",
+      "url": "https://arxiv.org/abs/2612.23184"
+    },
+    {
+      "text": "On-premises machine translation of Japanese medical lecture slides into English: a blinded comparison with cloud-based services and human translation",
+      "url": "https://arxiv.org/abs/2612.23587"
+    },
+    {
+      "text": "Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription",
+      "url": "https://arxiv.org/abs/2612.19422"
+    },
+    {
+      "text": "Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization",
+      "url": "https://arxiv.org/abs/2612.23217"
+    },
+    {
+      "text": "The Curse of Helpfulness: An Inverse-Scaling Trend in Robustness to Distractor Instructions via DistractionIF",
+      "url": "https://arxiv.org/abs/2605.29491"
+    },
+    {
+      "text": "SoloSpec: Turning Any LLM into Its Own Diffusion Drafter",
+      "url": "https://arxiv.org/abs/2612.23239"
+    },
+    {
+      "text": "AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains",
+      "url": "https://arxiv.org/abs/2612.23252"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "DraftForge: Dimensioned Engineering Drawings to CadQuery",
+      "url": "https://arxiv.org/abs/2612.23643"
+    },
+    {
+      "text": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.23623"
+    },
+    {
+      "text": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.25069"
+    },
+    {
+      "text": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
+      "url": "https://arxiv.org/abs/2612.23073"
+    },
+    {
+      "text": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "url": "https://arxiv.org/abs/2612.25099"
+    },
+    {
+      "text": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+      "url": "https://arxiv.org/abs/2612.25108"
+    },
+    {
+      "text": "NLS: Native Local Search for Asymmetric Routing via Learned Guidance",
+      "url": "https://arxiv.org/abs/2612.23542"
+    },
+    {
+      "text": "Using Metareasoning for Strategy Guidance during Troubleshooting",
+      "url": "https://arxiv.org/abs/2612.23505"
+    }
+  ],
+  "lastUpdated": "2026-12-17T03:39:44Z"
+}
