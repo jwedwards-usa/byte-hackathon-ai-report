@@ -9,38 +9,18 @@
       "url": "https://dailyai.com/2026/12/openai-anthropic-former-researchers-sworn-statements-safety/"
     },
     {
-      "text": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
-      "url": "https://arxiv.org/abs/2612.27198"
+      "text": "Why Untrained Neural Networks Favor One Class Even on Balanced Data",
+      "url": "https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/"
     },
     {
-      "text": "AI Safety Research Futarchy: A Brief Follow-Up",
-      "url": "https://www.lesswrong.com/posts/R2mWrAjrAgiQGDndy/ai-safety-research-futarchy-a-brief-follow-up"
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
     }
   ],
   "leftColumn": [
     {
-      "text": "Current Research Threads in Agent Foundations at Resolution",
-      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
-    },
-    {
-      "text": "Embodiment doesn’t mediate emotion in Qwen3-14B",
-      "url": "https://www.lesswrong.com/posts/fionXKnknxbEqLGqA/embodiment-doesn-t-mediate-emotion-in-qwen3-14b"
-    },
-    {
-      "text": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
-      "url": "https://arxiv.org/abs/2612.25630"
-    },
-    {
-      "text": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
-      "url": "https://arxiv.org/abs/2612.25547"
-    },
-    {
-      "text": "Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers",
-      "url": "https://arxiv.org/abs/2612.25899"
-    },
-    {
-      "text": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.12436"
+      "text": "GPT-6.3 Astra helped build a new attack on Bitcoin’s encryption",
+      "url": "https://dailyai.com/2026/12/gpt-6-3-astra-new-attack-bitcoin-encryption/"
     },
     {
       "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
@@ -53,77 +33,97 @@
       }
     },
     {
-      "text": "AI helps a historian find a lost 1593 lawsuit against Shakespeare",
-      "url": "https://dailyai.com/2026/12/claude-fable-shakespeare-1593-lawsuit-burbage/"
+      "text": "Claude's New Constitution Doesn't Make a Lot of Sense",
+      "url": "https://www.lesswrong.com/posts/LpbQsSKX2Pot9FbZ8/claude-s-new-constitution-doesn-t-make-a-lot-of-sense"
+    },
+    {
+      "text": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "https://arxiv.org/abs/2612.27198"
+    },
+    {
+      "text": "AI Safety Research Futarchy: A Brief Follow-Up",
+      "url": "https://www.lesswrong.com/posts/R2mWrAjrAgiQGDndy/ai-safety-research-futarchy-a-brief-follow-up"
+    },
+    {
+      "text": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted"
+    },
+    {
+      "text": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
     }
   ],
   "centerColumn": [
     {
-      "text": "Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability",
-      "url": "https://arxiv.org/abs/2612.26537"
+      "text": "Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.02370"
     },
     {
-      "text": "MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI",
-      "url": "https://arxiv.org/abs/2605.08678"
+      "text": "Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI",
+      "url": "https://arxiv.org/abs/2612.25435"
     },
     {
-      "text": "Online Fair Division with Unreliable Predictions",
-      "url": "https://arxiv.org/abs/2612.26547"
+      "text": "Improving Counterfactual Action Faithfulness for Surgical World Models",
+      "url": "https://arxiv.org/abs/2612.25474"
+    },
+    {
+      "text": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.25636"
     },
     {
       "text": "Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning",
       "url": "https://arxiv.org/abs/2612.26987"
     },
     {
-      "text": "Modality-Depth Routing for Visual Reasoning in VLM Post-Training",
-      "url": "https://arxiv.org/abs/2612.26203"
+      "text": "A Semantic-Layer-Mediated Agent for Natural Language to SQL over Heterogeneous Enterprise Databases",
+      "url": "https://arxiv.org/abs/2606.31041"
     },
     {
-      "text": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
-      "url": "https://arxiv.org/abs/2612.26127"
+      "text": "Retrieval, Reward, and Training Protocols: What Matters in Training Search Agents?",
+      "url": "https://arxiv.org/abs/2605.27881"
     },
     {
-      "text": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "url": "https://arxiv.org/abs/2612.26709"
-    },
-    {
-      "text": "Reweighted Flow Matching via Unbalanced Optimal Transport for Label-free Long-tailed Generation",
-      "url": "https://arxiv.org/abs/2509.25713"
+      "text": "Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact",
+      "url": "https://arxiv.org/abs/2612.25707"
     }
   ],
   "rightColumn": [
     {
-      "text": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
-      "url": "https://arxiv.org/abs/2612.25888"
+      "text": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
+      "url": "https://arxiv.org/abs/2612.25428"
     },
     {
-      "text": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
-      "url": "https://arxiv.org/abs/2612.25928"
+      "text": "SP-LoRA: Functional Subspace Decomposition for Stable-Plastic LoRA-based Continual Learning",
+      "url": "https://arxiv.org/abs/2612.26269"
     },
     {
-      "text": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
-      "url": "https://arxiv.org/abs/2612.26010"
+      "text": "Optimizing RAG Performance through Regime-Dependent Causal Modeling",
+      "url": "https://arxiv.org/abs/2612.26285"
     },
     {
-      "text": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
-      "url": "https://arxiv.org/abs/2612.25446"
+      "text": "Spatial Risk Patterns of PTW Collisions under Cognitive Stress: Implications for Safety Management",
+      "url": "https://arxiv.org/abs/2612.26288"
     },
     {
-      "text": "Alignment Modulo Prompt Baselines: Learning Best-of-$k$ Selection from One Reward Bit",
-      "url": "https://arxiv.org/abs/2612.26595"
+      "text": "FHRFounder: A Fetal Heart Rate Foundation Model across Sensing Modalities",
+      "url": "https://arxiv.org/abs/2612.26290"
     },
     {
-      "text": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
-      "url": "https://arxiv.org/abs/2612.26032"
+      "text": "Mapping the Limits of Sensor-Based Human Activity Recognition",
+      "url": "https://arxiv.org/abs/2612.26295"
     },
     {
       "text": "Superposition and Adversarial Robustness Under Controlled Scale",
       "url": "https://arxiv.org/abs/2612.00222"
     },
     {
-      "text": "Information Loss and Prediction Regret under Partial Observation: Universality and Sharp Extremal Laws",
-      "url": "https://arxiv.org/abs/2611.39598"
+      "text": "Search-and-Learn Faster by Rerooting Levin Tree Search",
+      "url": "https://arxiv.org/abs/2612.27053"
     }
   ],
-  "lastUpdated": "2026-12-17T09:36:10Z"
+  "lastUpdated": "2026-12-17T12:36:20Z"
 }
