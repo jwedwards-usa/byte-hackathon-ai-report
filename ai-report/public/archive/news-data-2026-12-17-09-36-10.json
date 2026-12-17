@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Advantage Hacking: Group-Relative RL May Reinforce Sabotage and Spite",
+    "url": "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage"
+  },
+  "topStories": [
+    {
+      "text": "Follow-up: ex-OpenAI and Anthropic staff say safety rules were bent",
+      "url": "https://dailyai.com/2026/12/openai-anthropic-former-researchers-sworn-statements-safety/"
+    },
+    {
+      "text": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "https://arxiv.org/abs/2612.27198"
+    },
+    {
+      "text": "AI Safety Research Futarchy: A Brief Follow-Up",
+      "url": "https://www.lesswrong.com/posts/R2mWrAjrAgiQGDndy/ai-safety-research-futarchy-a-brief-follow-up"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    },
+    {
+      "text": "Embodiment doesn’t mediate emotion in Qwen3-14B",
+      "url": "https://www.lesswrong.com/posts/fionXKnknxbEqLGqA/embodiment-doesn-t-mediate-emotion-in-qwen3-14b"
+    },
+    {
+      "text": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
+      "url": "https://arxiv.org/abs/2612.25630"
+    },
+    {
+      "text": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
+      "url": "https://arxiv.org/abs/2612.25547"
+    },
+    {
+      "text": "Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers",
+      "url": "https://arxiv.org/abs/2612.25899"
+    },
+    {
+      "text": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.12436"
+    },
+    {
+      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
+        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "AI helps a historian find a lost 1593 lawsuit against Shakespeare",
+      "url": "https://dailyai.com/2026/12/claude-fable-shakespeare-1593-lawsuit-burbage/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability",
+      "url": "https://arxiv.org/abs/2612.26537"
+    },
+    {
+      "text": "MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI",
+      "url": "https://arxiv.org/abs/2605.08678"
+    },
+    {
+      "text": "Online Fair Division with Unreliable Predictions",
+      "url": "https://arxiv.org/abs/2612.26547"
+    },
+    {
+      "text": "Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning",
+      "url": "https://arxiv.org/abs/2612.26987"
+    },
+    {
+      "text": "Modality-Depth Routing for Visual Reasoning in VLM Post-Training",
+      "url": "https://arxiv.org/abs/2612.26203"
+    },
+    {
+      "text": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.26127"
+    },
+    {
+      "text": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "url": "https://arxiv.org/abs/2612.26709"
+    },
+    {
+      "text": "Reweighted Flow Matching via Unbalanced Optimal Transport for Label-free Long-tailed Generation",
+      "url": "https://arxiv.org/abs/2509.25713"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+      "url": "https://arxiv.org/abs/2612.25888"
+    },
+    {
+      "text": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+      "url": "https://arxiv.org/abs/2612.25928"
+    },
+    {
+      "text": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+      "url": "https://arxiv.org/abs/2612.26010"
+    },
+    {
+      "text": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
+      "url": "https://arxiv.org/abs/2612.25446"
+    },
+    {
+      "text": "Alignment Modulo Prompt Baselines: Learning Best-of-$k$ Selection from One Reward Bit",
+      "url": "https://arxiv.org/abs/2612.26595"
+    },
+    {
+      "text": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+      "url": "https://arxiv.org/abs/2612.26032"
+    },
+    {
+      "text": "Superposition and Adversarial Robustness Under Controlled Scale",
+      "url": "https://arxiv.org/abs/2612.00222"
+    },
+    {
+      "text": "Information Loss and Prediction Regret under Partial Observation: Universality and Sharp Extremal Laws",
+      "url": "https://arxiv.org/abs/2611.39598"
+    }
+  ],
+  "lastUpdated": "2026-12-17T09:36:10Z"
+}
