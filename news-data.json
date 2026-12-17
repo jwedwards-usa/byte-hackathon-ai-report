@@ -1,18 +1,12 @@
 {
   "mainHeadline": {
-    "text": "MY STATEMENT FOR RHODE ISLAND V. OPENAI",
-    "url": "https://www.lesswrong.com/posts/BMpoqyJzzE2vbiBxr/my-statement-for-rhode-island-v-openai"
+    "text": "Advantage Hacking: Group-Relative RL May Reinforce Sabotage and Spite",
+    "url": "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage"
   },
   "topStories": [
     {
-      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
-      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
-        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
-        "width": 600,
-        "height": 400
-      }
+      "text": "Follow-up: ex-OpenAI and Anthropic staff say safety rules were bent",
+      "url": "https://dailyai.com/2026/12/openai-anthropic-former-researchers-sworn-statements-safety/"
     },
     {
       "text": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
@@ -29,101 +23,107 @@
       "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
     },
     {
-      "text": "how it feels to be alive in the singularity",
-      "url": "https://www.lesswrong.com/posts/c9qEH3SRHdhjaJSno/how-it-feels-to-be-alive-in-the-singularity"
-    },
-    {
-      "text": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
-      "url": "https://arxiv.org/abs/2612.25547"
-    },
-    {
-      "text": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.12436"
-    },
-    {
-      "text": "Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers",
-      "url": "https://arxiv.org/abs/2612.25899"
+      "text": "Embodiment doesn’t mediate emotion in Qwen3-14B",
+      "url": "https://www.lesswrong.com/posts/fionXKnknxbEqLGqA/embodiment-doesn-t-mediate-emotion-in-qwen3-14b"
     },
     {
       "text": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
       "url": "https://arxiv.org/abs/2612.25630"
     },
     {
-      "text": "Fundamentals of Topological Deep Learning: Domains, Operators, and Architectures",
-      "url": "https://arxiv.org/abs/2612.26624"
+      "text": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
+      "url": "https://arxiv.org/abs/2612.25547"
     },
     {
-      "text": "Generative Artificial Intelligence",
-      "url": "https://arxiv.org/abs/2612.26960"
+      "text": "Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers",
+      "url": "https://arxiv.org/abs/2612.25899"
+    },
+    {
+      "text": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.12436"
+    },
+    {
+      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
+        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "AI helps a historian find a lost 1593 lawsuit against Shakespeare",
+      "url": "https://dailyai.com/2026/12/claude-fable-shakespeare-1593-lawsuit-burbage/"
     }
   ],
   "centerColumn": [
     {
-      "text": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
-      "url": "https://arxiv.org/abs/2612.27016"
-    },
-    {
-      "text": "Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery",
-      "url": "https://arxiv.org/abs/2606.02011"
-    },
-    {
-      "text": "Sufficient Explanations in Databases and their Connections to Database Repairs",
-      "url": "https://arxiv.org/abs/2511.15623"
-    },
-    {
-      "text": "Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models",
-      "url": "https://arxiv.org/abs/2612.26721"
-    },
-    {
-      "text": "Mutual Information Constrained Chernoff Bottleneck",
-      "url": "https://arxiv.org/abs/2609.37994"
-    },
-    {
-      "text": "Washout-free synchronization, parameter estimation and uncertainty quantification of echo state networks",
-      "url": "https://arxiv.org/abs/2611.20112"
-    },
-    {
-      "text": "CORTEX: Role and Context Aware Explanations for AI-Driven Security Operations Centers",
-      "url": "https://arxiv.org/abs/2503.02065"
-    },
-    {
       "text": "Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability",
       "url": "https://arxiv.org/abs/2612.26537"
+    },
+    {
+      "text": "MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI",
+      "url": "https://arxiv.org/abs/2605.08678"
+    },
+    {
+      "text": "Online Fair Division with Unreliable Predictions",
+      "url": "https://arxiv.org/abs/2612.26547"
+    },
+    {
+      "text": "Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning",
+      "url": "https://arxiv.org/abs/2612.26987"
+    },
+    {
+      "text": "Modality-Depth Routing for Visual Reasoning in VLM Post-Training",
+      "url": "https://arxiv.org/abs/2612.26203"
+    },
+    {
+      "text": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.26127"
+    },
+    {
+      "text": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "url": "https://arxiv.org/abs/2612.26709"
+    },
+    {
+      "text": "Reweighted Flow Matching via Unbalanced Optimal Transport for Label-free Long-tailed Generation",
+      "url": "https://arxiv.org/abs/2509.25713"
     }
   ],
   "rightColumn": [
     {
-      "text": "Gauge Freedom as a Numerical Design Variable",
-      "url": "https://arxiv.org/abs/2612.26990"
+      "text": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+      "url": "https://arxiv.org/abs/2612.25888"
     },
     {
-      "text": "Approximation Regret for Combinatorial Bandits via Feasible Linearizations",
-      "url": "https://arxiv.org/abs/2612.26992"
+      "text": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+      "url": "https://arxiv.org/abs/2612.25928"
     },
     {
-      "text": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.26994"
+      "text": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+      "url": "https://arxiv.org/abs/2612.26010"
     },
     {
-      "text": "Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries",
-      "url": "https://arxiv.org/abs/2612.26997"
+      "text": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
+      "url": "https://arxiv.org/abs/2612.25446"
     },
     {
-      "text": "Real-World Deployment and Evaluation of Roadside Infrastructure-Enabled C-V2X Hazard Warning and Speed Advisory System on Rural Roadways: A Case Study",
-      "url": "https://arxiv.org/abs/2612.25487"
+      "text": "Alignment Modulo Prompt Baselines: Learning Best-of-$k$ Selection from One Reward Bit",
+      "url": "https://arxiv.org/abs/2612.26595"
     },
     {
-      "text": "A Generative Framework for Angles-only Cislunar Orbit Determination",
-      "url": "https://arxiv.org/abs/2612.27035"
+      "text": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+      "url": "https://arxiv.org/abs/2612.26032"
     },
     {
-      "text": "Saturn: the frontier time-series foundation model for physical systems",
-      "url": "https://arxiv.org/abs/2612.23735"
+      "text": "Superposition and Adversarial Robustness Under Controlled Scale",
+      "url": "https://arxiv.org/abs/2612.00222"
     },
     {
-      "text": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.22921"
+      "text": "Information Loss and Prediction Regret under Partial Observation: Universality and Sharp Extremal Laws",
+      "url": "https://arxiv.org/abs/2611.39598"
     }
   ],
-  "lastUpdated": "2026-12-17T06:32:41Z"
+  "lastUpdated": "2026-12-17T09:36:10Z"
 }
