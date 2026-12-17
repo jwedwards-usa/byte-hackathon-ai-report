@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "AI #199: Lighting a Fire",
+    "url": "https://www.lesswrong.com/posts/3eXoQDGrpjY8xfkZi/ai-199-lighting-a-fire"
+  },
+  "topStories": [
+    {
+      "text": "Does Constitutional Character\nTraining Generalize Across Personas?",
+      "url": "https://www.lesswrong.com/posts/NnrzzYEgdRDtzbB4k/does-constitutional-character-training-generalize-across"
+    },
+    {
+      "text": "Advantage Hacking: Group-Relative RL May Reinforce Sabotage and Spite",
+      "url": "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage"
+    },
+    {
+      "text": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    },
+    {
+      "text": "Follow-up: ex-OpenAI and Anthropic staff say safety rules were bent",
+      "url": "https://dailyai.com/2026/12/openai-anthropic-former-researchers-sworn-statements-safety/"
+    },
+    {
+      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
+        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Why Untrained Neural Networks Favor One Class Even on Balanced Data",
+      "url": "https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/"
+    },
+    {
+      "text": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "https://arxiv.org/abs/2612.27198"
+    },
+    {
+      "text": "AI Safety Research Futarchy: A Brief Follow-Up",
+      "url": "https://www.lesswrong.com/posts/R2mWrAjrAgiQGDndy/ai-safety-research-futarchy-a-brief-follow-up"
+    },
+    {
+      "text": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Think harder, not hotter? Temperature and reasoning effort in LLM unit test generation",
+      "url": "https://arxiv.org/abs/2612.25263"
+    },
+    {
+      "text": "AI-Powered Prevention and Early Intervention for Stress, Depression, and Anxiety: A Randomized Clinical Trial",
+      "url": "https://arxiv.org/abs/2612.25254"
+    },
+    {
+      "text": "Generative pretraining and measurement calibration for recovery of electroencephalographic contrasts",
+      "url": "https://arxiv.org/abs/2612.25230"
+    },
+    {
+      "text": "Towards Model-Ready AI for Apple Shelf-Life Estimation: A Fruit-Proximal Sensing Framework",
+      "url": "https://arxiv.org/abs/2612.25199"
+    },
+    {
+      "text": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "url": "https://arxiv.org/abs/2612.27211"
+    },
+    {
+      "text": "How Synthetic Sounds Steer Chain-of-Thought in Large Audio-Language Models",
+      "url": "https://arxiv.org/abs/2612.25904"
+    },
+    {
+      "text": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.27067"
+    },
+    {
+      "text": "Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning",
+      "url": "https://arxiv.org/abs/2612.26987"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Self-Improvements in Modern Agentic Systems: A Survey",
+      "url": "https://arxiv.org/abs/2607.13104"
+    },
+    {
+      "text": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+      "url": "https://arxiv.org/abs/2612.27035"
+    },
+    {
+      "text": "Before Explicit Patch-Level Correspondence: A Controlled Audit of Aggregation in Cross-View Assembly-State Matching",
+      "url": "https://arxiv.org/abs/2612.26035"
+    },
+    {
+      "text": "EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation",
+      "url": "https://arxiv.org/abs/2612.26038"
+    },
+    {
+      "text": "Optimal Boolean Rule Sets via Cover-Based Branch-and-Price",
+      "url": "https://arxiv.org/abs/2612.26409"
+    },
+    {
+      "text": "Shared Representation Learning for Contrastive and Ranking Objectives: Population Targets and Minimax-Optimal Transfer",
+      "url": "https://arxiv.org/abs/2612.25860"
+    },
+    {
+      "text": "Exploring Natural Language Interfaces for Storage Systems",
+      "url": "https://arxiv.org/abs/2612.27088"
+    },
+    {
+      "text": "Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting",
+      "url": "https://arxiv.org/abs/2612.25262"
+    }
+  ],
+  "lastUpdated": "2026-12-17T15:33:33Z"
+}
