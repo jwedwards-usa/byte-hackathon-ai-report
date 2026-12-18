@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "AI safety needs structured evidence",
+    "url": "https://www.lesswrong.com/posts/xEWSmAuvvmKhAnp8d/ai-safety-needs-structured-evidence"
+  },
+  "topStories": [
+    {
+      "text": "Where you can help with AI safety communications work",
+      "url": "https://www.lesswrong.com/posts/KQwPdWPQkDdWEnQom/where-you-can-help-with-ai-safety-communications-work"
+    },
+    {
+      "text": "Interventions to reduce reward hacking: promises help, deals don't",
+      "url": "https://www.lesswrong.com/posts/2daA3CmjfSEqKBuyJ/interventions-to-reduce-reward-hacking-promises-help-deals"
+    },
+    {
+      "text": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+      "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2wg9cWb1bCZAvYocPbAUg1/0d72f2f08d9db34fcabd6db6d0760b82/Gemini_Generated_Image_87e9b6b8cedd2377.jpeg?w=1200\u0026q=80",
+        "alt": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Follow-up: ex-OpenAI and Anthropic staff say safety rules were bent",
+      "url": "https://dailyai.com/2026/12/openai-anthropic-former-researchers-sworn-statements-safety/"
+    },
+    {
+      "text": "SecularSolstice.com 2.0",
+      "url": "https://www.lesswrong.com/posts/eveLJiMMoBLNBnzx5/secularsolstice-com-2-0"
+    },
+    {
+      "text": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "https://arxiv.org/abs/2612.27198"
+    },
+    {
+      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
+        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Cryptographic defenses against covert AI communication",
+      "url": "https://www.lesswrong.com/posts/KDfkKu6u6PCpgSGap/cryptographic-defenses-against-covert-ai-communication-1"
+    },
+    {
+      "text": "Can One Hidden State Make a Reasoning Model Safer? Putting Plato’s Key to the Test",
+      "url": "https://www.lesswrong.com/posts/xvHHwMxDmXDFxFQab/can-one-hidden-state-make-a-reasoning-model-safer-putting-1"
+    },
+    {
+      "text": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Reweighted Flow Matching via Unbalanced Optimal Transport for Label-free Long-tailed Generation",
+      "url": "https://arxiv.org/abs/2509.25713"
+    },
+    {
+      "text": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
+      "url": "https://arxiv.org/abs/2612.25854"
+    },
+    {
+      "text": "ECG-CAST: Pretraining an ECG Foundation Model on Machine-Generated Interpretations",
+      "url": "https://arxiv.org/abs/2612.25692"
+    },
+    {
+      "text": "HyperEyes: Dual-Grained Efficiency-Aware Reinforcement Learning for Parallel Multimodal Search Agents",
+      "url": "https://arxiv.org/abs/2605.07177"
+    },
+    {
+      "text": "MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI",
+      "url": "https://arxiv.org/abs/2605.08678"
+    },
+    {
+      "text": "Interpretable Models for Reinforcement Learning in Constrained Control",
+      "url": "https://arxiv.org/abs/2612.25553"
+    },
+    {
+      "text": "SNAP-BBDM: Surface-Guided Native-Resolution Anchored Patching for Brownian Bridge OCT-to-OCTA Translation",
+      "url": "https://arxiv.org/abs/2612.25921"
+    },
+    {
+      "text": "Interpretable but Fragile? Robustness of Concept Bottlenecks under Geometric-Semantic Perturbations",
+      "url": "https://arxiv.org/abs/2609.38625"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "When Does Surrounding Traffic Help Vehicle Re-Identification?",
+      "url": "https://arxiv.org/abs/2612.25573"
+    },
+    {
+      "text": "Design of Hybrid Wind Turbine with Embedded Mechanical Storage providing Dispatch Capability",
+      "url": "https://arxiv.org/abs/2612.25236"
+    },
+    {
+      "text": "RAAP: A Resource-Aware Adaptive Prediction System for Event-Structured Dynamic Interactions -- Evidence from Battle-Royale Fight Prediction",
+      "url": "https://arxiv.org/abs/2612.25746"
+    },
+    {
+      "text": "Saturn: the frontier time-series foundation model for physical systems",
+      "url": "https://arxiv.org/abs/2612.23735"
+    },
+    {
+      "text": "Stable Sample Compression and Recursive Teaching at Finite Littlestone Dimension",
+      "url": "https://arxiv.org/abs/2612.25536"
+    },
+    {
+      "text": "Draft the Gap: Faster Diffusion Sampling by Predicting the Response to Noise",
+      "url": "https://arxiv.org/abs/2612.26392"
+    },
+    {
+      "text": "Information at the Boundary of Stochastic \\texorpdfstring{$\\alpha$}{alpha}-Cascades",
+      "url": "https://arxiv.org/abs/2612.26413"
+    },
+    {
+      "text": "Mean-teacher-guided iterative data refinement for self-supervised distributed acoustic sensing data denoising",
+      "url": "https://arxiv.org/abs/2612.26420"
+    }
+  ],
+  "lastUpdated": "2026-12-18T03:40:04Z"
+}
