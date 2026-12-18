@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
+    "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+  },
+  "topStories": [
+    {
+      "text": "Open-sourcing replications of 12 system card alignment evaluations",
+      "url": "https://www.lesswrong.com/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
+    },
+    {
+      "text": "How I find the user-frame in AI safety comms projects",
+      "url": "https://www.lesswrong.com/posts/JcnJSjDc8cBb2FzTX/how-i-find-the-user-frame-in-ai-safety-comms-projects"
+    },
+    {
+      "text": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+      "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2wg9cWb1bCZAvYocPbAUg1/0d72f2f08d9db34fcabd6db6d0760b82/Gemini_Generated_Image_87e9b6b8cedd2377.jpeg?w=1200\u0026q=80",
+        "alt": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+      "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/"
+    },
+    {
+      "text": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+      "url": "https://arxiv.org/abs/2612.29121"
+    },
+    {
+      "text": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "url": "https://arxiv.org/abs/2612.29327"
+    },
+    {
+      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
+        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Using probability distributions over AI futures to make life decisions",
+      "url": "https://www.lesswrong.com/posts/9RtQR987LCryGh3t2/using-probability-distributions-over-ai-futures-to-make-life"
+    },
+    {
+      "text": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+    },
+    {
+      "text": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+      "url": "https://arxiv.org/abs/2612.28911"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Training-Free Knowledge Transfer Across Model Scales through Activation-Guided Pruning",
+      "url": "https://arxiv.org/abs/2608.13596"
+    },
+    {
+      "text": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+      "url": "https://arxiv.org/abs/2612.28726"
+    },
+    {
+      "text": "One QK Channel, Many Sources: Tracing Low-Precision Attention Collapse",
+      "url": "https://arxiv.org/abs/2608.02091"
+    },
+    {
+      "text": "WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors",
+      "url": "https://arxiv.org/abs/2612.29162"
+    },
+    {
+      "text": "Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset",
+      "url": "https://arxiv.org/abs/2612.12073"
+    },
+    {
+      "text": "Toward Wireless Foundation Models: Architecture, Training Pipeline, and Case Study",
+      "url": "https://arxiv.org/abs/2612.27269"
+    },
+    {
+      "text": "Kolmogorov Arnold networks (KAN) for aerodynamic prediction: a comparison with MLPs and GNNs",
+      "url": "https://arxiv.org/abs/2606.27126"
+    },
+    {
+      "text": "Benchmarking Embodied Fluid Intelligence",
+      "url": "https://arxiv.org/abs/2612.29393"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting",
+      "url": "https://arxiv.org/abs/2612.28822"
+    },
+    {
+      "text": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents",
+      "url": "https://arxiv.org/abs/2612.28833"
+    },
+    {
+      "text": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://arxiv.org/abs/2612.28863"
+    },
+    {
+      "text": "Representation Regularization and Human Alignment in Embedding-Based Text Evaluation",
+      "url": "https://arxiv.org/abs/2612.27932"
+    },
+    {
+      "text": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
+      "url": "https://arxiv.org/abs/2612.28878"
+    },
+    {
+      "text": "How Multilayer Perceptrons Lose Plasticity: Confident Predictions, Carried-Over Sinking, and Vanishing Derivatives",
+      "url": "https://arxiv.org/abs/2611.40882"
+    },
+    {
+      "text": "Improved Regret in Adversarial MDPs via Model-Free Self-Normalized Policy Optimization",
+      "url": "https://arxiv.org/abs/2611.36067"
+    },
+    {
+      "text": "Can image generation help visual reasoning? An empirical study",
+      "url": "https://arxiv.org/abs/2611.34935"
+    }
+  ],
+  "lastUpdated": "2026-12-18T12:29:51Z"
+}
