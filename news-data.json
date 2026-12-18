@@ -1,16 +1,16 @@
 {
   "mainHeadline": {
-    "text": "RSI-too-soon \u0026 more web estimation problems with AI trials",
-    "url": "https://www.lesswrong.com/posts/zrhjpdzSqBHxxREdf/rsi-too-soon-and-more-web-estimation-problems-with-ai-trials"
+    "text": "Why I like input controls for pacing AI development",
+    "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
   },
   "topStories": [
     {
-      "text": "Why I like input controls for pacing AI development",
-      "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
+      "text": "RSI-too-soon \u0026 more web estimation problems with AI trials",
+      "url": "https://www.lesswrong.com/posts/zrhjpdzSqBHxxREdf/rsi-too-soon-and-more-web-estimation-problems-with-ai-trials"
     },
     {
-      "text": "AI #199: Lighting a Fire",
-      "url": "https://www.lesswrong.com/posts/3eXoQDGrpjY8xfkZi/ai-199-lighting-a-fire"
+      "text": "AI safety needs structured evidence",
+      "url": "https://www.lesswrong.com/posts/xEWSmAuvvmKhAnp8d/ai-safety-needs-structured-evidence"
     },
     {
       "text": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
@@ -29,24 +29,28 @@
       }
     },
     {
+      "text": "Where you can help with AI safety communications work",
+      "url": "https://www.lesswrong.com/posts/KQwPdWPQkDdWEnQom/where-you-can-help-with-ai-safety-communications-work"
+    },
+    {
       "text": "Current Research Threads in Agent Foundations at Resolution",
       "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
     },
     {
-      "text": "To adapt an AI model to a small device, keep its training notes concise",
-      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
-    },
-    {
-      "text": "Sunlight Fund, 4 weeks in",
-      "url": "https://www.lesswrong.com/posts/xPerFCDkQskDgcoCs/sunlight-fund-4-weeks-in"
-    },
-    {
-      "text": "Anthropic offers $100m to test hundreds of Claude’s biology ideas",
-      "url": "https://dailyai.com/2026/12/anthropic-claude-conjectures-biology-100m-grants/"
+      "text": "Interventions to reduce reward hacking: promises help, deals don't",
+      "url": "https://www.lesswrong.com/posts/2daA3CmjfSEqKBuyJ/interventions-to-reduce-reward-hacking-promises-help-deals"
     },
     {
       "text": "Follow-up: ex-OpenAI and Anthropic staff say safety rules were bent",
       "url": "https://dailyai.com/2026/12/openai-anthropic-former-researchers-sworn-statements-safety/"
+    },
+    {
+      "text": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+    },
+    {
+      "text": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "https://arxiv.org/abs/2612.27198"
     },
     {
       "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
@@ -57,79 +61,75 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report"
     }
   ],
   "centerColumn": [
+    {
+      "text": "Retrieval, Reward, and Training Protocols: What Matters in Training Search Agents?",
+      "url": "https://arxiv.org/abs/2605.27881"
+    },
+    {
+      "text": "Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private",
+      "url": "https://arxiv.org/abs/2612.26614"
+    },
+    {
+      "text": "The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI",
+      "url": "https://arxiv.org/abs/2612.26007"
+    },
+    {
+      "text": "Correctable Means Corruptible: How the Reasoning Chain Moves the Actions of Vision-Language-Action Policies",
+      "url": "https://arxiv.org/abs/2607.17786"
+    },
+    {
+      "text": "Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests",
+      "url": "https://arxiv.org/abs/2612.25697"
+    },
+    {
+      "text": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
+      "url": "https://arxiv.org/abs/2612.25438"
+    },
     {
       "text": "DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design",
       "url": "https://arxiv.org/abs/2612.25718"
     },
     {
-      "text": "Induced Correlation Mixture-of-Experts in Federated Fusion",
-      "url": "https://arxiv.org/abs/2612.25509"
-    },
-    {
-      "text": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
-      "url": "https://arxiv.org/abs/2612.25745"
-    },
-    {
-      "text": "Libra: Unleashing GPU Heterogeneity for High-Performance Sparse Matrix Multiplication",
-      "url": "https://arxiv.org/abs/2506.22714"
-    },
-    {
-      "text": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
-      "url": "https://arxiv.org/abs/2612.27016"
-    },
-    {
-      "text": "The Agreement Trap in Human-AI Decision-Making",
-      "url": "https://arxiv.org/abs/2612.17588"
-    },
-    {
-      "text": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-      "url": "https://arxiv.org/abs/2612.25399"
-    },
-    {
-      "text": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
-      "url": "https://arxiv.org/abs/2612.19411"
+      "text": "Problem2Graph: A Dataset Pairing Problem Descriptions Grounded in Real-World Scenarios with Graph Formulations",
+      "url": "https://arxiv.org/abs/2612.26508"
     }
   ],
   "rightColumn": [
     {
-      "text": "Alignment Modulo Prompt Baselines: Learning Best-of-$k$ Selection from One Reward Bit",
-      "url": "https://arxiv.org/abs/2612.26595"
+      "text": "LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction",
+      "url": "https://arxiv.org/abs/2612.16541"
     },
     {
-      "text": "OVERTONE: Decoupling Block-Diffusion Proposals from Evolving Autoregressive Backbones",
-      "url": "https://arxiv.org/abs/2612.25785"
+      "text": "K-Morph = K-POS + K-Surf: Korean morphological analysis and generation",
+      "url": "https://arxiv.org/abs/2612.25711"
     },
     {
-      "text": "Numeral Base Determines the Fourier Features of Language Models",
-      "url": "https://arxiv.org/abs/2612.25743"
+      "text": "Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search",
+      "url": "https://arxiv.org/abs/2612.12968"
     },
     {
-      "text": "Learned Rotations for Low-Bandwidth Pipeline-Parallel GRPO",
-      "url": "https://arxiv.org/abs/2612.25732"
+      "text": "Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.10746"
     },
     {
-      "text": "AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?",
-      "url": "https://arxiv.org/abs/2612.25206"
+      "text": "Superposition and Adversarial Robustness Under Controlled Scale",
+      "url": "https://arxiv.org/abs/2612.00222"
     },
     {
-      "text": "Severe Sepsis Mortality Prediction with Relevance Vector Machines",
-      "url": "https://arxiv.org/abs/2612.26640"
+      "text": "CANDID: Candidate-Driven Intervention for Disciplined Execution in Local Computer-Use Agents",
+      "url": "https://arxiv.org/abs/2611.24977"
     },
     {
-      "text": "Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series",
-      "url": "https://arxiv.org/abs/2612.26644"
+      "text": "Draft the Gap: Faster Diffusion Sampling by Predicting the Response to Noise",
+      "url": "https://arxiv.org/abs/2612.26392"
     },
     {
-      "text": "In search of a definition of importance: Do attributions capture it?",
-      "url": "https://arxiv.org/abs/2612.25620"
+      "text": "Information at the Boundary of Stochastic \\texorpdfstring{$\\alpha$}{alpha}-Cascades",
+      "url": "https://arxiv.org/abs/2612.26413"
     }
   ],
-  "lastUpdated": "2026-12-17T21:25:20Z"
+  "lastUpdated": "2026-12-18T00:44:48Z"
 }

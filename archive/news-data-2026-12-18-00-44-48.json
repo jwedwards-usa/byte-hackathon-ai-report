@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "Why I like input controls for pacing AI development",
+    "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
+  },
+  "topStories": [
+    {
+      "text": "RSI-too-soon \u0026 more web estimation problems with AI trials",
+      "url": "https://www.lesswrong.com/posts/zrhjpdzSqBHxxREdf/rsi-too-soon-and-more-web-estimation-problems-with-ai-trials"
+    },
+    {
+      "text": "AI safety needs structured evidence",
+      "url": "https://www.lesswrong.com/posts/xEWSmAuvvmKhAnp8d/ai-safety-needs-structured-evidence"
+    },
+    {
+      "text": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
+      "url": "https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+      "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2wg9cWb1bCZAvYocPbAUg1/0d72f2f08d9db34fcabd6db6d0760b82/Gemini_Generated_Image_87e9b6b8cedd2377.jpeg?w=1200\u0026q=80",
+        "alt": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Where you can help with AI safety communications work",
+      "url": "https://www.lesswrong.com/posts/KQwPdWPQkDdWEnQom/where-you-can-help-with-ai-safety-communications-work"
+    },
+    {
+      "text": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution"
+    },
+    {
+      "text": "Interventions to reduce reward hacking: promises help, deals don't",
+      "url": "https://www.lesswrong.com/posts/2daA3CmjfSEqKBuyJ/interventions-to-reduce-reward-hacking-promises-help-deals"
+    },
+    {
+      "text": "Follow-up: ex-OpenAI and Anthropic staff say safety rules were bent",
+      "url": "https://dailyai.com/2026/12/openai-anthropic-former-researchers-sworn-statements-safety/"
+    },
+    {
+      "text": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+    },
+    {
+      "text": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "https://arxiv.org/abs/2612.27198"
+    },
+    {
+      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
+        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Retrieval, Reward, and Training Protocols: What Matters in Training Search Agents?",
+      "url": "https://arxiv.org/abs/2605.27881"
+    },
+    {
+      "text": "Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private",
+      "url": "https://arxiv.org/abs/2612.26614"
+    },
+    {
+      "text": "The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI",
+      "url": "https://arxiv.org/abs/2612.26007"
+    },
+    {
+      "text": "Correctable Means Corruptible: How the Reasoning Chain Moves the Actions of Vision-Language-Action Policies",
+      "url": "https://arxiv.org/abs/2607.17786"
+    },
+    {
+      "text": "Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests",
+      "url": "https://arxiv.org/abs/2612.25697"
+    },
+    {
+      "text": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
+      "url": "https://arxiv.org/abs/2612.25438"
+    },
+    {
+      "text": "DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design",
+      "url": "https://arxiv.org/abs/2612.25718"
+    },
+    {
+      "text": "Problem2Graph: A Dataset Pairing Problem Descriptions Grounded in Real-World Scenarios with Graph Formulations",
+      "url": "https://arxiv.org/abs/2612.26508"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction",
+      "url": "https://arxiv.org/abs/2612.16541"
+    },
+    {
+      "text": "K-Morph = K-POS + K-Surf: Korean morphological analysis and generation",
+      "url": "https://arxiv.org/abs/2612.25711"
+    },
+    {
+      "text": "Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search",
+      "url": "https://arxiv.org/abs/2612.12968"
+    },
+    {
+      "text": "Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.10746"
+    },
+    {
+      "text": "Superposition and Adversarial Robustness Under Controlled Scale",
+      "url": "https://arxiv.org/abs/2612.00222"
+    },
+    {
+      "text": "CANDID: Candidate-Driven Intervention for Disciplined Execution in Local Computer-Use Agents",
+      "url": "https://arxiv.org/abs/2611.24977"
+    },
+    {
+      "text": "Draft the Gap: Faster Diffusion Sampling by Predicting the Response to Noise",
+      "url": "https://arxiv.org/abs/2612.26392"
+    },
+    {
+      "text": "Information at the Boundary of Stochastic \\texorpdfstring{$\\alpha$}{alpha}-Cascades",
+      "url": "https://arxiv.org/abs/2612.26413"
+    }
+  ],
+  "lastUpdated": "2026-12-18T00:44:48Z"
+}
