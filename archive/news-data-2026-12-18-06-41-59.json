@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+    "url": "https://arxiv.org/abs/2612.29121"
+  },
+  "topStories": [
+    {
+      "text": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "url": "https://arxiv.org/abs/2612.29327"
+    },
+    {
+      "text": "Do Wide Neural Networks Prefer the Same Training Data?",
+      "url": "https://arxiv.org/abs/2612.28017"
+    },
+    {
+      "text": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+      "url": "https://arxiv.org/abs/2612.28911"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "GEOPHYS: The Geometry of Physical Plausibility",
+      "url": "https://arxiv.org/abs/2606.20707"
+    },
+    {
+      "text": "AI in Cyberpsychology: A systematic literature review of Cybersecurity enhancement by using AI for analyzing psychology of Victims, Attackers, and Defenders",
+      "url": "https://arxiv.org/abs/2607.13123"
+    },
+    {
+      "text": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+      "url": "https://arxiv.org/abs/2612.27996"
+    },
+    {
+      "text": "Do LLMs Need a Domain? Learning Action Models for Generalized Planning",
+      "url": "https://arxiv.org/abs/2612.28069"
+    },
+    {
+      "text": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+      "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2wg9cWb1bCZAvYocPbAUg1/0d72f2f08d9db34fcabd6db6d0760b82/Gemini_Generated_Image_87e9b6b8cedd2377.jpeg?w=1200\u0026q=80",
+        "alt": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Follow-up: ex-OpenAI and Anthropic staff say safety rules were bent",
+      "url": "https://dailyai.com/2026/12/openai-anthropic-former-researchers-sworn-statements-safety/"
+    },
+    {
+      "text": "Measuring AI Text in Training Data Without a Detector: The D\\'ej\\`a Vu Method",
+      "url": "https://arxiv.org/abs/2612.28223"
+    },
+    {
+      "text": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+      "url": "https://arxiv.org/abs/2612.28372"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "From Context-Aware to Conflict-Aware: Generalizing Contrastive Decoding for Knowledge Conflict in LLMs",
+      "url": "https://arxiv.org/abs/2606.10298"
+    },
+    {
+      "text": "Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data",
+      "url": "https://arxiv.org/abs/2612.28904"
+    },
+    {
+      "text": "Learning to Bargain Through an Allocation-Sensitive Value Bridge",
+      "url": "https://arxiv.org/abs/2612.29219"
+    },
+    {
+      "text": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
+      "url": "https://arxiv.org/abs/2612.27316"
+    },
+    {
+      "text": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+      "url": "https://arxiv.org/abs/2612.19103"
+    },
+    {
+      "text": "Reasoning Language Models: A Blueprint",
+      "url": "https://arxiv.org/abs/2501.11223"
+    },
+    {
+      "text": "When Maps Are Incomplete: Evaluating Vision-Language-Guided Navigation Against Nav2",
+      "url": "https://arxiv.org/abs/2612.29172"
+    },
+    {
+      "text": "From Explainability to Operational Verification using Symbolic AI for Deep Reinforcement Learning in Mobile Networks",
+      "url": "https://arxiv.org/abs/2612.27424"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.27657"
+    },
+    {
+      "text": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
+      "url": "https://arxiv.org/abs/2612.28878"
+    },
+    {
+      "text": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "url": "https://arxiv.org/abs/2612.27713"
+    },
+    {
+      "text": "FACET: Feasibility-Automaton Complete Enumeration and Truncation-Free Scoring of Molecular Formulas from MS/MS",
+      "url": "https://arxiv.org/abs/2611.01352"
+    },
+    {
+      "text": "Tree-Aware Posterior Distillation for Long-Horizon Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2610.23181"
+    },
+    {
+      "text": "FlashCart: Fast Cartesian Tensor Products for Equivariant Interatomic Potentials",
+      "url": "https://arxiv.org/abs/2610.06409"
+    },
+    {
+      "text": "Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.28937"
+    },
+    {
+      "text": "Same Reward, Different Skills: When Multimodal RL Learns to Look",
+      "url": "https://arxiv.org/abs/2610.01908"
+    }
+  ],
+  "lastUpdated": "2026-12-18T06:41:59Z"
+}
