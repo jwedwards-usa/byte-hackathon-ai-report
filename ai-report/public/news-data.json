@@ -1,16 +1,38 @@
 {
   "mainHeadline": {
-    "text": "AI safety needs structured evidence",
-    "url": "https://www.lesswrong.com/posts/xEWSmAuvvmKhAnp8d/ai-safety-needs-structured-evidence"
+    "text": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+    "url": "https://arxiv.org/abs/2612.29121"
   },
   "topStories": [
     {
-      "text": "Where you can help with AI safety communications work",
-      "url": "https://www.lesswrong.com/posts/KQwPdWPQkDdWEnQom/where-you-can-help-with-ai-safety-communications-work"
+      "text": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "url": "https://arxiv.org/abs/2612.29327"
     },
     {
-      "text": "Interventions to reduce reward hacking: promises help, deals don't",
-      "url": "https://www.lesswrong.com/posts/2daA3CmjfSEqKBuyJ/interventions-to-reduce-reward-hacking-promises-help-deals"
+      "text": "Do Wide Neural Networks Prefer the Same Training Data?",
+      "url": "https://arxiv.org/abs/2612.28017"
+    },
+    {
+      "text": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+      "url": "https://arxiv.org/abs/2612.28911"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "GEOPHYS: The Geometry of Physical Plausibility",
+      "url": "https://arxiv.org/abs/2606.20707"
+    },
+    {
+      "text": "AI in Cyberpsychology: A systematic literature review of Cybersecurity enhancement by using AI for analyzing psychology of Victims, Attackers, and Defenders",
+      "url": "https://arxiv.org/abs/2607.13123"
+    },
+    {
+      "text": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+      "url": "https://arxiv.org/abs/2612.27996"
+    },
+    {
+      "text": "Do LLMs Need a Domain? Learning Action Models for Generalized Planning",
+      "url": "https://arxiv.org/abs/2612.28069"
     },
     {
       "text": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
@@ -21,115 +43,87 @@
         "width": 600,
         "height": 400
       }
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "Follow-up: ex-OpenAI and Anthropic staff say safety rules were bent",
       "url": "https://dailyai.com/2026/12/openai-anthropic-former-researchers-sworn-statements-safety/"
     },
     {
-      "text": "SecularSolstice.com 2.0",
-      "url": "https://www.lesswrong.com/posts/eveLJiMMoBLNBnzx5/secularsolstice-com-2-0"
+      "text": "Measuring AI Text in Training Data Without a Detector: The D\\'ej\\`a Vu Method",
+      "url": "https://arxiv.org/abs/2612.28223"
     },
     {
-      "text": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
-      "url": "https://arxiv.org/abs/2612.27198"
-    },
-    {
-      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
-      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
-        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
-        "width": 600,
-        "height": 400
-      }
-    },
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
-    },
-    {
-      "text": "Cryptographic defenses against covert AI communication",
-      "url": "https://www.lesswrong.com/posts/KDfkKu6u6PCpgSGap/cryptographic-defenses-against-covert-ai-communication-1"
-    },
-    {
-      "text": "Can One Hidden State Make a Reasoning Model Safer? Putting Plato’s Key to the Test",
-      "url": "https://www.lesswrong.com/posts/xvHHwMxDmXDFxFQab/can-one-hidden-state-make-a-reasoning-model-safer-putting-1"
-    },
-    {
-      "text": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
+      "text": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+      "url": "https://arxiv.org/abs/2612.28372"
     }
   ],
   "centerColumn": [
     {
-      "text": "Reweighted Flow Matching via Unbalanced Optimal Transport for Label-free Long-tailed Generation",
-      "url": "https://arxiv.org/abs/2509.25713"
+      "text": "From Context-Aware to Conflict-Aware: Generalizing Contrastive Decoding for Knowledge Conflict in LLMs",
+      "url": "https://arxiv.org/abs/2606.10298"
     },
     {
-      "text": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
-      "url": "https://arxiv.org/abs/2612.25854"
+      "text": "Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data",
+      "url": "https://arxiv.org/abs/2612.28904"
     },
     {
-      "text": "ECG-CAST: Pretraining an ECG Foundation Model on Machine-Generated Interpretations",
-      "url": "https://arxiv.org/abs/2612.25692"
+      "text": "Learning to Bargain Through an Allocation-Sensitive Value Bridge",
+      "url": "https://arxiv.org/abs/2612.29219"
     },
     {
-      "text": "HyperEyes: Dual-Grained Efficiency-Aware Reinforcement Learning for Parallel Multimodal Search Agents",
-      "url": "https://arxiv.org/abs/2605.07177"
+      "text": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
+      "url": "https://arxiv.org/abs/2612.27316"
     },
     {
-      "text": "MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI",
-      "url": "https://arxiv.org/abs/2605.08678"
+      "text": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+      "url": "https://arxiv.org/abs/2612.19103"
     },
     {
-      "text": "Interpretable Models for Reinforcement Learning in Constrained Control",
-      "url": "https://arxiv.org/abs/2612.25553"
+      "text": "Reasoning Language Models: A Blueprint",
+      "url": "https://arxiv.org/abs/2501.11223"
     },
     {
-      "text": "SNAP-BBDM: Surface-Guided Native-Resolution Anchored Patching for Brownian Bridge OCT-to-OCTA Translation",
-      "url": "https://arxiv.org/abs/2612.25921"
+      "text": "When Maps Are Incomplete: Evaluating Vision-Language-Guided Navigation Against Nav2",
+      "url": "https://arxiv.org/abs/2612.29172"
     },
     {
-      "text": "Interpretable but Fragile? Robustness of Concept Bottlenecks under Geometric-Semantic Perturbations",
-      "url": "https://arxiv.org/abs/2609.38625"
+      "text": "From Explainability to Operational Verification using Symbolic AI for Deep Reinforcement Learning in Mobile Networks",
+      "url": "https://arxiv.org/abs/2612.27424"
     }
   ],
   "rightColumn": [
     {
-      "text": "When Does Surrounding Traffic Help Vehicle Re-Identification?",
-      "url": "https://arxiv.org/abs/2612.25573"
+      "text": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.27657"
     },
     {
-      "text": "Design of Hybrid Wind Turbine with Embedded Mechanical Storage providing Dispatch Capability",
-      "url": "https://arxiv.org/abs/2612.25236"
+      "text": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
+      "url": "https://arxiv.org/abs/2612.28878"
     },
     {
-      "text": "RAAP: A Resource-Aware Adaptive Prediction System for Event-Structured Dynamic Interactions -- Evidence from Battle-Royale Fight Prediction",
-      "url": "https://arxiv.org/abs/2612.25746"
+      "text": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "url": "https://arxiv.org/abs/2612.27713"
     },
     {
-      "text": "Saturn: the frontier time-series foundation model for physical systems",
-      "url": "https://arxiv.org/abs/2612.23735"
+      "text": "FACET: Feasibility-Automaton Complete Enumeration and Truncation-Free Scoring of Molecular Formulas from MS/MS",
+      "url": "https://arxiv.org/abs/2611.01352"
     },
     {
-      "text": "Stable Sample Compression and Recursive Teaching at Finite Littlestone Dimension",
-      "url": "https://arxiv.org/abs/2612.25536"
+      "text": "Tree-Aware Posterior Distillation for Long-Horizon Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2610.23181"
     },
     {
-      "text": "Draft the Gap: Faster Diffusion Sampling by Predicting the Response to Noise",
-      "url": "https://arxiv.org/abs/2612.26392"
+      "text": "FlashCart: Fast Cartesian Tensor Products for Equivariant Interatomic Potentials",
+      "url": "https://arxiv.org/abs/2610.06409"
     },
     {
-      "text": "Information at the Boundary of Stochastic \\texorpdfstring{$\\alpha$}{alpha}-Cascades",
-      "url": "https://arxiv.org/abs/2612.26413"
+      "text": "Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.28937"
     },
     {
-      "text": "Mean-teacher-guided iterative data refinement for self-supervised distributed acoustic sensing data denoising",
-      "url": "https://arxiv.org/abs/2612.26420"
+      "text": "Same Reward, Different Skills: When Multimodal RL Learns to Look",
+      "url": "https://arxiv.org/abs/2610.01908"
     }
   ],
-  "lastUpdated": "2026-12-18T03:40:04Z"
+  "lastUpdated": "2026-12-18T06:41:59Z"
 }
