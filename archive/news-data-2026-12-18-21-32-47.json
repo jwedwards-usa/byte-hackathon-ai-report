@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+  },
+  "topStories": [
+    {
+      "text": "Control evals are pretty cursed",
+      "url": "https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+    },
+    {
+      "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+    },
+    {
+      "text": "HOW WE BUILT INTELLIGENT UI IN CHATGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Highlights from Mikita Balesni's sworn declaration on OpenAI's safety practices",
+      "url": "https://www.lesswrong.com/posts/bZ8CB7KvdLfhyAhv5/highlights-from-mikita-balesni-s-sworn-declaration-on-openai"
+    },
+    {
+      "text": "The Case for Terminal Score-Seeking in GPT-5.5 Is Weaker Than It Looks",
+      "url": "https://www.lesswrong.com/posts/Canx9M6EWK3TP7vaN/the-case-for-terminal-score-seeking-in-gpt-5-5-is-weaker"
+    },
+    {
+      "text": "Prism Updated: Automated Controlled Experiments on Evals and Model Behaviour",
+      "url": "https://www.lesswrong.com/posts/Xow6ZjjMNxEGd6ydq/prism-updated-automated-controlled-experiments-on-evals-and"
+    },
+    {
+      "text": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+      "url": "https://www.lesswrong.com/posts/Aod6dBzumotLZGqaf/to-fool-a-judge-fool-yourself-cot-and-white-box-monitors-can"
+    },
+    {
+      "text": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+      "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate"
+    },
+    {
+      "text": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1gI3tc2ZwwKLhW7X2L8wcm/485d49267a1b049dee11f3cc5e4e7001/Impressionist_Airship_Over_the_Campus.png?w=1200\u0026q=80",
+        "alt": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "text": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+      "url": "https://arxiv.org/abs/2612.29121"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference",
+      "url": "https://arxiv.org/abs/2611.36930"
+    },
+    {
+      "text": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
+      "url": "https://arxiv.org/abs/2612.29329"
+    },
+    {
+      "text": "The Idealization Spiral: How Moving the Goalposts for AI 'Intelligence' Inflates Our Picture of the Human Mind",
+      "url": "https://arxiv.org/abs/2612.28891"
+    },
+    {
+      "text": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+      "url": "https://arxiv.org/abs/2612.29372"
+    },
+    {
+      "text": "End-to-End Test-Time Training for Object Navigation",
+      "url": "https://arxiv.org/abs/2612.27496"
+    },
+    {
+      "text": "Towards a unified theory of catchment hydrology: Three laws of form shape a model matching deep-learning accuracy",
+      "url": "https://arxiv.org/abs/2611.06382"
+    },
+    {
+      "text": "Training-Free Label Ranking with Tabular Foundation Models",
+      "url": "https://arxiv.org/abs/2612.27505"
+    },
+    {
+      "text": "SURVEYOR: Training-Free Decomposition for Long-Range Latent World-Model Planning",
+      "url": "https://arxiv.org/abs/2612.28989"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents",
+      "url": "https://arxiv.org/abs/2612.28833"
+    },
+    {
+      "text": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://arxiv.org/abs/2612.28863"
+    },
+    {
+      "text": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
+      "url": "https://arxiv.org/abs/2612.27635"
+    },
+    {
+      "text": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
+      "url": "https://arxiv.org/abs/2612.28878"
+    },
+    {
+      "text": "Can image generation help visual reasoning? An empirical study",
+      "url": "https://arxiv.org/abs/2611.34935"
+    },
+    {
+      "text": "JevRisk: Zero-Shot Financial Risk Assessment with a Language Decision Model",
+      "url": "https://arxiv.org/abs/2611.26999"
+    },
+    {
+      "text": "Active Feature Acquisition by Distilling an Oracle Teacher",
+      "url": "https://arxiv.org/abs/2611.26598"
+    },
+    {
+      "text": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression",
+      "url": "https://arxiv.org/abs/2612.28907"
+    }
+  ],
+  "lastUpdated": "2026-12-18T21:32:47Z"
+}

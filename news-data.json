@@ -1,9 +1,13 @@
 {
   "mainHeadline": {
-    "text": "Highlights from Mikita Balesni's sworn declaration on OpenAI's safety practices",
-    "url": "https://www.lesswrong.com/posts/bZ8CB7KvdLfhyAhv5/highlights-from-mikita-balesni-s-sworn-declaration-on-openai"
+    "text": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
   },
   "topStories": [
+    {
+      "text": "Control evals are pretty cursed",
+      "url": "https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+    },
     {
       "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
       "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
@@ -11,42 +15,38 @@
     {
       "text": "HOW WE BUILT INTELLIGENT UI IN CHATGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Highlights from Mikita Balesni's sworn declaration on OpenAI's safety practices",
+      "url": "https://www.lesswrong.com/posts/bZ8CB7KvdLfhyAhv5/highlights-from-mikita-balesni-s-sworn-declaration-on-openai"
     },
     {
       "text": "The Case for Terminal Score-Seeking in GPT-5.5 Is Weaker Than It Looks",
       "url": "https://www.lesswrong.com/posts/Canx9M6EWK3TP7vaN/the-case-for-terminal-score-seeking-in-gpt-5-5-is-weaker"
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "Prism Updated: Automated Controlled Experiments on Evals and Model Behaviour",
       "url": "https://www.lesswrong.com/posts/Xow6ZjjMNxEGd6ydq/prism-updated-automated-controlled-experiments-on-evals-and"
     },
     {
-      "text": "Letters on growing up",
-      "url": "https://www.lesswrong.com/posts/KbdCDzhcCPQKgCF8R/letters-on-growing-up"
+      "text": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+      "url": "https://www.lesswrong.com/posts/Aod6dBzumotLZGqaf/to-fool-a-judge-fool-yourself-cot-and-white-box-monitors-can"
     },
     {
-      "text": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+      "text": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+      "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate"
     },
     {
-      "text": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
-      "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
+      "text": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
       "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2wg9cWb1bCZAvYocPbAUg1/0d72f2f08d9db34fcabd6db6d0760b82/Gemini_Generated_Image_87e9b6b8cedd2377.jpeg?w=1200\u0026q=80",
-        "alt": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1gI3tc2ZwwKLhW7X2L8wcm/485d49267a1b049dee11f3cc5e4e7001/Impressionist_Airship_Over_the_Campus.png?w=1200\u0026q=80",
+        "alt": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "Quick lessons from building a bill red teaming prompt",
-      "url": "https://www.lesswrong.com/posts/ruQaaoAcFjCeLxywy/quick-lessons-from-building-a-bill-red-teaming-prompt"
-    },
-    {
-      "text": "On (not) writing about AI risk",
-      "url": "https://www.lesswrong.com/posts/zwBgeYhnDxmcqmep5/on-not-writing-about-ai-risk"
     },
     {
       "text": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -59,71 +59,71 @@
   ],
   "centerColumn": [
     {
-      "text": "Curvilinear search via constraint curvature",
-      "url": "https://arxiv.org/abs/2612.29158"
-    },
-    {
-      "text": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
-      "url": "https://arxiv.org/abs/2612.29399"
-    },
-    {
-      "text": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
-      "url": "https://arxiv.org/abs/2612.29372"
+      "text": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference",
+      "url": "https://arxiv.org/abs/2611.36930"
     },
     {
       "text": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
       "url": "https://arxiv.org/abs/2612.29329"
     },
     {
-      "text": "When Maps Are Incomplete: Evaluating Vision-Language-Guided Navigation Against Nav2",
-      "url": "https://arxiv.org/abs/2612.29172"
+      "text": "The Idealization Spiral: How Moving the Goalposts for AI 'Intelligence' Inflates Our Picture of the Human Mind",
+      "url": "https://arxiv.org/abs/2612.28891"
     },
     {
-      "text": "WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors",
-      "url": "https://arxiv.org/abs/2612.29162"
+      "text": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+      "url": "https://arxiv.org/abs/2612.29372"
     },
     {
-      "text": "Verification Learning Theory: A Process Model of Checking and Retention in AI-Assisted Judgment",
-      "url": "https://arxiv.org/abs/2610.37875"
+      "text": "End-to-End Test-Time Training for Object Navigation",
+      "url": "https://arxiv.org/abs/2612.27496"
     },
     {
-      "text": "Learning to Bargain Through an Allocation-Sensitive Value Bridge",
-      "url": "https://arxiv.org/abs/2612.29219"
+      "text": "Towards a unified theory of catchment hydrology: Three laws of form shape a model matching deep-learning accuracy",
+      "url": "https://arxiv.org/abs/2611.06382"
+    },
+    {
+      "text": "Training-Free Label Ranking with Tabular Foundation Models",
+      "url": "https://arxiv.org/abs/2612.27505"
+    },
+    {
+      "text": "SURVEYOR: Training-Free Decomposition for Long-Range Latent World-Model Planning",
+      "url": "https://arxiv.org/abs/2612.28989"
     }
   ],
   "rightColumn": [
     {
-      "text": "Don't Worry About the Future, Live in the Present: FNO Is Already a Strong Baseline for Learning SPDEs",
-      "url": "https://arxiv.org/abs/2612.27907"
+      "text": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents",
+      "url": "https://arxiv.org/abs/2612.28833"
     },
     {
-      "text": "Surrogate Tracking for Single-Loop Hessian-Free Bilevel Optimization: Sharp $\\kappa^4$ Scaling and Tight Step Sizes",
-      "url": "https://arxiv.org/abs/2612.27908"
+      "text": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://arxiv.org/abs/2612.28863"
     },
     {
-      "text": "Accelerated-JKO: Discretizing Wasserstein Accelerated-Information Gradient Flow",
-      "url": "https://arxiv.org/abs/2612.27910"
+      "text": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
+      "url": "https://arxiv.org/abs/2612.27635"
     },
     {
-      "text": "Structured Narratives Undermine Safety Alignment in Multimodal Large Language Models",
-      "url": "https://arxiv.org/abs/2603.21697"
+      "text": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
+      "url": "https://arxiv.org/abs/2612.28878"
     },
     {
-      "text": "Vision-Based Hand Shadowing for Robotic Manipulation via Inverse Kinematics",
-      "url": "https://arxiv.org/abs/2603.11383"
+      "text": "Can image generation help visual reasoning? An empirical study",
+      "url": "https://arxiv.org/abs/2611.34935"
     },
     {
-      "text": "How Deep Should We Retest? A Precision Phase Transition in Learning from Repeated Feedback",
-      "url": "https://arxiv.org/abs/2612.27957"
+      "text": "JevRisk: Zero-Shot Financial Risk Assessment with a Language Decision Model",
+      "url": "https://arxiv.org/abs/2611.26999"
     },
     {
-      "text": "TinyVLM: Zero-Shot Object Detection on Microcontrollers via Vision-Language Distillation with Matryoshka Embeddings",
-      "url": "https://arxiv.org/abs/2603.00136"
+      "text": "Active Feature Acquisition by Distilling an Oracle Teacher",
+      "url": "https://arxiv.org/abs/2611.26598"
     },
     {
-      "text": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
-      "url": "https://arxiv.org/abs/2612.27533"
+      "text": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression",
+      "url": "https://arxiv.org/abs/2612.28907"
     }
   ],
-  "lastUpdated": "2026-12-18T18:36:32Z"
+  "lastUpdated": "2026-12-18T21:32:47Z"
 }
