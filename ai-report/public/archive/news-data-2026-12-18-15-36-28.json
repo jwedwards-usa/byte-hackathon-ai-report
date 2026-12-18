@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
+    "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+  },
+  "topStories": [
+    {
+      "text": "Letters on growing up",
+      "url": "https://www.lesswrong.com/posts/KbdCDzhcCPQKgCF8R/letters-on-growing-up"
+    },
+    {
+      "text": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+    },
+    {
+      "text": "Open-sourcing replications of 12 system card alignment evaluations",
+      "url": "https://www.lesswrong.com/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+      "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2wg9cWb1bCZAvYocPbAUg1/0d72f2f08d9db34fcabd6db6d0760b82/Gemini_Generated_Image_87e9b6b8cedd2377.jpeg?w=1200\u0026q=80",
+        "alt": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "How I find the user-frame in AI safety comms projects",
+      "url": "https://www.lesswrong.com/posts/JcnJSjDc8cBb2FzTX/how-i-find-the-user-frame-in-ai-safety-comms-projects"
+    },
+    {
+      "text": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "url": "https://arxiv.org/abs/2612.29327"
+    },
+    {
+      "text": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+      "url": "https://arxiv.org/abs/2612.29121"
+    },
+    {
+      "text": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/BYVl12i33LvySuDvd3eEw/ee26b870cae5de14656bf3edf8b79d94/Gemini_Generated_Image_3f9e98cb9ee37714.jpeg?w=1200\u0026q=80",
+        "alt": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Using probability distributions over AI futures to make life decisions",
+      "url": "https://www.lesswrong.com/posts/9RtQR987LCryGh3t2/using-probability-distributions-over-ai-futures-to-make-life"
+    },
+    {
+      "text": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Scale-Invariant Training for Time Series Foundation Models",
+      "url": "https://arxiv.org/abs/2610.07324"
+    },
+    {
+      "text": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+      "url": "https://arxiv.org/abs/2612.28726"
+    },
+    {
+      "text": "FLOWSHARD: BREAKING SERIALIZATION BOTTLENECKS IN GPU GRAPH-BASED SEARCH",
+      "url": "https://arxiv.org/abs/2612.28755"
+    },
+    {
+      "text": "Toward Wireless Foundation Models: Architecture, Training Pipeline, and Case Study",
+      "url": "https://arxiv.org/abs/2612.27269"
+    },
+    {
+      "text": "EgoSPARK: Do Video Models Find the Right Evidence for Egocentric Causal Question Answering?",
+      "url": "https://arxiv.org/abs/2611.40737"
+    },
+    {
+      "text": "Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors",
+      "url": "https://arxiv.org/abs/2612.28778"
+    },
+    {
+      "text": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
+      "url": "https://arxiv.org/abs/2612.27316"
+    },
+    {
+      "text": "A Trust Map for AI: Approaching Trustworthy AI as a Socio-Technical Research Practice",
+      "url": "https://arxiv.org/abs/2612.28843"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Pine Voice 1.0: Real-Time Reasoning for Complex Tasks",
+      "url": "https://arxiv.org/abs/2612.28768"
+    },
+    {
+      "text": "Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation",
+      "url": "https://arxiv.org/abs/2612.28781"
+    },
+    {
+      "text": "Did We Actually Fix It? Per-Series Selection Inflates ROC-Based Metrics and Affiliation-F1 in Time-Series Anomaly Detection",
+      "url": "https://arxiv.org/abs/2607.11969"
+    },
+    {
+      "text": "Localized Probabilistic Conformal Prediction in the Space of Shapley Profiles",
+      "url": "https://arxiv.org/abs/2612.28204"
+    },
+    {
+      "text": "Prediction of SLA Violation and Resolution Time in ITSM: Multi-Task Learning and Time Binning",
+      "url": "https://arxiv.org/abs/2612.28790"
+    },
+    {
+      "text": "SpurAudio: A Benchmark for Studying Shortcut Learning in Few-Shot Audio Classification",
+      "url": "https://arxiv.org/abs/2605.13672"
+    },
+    {
+      "text": "Pushing the Limits of Compression: Sub-1-Bit Conformer via Variable-Rank Binary Decomposition",
+      "url": "https://arxiv.org/abs/2612.28813"
+    },
+    {
+      "text": "ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting",
+      "url": "https://arxiv.org/abs/2612.28822"
+    }
+  ],
+  "lastUpdated": "2026-12-18T15:36:28Z"
+}
