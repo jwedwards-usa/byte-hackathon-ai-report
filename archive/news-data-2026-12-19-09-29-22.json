@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Anthropic will block Claude from helping with LLM pretraining research",
+    "url": "https://dailyai.com/2026/12/anthropic-blocks-claude-llm-pretraining-research/"
+  },
+  "topStories": [
+    {
+      "text": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
+      "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift"
+    },
+    {
+      "text": "State Attorneys General Sue to Halt AI R\u0026D",
+      "url": "https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d"
+    },
+    {
+      "text": "Agent hierarchies cheated more, until workers could remember",
+      "url": "https://www.lesswrong.com/posts/LTb8Gt2XQz2qyh9YZ/agent-hierarchies-cheated-more-until-workers-could-remember"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Shrimp, Cows, Hnau: On What We Owe AI",
+      "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
+    },
+    {
+      "text": "Control evals are pretty cursed",
+      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+    },
+    {
+      "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+    },
+    {
+      "text": "Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”",
+      "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in"
+    },
+    {
+      "text": "HOW WE BUILT INTELLIGENT UI IN CHATGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "text": "Towards Scalable Weight-Sparse Models",
+      "url": "https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models"
+    },
+    {
+      "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+      "text": "Open-sourcing replications of 12 system card alignment evaluations",
+      "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
+      "text": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+      "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/"
+    },
+    {
+      "text": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+      "text": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
+    },
+    {
+      "text": "To adapt an AI model to a small device, keep its training notes concise",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
+    },
+    {
+      "text": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+    },
+    {
+      "text": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+    },
+    {
+      "text": "Mox Offerings- Free Membership \u0026 More",
+      "url": "https://www.lesswrong.com/posts/prBTL4si9a4GiuXfd/mox-offerings-free-membership-and-more"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+    },
+    {
+      "text": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+    },
+    {
+      "text": "MICROSOFT AND NVIDIA ARE REDEFINING WHERE AI RUNS",
+      "url": "https://venturebeat.com/infrastructure/microsoft-and-nvidia-are-redefining-where-ai-runs"
+    },
+    {
+      "text": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+    },
+    {
+      "text": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+    },
+    {
+      "text": "Five questions Lutnick faces on AI chips at today’s Senate hearing",
+      "url": "https://dailyai.com/2026/12/lutnick-senate-hearing-ai-chips-questions/"
+    },
+    {
+      "text": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    },
+    {
+      "text": "What Should Students of Machine Learning Still Learn?",
+      "url": "https://arxiv.org/abs/2612.28743"
+    }
+  ],
+  "lastUpdated": "2026-12-19T09:29:22Z"
+}
