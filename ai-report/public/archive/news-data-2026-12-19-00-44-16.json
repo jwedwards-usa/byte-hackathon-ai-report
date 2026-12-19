@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+  },
+  "topStories": [
+    {
+      "text": "State Attorneys General Sue to Halt AI R\u0026D",
+      "url": "https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d"
+    },
+    {
+      "text": "Shrimp, Cows, Hnau: On What We Owe AI",
+      "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
+    },
+    {
+      "text": "Control evals are pretty cursed",
+      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”",
+      "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in"
+    },
+    {
+      "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+    },
+    {
+      "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+      "text": "HOW WE BUILT INTELLIGENT UI IN CHATGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "text": "Open-sourcing replications of 12 system card alignment evaluations",
+      "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
+    },
+    {
+      "text": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+      "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate"
+    },
+    {
+      "text": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1gI3tc2ZwwKLhW7X2L8wcm/485d49267a1b049dee11f3cc5e4e7001/Impressionist_Airship_Over_the_Campus.png?w=1200\u0026q=80",
+        "alt": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Kolmogorov Arnold networks (KAN) for aerodynamic prediction: a comparison with MLPs and GNNs",
+      "url": "https://arxiv.org/abs/2606.27126"
+    },
+    {
+      "text": "Forecasting Honey Production from Hive Weight: Model Choice and the Value of Weather",
+      "url": "https://arxiv.org/abs/2304.01215"
+    },
+    {
+      "text": "An Automated Multi-Source Framework for Constructing Domain-Specific Literature Corpora for AI-Driven Knowledge Extraction",
+      "url": "https://arxiv.org/abs/2612.27564"
+    },
+    {
+      "text": "General Coded Computing: Adversarial Settings",
+      "url": "https://arxiv.org/abs/2502.08058"
+    },
+    {
+      "text": "One QK Channel, Many Sources: Tracing Low-Precision Attention Collapse",
+      "url": "https://arxiv.org/abs/2608.02091"
+    },
+    {
+      "text": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+      "url": "https://arxiv.org/abs/2612.29306"
+    },
+    {
+      "text": "Training-Free Knowledge Transfer Across Model Scales through Activation-Guided Pruning",
+      "url": "https://arxiv.org/abs/2608.13596"
+    },
+    {
+      "text": "What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?",
+      "url": "https://arxiv.org/abs/2612.29026"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution",
+      "url": "https://arxiv.org/abs/2612.28658"
+    },
+    {
+      "text": "Image Fidelity is Not Field Fidelity: Joint Thermodynamic Reconstruction and Error Localization in Neural Tomography",
+      "url": "https://arxiv.org/abs/2609.28868"
+    },
+    {
+      "text": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
+      "url": "https://arxiv.org/abs/2612.28730"
+    },
+    {
+      "text": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+      "url": "https://arxiv.org/abs/2612.29191"
+    },
+    {
+      "text": "A Journey to the Edge of Stability",
+      "url": "https://arxiv.org/abs/2609.32290"
+    },
+    {
+      "text": "EMCoP: Efficient Multi-Task Cooperative Perception",
+      "url": "https://arxiv.org/abs/2612.29142"
+    },
+    {
+      "text": "Pine Voice 1.0: Real-Time Reasoning for Complex Tasks",
+      "url": "https://arxiv.org/abs/2612.28768"
+    },
+    {
+      "text": "Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation",
+      "url": "https://arxiv.org/abs/2612.28781"
+    }
+  ],
+  "lastUpdated": "2026-12-19T00:44:16Z"
+}
