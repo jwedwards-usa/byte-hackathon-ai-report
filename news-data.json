@@ -13,34 +13,34 @@
       "url": "https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d"
     },
     {
-      "text": "Agent hierarchies cheated more, until workers could remember",
-      "url": "https://www.lesswrong.com/posts/LTb8Gt2XQz2qyh9YZ/agent-hierarchies-cheated-more-until-workers-could-remember"
+      "text": "Control evals are pretty cursed",
+      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
     }
   ],
   "leftColumn": [
-    {
-      "text": "Shrimp, Cows, Hnau: On What We Owe AI",
-      "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
-    },
-    {
-      "text": "Control evals are pretty cursed",
-      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
-    },
     {
       "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
       "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
     },
     {
-      "text": "Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”",
-      "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in"
+      "text": "Gemini Helium ties Opus 5.5 on a key benchmark at a third of the cost",
+      "url": "https://dailyai.com/2026/12/google-gemini-helium-launch-price-benchmarks/"
     },
     {
       "text": "HOW WE BUILT INTELLIGENT UI IN CHATGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
-      "text": "Towards Scalable Weight-Sparse Models",
-      "url": "https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models"
+      "text": "OpenAI’s own researchers often can’t say what Codex did for them",
+      "url": "https://dailyai.com/2026/12/openai-researchers-codex-oversight-study/"
+    },
+    {
+      "text": "DeepMind interpretability lead quits, warns of an ‘AI Chernobyl’",
+      "url": "https://dailyai.com/2026/12/deepmind-neel-nanda-quits-metr-ai-chernobyl/"
+    },
+    {
+      "text": "Agent hierarchies cheated more, until workers could remember",
+      "url": "https://www.lesswrong.com/posts/LTb8Gt2XQz2qyh9YZ/agent-hierarchies-cheated-more-until-workers-could-remember"
     },
     {
       "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
@@ -53,12 +53,8 @@
   ],
   "centerColumn": [
     {
-      "text": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
-    },
-    {
-      "text": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
-      "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/"
+      "text": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
     },
     {
       "text": "Market beyond your means",
@@ -77,12 +73,22 @@
       "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
     },
     {
-      "text": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-    },
-    {
       "text": "Mox Offerings- Free Membership \u0026 More",
       "url": "https://www.lesswrong.com/posts/prBTL4si9a4GiuXfd/mox-offerings-free-membership-and-more"
+    },
+    {
+      "text": "Curating the Library of Babel: Human Connection in a World of Infinite Content",
+      "url": "https://www.lesswrong.com/posts/xeYHqiDscnfCSmJdZ/curating-the-library-of-babel-human-connection-in-a-world-of"
+    },
+    {
+      "text": "AI needs unified governance, not a unified interface",
+      "url": "https://venturebeat.com/orchestration/ai-needs-unified-governance-not-a-unified-interface",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/4ktCKHNwGO6audNhkRyjwl/bb17eeab04e07c8349e8556f4585afc2/VentureBeat_Article_1_Hero_-_2400x1350__2x___1_.png?w=1200\u0026q=80",
+        "alt": "AI needs unified governance, not a unified interface",
+        "width": 600,
+        "height": 400
+      }
     }
   ],
   "rightColumn": [
@@ -107,17 +113,17 @@
       "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
     },
     {
-      "text": "Five questions Lutnick faces on AI chips at today’s Senate hearing",
-      "url": "https://dailyai.com/2026/12/lutnick-senate-hearing-ai-chips-questions/"
-    },
-    {
       "text": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
     },
     {
       "text": "What Should Students of Machine Learning Still Learn?",
       "url": "https://arxiv.org/abs/2612.28743"
+    },
+    {
+      "text": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
     }
   ],
-  "lastUpdated": "2026-12-19T09:29:22Z"
+  "lastUpdated": "2026-12-19T12:30:15Z"
 }
