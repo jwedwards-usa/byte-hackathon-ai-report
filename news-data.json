@@ -23,8 +23,8 @@
       "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
     },
     {
-      "text": "Gemini Helium ties Opus 5.5 on a key benchmark at a third of the cost",
-      "url": "https://dailyai.com/2026/12/google-gemini-helium-launch-price-benchmarks/"
+      "text": "DailyAI Briefing: Cyber insurance claims jump tenfold, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-cyber-insurance-claims-jump-tenfold-plus-4-more/"
     },
     {
       "text": "HOW WE BUILT INTELLIGENT UI IN CHATGPT",
@@ -53,6 +53,18 @@
   ],
   "centerColumn": [
     {
+      "text": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "text": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report"
+    },
+    {
+      "text": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
       "text": "The shocking methane math of the data center boom",
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
     },
@@ -69,29 +81,27 @@
       "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
     },
     {
-      "text": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
-    },
-    {
-      "text": "Mox Offerings- Free Membership \u0026 More",
-      "url": "https://www.lesswrong.com/posts/prBTL4si9a4GiuXfd/mox-offerings-free-membership-and-more"
-    },
-    {
-      "text": "Curating the Library of Babel: Human Connection in a World of Infinite Content",
-      "url": "https://www.lesswrong.com/posts/xeYHqiDscnfCSmJdZ/curating-the-library-of-babel-human-connection-in-a-world-of"
-    },
-    {
-      "text": "AI needs unified governance, not a unified interface",
-      "url": "https://venturebeat.com/orchestration/ai-needs-unified-governance-not-a-unified-interface",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/4ktCKHNwGO6audNhkRyjwl/bb17eeab04e07c8349e8556f4585afc2/VentureBeat_Article_1_Hero_-_2400x1350__2x___1_.png?w=1200\u0026q=80",
-        "alt": "AI needs unified governance, not a unified interface",
-        "width": 600,
-        "height": 400
-      }
+      "text": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
     }
   ],
   "rightColumn": [
+    {
+      "text": "Big tech’s AI talent raids now need antitrust sign-off, says FTC",
+      "url": "https://dailyai.com/2026/12/ftc-doj-reverse-acquihires-antitrust-review/"
+    },
+    {
+      "text": "Why people aren’t always on board with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
+    },
+    {
+      "text": "Thinking Machines’ new AI talks, watches and works at the same time",
+      "url": "https://dailyai.com/2026/12/thinking-machines-inkling-interaction-real-time-model/"
+    },
+    {
+      "text": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+    },
     {
       "text": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
@@ -105,25 +115,9 @@
       "url": "https://venturebeat.com/infrastructure/microsoft-and-nvidia-are-redefining-where-ai-runs"
     },
     {
-      "text": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
-    },
-    {
-      "text": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
-    },
-    {
       "text": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
-    },
-    {
-      "text": "What Should Students of Machine Learning Still Learn?",
-      "url": "https://arxiv.org/abs/2612.28743"
-    },
-    {
-      "text": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
     }
   ],
-  "lastUpdated": "2026-12-19T12:30:15Z"
+  "lastUpdated": "2026-12-19T15:36:16Z"
 }
