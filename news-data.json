@@ -5,34 +5,38 @@
   },
   "topStories": [
     {
+      "text": "State Attorneys General Sue to Halt AI R\u0026D",
+      "url": "https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d"
+    },
+    {
+      "text": "Shrimp, Cows, Hnau: On What We Owe AI",
+      "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
+    },
+    {
       "text": "Control evals are pretty cursed",
-      "url": "https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”",
+      "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in"
     },
     {
       "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
       "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
     },
     {
+      "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
       "text": "HOW WE BUILT INTELLIGENT UI IN CHATGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "Highlights from Mikita Balesni's sworn declaration on OpenAI's safety practices",
-      "url": "https://www.lesswrong.com/posts/bZ8CB7KvdLfhyAhv5/highlights-from-mikita-balesni-s-sworn-declaration-on-openai"
     },
     {
-      "text": "The Case for Terminal Score-Seeking in GPT-5.5 Is Weaker Than It Looks",
-      "url": "https://www.lesswrong.com/posts/Canx9M6EWK3TP7vaN/the-case-for-terminal-score-seeking-in-gpt-5-5-is-weaker"
-    },
-    {
-      "text": "Prism Updated: Automated Controlled Experiments on Evals and Model Behaviour",
-      "url": "https://www.lesswrong.com/posts/Xow6ZjjMNxEGd6ydq/prism-updated-automated-controlled-experiments-on-evals-and"
-    },
-    {
-      "text": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
-      "url": "https://www.lesswrong.com/posts/Aod6dBzumotLZGqaf/to-fool-a-judge-fool-yourself-cot-and-white-box-monitors-can"
+      "text": "Open-sourcing replications of 12 system card alignment evaluations",
+      "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
     },
     {
       "text": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
@@ -51,79 +55,75 @@
     {
       "text": "Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
-      "text": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
-      "url": "https://arxiv.org/abs/2612.29121"
     }
   ],
   "centerColumn": [
     {
-      "text": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference",
-      "url": "https://arxiv.org/abs/2611.36930"
+      "text": "Kolmogorov Arnold networks (KAN) for aerodynamic prediction: a comparison with MLPs and GNNs",
+      "url": "https://arxiv.org/abs/2606.27126"
     },
     {
-      "text": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
-      "url": "https://arxiv.org/abs/2612.29329"
+      "text": "Forecasting Honey Production from Hive Weight: Model Choice and the Value of Weather",
+      "url": "https://arxiv.org/abs/2304.01215"
     },
     {
-      "text": "The Idealization Spiral: How Moving the Goalposts for AI 'Intelligence' Inflates Our Picture of the Human Mind",
-      "url": "https://arxiv.org/abs/2612.28891"
+      "text": "An Automated Multi-Source Framework for Constructing Domain-Specific Literature Corpora for AI-Driven Knowledge Extraction",
+      "url": "https://arxiv.org/abs/2612.27564"
     },
     {
-      "text": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
-      "url": "https://arxiv.org/abs/2612.29372"
+      "text": "General Coded Computing: Adversarial Settings",
+      "url": "https://arxiv.org/abs/2502.08058"
     },
     {
-      "text": "End-to-End Test-Time Training for Object Navigation",
-      "url": "https://arxiv.org/abs/2612.27496"
+      "text": "One QK Channel, Many Sources: Tracing Low-Precision Attention Collapse",
+      "url": "https://arxiv.org/abs/2608.02091"
     },
     {
-      "text": "Towards a unified theory of catchment hydrology: Three laws of form shape a model matching deep-learning accuracy",
-      "url": "https://arxiv.org/abs/2611.06382"
+      "text": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+      "url": "https://arxiv.org/abs/2612.29306"
     },
     {
-      "text": "Training-Free Label Ranking with Tabular Foundation Models",
-      "url": "https://arxiv.org/abs/2612.27505"
+      "text": "Training-Free Knowledge Transfer Across Model Scales through Activation-Guided Pruning",
+      "url": "https://arxiv.org/abs/2608.13596"
     },
     {
-      "text": "SURVEYOR: Training-Free Decomposition for Long-Range Latent World-Model Planning",
-      "url": "https://arxiv.org/abs/2612.28989"
+      "text": "What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?",
+      "url": "https://arxiv.org/abs/2612.29026"
     }
   ],
   "rightColumn": [
     {
-      "text": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents",
-      "url": "https://arxiv.org/abs/2612.28833"
+      "text": "Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution",
+      "url": "https://arxiv.org/abs/2612.28658"
     },
     {
-      "text": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-      "url": "https://arxiv.org/abs/2612.28863"
+      "text": "Image Fidelity is Not Field Fidelity: Joint Thermodynamic Reconstruction and Error Localization in Neural Tomography",
+      "url": "https://arxiv.org/abs/2609.28868"
     },
     {
-      "text": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
-      "url": "https://arxiv.org/abs/2612.27635"
+      "text": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
+      "url": "https://arxiv.org/abs/2612.28730"
     },
     {
-      "text": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
-      "url": "https://arxiv.org/abs/2612.28878"
+      "text": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+      "url": "https://arxiv.org/abs/2612.29191"
     },
     {
-      "text": "Can image generation help visual reasoning? An empirical study",
-      "url": "https://arxiv.org/abs/2611.34935"
+      "text": "A Journey to the Edge of Stability",
+      "url": "https://arxiv.org/abs/2609.32290"
     },
     {
-      "text": "JevRisk: Zero-Shot Financial Risk Assessment with a Language Decision Model",
-      "url": "https://arxiv.org/abs/2611.26999"
+      "text": "EMCoP: Efficient Multi-Task Cooperative Perception",
+      "url": "https://arxiv.org/abs/2612.29142"
     },
     {
-      "text": "Active Feature Acquisition by Distilling an Oracle Teacher",
-      "url": "https://arxiv.org/abs/2611.26598"
+      "text": "Pine Voice 1.0: Real-Time Reasoning for Complex Tasks",
+      "url": "https://arxiv.org/abs/2612.28768"
     },
     {
-      "text": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression",
-      "url": "https://arxiv.org/abs/2612.28907"
+      "text": "Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation",
+      "url": "https://arxiv.org/abs/2612.28781"
     }
   ],
-  "lastUpdated": "2026-12-18T21:32:47Z"
+  "lastUpdated": "2026-12-19T00:44:16Z"
 }
