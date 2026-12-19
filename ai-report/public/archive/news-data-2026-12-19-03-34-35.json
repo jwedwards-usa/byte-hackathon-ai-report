@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
+    "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift"
+  },
+  "topStories": [
+    {
+      "text": "State Attorneys General Sue to Halt AI R\u0026D",
+      "url": "https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d"
+    },
+    {
+      "text": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+    },
+    {
+      "text": "Shrimp, Cows, Hnau: On What We Owe AI",
+      "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”",
+      "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in"
+    },
+    {
+      "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+    },
+    {
+      "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+      "text": "Control evals are pretty cursed",
+      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+    },
+    {
+      "text": "HOW WE BUILT INTELLIGENT UI IN CHATGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "text": "Open-sourcing replications of 12 system card alignment evaluations",
+      "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
+    },
+    {
+      "text": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "text": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+      "url": "https://arxiv.org/abs/2612.29121"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Inconsistency Handling in Prioritized Databases with Universal Constraints: Complexity Analysis and Links with Active Integrity Constraints",
+      "url": "https://arxiv.org/abs/2306.03523"
+    },
+    {
+      "text": "Exploring L2-Phase Transitions on Error Landscapes",
+      "url": "https://arxiv.org/abs/2505.06597"
+    },
+    {
+      "text": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+      "url": "https://arxiv.org/abs/2612.23541"
+    },
+    {
+      "text": "Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.18807"
+    },
+    {
+      "text": "Reordering Stream Output for Group Fairness: Algorithms, Proofs, and Extended Experiments",
+      "url": "https://arxiv.org/abs/2601.08976"
+    },
+    {
+      "text": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference",
+      "url": "https://arxiv.org/abs/2611.36930"
+    },
+    {
+      "text": "Muon in Associative Memory Learning: Training Dynamics and Scaling Laws",
+      "url": "https://arxiv.org/abs/2602.05725"
+    },
+    {
+      "text": "Choosing What to Observe: Budget-Paired Counterfactual Audits for Credible Evaluation of Visual Agents",
+      "url": "https://arxiv.org/abs/2611.24867"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Benchmarking Large Language Models on Parallel Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.27238"
+    },
+    {
+      "text": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://arxiv.org/abs/2612.28863"
+    },
+    {
+      "text": "Localized Probabilistic Conformal Prediction in the Space of Shapley Profiles",
+      "url": "https://arxiv.org/abs/2612.28204"
+    },
+    {
+      "text": "A Dataset for Dynamic Human Preferences for Vision Language Models",
+      "url": "https://arxiv.org/abs/2606.07653"
+    },
+    {
+      "text": "Spherical Prototype-Guided Graph Clustering with Hard-Node Awareness",
+      "url": "https://arxiv.org/abs/2612.28242"
+    },
+    {
+      "text": "Benchmarking design-of-experiments guidance in physics-grounded engineering simulations",
+      "url": "https://arxiv.org/abs/2612.28262"
+    },
+    {
+      "text": "Compile-on-Read or Compile-on-Write? A Hybrid Context Graph for Agentic Retrieval",
+      "url": "https://arxiv.org/abs/2612.27248"
+    },
+    {
+      "text": "VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization",
+      "url": "https://arxiv.org/abs/2612.28305"
+    }
+  ],
+  "lastUpdated": "2026-12-19T03:34:35Z"
+}

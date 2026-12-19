@@ -1,7 +1,7 @@
 {
   "mainHeadline": {
-    "text": "Evil Attractor States in LLMs",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+    "text": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
+    "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift"
   },
   "topStories": [
     {
@@ -9,12 +9,12 @@
       "url": "https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d"
     },
     {
-      "text": "Shrimp, Cows, Hnau: On What We Owe AI",
-      "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
+      "text": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
     },
     {
-      "text": "Control evals are pretty cursed",
-      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+      "text": "Shrimp, Cows, Hnau: On What We Owe AI",
+      "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
     }
   ],
   "leftColumn": [
@@ -31,6 +31,10 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     },
     {
+      "text": "Control evals are pretty cursed",
+      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+    },
+    {
       "text": "HOW WE BUILT INTELLIGENT UI IN CHATGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui"
     },
@@ -39,91 +43,81 @@
       "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
     },
     {
-      "text": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
-      "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate"
-    },
-    {
-      "text": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
-      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1gI3tc2ZwwKLhW7X2L8wcm/485d49267a1b049dee11f3cc5e4e7001/Impressionist_Airship_Over_the_Campus.png?w=1200\u0026q=80",
-        "alt": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
-        "width": 600,
-        "height": 400
-      }
-    },
-    {
       "text": "Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "text": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+      "url": "https://arxiv.org/abs/2612.29121"
     }
   ],
   "centerColumn": [
     {
-      "text": "Kolmogorov Arnold networks (KAN) for aerodynamic prediction: a comparison with MLPs and GNNs",
-      "url": "https://arxiv.org/abs/2606.27126"
+      "text": "Inconsistency Handling in Prioritized Databases with Universal Constraints: Complexity Analysis and Links with Active Integrity Constraints",
+      "url": "https://arxiv.org/abs/2306.03523"
     },
     {
-      "text": "Forecasting Honey Production from Hive Weight: Model Choice and the Value of Weather",
-      "url": "https://arxiv.org/abs/2304.01215"
+      "text": "Exploring L2-Phase Transitions on Error Landscapes",
+      "url": "https://arxiv.org/abs/2505.06597"
     },
     {
-      "text": "An Automated Multi-Source Framework for Constructing Domain-Specific Literature Corpora for AI-Driven Knowledge Extraction",
-      "url": "https://arxiv.org/abs/2612.27564"
+      "text": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+      "url": "https://arxiv.org/abs/2612.23541"
     },
     {
-      "text": "General Coded Computing: Adversarial Settings",
-      "url": "https://arxiv.org/abs/2502.08058"
+      "text": "Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.18807"
     },
     {
-      "text": "One QK Channel, Many Sources: Tracing Low-Precision Attention Collapse",
-      "url": "https://arxiv.org/abs/2608.02091"
+      "text": "Reordering Stream Output for Group Fairness: Algorithms, Proofs, and Extended Experiments",
+      "url": "https://arxiv.org/abs/2601.08976"
     },
     {
-      "text": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
-      "url": "https://arxiv.org/abs/2612.29306"
+      "text": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference",
+      "url": "https://arxiv.org/abs/2611.36930"
     },
     {
-      "text": "Training-Free Knowledge Transfer Across Model Scales through Activation-Guided Pruning",
-      "url": "https://arxiv.org/abs/2608.13596"
+      "text": "Muon in Associative Memory Learning: Training Dynamics and Scaling Laws",
+      "url": "https://arxiv.org/abs/2602.05725"
     },
     {
-      "text": "What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?",
-      "url": "https://arxiv.org/abs/2612.29026"
+      "text": "Choosing What to Observe: Budget-Paired Counterfactual Audits for Credible Evaluation of Visual Agents",
+      "url": "https://arxiv.org/abs/2611.24867"
     }
   ],
   "rightColumn": [
     {
-      "text": "Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution",
-      "url": "https://arxiv.org/abs/2612.28658"
+      "text": "Benchmarking Large Language Models on Parallel Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.27238"
     },
     {
-      "text": "Image Fidelity is Not Field Fidelity: Joint Thermodynamic Reconstruction and Error Localization in Neural Tomography",
-      "url": "https://arxiv.org/abs/2609.28868"
+      "text": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://arxiv.org/abs/2612.28863"
     },
     {
-      "text": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
-      "url": "https://arxiv.org/abs/2612.28730"
+      "text": "Localized Probabilistic Conformal Prediction in the Space of Shapley Profiles",
+      "url": "https://arxiv.org/abs/2612.28204"
     },
     {
-      "text": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
-      "url": "https://arxiv.org/abs/2612.29191"
+      "text": "A Dataset for Dynamic Human Preferences for Vision Language Models",
+      "url": "https://arxiv.org/abs/2606.07653"
     },
     {
-      "text": "A Journey to the Edge of Stability",
-      "url": "https://arxiv.org/abs/2609.32290"
+      "text": "Spherical Prototype-Guided Graph Clustering with Hard-Node Awareness",
+      "url": "https://arxiv.org/abs/2612.28242"
     },
     {
-      "text": "EMCoP: Efficient Multi-Task Cooperative Perception",
-      "url": "https://arxiv.org/abs/2612.29142"
+      "text": "Benchmarking design-of-experiments guidance in physics-grounded engineering simulations",
+      "url": "https://arxiv.org/abs/2612.28262"
     },
     {
-      "text": "Pine Voice 1.0: Real-Time Reasoning for Complex Tasks",
-      "url": "https://arxiv.org/abs/2612.28768"
+      "text": "Compile-on-Read or Compile-on-Write? A Hybrid Context Graph for Agentic Retrieval",
+      "url": "https://arxiv.org/abs/2612.27248"
     },
     {
-      "text": "Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation",
-      "url": "https://arxiv.org/abs/2612.28781"
+      "text": "VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization",
+      "url": "https://arxiv.org/abs/2612.28305"
     }
   ],
-  "lastUpdated": "2026-12-19T00:44:16Z"
+  "lastUpdated": "2026-12-19T03:34:35Z"
 }
