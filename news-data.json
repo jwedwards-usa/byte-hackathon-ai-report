@@ -1,46 +1,42 @@
 {
   "mainHeadline": {
-    "text": "Anthropic will block Claude from helping with LLM pretraining research",
-    "url": "https://dailyai.com/2026/12/anthropic-blocks-claude-llm-pretraining-research/"
+    "text": "Trying to Avoid RSI and Misalignment",
+    "url": "https://www.lesswrong.com/posts/hRfBFBkCDAQb64pfH/trying-to-avoid-rsi-and-misalignment"
   },
   "topStories": [
     {
-      "text": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
-      "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift"
+      "text": "Don't Starve Yourself to Stop AI",
+      "url": "https://www.lesswrong.com/posts/mSw9yjbExw2LeJiCn/don-t-starve-yourself-to-stop-ai"
     },
     {
-      "text": "State Attorneys General Sue to Halt AI R\u0026D",
-      "url": "https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d"
+      "text": "Anthropic will block Claude from helping with LLM pretraining research",
+      "url": "https://dailyai.com/2026/12/anthropic-blocks-claude-llm-pretraining-research/"
+    },
+    {
+      "text": "How Powerful Are Anthropic’s Internal Models?",
+      "url": "https://www.lesswrong.com/posts/gjrgGQ4McMXS4hc6d/how-powerful-are-anthropic-s-internal-models"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler",
+      "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/"
     },
     {
       "text": "Control evals are pretty cursed",
       "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
       "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
     },
     {
-      "text": "DailyAI Briefing: Cyber insurance claims jump tenfold, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-cyber-insurance-claims-jump-tenfold-plus-4-more/"
+      "text": "A Legal-Economic Framework for AI Control",
+      "url": "https://www.lesswrong.com/posts/PuJNFGdwDRGmASNFi/a-legal-economic-framework-for-ai-control"
     },
     {
       "text": "HOW WE BUILT INTELLIGENT UI IN CHATGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui"
-    },
-    {
-      "text": "OpenAI’s own researchers often can’t say what Codex did for them",
-      "url": "https://dailyai.com/2026/12/openai-researchers-codex-oversight-study/"
-    },
-    {
-      "text": "DeepMind interpretability lead quits, warns of an ‘AI Chernobyl’",
-      "url": "https://dailyai.com/2026/12/deepmind-neel-nanda-quits-metr-ai-chernobyl/"
-    },
-    {
-      "text": "Agent hierarchies cheated more, until workers could remember",
-      "url": "https://www.lesswrong.com/posts/LTb8Gt2XQz2qyh9YZ/agent-hierarchies-cheated-more-until-workers-could-remember"
     },
     {
       "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
@@ -49,20 +45,30 @@
     {
       "text": "Open-sourcing replications of 12 system card alignment evaluations",
       "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
+    },
+    {
+      "text": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+      "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2wg9cWb1bCZAvYocPbAUg1/0d72f2f08d9db34fcabd6db6d0760b82/Gemini_Generated_Image_87e9b6b8cedd2377.jpeg?w=1200\u0026q=80",
+        "alt": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+        "width": 600,
+        "height": 400
+      }
     }
   ],
   "centerColumn": [
+    {
+      "text": "Gemini Helium ties Opus 5.5 on a key benchmark at a third of the cost",
+      "url": "https://dailyai.com/2026/12/google-gemini-helium-launch-price-benchmarks/"
+    },
     {
       "text": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "text": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report"
-    },
-    {
-      "text": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      "text": "Linux in the Land of LLMs – Greg Kroah-Hartman",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c"
     },
     {
       "text": "The shocking methane math of the data center boom",
@@ -81,8 +87,8 @@
       "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
     },
     {
-      "text": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+      "text": "Introduction to Microclimate",
+      "url": "https://www.lesswrong.com/posts/kMyLMyLrKZCWPwcAf/introduction-to-microclimate"
     }
   ],
   "rightColumn": [
@@ -107,17 +113,17 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
     },
     {
-      "text": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
-    },
-    {
-      "text": "MICROSOFT AND NVIDIA ARE REDEFINING WHERE AI RUNS",
-      "url": "https://venturebeat.com/infrastructure/microsoft-and-nvidia-are-redefining-where-ai-runs"
-    },
-    {
       "text": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    },
+    {
+      "text": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "text": "Concerto Biosciences is tapping into the power of microbial communities",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"
     }
   ],
-  "lastUpdated": "2026-12-19T15:36:16Z"
+  "lastUpdated": "2026-12-19T18:27:48Z"
 }
