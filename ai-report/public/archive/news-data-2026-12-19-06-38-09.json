@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
+    "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift"
+  },
+  "topStories": [
+    {
+      "text": "State Attorneys General Sue to Halt AI R\u0026D",
+      "url": "https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d"
+    },
+    {
+      "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+    },
+    {
+      "text": "Towards Scalable Weight-Sparse Models",
+      "url": "https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Agent hierarchies cheated more, until workers could remember",
+      "url": "https://www.lesswrong.com/posts/LTb8Gt2XQz2qyh9YZ/agent-hierarchies-cheated-more-until-workers-could-remember"
+    },
+    {
+      "text": "Shrimp, Cows, Hnau: On What We Owe AI",
+      "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
+    },
+    {
+      "text": "Control evals are pretty cursed",
+      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+    },
+    {
+      "text": "HOW WE BUILT INTELLIGENT UI IN CHATGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "text": "Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”",
+      "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in"
+    },
+    {
+      "text": "Open-sourcing replications of 12 system card alignment evaluations",
+      "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
+    },
+    {
+      "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+      "text": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+      "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/"
+    },
+    {
+      "text": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+      "text": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
+    },
+    {
+      "text": "To adapt an AI model to a small device, keep its training notes concise",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
+    },
+    {
+      "text": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+    },
+    {
+      "text": "GPT-6.3 Astra helped build a new attack on Bitcoin’s encryption",
+      "url": "https://dailyai.com/2026/12/gpt-6-3-astra-new-attack-bitcoin-encryption/"
+    },
+    {
+      "text": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+    },
+    {
+      "text": "AI needs unified governance, not a unified interface",
+      "url": "https://venturebeat.com/orchestration/ai-needs-unified-governance-not-a-unified-interface",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/4ktCKHNwGO6audNhkRyjwl/bb17eeab04e07c8349e8556f4585afc2/VentureBeat_Article_1_Hero_-_2400x1350__2x___1_.png?w=1200\u0026q=80",
+        "alt": "AI needs unified governance, not a unified interface",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+    },
+    {
+      "text": "MICROSOFT AND NVIDIA ARE REDEFINING WHERE AI RUNS",
+      "url": "https://venturebeat.com/infrastructure/microsoft-and-nvidia-are-redefining-where-ai-runs"
+    },
+    {
+      "text": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+    },
+    {
+      "text": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+    },
+    {
+      "text": "Five questions Lutnick faces on AI chips at today’s Senate hearing",
+      "url": "https://dailyai.com/2026/12/lutnick-senate-hearing-ai-chips-questions/"
+    },
+    {
+      "text": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    },
+    {
+      "text": "Micron made $47bn profit in a quarter, and its shares still fell",
+      "url": "https://dailyai.com/2026/12/micron-q1-results-47bn-profit-shares-fall/"
+    },
+    {
+      "text": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+    }
+  ],
+  "lastUpdated": "2026-12-19T06:38:09Z"
+}

@@ -9,26 +9,22 @@
       "url": "https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d"
     },
     {
-      "text": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
-    },
-    {
-      "text": "Shrimp, Cows, Hnau: On What We Owe AI",
-      "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”",
-      "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in"
-    },
-    {
       "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
       "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
     },
     {
-      "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      "text": "Towards Scalable Weight-Sparse Models",
+      "url": "https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Agent hierarchies cheated more, until workers could remember",
+      "url": "https://www.lesswrong.com/posts/LTb8Gt2XQz2qyh9YZ/agent-hierarchies-cheated-more-until-workers-could-remember"
+    },
+    {
+      "text": "Shrimp, Cows, Hnau: On What We Owe AI",
+      "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
     },
     {
       "text": "Control evals are pretty cursed",
@@ -39,85 +35,95 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
+      "text": "Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”",
+      "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in"
+    },
+    {
       "text": "Open-sourcing replications of 12 system card alignment evaluations",
       "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
     },
     {
-      "text": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     },
     {
-      "text": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
-      "url": "https://arxiv.org/abs/2612.29121"
+      "text": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
     }
   ],
   "centerColumn": [
     {
-      "text": "Inconsistency Handling in Prioritized Databases with Universal Constraints: Complexity Analysis and Links with Active Integrity Constraints",
-      "url": "https://arxiv.org/abs/2306.03523"
+      "text": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+      "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/"
     },
     {
-      "text": "Exploring L2-Phase Transitions on Error Landscapes",
-      "url": "https://arxiv.org/abs/2505.06597"
+      "text": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means"
     },
     {
-      "text": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
-      "url": "https://arxiv.org/abs/2612.23541"
+      "text": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
     },
     {
-      "text": "Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models",
-      "url": "https://arxiv.org/abs/2612.18807"
+      "text": "To adapt an AI model to a small device, keep its training notes concise",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
     },
     {
-      "text": "Reordering Stream Output for Group Fairness: Algorithms, Proofs, and Extended Experiments",
-      "url": "https://arxiv.org/abs/2601.08976"
+      "text": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
     },
     {
-      "text": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference",
-      "url": "https://arxiv.org/abs/2611.36930"
+      "text": "GPT-6.3 Astra helped build a new attack on Bitcoin’s encryption",
+      "url": "https://dailyai.com/2026/12/gpt-6-3-astra-new-attack-bitcoin-encryption/"
     },
     {
-      "text": "Muon in Associative Memory Learning: Training Dynamics and Scaling Laws",
-      "url": "https://arxiv.org/abs/2602.05725"
+      "text": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
     },
     {
-      "text": "Choosing What to Observe: Budget-Paired Counterfactual Audits for Credible Evaluation of Visual Agents",
-      "url": "https://arxiv.org/abs/2611.24867"
+      "text": "AI needs unified governance, not a unified interface",
+      "url": "https://venturebeat.com/orchestration/ai-needs-unified-governance-not-a-unified-interface",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/4ktCKHNwGO6audNhkRyjwl/bb17eeab04e07c8349e8556f4585afc2/VentureBeat_Article_1_Hero_-_2400x1350__2x___1_.png?w=1200\u0026q=80",
+        "alt": "AI needs unified governance, not a unified interface",
+        "width": 600,
+        "height": 400
+      }
     }
   ],
   "rightColumn": [
     {
-      "text": "Benchmarking Large Language Models on Parallel Algorithmic Reasoning",
-      "url": "https://arxiv.org/abs/2612.27238"
+      "text": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
     },
     {
-      "text": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-      "url": "https://arxiv.org/abs/2612.28863"
+      "text": "MICROSOFT AND NVIDIA ARE REDEFINING WHERE AI RUNS",
+      "url": "https://venturebeat.com/infrastructure/microsoft-and-nvidia-are-redefining-where-ai-runs"
     },
     {
-      "text": "Localized Probabilistic Conformal Prediction in the Space of Shapley Profiles",
-      "url": "https://arxiv.org/abs/2612.28204"
+      "text": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
     },
     {
-      "text": "A Dataset for Dynamic Human Preferences for Vision Language Models",
-      "url": "https://arxiv.org/abs/2606.07653"
+      "text": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
     },
     {
-      "text": "Spherical Prototype-Guided Graph Clustering with Hard-Node Awareness",
-      "url": "https://arxiv.org/abs/2612.28242"
+      "text": "Five questions Lutnick faces on AI chips at today’s Senate hearing",
+      "url": "https://dailyai.com/2026/12/lutnick-senate-hearing-ai-chips-questions/"
     },
     {
-      "text": "Benchmarking design-of-experiments guidance in physics-grounded engineering simulations",
-      "url": "https://arxiv.org/abs/2612.28262"
+      "text": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
     },
     {
-      "text": "Compile-on-Read or Compile-on-Write? A Hybrid Context Graph for Agentic Retrieval",
-      "url": "https://arxiv.org/abs/2612.27248"
+      "text": "Micron made $47bn profit in a quarter, and its shares still fell",
+      "url": "https://dailyai.com/2026/12/micron-q1-results-47bn-profit-shares-fall/"
     },
     {
-      "text": "VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization",
-      "url": "https://arxiv.org/abs/2612.28305"
+      "text": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
     }
   ],
-  "lastUpdated": "2026-12-19T03:34:35Z"
+  "lastUpdated": "2026-12-19T06:38:09Z"
 }
