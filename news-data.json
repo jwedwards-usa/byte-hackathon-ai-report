@@ -23,18 +23,6 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
-      "text": "Five Basic Questions About Reward Hacking on METR Tasks",
-      "url": "https://www.lesswrong.com/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"
-    },
-    {
-      "text": "\"America Winning AI\" frames that might plausibly work",
-      "url": "https://www.lesswrong.com/posts/wJXx8yhgEZsuHKwfj/america-winning-ai-frames-that-might-plausibly-work"
-    },
-    {
-      "text": "Don't Starve Yourself to Stop AI",
-      "url": "https://www.lesswrong.com/posts/mSw9yjbExw2LeJiCn/don-t-starve-yourself-to-stop-ai"
-    },
-    {
       "text": "Open-sourcing replications of 12 system card alignment evaluations",
       "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
     },
@@ -43,29 +31,27 @@
       "url": "https://www.anthropic.com/news"
     },
     {
+      "text": "I don't understand why Palisade Research received $14m",
+      "url": "https://www.lesswrong.com/posts/PuZuKWsiRjyzfALMf/i-don-t-understand-why-palisade-research-received-usd14m"
+    },
+    {
       "text": "How Powerful Are Anthropic’s Internal Models?",
       "url": "https://www.lesswrong.com/posts/gjrgGQ4McMXS4hc6d/how-powerful-are-anthropic-s-internal-models"
     },
     {
       "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+      "text": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "text": "Five Basic Questions About Reward Hacking on METR Tasks",
+      "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"
     }
   ],
   "centerColumn": [
-    {
-      "text": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "image": {
-        "src": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
-        "alt": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-        "width": 600,
-        "height": 400
-      }
-    },
-    {
-      "text": "Gemini Helium ties Opus 5.5 on a key benchmark at a third of the cost",
-      "url": "https://dailyai.com/2026/12/google-gemini-helium-launch-price-benchmarks/"
-    },
     {
       "text": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
       "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate"
@@ -85,23 +71,27 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
+      "text": "My MacBook Can Tell Where My Head Is",
+      "url": "https://www.lesswrong.com/posts/MtxyrbYbq4zg3eJxE/my-macbook-can-tell-where-my-head-is"
+    },
+    {
       "text": "We are close to gods, and on the far side",
       "url": "https://www.lesswrong.com/posts/SN4dSrJRmq5jKZjv5/we-are-close-to-gods-and-on-the-far-side"
     },
     {
-      "text": "The Allstate Corporation victim of artificial intelligence-driven cyberattack",
-      "url": "https://www.allstateinvestors.com/static-files/adece2eb-83a9-46ea-a7ce-9584d8b49611"
+      "text": "Mythos 5.2 memorized LinuxArena: A case for Simulated Control Evaluations",
+      "url": "https://www.lesswrong.com/posts/TheaZC3uLW3iMrE34/mythos-5-2-memorized-linuxarena-a-case-for-simulated-control-1"
     },
     {
-      "text": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+      "text": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+    },
+    {
+      "text": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
     }
   ],
   "rightColumn": [
-    {
-      "text": "Protecting Your AI Crown Jewels: 3 Defense Principles",
-      "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/"
-    },
     {
       "text": "The Download: Changing Hollywood’s longevity narrative",
       "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
@@ -127,9 +117,13 @@
       "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
     },
     {
+      "text": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+    },
+    {
       "text": "Our favorite Installer things of 2026",
       "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
     }
   ],
-  "lastUpdated": "2026-12-20T03:39:05Z"
+  "lastUpdated": "2026-12-20T06:32:41Z"
 }
