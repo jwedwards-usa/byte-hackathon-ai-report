@@ -23,10 +23,6 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
-      "text": "Mythos 5.2 memorized LinuxArena: A case for Simulated Control Evaluations",
-      "url": "https://www.lesswrong.com/posts/TheaZC3uLW3iMrE34/mythos-5-2-memorized-linuxarena-a-case-for-simulated-control-1"
-    },
-    {
       "text": "Five Basic Questions About Reward Hacking on METR Tasks",
       "url": "https://www.lesswrong.com/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"
     },
@@ -49,13 +45,13 @@
     {
       "text": "How Powerful Are Anthropic’s Internal Models?",
       "url": "https://www.lesswrong.com/posts/gjrgGQ4McMXS4hc6d/how-powerful-are-anthropic-s-internal-models"
+    },
+    {
+      "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     }
   ],
   "centerColumn": [
-    {
-      "text": "DailyAI Briefing: Cyber insurance claims jump tenfold, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-cyber-insurance-claims-jump-tenfold-plus-4-more/"
-    },
     {
       "text": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
@@ -89,15 +85,27 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "text": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+      "text": "We are close to gods, and on the far side",
+      "url": "https://www.lesswrong.com/posts/SN4dSrJRmq5jKZjv5/we-are-close-to-gods-and-on-the-far-side"
     },
     {
-      "text": "The shocking methane math of the data center boom",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+      "text": "The Allstate Corporation victim of artificial intelligence-driven cyberattack",
+      "url": "https://www.allstateinvestors.com/static-files/adece2eb-83a9-46ea-a7ce-9584d8b49611"
+    },
+    {
+      "text": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
     }
   ],
   "rightColumn": [
+    {
+      "text": "Protecting Your AI Crown Jewels: 3 Defense Principles",
+      "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/"
+    },
+    {
+      "text": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+    },
     {
       "text": "AI labs have lured at least 211 top academics since 2022",
       "url": "https://dailyai.com/2026/12/ai-labs-hire-211-academics-universities-exodus/"
@@ -119,17 +127,9 @@
       "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
     },
     {
-      "text": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-    },
-    {
       "text": "Our favorite Installer things of 2026",
       "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
-    },
-    {
-      "text": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
     }
   ],
-  "lastUpdated": "2026-12-20T00:51:08Z"
+  "lastUpdated": "2026-12-20T03:39:05Z"
 }
