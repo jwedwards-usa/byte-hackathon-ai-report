@@ -1,7 +1,7 @@
 {
   "mainHeadline": {
-    "text": "Trying to Avoid RSI and Misalignment",
-    "url": "https://www.lesswrong.com/posts/hRfBFBkCDAQb64pfH/trying-to-avoid-rsi-and-misalignment"
+    "text": "Fear and hate impair truth-seeking in AI discourse",
+    "url": "https://www.lesswrong.com/posts/EzZCxpbJdTWobnwzd/fear-and-hate-impair-truth-seeking-in-ai-discourse"
   },
   "topStories": [
     {
@@ -9,30 +9,34 @@
       "url": "https://dailyai.com/2026/12/anthropic-blocks-claude-llm-pretraining-research/"
     },
     {
-      "text": "Don't Starve Yourself to Stop AI",
-      "url": "https://www.lesswrong.com/posts/mSw9yjbExw2LeJiCn/don-t-starve-yourself-to-stop-ai"
-    },
-    {
       "text": "LLM-OPENAI-VIA-CODEX 0.1A1",
       "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "How Powerful Are Anthropic’s Internal Models?",
-      "url": "https://www.lesswrong.com/posts/gjrgGQ4McMXS4hc6d/how-powerful-are-anthropic-s-internal-models"
     },
     {
       "text": "Control evals are pretty cursed",
       "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
-    },
+    }
+  ],
+  "leftColumn": [
     {
       "text": "HOW WE BUILT INTELLIGENT UI IN CHATGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
-      "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      "text": "Mythos 5.2 memorized LinuxArena: A case for Simulated Control Evaluations",
+      "url": "https://www.lesswrong.com/posts/TheaZC3uLW3iMrE34/mythos-5-2-memorized-linuxarena-a-case-for-simulated-control-1"
+    },
+    {
+      "text": "Five Basic Questions About Reward Hacking on METR Tasks",
+      "url": "https://www.lesswrong.com/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"
+    },
+    {
+      "text": "\"America Winning AI\" frames that might plausibly work",
+      "url": "https://www.lesswrong.com/posts/wJXx8yhgEZsuHKwfj/america-winning-ai-frames-that-might-plausibly-work"
+    },
+    {
+      "text": "Don't Starve Yourself to Stop AI",
+      "url": "https://www.lesswrong.com/posts/mSw9yjbExw2LeJiCn/don-t-starve-yourself-to-stop-ai"
     },
     {
       "text": "Open-sourcing replications of 12 system card alignment evaluations",
@@ -43,15 +47,33 @@
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "The local loss landscape of TinyStories",
-      "url": "https://www.lesswrong.com/posts/WxuHp7mSdbXo3HbAZ/the-local-loss-landscape-of-tinystories-1"
-    },
-    {
-      "text": "A Legal-Economic Framework for AI Control",
-      "url": "https://www.lesswrong.com/posts/PuJNFGdwDRGmASNFi/a-legal-economic-framework-for-ai-control"
+      "text": "How Powerful Are Anthropic’s Internal Models?",
+      "url": "https://www.lesswrong.com/posts/gjrgGQ4McMXS4hc6d/how-powerful-are-anthropic-s-internal-models"
     }
   ],
   "centerColumn": [
+    {
+      "text": "DailyAI Briefing: Cyber insurance claims jump tenfold, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-cyber-insurance-claims-jump-tenfold-plus-4-more/"
+    },
+    {
+      "text": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "image": {
+        "src": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
+        "alt": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Gemini Helium ties Opus 5.5 on a key benchmark at a third of the cost",
+      "url": "https://dailyai.com/2026/12/google-gemini-helium-launch-price-benchmarks/"
+    },
+    {
+      "text": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+      "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate"
+    },
     {
       "text": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
       "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
@@ -67,35 +89,15 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "text": "Linux in the Land of LLMs [video]",
-      "url": "https://www.youtube.com/watch?v=YGoV73qx12c"
+      "text": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
     },
     {
       "text": "The shocking methane math of the data center boom",
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
-    },
-    {
-      "text": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means"
-    },
-    {
-      "text": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
-    },
-    {
-      "text": "Introduction to Microclimate",
-      "url": "https://www.lesswrong.com/posts/kMyLMyLrKZCWPwcAf/introduction-to-microclimate"
-    },
-    {
-      "text": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
     }
   ],
   "rightColumn": [
-    {
-      "text": "The Download: Changing Hollywood’s longevity narrative",
-      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
-    },
     {
       "text": "AI labs have lured at least 211 top academics since 2022",
       "url": "https://dailyai.com/2026/12/ai-labs-hire-211-academics-universities-exodus/"
@@ -123,7 +125,11 @@
     {
       "text": "Our favorite Installer things of 2026",
       "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+    },
+    {
+      "text": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
     }
   ],
-  "lastUpdated": "2026-12-19T21:32:16Z"
+  "lastUpdated": "2026-12-20T00:51:08Z"
 }
