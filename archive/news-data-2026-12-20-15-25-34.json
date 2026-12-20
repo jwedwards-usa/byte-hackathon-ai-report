@@ -1,0 +1,141 @@
+{
+  "mainHeadline": {
+    "text": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+    "url": "https://www.lesswrong.com/posts/n8fz4L8vsauQHy6zm/lack-of-observed-active-damage-from-ai-misalignment-is-not"
+  },
+  "topStories": [
+    {
+      "text": "Collaboration in AI Safety Research ought to be a solved problem.",
+      "url": "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved"
+    },
+    {
+      "text": "Anthropic will block Claude from helping with LLM pretraining research",
+      "url": "https://dailyai.com/2026/12/anthropic-blocks-claude-llm-pretraining-research/"
+    },
+    {
+      "text": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Control evals are pretty cursed",
+      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+      "text": "Choosing an LLM Serving Stack",
+      "url": "https://machinelearningmastery.com/choosing-an-llm-serving-stack/"
+    },
+    {
+      "text": "Five Basic Questions About Reward Hacking on METR Tasks",
+      "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"
+    },
+    {
+      "text": "The learning theory-many body correspondence: Part 5",
+      "url": "https://www.lesswrong.com/posts/duAXKvdc6Lj399Fcs/the-learning-theory-many-body-correspondence-part-5"
+    },
+    {
+      "text": "Inverse Problem Identifiability, Explained Through Constraint Sets",
+      "url": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/"
+    },
+    {
+      "text": "DailyAI Briefing: Cyber insurance claims jump tenfold, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-cyber-insurance-claims-jump-tenfold-plus-4-more/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1gI3tc2ZwwKLhW7X2L8wcm/485d49267a1b049dee11f3cc5e4e7001/Impressionist_Airship_Over_the_Campus.png?w=1200\u0026q=80",
+        "alt": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "The logical operations involved in my descriptive epistemology",
+      "url": "https://www.lesswrong.com/posts/b22WJQkevQ3iprmtx/the-logical-operations-involved-in-my-descriptive"
+    },
+    {
+      "text": "Mythos 5.2 memorized LinuxArena: A case for Simulated Control Evaluations",
+      "url": "https://www.lesswrong.com/posts/TheaZC3uLW3iMrE34/mythos-5-2-memorized-linuxarena-a-case-for-simulated-control-1"
+    },
+    {
+      "text": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "image": {
+        "src": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
+        "alt": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Gemini Helium ties Opus 5.5 on a key benchmark at a third of the cost",
+      "url": "https://dailyai.com/2026/12/google-gemini-helium-launch-price-benchmarks/"
+    },
+    {
+      "text": "Efficient Worldviews",
+      "url": "https://www.lesswrong.com/posts/knJRyMhb4CzkQgdGd/efficient-worldviews"
+    },
+    {
+      "text": "I don't understand why Palisade Research received $4.5M",
+      "url": "https://www.lesswrong.com/posts/PuZuKWsiRjyzfALMf/i-don-t-understand-why-palisade-research-received-usd4-5m"
+    },
+    {
+      "text": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Linux in the Land of LLMs [video]",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c"
+    },
+    {
+      "text": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    },
+    {
+      "text": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+    },
+    {
+      "text": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
+      "url": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/"
+    },
+    {
+      "text": "AI needs unified governance, not a unified interface",
+      "url": "https://venturebeat.com/orchestration/ai-needs-unified-governance-not-a-unified-interface",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/4ktCKHNwGO6audNhkRyjwl/bb17eeab04e07c8349e8556f4585afc2/VentureBeat_Article_1_Hero_-_2400x1350__2x___1_.png?w=1200\u0026q=80",
+        "alt": "AI needs unified governance, not a unified interface",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+    },
+    {
+      "text": "Concerto Biosciences is tapping into the power of microbial communities",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"
+    },
+    {
+      "text": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+    }
+  ],
+  "lastUpdated": "2026-12-20T15:25:34Z"
+}
