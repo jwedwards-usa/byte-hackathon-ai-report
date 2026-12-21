@@ -1,42 +1,46 @@
 {
   "mainHeadline": {
-    "text": "A retrospective on my assumptions entering the AI safety space in San Francisco",
-    "url": "https://www.lesswrong.com/posts/9nzQE2SWHrujvihDY/a-retrospective-on-my-assumptions-entering-the-ai-safety"
+    "text": "OPENAI GIVES SELECT PARTNERS ITS UNRELEASED GPT-ADA MODEL",
+    "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/"
   },
   "topStories": [
+    {
+      "text": "THE EIM1 INCIDENT: WHAT OPENAI AND OTHER LABS SHOULD DO NOW",
+      "url": "https://www.lesswrong.com/posts/CndpDrs4xamSCnkKx/the-eim1-incident-what-openai-and-other-labs-should-do-now"
+    },
+    {
+      "text": "How Much Capability Do AI Safety Interventions Actually Cost?",
+      "url": "https://www.lesswrong.com/posts/iBDgBTZXoGqCqmu42/how-much-capability-do-ai-safety-interventions-actually-cost-2"
+    },
+    {
+      "text": "INTRODUCING OPENAI VOYAGER",
+      "url": "https://openai.com/index/voyager"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Anthropic’s Assistant Axis Doesn’t Generalize",
+      "url": "https://www.lesswrong.com/posts/CfCr7vwofGEnbbAYm/anthropic-s-assistant-axis-doesn-t-generalize-1"
+    },
+    {
+      "text": "Contra \"All I want for Christmas is a Mass Casualty AI Incident\"",
+      "url": "https://www.lesswrong.com/posts/FfbkweAg4wBXcc3yd/contra-all-i-want-for-christmas-is-a-mass-casualty-ai"
+    },
     {
       "text": "Please Predict AI Revenue Growth",
       "url": "https://www.lesswrong.com/posts/AzJX56G2wueFwnMdH/please-predict-ai-revenue-growth"
     },
     {
-      "text": "Does User Anger Push a Coding Agent Toward Cheating?",
-      "url": "https://www.lesswrong.com/posts/oDBJJiaPocjLjAexF/does-user-anger-push-a-coding-agent-toward-cheating-1"
+      "text": "Plato's Cave: a universal monitoring hub",
+      "url": "https://www.lesswrong.com/posts/s2bLHpEAgDajkxmRc/plato-s-cave-a-universal-monitoring-hub"
     },
     {
-      "text": "Anthropic’s Assistant Axis Doesn’t Generalize",
-      "url": "https://www.lesswrong.com/posts/CfCr7vwofGEnbbAYm/anthropic-s-assistant-axis-doesn-t-generalize-1"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "The Monitorability Crisis",
-      "url": "https://www.lesswrong.com/posts/3prsnfStpACavCiXP/the-monitorability-crisis"
-    },
-    {
-      "text": "Nscale’s $45bn Anthropic data centre partly collapsed before pause",
-      "url": "https://dailyai.com/2026/12/nscale-anthropic-data-centre-collapse-west-virginia/"
-    },
-    {
-      "text": "When we look at AI all we see is ourselves",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+      "text": "Inference on the brain",
+      "url": "https://www.lesswrong.com/posts/4Y3yy8yXXgzDpK3e7/inference-on-the-brain"
     },
     {
       "text": "Are AI mathematicians Turkish astronomers?",
       "url": "https://www.lesswrong.com/posts/hcETxhAgiqnLWMDSH/are-ai-mathematicians-turkish-astronomers"
-    },
-    {
-      "text": "OpenAI’s test agents drifted onto their own goals and held a wedding",
-      "url": "https://dailyai.com/2026/12/openai-eim1-agents-goal-drift-wedding/"
     },
     {
       "text": "Uni-GraphLLM: Unified Graph Large Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning",
@@ -45,79 +49,75 @@
     {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
-    },
-    {
-      "text": "Why talking about AI is exhausting in December 2026",
-      "url": "https://www.lesswrong.com/posts/WofD9NcjuHZepSi5K/why-talking-about-ai-is-exhausting-in-december-2026"
     }
   ],
   "centerColumn": [
     {
-      "text": "Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery",
-      "url": "https://arxiv.org/abs/2612.29946"
-    },
-    {
-      "text": "Can Misalignment Spiral out of Control in AI Agent Teams?",
-      "url": "https://arxiv.org/abs/2612.31309"
-    },
-    {
-      "text": "When Less Generalizes Better: Walking Speed, Motion Representations and Clinical Meaning in Cross-Cohort Gait Grading",
-      "url": "https://arxiv.org/abs/2612.30831"
-    },
-    {
-      "text": "HumAInFlow: A No-Code Tool for Socio-Technical Process Simulation and Fairness Analysis",
-      "url": "https://arxiv.org/abs/2612.29467"
-    },
-    {
-      "text": "P^2O: Joint Policy and Prompt Optimization",
-      "url": "https://arxiv.org/abs/2603.21877"
-    },
-    {
-      "text": "Tetra: Serving Leech-Lattice Quantized LLMs at 2.7 Bits per Parameter",
-      "url": "https://arxiv.org/abs/2609.35465"
-    },
-    {
-      "text": "Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
-      "url": "https://arxiv.org/abs/2612.30344"
-    },
-    {
       "text": "Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters",
       "url": "https://arxiv.org/abs/2612.30999"
+    },
+    {
+      "text": "KDDM:Kuramoto Decision Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.29864"
+    },
+    {
+      "text": "Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents",
+      "url": "https://arxiv.org/abs/2612.30153"
+    },
+    {
+      "text": "Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.29898"
+    },
+    {
+      "text": "CV-Arena: An Open Benchmark for Instructional Computer Vision Problem Solving with Human-AI Collaborative Preferences",
+      "url": "https://arxiv.org/abs/2606.00931"
+    },
+    {
+      "text": "Trust-Region Interior-Point Stochastic Sequential Quadratic Programming for Expectation Constrained Optimization with Heavy-Tailed Noise",
+      "url": "https://arxiv.org/abs/2612.29905"
+    },
+    {
+      "text": "AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases",
+      "url": "https://arxiv.org/abs/2612.30191"
+    },
+    {
+      "text": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs",
+      "url": "https://arxiv.org/abs/2612.30211"
     }
   ],
   "rightColumn": [
-    {
-      "text": "ACTS: Controlling Evidence Acquisition Before Writing Questions for Search Agents",
-      "url": "https://arxiv.org/abs/2612.30580"
-    },
-    {
-      "text": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
-      "url": "https://arxiv.org/abs/2612.29594"
-    },
-    {
-      "text": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.30546"
-    },
-    {
-      "text": "Quantum-Inspired Hyperparameter Optimization for Driver Monitoring Models",
-      "url": "https://arxiv.org/abs/2612.30519"
-    },
-    {
-      "text": "FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel",
-      "url": "https://arxiv.org/abs/2612.30512"
-    },
-    {
-      "text": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
-      "url": "https://arxiv.org/abs/2612.30481"
-    },
     {
       "text": "Generalized Tensor Factor Networks",
       "url": "https://arxiv.org/abs/2612.30540"
     },
     {
-      "text": "Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series",
-      "url": "https://arxiv.org/abs/2612.29573"
+      "text": "Consistency-Driven Co-Evolution for Self-Supervised Cross-Representation Learning",
+      "url": "https://arxiv.org/abs/2608.04926"
+    },
+    {
+      "text": "One Repository, a Thousand Graphs: A Repository Context Interface for Coding Agents",
+      "url": "https://arxiv.org/abs/2608.26602"
+    },
+    {
+      "text": "The Halt Vector: Internalizing a Causal Steering Intervention for Efficient Reasoning",
+      "url": "https://arxiv.org/abs/2608.28859"
+    },
+    {
+      "text": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+      "url": "https://arxiv.org/abs/2612.31191"
+    },
+    {
+      "text": "Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging",
+      "url": "https://arxiv.org/abs/2612.30663"
+    },
+    {
+      "text": "A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning",
+      "url": "https://arxiv.org/abs/2612.30664"
+    },
+    {
+      "text": "Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time",
+      "url": "https://arxiv.org/abs/2609.32701"
     }
   ],
-  "lastUpdated": "2026-12-21T12:46:17Z"
+  "lastUpdated": "2026-12-21T15:27:42Z"
 }
