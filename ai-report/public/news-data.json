@@ -13,11 +13,23 @@
       "url": "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved"
     },
     {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
+      "text": "Evaluation Awareness Matters in Debate",
+      "url": "https://www.lesswrong.com/posts/jqhvu54wjy5CvL36Y/evaluation-awareness-matters-in-debate"
     }
   ],
   "leftColumn": [
+    {
+      "text": "Markets Prefer Extinction to Bankruptcy",
+      "url": "https://www.lesswrong.com/posts/Hm3Cxz4XRJuDrQofR/markets-prefer-extinction-to-bankruptcy"
+    },
+    {
+      "text": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
     {
       "text": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
@@ -49,21 +61,25 @@
     {
       "text": "Five Basic Questions About Reward Hacking on METR Tasks",
       "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"
-    },
-    {
-      "text": "OpenAI’s own researchers often can’t say what Codex did for them",
-      "url": "https://dailyai.com/2026/12/openai-researchers-codex-oversight-study/"
-    },
-    {
-      "text": "DeepMind interpretability lead quits, warns of an ‘AI Chernobyl’",
-      "url": "https://dailyai.com/2026/12/deepmind-neel-nanda-quits-metr-ai-chernobyl/"
-    },
-    {
-      "text": "Towards Scalable Weight-Sparse Models",
-      "url": "https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models"
     }
   ],
   "centerColumn": [
+    {
+      "text": "Towards Scalable Weight-Sparse Models",
+      "url": "https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models"
+    },
+    {
+      "text": "On \"Ban RSI\" as a Slogan",
+      "url": "https://www.lesswrong.com/posts/3zvo56fAtdvGDGWdD/on-ban-rsi-as-a-slogan"
+    },
+    {
+      "text": "Poisonless Poisoning: Inducing Backdoors via Inconspicuous Edits to Clean Data",
+      "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous"
+    },
+    {
+      "text": "Choosing an LLM Serving Stack",
+      "url": "https://machinelearningmastery.com/choosing-an-llm-serving-stack/"
+    },
     {
       "text": "DailyAI Briefing: Cyber insurance claims jump tenfold, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-cyber-insurance-claims-jump-tenfold-plus-4-more/"
@@ -83,13 +99,11 @@
       "url": "https://dailyai.com/2026/12/google-gemini-helium-launch-price-benchmarks/"
     },
     {
-      "text": "Senate passes AI chip export curbs overnight, House votes Monday",
-      "url": "https://dailyai.com/2026/12/senate-passes-ai-chip-export-controls-overwatch-house-monday/"
-    },
-    {
-      "text": "DailyAI Briefing: AI bots flood call centres, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-ai-bots-flood-call-centres-plus-4-more/"
-    },
+      "text": "Chocolate Blackcurrant Truffles",
+      "url": "https://www.lesswrong.com/posts/bnrD6Z3Y4joqiSFhy/chocolate-blackcurrant-truffles"
+    }
+  ],
+  "rightColumn": [
     {
       "text": "The learning theory-many body correspondence: Part 5",
       "url": "https://www.lesswrong.com/posts/duAXKvdc6Lj399Fcs/the-learning-theory-many-body-correspondence-part-5"
@@ -99,22 +113,8 @@
       "url": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/"
     },
     {
-      "text": "Efficient Worldviews",
-      "url": "https://www.lesswrong.com/posts/knJRyMhb4CzkQgdGd/efficient-worldviews"
-    }
-  ],
-  "rightColumn": [
-    {
-      "text": "Numerical Irregularities in ICLR 2027 Submissions Are Likely Caused by LLMs",
-      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities"
-    },
-    {
-      "text": "The logical operations involved in my descriptive epistemology",
-      "url": "https://www.lesswrong.com/posts/b22WJQkevQ3iprmtx/the-logical-operations-involved-in-my-descriptive"
-    },
-    {
-      "text": "Read history of software methodologies backwards",
-      "url": "https://www.lesswrong.com/posts/AnvmGuy4iK5TRSnvr/read-history-of-software-methodologies-backwards-1"
+      "text": "The \u003cdatasette-lite\u003e Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
     },
     {
       "text": "The year AI got better, and the backlash got worse",
@@ -137,5 +137,5 @@
       "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
     }
   ],
-  "lastUpdated": "2026-12-21T00:56:19Z"
+  "lastUpdated": "2026-12-21T03:38:36Z"
 }
