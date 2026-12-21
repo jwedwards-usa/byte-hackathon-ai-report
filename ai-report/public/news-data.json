@@ -23,20 +23,32 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
     },
     {
-      "text": "CHATGPT’S SKYDIVE VOICE CONTROL IS NOW ON WINDOWS",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      "text": "the residual stream is already clean (an exploration)",
+      "url": "https://www.lesswrong.com/posts/JfCBrTKsNzH9Kj4iH/the-residual-stream-is-already-clean-an-exploration"
     },
     {
-      "text": "Poisonless Poisoning: Inducing Backdoors via Inconspicuous Edits to Clean Data",
-      "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous"
+      "text": "How to cut AI agent costs without switching models or renegotiating contracts",
+      "url": "https://venturebeat.com/orchestration/how-to-cut-ai-agent-costs-without-switching-models-or-renegotiating-contracts",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2UBoXO6uIl2T6e81iVCY8I/70750749de64da87b03d542dc42d8439/u7277289442_AI_agents_are_running_off_the_rails_on_a_stream_o_a9be9635-5735-44b0-a23d-ed704fd100fd_0.png?w=1200\u0026q=80",
+        "alt": "How to cut AI agent costs without switching models or renegotiating contracts",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Meta’s Muse Glimmer 1.5 brings offline AI coding agents to a 32GB MacBook Pro and high-end Windows PCs",
+      "url": "https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/4GcBxFP2CZw3sj24OoMZWo/b3e7c5a856fab257ee6f421552686540/Starry_Midnight_Paper_Sky_and_Glowing_Laptop.png?w=1200\u0026q=80",
+        "alt": "Meta’s Muse Glimmer 1.5 brings offline AI coding agents to a 32GB MacBook Pro and high-end Windows PCs",
+        "width": 600,
+        "height": 400
+      }
     },
     {
       "text": "Five Basic Questions About Reward Hacking on METR Tasks",
       "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"
-    },
-    {
-      "text": "Senate passes AI chip export curbs overnight, House votes Monday",
-      "url": "https://dailyai.com/2026/12/senate-passes-ai-chip-export-controls-overwatch-house-monday/"
     },
     {
       "text": "OpenAI’s own researchers often can’t say what Codex did for them",
@@ -71,8 +83,8 @@
       "url": "https://dailyai.com/2026/12/google-gemini-helium-launch-price-benchmarks/"
     },
     {
-      "text": "What drives the increase of verbalized eval awareness during RL of Olmo 3 32B? ",
-      "url": "https://www.lesswrong.com/posts/J2bBzHDsDA4EyfSPv/what-drives-the-increase-of-verbalized-eval-awareness-during"
+      "text": "Senate passes AI chip export curbs overnight, House votes Monday",
+      "url": "https://dailyai.com/2026/12/senate-passes-ai-chip-export-controls-overwatch-house-monday/"
     },
     {
       "text": "DailyAI Briefing: AI bots flood call centres, plus 4 more",
@@ -93,20 +105,16 @@
   ],
   "rightColumn": [
     {
+      "text": "Numerical Irregularities in ICLR 2027 Submissions Are Likely Caused by LLMs",
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities"
+    },
+    {
       "text": "The logical operations involved in my descriptive epistemology",
       "url": "https://www.lesswrong.com/posts/b22WJQkevQ3iprmtx/the-logical-operations-involved-in-my-descriptive"
     },
     {
       "text": "Read history of software methodologies backwards",
       "url": "https://www.lesswrong.com/posts/AnvmGuy4iK5TRSnvr/read-history-of-software-methodologies-backwards-1"
-    },
-    {
-      "text": "My MacBook Can Tell Where My Head Is",
-      "url": "https://www.lesswrong.com/posts/MtxyrbYbq4zg3eJxE/my-macbook-can-tell-where-my-head-is"
-    },
-    {
-      "text": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
     },
     {
       "text": "The year AI got better, and the backlash got worse",
@@ -121,9 +129,13 @@
       "url": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/"
     },
     {
-      "text": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+      "text": "What drives the increase of verbalized eval awareness during RL of Olmo 3 32B? ",
+      "url": "https://www.lesswrong.com/posts/J2bBzHDsDA4EyfSPv/what-drives-the-increase-of-verbalized-eval-awareness-during"
+    },
+    {
+      "text": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
     }
   ],
-  "lastUpdated": "2026-12-20T21:37:31Z"
+  "lastUpdated": "2026-12-21T00:56:19Z"
 }
