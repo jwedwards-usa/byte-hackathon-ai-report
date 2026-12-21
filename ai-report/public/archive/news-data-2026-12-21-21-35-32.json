@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "No, Claude, GHR-KO 11C is not the longest-living mouse on record",
+    "url": "https://www.lesswrong.com/posts/e7kDXH6aEWqE39yhw/no-claude-ghr-ko-11c-is-not-the-longest-living-mouse-on"
+  },
+  "topStories": [
+    {
+      "text": "THE US CAN SHAPE HOW URGENTLY CHINA ACTS ON AI RISK",
+      "url": "https://www.lesswrong.com/posts/ojhiMMTNcvue9sJvA/the-us-can-shape-how-urgently-china-acts-on-ai-risk"
+    },
+    {
+      "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2JOJQWdSFXEcrdFzV1f8Bl/db37a5dda46099b9759775b6120f9c3e/Ada_Typing_Beneath_Math_Equations.png?w=1200\u0026q=80",
+        "alt": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Write Wedding",
+      "url": "https://www.lesswrong.com/posts/kdfXXn9cJAZYhEZAC/write-wedding"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1x566OW6sgtcg4LtwqOSNG/1a1bb0853345dd25b604329d48371da8/Conductor_and_robot_bassist__rising_toward_5.6.png?w=1200\u0026q=80",
+        "alt": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    },
+    {
+      "text": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    },
+    {
+      "text": "OPENAI GIVES SELECT PARTNERS ITS UNRELEASED GPT-ADA MODEL",
+      "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/"
+    },
+    {
+      "text": "AI safeguards disproportionately harm defenders",
+      "url": "https://www.lesswrong.com/posts/b3iYGsPtjuHZ6Q3cp/ai-safeguards-disproportionately-harm-defenders"
+    },
+    {
+      "text": "Towards Verifying Frontier AI Training via Zero-knowledge Proof",
+      "url": "https://www.lesswrong.com/posts/vdNcWRT4BtGXA7wrX/towards-verifying-frontier-ai-training-via-zero-knowledge"
+    },
+    {
+      "text": "INTRODUCING OPENAI VOYAGER",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "text": "Uni-GraphLLM: Unified Graph Large Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning",
+      "url": "https://arxiv.org/abs/2605.12197"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery",
+      "url": "https://arxiv.org/abs/2612.29946"
+    },
+    {
+      "text": "FIRE: Failure-Informed REcovery Post-Training for Real-Time Visual Combat",
+      "url": "https://arxiv.org/abs/2612.29995"
+    },
+    {
+      "text": "CV-Arena: An Open Benchmark for Instructional Computer Vision Problem Solving with Human-AI Collaborative Preferences",
+      "url": "https://arxiv.org/abs/2606.00931"
+    },
+    {
+      "text": "RoLT: Robot Learning with Text",
+      "url": "https://arxiv.org/abs/2612.30082"
+    },
+    {
+      "text": "Is It the Brain or the Scanner? Virtual Rescanning Audits AI-Based Autism Diagnosis Across Hospitals",
+      "url": "https://arxiv.org/abs/2612.29984"
+    },
+    {
+      "text": "Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge",
+      "url": "https://arxiv.org/abs/2612.29954"
+    },
+    {
+      "text": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+      "url": "https://arxiv.org/abs/2612.30946"
+    },
+    {
+      "text": "Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents",
+      "url": "https://arxiv.org/abs/2612.30153"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "UREA: Read Like a Chemist, Commit Like a Compiler",
+      "url": "https://arxiv.org/abs/2612.30952"
+    },
+    {
+      "text": "Hyper-Dynamic Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.29536"
+    },
+    {
+      "text": "Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream",
+      "url": "https://arxiv.org/abs/2612.29956"
+    },
+    {
+      "text": "Exact, Batch-Invariant and Fast Test-Time Query Optimization for Late-Interaction Retrieval",
+      "url": "https://arxiv.org/abs/2612.31005"
+    },
+    {
+      "text": "Where Should Observations Enter? Dual-Path Integration for Continuing Sensing with Recurrent Gaussian States",
+      "url": "https://arxiv.org/abs/2612.31009"
+    },
+    {
+      "text": "Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.29549"
+    },
+    {
+      "text": "Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning",
+      "url": "https://arxiv.org/abs/2612.31018"
+    },
+    {
+      "text": "Understanding Before Forecasting: Multi-City Urban Dynamics Prediction with Vision-Language Model",
+      "url": "https://arxiv.org/abs/2612.29577"
+    }
+  ],
+  "lastUpdated": "2026-12-21T21:35:32Z"
+}
