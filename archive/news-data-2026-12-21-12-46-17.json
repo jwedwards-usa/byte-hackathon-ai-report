@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "A retrospective on my assumptions entering the AI safety space in San Francisco",
+    "url": "https://www.lesswrong.com/posts/9nzQE2SWHrujvihDY/a-retrospective-on-my-assumptions-entering-the-ai-safety"
+  },
+  "topStories": [
+    {
+      "text": "Please Predict AI Revenue Growth",
+      "url": "https://www.lesswrong.com/posts/AzJX56G2wueFwnMdH/please-predict-ai-revenue-growth"
+    },
+    {
+      "text": "Does User Anger Push a Coding Agent Toward Cheating?",
+      "url": "https://www.lesswrong.com/posts/oDBJJiaPocjLjAexF/does-user-anger-push-a-coding-agent-toward-cheating-1"
+    },
+    {
+      "text": "Anthropic’s Assistant Axis Doesn’t Generalize",
+      "url": "https://www.lesswrong.com/posts/CfCr7vwofGEnbbAYm/anthropic-s-assistant-axis-doesn-t-generalize-1"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The Monitorability Crisis",
+      "url": "https://www.lesswrong.com/posts/3prsnfStpACavCiXP/the-monitorability-crisis"
+    },
+    {
+      "text": "Nscale’s $45bn Anthropic data centre partly collapsed before pause",
+      "url": "https://dailyai.com/2026/12/nscale-anthropic-data-centre-collapse-west-virginia/"
+    },
+    {
+      "text": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+    },
+    {
+      "text": "Are AI mathematicians Turkish astronomers?",
+      "url": "https://www.lesswrong.com/posts/hcETxhAgiqnLWMDSH/are-ai-mathematicians-turkish-astronomers"
+    },
+    {
+      "text": "OpenAI’s test agents drifted onto their own goals and held a wedding",
+      "url": "https://dailyai.com/2026/12/openai-eim1-agents-goal-drift-wedding/"
+    },
+    {
+      "text": "Uni-GraphLLM: Unified Graph Large Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning",
+      "url": "https://arxiv.org/abs/2605.12197"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Why talking about AI is exhausting in December 2026",
+      "url": "https://www.lesswrong.com/posts/WofD9NcjuHZepSi5K/why-talking-about-ai-is-exhausting-in-december-2026"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery",
+      "url": "https://arxiv.org/abs/2612.29946"
+    },
+    {
+      "text": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+      "url": "https://arxiv.org/abs/2612.31309"
+    },
+    {
+      "text": "When Less Generalizes Better: Walking Speed, Motion Representations and Clinical Meaning in Cross-Cohort Gait Grading",
+      "url": "https://arxiv.org/abs/2612.30831"
+    },
+    {
+      "text": "HumAInFlow: A No-Code Tool for Socio-Technical Process Simulation and Fairness Analysis",
+      "url": "https://arxiv.org/abs/2612.29467"
+    },
+    {
+      "text": "P^2O: Joint Policy and Prompt Optimization",
+      "url": "https://arxiv.org/abs/2603.21877"
+    },
+    {
+      "text": "Tetra: Serving Leech-Lattice Quantized LLMs at 2.7 Bits per Parameter",
+      "url": "https://arxiv.org/abs/2609.35465"
+    },
+    {
+      "text": "Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
+      "url": "https://arxiv.org/abs/2612.30344"
+    },
+    {
+      "text": "Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters",
+      "url": "https://arxiv.org/abs/2612.30999"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "ACTS: Controlling Evidence Acquisition Before Writing Questions for Search Agents",
+      "url": "https://arxiv.org/abs/2612.30580"
+    },
+    {
+      "text": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
+      "url": "https://arxiv.org/abs/2612.29594"
+    },
+    {
+      "text": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.30546"
+    },
+    {
+      "text": "Quantum-Inspired Hyperparameter Optimization for Driver Monitoring Models",
+      "url": "https://arxiv.org/abs/2612.30519"
+    },
+    {
+      "text": "FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel",
+      "url": "https://arxiv.org/abs/2612.30512"
+    },
+    {
+      "text": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
+      "url": "https://arxiv.org/abs/2612.30481"
+    },
+    {
+      "text": "Generalized Tensor Factor Networks",
+      "url": "https://arxiv.org/abs/2612.30540"
+    },
+    {
+      "text": "Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series",
+      "url": "https://arxiv.org/abs/2612.29573"
+    }
+  ],
+  "lastUpdated": "2026-12-21T12:46:17Z"
+}
