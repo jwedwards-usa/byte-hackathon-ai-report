@@ -5,12 +5,12 @@
   },
   "topStories": [
     {
-      "text": "The Monitorability Crisis",
-      "url": "https://www.lesswrong.com/posts/3prsnfStpACavCiXP/the-monitorability-crisis"
+      "text": "Please Predict AI Revenue Growth",
+      "url": "https://www.lesswrong.com/posts/AzJX56G2wueFwnMdH/please-predict-ai-revenue-growth"
     },
     {
-      "text": "Anthropic will block Claude from helping with LLM pretraining research",
-      "url": "https://dailyai.com/2026/12/anthropic-blocks-claude-llm-pretraining-research/"
+      "text": "The Monitorability Crisis",
+      "url": "https://www.lesswrong.com/posts/3prsnfStpACavCiXP/the-monitorability-crisis"
     },
     {
       "text": "Uni-GraphLLM: Unified Graph Large Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning",
@@ -19,105 +19,105 @@
   ],
   "leftColumn": [
     {
-      "text": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
-      "url": "https://www.lesswrong.com/posts/n8fz4L8vsauQHy6zm/lack-of-observed-active-damage-from-ai-misalignment-is-not"
-    },
-    {
-      "text": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
-      "url": "https://arxiv.org/abs/2612.30989"
-    },
-    {
-      "text": "AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.29904"
-    },
-    {
-      "text": "WEIGHT AVERAGING SILENTLY DROPS EXCLUSIVE KNOWLEDGE: RETENTION AND ALLOCATION IN LANGUAGE MODEL MERGING",
-      "url": "https://arxiv.org/abs/2612.30467"
-    },
-    {
-      "text": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
-      "url": "https://arxiv.org/abs/2612.29823"
-    },
-    {
-      "text": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
-      "url": "https://arxiv.org/abs/2612.29853"
+      "text": "Why talking about AI is exhausting in December 2026",
+      "url": "https://www.lesswrong.com/posts/WofD9NcjuHZepSi5K/why-talking-about-ai-is-exhausting-in-december-2026"
     },
     {
       "text": "Perceived Role Fidelity of LLM-Generated Internal Family Systems-Inspired Inner-Part Utterances",
       "url": "https://arxiv.org/abs/2612.30717"
     },
     {
+      "text": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+      "url": "https://arxiv.org/abs/2612.29823"
+    },
+    {
+      "text": "WEIGHT AVERAGING SILENTLY DROPS EXCLUSIVE KNOWLEDGE: RETENTION AND ALLOCATION IN LANGUAGE MODEL MERGING",
+      "url": "https://arxiv.org/abs/2612.30467"
+    },
+    {
+      "text": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
+      "url": "https://arxiv.org/abs/2612.29853"
+    },
+    {
       "text": "Assessing Environmental and Sustainability-Related Responses in Large Language Models",
       "url": "https://arxiv.org/abs/2612.30718"
+    },
+    {
+      "text": "AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.29904"
+    },
+    {
+      "text": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+      "url": "https://arxiv.org/abs/2612.30989"
     }
   ],
   "centerColumn": [
     {
-      "text": "BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs",
-      "url": "https://arxiv.org/abs/2612.30443"
+      "text": "Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery",
+      "url": "https://arxiv.org/abs/2612.29946"
     },
     {
-      "text": "RoLT: Robot Learning with Text",
-      "url": "https://arxiv.org/abs/2612.30082"
+      "text": "Sage-Turing Agent: Agentic Proof Discovery and Formal Verification for Mathematical Research",
+      "url": "https://arxiv.org/abs/2611.21299"
     },
     {
-      "text": "Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction",
-      "url": "https://arxiv.org/abs/2612.30937"
+      "text": "KDDM:Kuramoto Decision Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.29864"
+    },
+    {
+      "text": "Asking Earns Nothing: Scoring the Decision to Act in BFCL Multi-Turn",
+      "url": "https://arxiv.org/abs/2610.04429"
+    },
+    {
+      "text": "FIRE: Failure-Informed REcovery Post-Training for Real-Time Visual Combat",
+      "url": "https://arxiv.org/abs/2612.29995"
     },
     {
       "text": "Same Image, Different Ranking: Task Formulation Matters in MLLM Evaluation",
       "url": "https://arxiv.org/abs/2612.29722"
     },
     {
-      "text": "Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents",
-      "url": "https://arxiv.org/abs/2612.30153"
+      "text": "Compiled Agency: Coding Agents as Game AI Researchers -- from a Roguelike to StarCraft II and Civilization",
+      "url": "https://arxiv.org/abs/2609.18996"
     },
     {
-      "text": "Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data",
-      "url": "https://arxiv.org/abs/2612.31040"
-    },
-    {
-      "text": "A statistical measure of trust in generative AI",
-      "url": "https://arxiv.org/abs/2611.30286"
-    },
-    {
-      "text": "Sage-Turing Agent: Agentic Proof Discovery and Formal Verification for Mathematical Research",
-      "url": "https://arxiv.org/abs/2611.21299"
+      "text": "Unfolding the Leech Lattice: Fused Multi-Shell Decoding and VRAM Layouts for 2-Bit LLM Weights",
+      "url": "https://arxiv.org/abs/2609.02652"
     }
   ],
   "rightColumn": [
     {
-      "text": "Latency-Tolerant Cloud-Edge Collaborative Vision-Language-Action Models via Emergent Representational Specialization",
-      "url": "https://arxiv.org/abs/2608.00569"
+      "text": "Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging",
+      "url": "https://arxiv.org/abs/2612.30663"
     },
     {
-      "text": "QQWorld: Quantile-Quantile Matching for World Model Regularization",
-      "url": "https://arxiv.org/abs/2607.28415"
+      "text": "RLVR$^{2}$: Reinforcement Learning with Verifiable Rubric-based Ranking",
+      "url": "https://arxiv.org/abs/2609.23457"
+    },
+    {
+      "text": "Normative Reasoning from Humans to Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.30604"
+    },
+    {
+      "text": "Quantum-Inspired Hyperparameter Optimization for Driver Monitoring Models",
+      "url": "https://arxiv.org/abs/2612.30519"
+    },
+    {
+      "text": "CueMem: Discovering Shared Visual Cues in Large Image Collections",
+      "url": "https://arxiv.org/abs/2612.30400"
+    },
+    {
+      "text": "Can Multi-Agent Systems Synthesize Knowledge through Discussions? Analyzing Argumentative Reasoning in Distributed Knowledge Settings",
+      "url": "https://arxiv.org/abs/2612.30367"
     },
     {
       "text": "Generalized Tensor Factor Networks",
       "url": "https://arxiv.org/abs/2612.30540"
     },
     {
-      "text": "CanvasAgent: Enabling Complex Image Creation and Editing via Visual Tool Orchestration",
-      "url": "https://arxiv.org/abs/2607.05465"
-    },
-    {
-      "text": "Preference-Shaped Expected Hypervolume and R2 Improvement: Exact Computation and Monotonicity",
-      "url": "https://arxiv.org/abs/2605.28746"
-    },
-    {
-      "text": "FRED: A Multi-Modal Autonomous Driving Dataset for Flooded Road Environments",
-      "url": "https://arxiv.org/abs/2605.22018"
-    },
-    {
-      "text": "Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation",
-      "url": "https://arxiv.org/abs/2612.30538"
-    },
-    {
-      "text": "Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging",
-      "url": "https://arxiv.org/abs/2612.30663"
+      "text": "Beyond Decoding and Steering: Identifying What Activation Directions in Language Models Measure",
+      "url": "https://arxiv.org/abs/2609.22850"
     }
   ],
-  "lastUpdated": "2026-12-21T06:46:43Z"
+  "lastUpdated": "2026-12-21T09:34:35Z"
 }
