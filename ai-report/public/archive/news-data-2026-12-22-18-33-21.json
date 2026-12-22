@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Shallow review of technical AI safety, 2026",
+    "url": "https://www.lesswrong.com/posts/efN4a9C534NToQoTg/shallow-review-of-technical-ai-safety-2026-1"
+  },
+  "topStories": [
+    {
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "text": "OpenAI’s GPT-6.2 Cyber lands as AI hacks swamp security firms",
+      "url": "https://dailyai.com/2026/12/openai-gpt-6-2-cyber-ai-hacks-overwhelm-security-firms/"
+    },
+    {
+      "text": "AI agents come for biology?",
+      "url": "https://www.lesswrong.com/posts/8tDDEqmjo7N6Yj4dS/ai-agents-come-for-biology"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Orthogonalization Kind of Works for Reward Hacking",
+      "url": "https://www.lesswrong.com/posts/Xa4LYQyCPbakgQYW3/orthogonalization-kind-of-works-for-reward-hacking"
+    },
+    {
+      "text": "A dialogue on AGI timelines",
+      "url": "https://www.lesswrong.com/posts/LBnfBtwxRPBwWMKFR/a-dialogue-on-agi-timelines"
+    },
+    {
+      "text": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
+      "url": "https://arxiv.org/abs/2612.31799"
+    },
+    {
+      "text": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
+      "url": "https://arxiv.org/abs/2612.32569"
+    },
+    {
+      "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2JOJQWdSFXEcrdFzV1f8Bl/db37a5dda46099b9759775b6120f9c3e/Ada_Typing_Beneath_Math_Equations.png?w=1200\u0026q=80",
+        "alt": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Anthropic tests a ‘speed limit’ on AI that builds better AI",
+      "url": "https://dailyai.com/2026/12/anthropic-model-8-speed-limit-ai-self-improvement/"
+    },
+    {
+      "text": "OPENING AN OPENAI OFFICE IN CANADA",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Learning from Expert Factors: Trajectory-level Reward Shaping for Formulaic Alpha Mining",
+      "url": "https://arxiv.org/abs/2507.20263"
+    },
+    {
+      "text": "Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions",
+      "url": "https://arxiv.org/abs/2612.32070"
+    },
+    {
+      "text": "Transformers Are Hard for Machines, Not Only for Circuits",
+      "url": "https://arxiv.org/abs/2612.33089"
+    },
+    {
+      "text": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
+      "url": "https://arxiv.org/abs/2612.33171"
+    },
+    {
+      "text": "Conservative and entropy-constrained neural subgrid closures for discontinuous Galerkin discretizations of the compressible Navier--Stokes equations",
+      "url": "https://arxiv.org/abs/2310.18897"
+    },
+    {
+      "text": "ToolSpace: Scaling Tool-Centric Environment Synthesis for Long-Horizon Agents",
+      "url": "https://arxiv.org/abs/2611.05036"
+    },
+    {
+      "text": "Omni-Life: Benchmarking Omnimodal Real-Time AI Assistants in People's Daily Lives",
+      "url": "https://arxiv.org/abs/2611.02835"
+    },
+    {
+      "text": "Graph Transformers without Explicit Positional Encodings: Eigenformer Revisited",
+      "url": "https://arxiv.org/abs/2401.17791"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
+      "url": "https://arxiv.org/abs/2612.31557"
+    },
+    {
+      "text": "Theoretical Analysis of On-Policy Distillation: Generalization and Pass@k",
+      "url": "https://arxiv.org/abs/2612.33415"
+    },
+    {
+      "text": "GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics",
+      "url": "https://arxiv.org/abs/2612.32310"
+    },
+    {
+      "text": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
+      "url": "https://arxiv.org/abs/2612.31546"
+    },
+    {
+      "text": "GeneralMark: Residual-Guided Temporal Representation Learning for Generalized Audio Watermark Attribution",
+      "url": "https://arxiv.org/abs/2612.33448"
+    },
+    {
+      "text": "FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models",
+      "url": "https://arxiv.org/abs/2612.33476"
+    },
+    {
+      "text": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
+      "url": "https://arxiv.org/abs/2612.31531"
+    },
+    {
+      "text": "Runtime Intervention for Reliable Coding Agents",
+      "url": "https://arxiv.org/abs/2612.32257"
+    }
+  ],
+  "lastUpdated": "2026-12-22T18:33:21Z"
+}
