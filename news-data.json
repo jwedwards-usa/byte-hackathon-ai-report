@@ -9,8 +9,8 @@
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
     },
     {
-      "text": "Anthropic’s Opus 5.6 tops coding tests and hits its bio-risk threshold",
-      "url": "https://dailyai.com/2026/12/anthropic-claude-opus-5-6-sonnet-5-6-release/"
+      "text": "Deceit: The Oracle Lens can tell you why a model is lying (sometimes)",
+      "url": "https://www.lesswrong.com/posts/ydE79M2mxFMFiBL3c/deceit-the-oracle-lens-can-tell-you-why-a-model-is-lying"
     },
     {
       "text": "Shared Value Bias: Can a Stereotype Justify Unfair Blame?",
@@ -41,30 +41,36 @@
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "Starburst and Perplexity",
-      "url": "https://www.lesswrong.com/posts/XpSLaKCvv8sQ4nb2h/starburst-and-perplexity"
+      "text": "Anthropic’s Opus 5.6 tops coding tests and hits its bio-risk threshold",
+      "url": "https://dailyai.com/2026/12/anthropic-claude-opus-5-6-sonnet-5-6-release/"
     },
     {
-      "text": "The Castle Wall",
-      "url": "https://www.lesswrong.com/posts/9u7mtNwsYERJSzdxs/the-castle-wall-1"
+      "text": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1x566OW6sgtcg4LtwqOSNG/1a1bb0853345dd25b604329d48371da8/Conductor_and_robot_bassist__rising_toward_5.6.png?w=1200\u0026q=80",
+        "alt": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+        "width": 600,
+        "height": 400
+      }
     },
     {
-      "text": "Reminder to Live: A highly opinionated piece of advice, based on personal downfalls, on how to make a comeback from mediocrity",
-      "url": "https://www.lesswrong.com/posts/hqbk47kqbdNu9K9nG/reminder-to-live-a-highly-opinionated-piece-of-advice-based"
+      "text": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
     },
     {
-      "text": "\"Shut it all down\" is currently the best option for an international AI treaty",
-      "url": "https://www.lesswrong.com/posts/hbyZ4enqC9PpBwPuz/shut-it-all-down-is-currently-the-best-option-for-an"
+      "text": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
     }
   ],
   "centerColumn": [
     {
-      "text": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+      "text": "Time to Influence the Future",
+      "url": "https://www.lesswrong.com/posts/RA9wynAz5LiHSZ9ys/time-to-influence-the-future"
     },
     {
-      "text": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+      "text": "We don't know if compute verification works against people who're hiding",
+      "url": "https://www.lesswrong.com/posts/pegSBPkfdxcDcjRXS/we-don-t-know-if-compute-verification-works-against-people"
     },
     {
       "text": "Quoting Artificial Analysis",
@@ -137,5 +143,5 @@
       "url": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/"
     }
   ],
-  "lastUpdated": "2026-12-22T06:40:20Z"
+  "lastUpdated": "2026-12-22T09:29:30Z"
 }
