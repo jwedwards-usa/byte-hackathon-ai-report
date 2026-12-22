@@ -1,9 +1,23 @@
 {
   "mainHeadline": {
-    "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    "text": "Shallow review of technical AI safety, 2026",
+    "url": "https://www.lesswrong.com/posts/efN4a9C534NToQoTg/shallow-review-of-technical-ai-safety-2026-1"
   },
   "topStories": [
+    {
+      "text": "AI agents come for biology?",
+      "url": "https://www.lesswrong.com/posts/8tDDEqmjo7N6Yj4dS/ai-agents-come-for-biology"
+    },
+    {
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "text": "Orthogonalization Kind of Works for Reward Hacking",
+      "url": "https://www.lesswrong.com/posts/Xa4LYQyCPbakgQYW3/orthogonalization-kind-of-works-for-reward-hacking"
+    }
+  ],
+  "leftColumn": [
     {
       "text": "A dialogue on AGI timelines",
       "url": "https://www.lesswrong.com/posts/LBnfBtwxRPBwWMKFR/a-dialogue-on-agi-timelines"
@@ -15,9 +29,7 @@
     {
       "text": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
       "url": "https://arxiv.org/abs/2612.32569"
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
       "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
@@ -29,32 +41,20 @@
       }
     },
     {
+      "text": "If you take model welfare seriously, shouldn't you oppose long RL?",
+      "url": "https://www.lesswrong.com/posts/WY3t8KB6HBX8ZEGor/if-you-take-model-welfare-seriously-shouldn-t-you-oppose"
+    },
+    {
+      "text": "OPENING AN OPENAI OFFICE IN CANADA",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
       "text": "OPENAI GIVES SELECT PARTNERS ITS UNRELEASED GPT-ADA MODEL",
       "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/"
     },
     {
-      "text": "INTRODUCING OPENAI VOYAGER",
-      "url": "https://openai.com/index/voyager"
-    },
-    {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
-    },
-    {
-      "text": "Google blames ‘editorial lapse’ for post saying AI cuts clicks",
-      "url": "https://dailyai.com/2026/12/google-cloud-post-ai-search-clicks-editorial-lapse/"
-    },
-    {
-      "text": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
-    },
-    {
-      "text": "Shared Value Bias: Can a Stereotype Justify Unfair Blame?",
-      "url": "https://www.lesswrong.com/posts/XwPxgEq8ArQiH367y/shared-value-bias-can-a-stereotype-justify-unfair-blame"
-    },
-    {
-      "text": "SyntDiaLLM: Syntax-aware Continual Pre-training for Dialects of English",
-      "url": "https://arxiv.org/abs/2612.33838"
     }
   ],
   "centerColumn": [
@@ -63,67 +63,67 @@
       "url": "https://arxiv.org/abs/2502.17150"
     },
     {
-      "text": "A2Eval: Agentic and Automated Evaluation for Embodied Brain",
-      "url": "https://arxiv.org/abs/2602.01640"
+      "text": "Budget-constrained Sequential Active Learning to Efficiently De-censor Survival Data",
+      "url": "https://arxiv.org/abs/2510.12144"
     },
     {
-      "text": "When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set",
-      "url": "https://arxiv.org/abs/2612.34865"
+      "text": "What Do We Mean by Trust in GenAI? Revisiting the Conceptual Boundaries of Human-GenAI Trust",
+      "url": "https://arxiv.org/abs/2510.10199"
     },
     {
-      "text": "Instance Reweighting for Adversarial Training Helps Only Against the Training Attack",
-      "url": "https://arxiv.org/abs/2612.35310"
+      "text": "Learning from Expert Factors: Trajectory-level Reward Shaping for Formulaic Alpha Mining",
+      "url": "https://arxiv.org/abs/2507.20263"
     },
     {
-      "text": "How AI Can Be Used To Contribute To Poverty Alleviation Without Deepening Inequality",
-      "url": "https://arxiv.org/abs/2612.35349"
+      "text": "High-Dimensional Wide-Layer Asymptotics and Error-Driven Spectral Evolution of Hidden-Layer Eigen-Representations in Neural Networks",
+      "url": "https://arxiv.org/abs/2612.33044"
     },
     {
-      "text": "Conservative and entropy-constrained neural subgrid closures for discontinuous Galerkin discretizations of the compressible Navier--Stokes equations",
-      "url": "https://arxiv.org/abs/2310.18897"
+      "text": "Continual Learning from a Year of News: How Data Exposure Shapes Fact Acquisition and Forgetting in LLMs",
+      "url": "https://arxiv.org/abs/2612.34737"
     },
     {
-      "text": "ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry",
-      "url": "https://arxiv.org/abs/2612.34957"
+      "text": "Transformers Are Hard for Machines, Not Only for Circuits",
+      "url": "https://arxiv.org/abs/2612.33089"
     },
     {
-      "text": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
-      "url": "https://arxiv.org/abs/2612.35473"
+      "text": "CLV-ID: Cross-Lingual Verification for Detecting AI-Generated Text Forgeries in Multilingual Identity Documents",
+      "url": "https://arxiv.org/abs/2612.32357"
     }
   ],
   "rightColumn": [
     {
-      "text": "When Tool-Using Agents Write After Verification",
-      "url": "https://arxiv.org/abs/2612.34054"
-    },
-    {
-      "text": "Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding Hierarchies",
-      "url": "https://arxiv.org/abs/2612.32595"
-    },
-    {
-      "text": "PDE-Codesign: A Unified Framework for Joint Design-Control Optimization in PDE-Governed Systems",
-      "url": "https://arxiv.org/abs/2612.34102"
-    },
-    {
-      "text": "MatMicroBench: Towards Realistic Agentic Materials Microstructure Characterization",
-      "url": "https://arxiv.org/abs/2612.34108"
-    },
-    {
-      "text": "GRACE-Bench: Can Coding Agents Make Game Systems Work Together?",
-      "url": "https://arxiv.org/abs/2612.34164"
+      "text": "A Frequentist Analysis of Convergence and Regret in Local Bayesian Optimization",
+      "url": "https://arxiv.org/abs/2612.31563"
     },
     {
       "text": "Designing Pooled Models for Families of Small Regression Tasks",
       "url": "https://arxiv.org/abs/2612.33623"
     },
     {
-      "text": "Co-occurring Emotion Prototype Learning for Multi-label Emotion Recognition in Conversation",
-      "url": "https://arxiv.org/abs/2612.34190"
+      "text": "DRL-Powered OpenCAPWAP for Self-Healing SDWN Coverage",
+      "url": "https://arxiv.org/abs/2612.34461"
     },
     {
-      "text": "Correspondence-Free Camera Pose Estimation by Matching Moments",
-      "url": "https://arxiv.org/abs/2611.20797"
+      "text": "COFAT: Correlation-Aware Query Design for Controllable Generation",
+      "url": "https://arxiv.org/abs/2612.31560"
+    },
+    {
+      "text": "NG-LoRA: Closed-Form Natural-Gradient Low-Rank Adaptation for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.31559"
+    },
+    {
+      "text": "The Quadratic Price of Coverage in Forward KL Contextual Bandits",
+      "url": "https://arxiv.org/abs/2612.33664"
+    },
+    {
+      "text": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
+      "url": "https://arxiv.org/abs/2612.31557"
+    },
+    {
+      "text": "The Direction of Feedback Can Determine Online Learnability",
+      "url": "https://arxiv.org/abs/2612.33697"
     }
   ],
-  "lastUpdated": "2026-12-22T12:29:43Z"
+  "lastUpdated": "2026-12-22T15:26:23Z"
 }
