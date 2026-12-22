@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+  },
+  "topStories": [
+    {
+      "text": "THE US CAN SHAPE HOW URGENTLY CHINA ACTS ON AI RISK",
+      "url": "https://www.lesswrong.com/posts/ojhiMMTNcvue9sJvA/the-us-can-shape-how-urgently-china-acts-on-ai-risk"
+    },
+    {
+      "text": "No, Claude, GHR-KO 11C is not the longest-living mouse on record",
+      "url": "https://www.lesswrong.com/posts/e7kDXH6aEWqE39yhw/no-claude-ghr-ko-11c-is-not-the-longest-living-mouse-on"
+    },
+    {
+      "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2JOJQWdSFXEcrdFzV1f8Bl/db37a5dda46099b9759775b6120f9c3e/Ada_Typing_Beneath_Math_Equations.png?w=1200\u0026q=80",
+        "alt": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Write Wedding",
+      "url": "https://www.lesswrong.com/posts/kdfXXn9cJAZYhEZAC/write-wedding"
+    },
+    {
+      "text": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1x566OW6sgtcg4LtwqOSNG/1a1bb0853345dd25b604329d48371da8/Conductor_and_robot_bassist__rising_toward_5.6.png?w=1200\u0026q=80",
+        "alt": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    },
+    {
+      "text": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    },
+    {
+      "text": "OPENAI GIVES SELECT PARTNERS ITS UNRELEASED GPT-ADA MODEL",
+      "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/"
+    },
+    {
+      "text": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+    },
+    {
+      "text": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+    },
+    {
+      "text": "AI safeguards disproportionately harm defenders",
+      "url": "https://www.lesswrong.com/posts/b3iYGsPtjuHZ6Q3cp/ai-safeguards-disproportionately-harm-defenders"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning",
+      "url": "https://arxiv.org/abs/2612.29621"
+    },
+    {
+      "text": "Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.30370"
+    },
+    {
+      "text": "Beyond AI for Software Engineering: When Agent Skills Leave the Codebase",
+      "url": "https://arxiv.org/abs/2612.30917"
+    },
+    {
+      "text": "Agents Don't Need a New Index: A Scientific Knowledge Layer over Lexical Search",
+      "url": "https://arxiv.org/abs/2607.28229"
+    },
+    {
+      "text": "Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B",
+      "url": "https://arxiv.org/abs/2612.28947"
+    },
+    {
+      "text": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
+      "url": "https://arxiv.org/abs/2612.28848"
+    },
+    {
+      "text": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "url": "https://arxiv.org/abs/2612.29491"
+    },
+    {
+      "text": "RF-Repair: Evidence-Qualified Soft Installation for WiFi CSI Human Activity Recognition",
+      "url": "https://arxiv.org/abs/2612.30586"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "M3: A State-Event Generative Foundation Model for Market Microstructure Dynamics",
+      "url": "https://arxiv.org/abs/2608.19227"
+    },
+    {
+      "text": "Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning",
+      "url": "https://arxiv.org/abs/2612.31018"
+    },
+    {
+      "text": "QC PRISM Search: Quantum and Classical Query Methods for Finding Rare Dynamical Regimes",
+      "url": "https://arxiv.org/abs/2607.21995"
+    },
+    {
+      "text": "DiffusionMF: Discrete Diffusion with Mean-Field CRF Denoisers for Sequence Labelling",
+      "url": "https://arxiv.org/abs/2606.18856"
+    },
+    {
+      "text": "Stable and Scalable Probabilistic Numerical Solvers for Stiff and High-Dimensional ODEs",
+      "url": "https://arxiv.org/abs/2606.08203"
+    },
+    {
+      "text": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
+      "url": "https://arxiv.org/abs/2612.31107"
+    },
+    {
+      "text": "Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.31111"
+    },
+    {
+      "text": "Tessera: Unlocking Heterogeneous GPUs through Kernel-Granularity Disaggregation",
+      "url": "https://arxiv.org/abs/2604.10180"
+    }
+  ],
+  "lastUpdated": "2026-12-22T00:43:16Z"
+}
