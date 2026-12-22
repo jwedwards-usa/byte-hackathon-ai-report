@@ -5,125 +5,119 @@
   },
   "topStories": [
     {
+      "text": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "url": "https://www.lesswrong.com/posts/RDK3b9TAWhvS3iMAW/claude-opus-5-6-and-sonnet-5-6-the-system-card"
+    },
+    {
       "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
     },
     {
       "text": "OpenAI’s GPT-6.2 Cyber lands as AI hacks swamp security firms",
       "url": "https://dailyai.com/2026/12/openai-gpt-6-2-cyber-ai-hacks-overwhelm-security-firms/"
-    },
-    {
-      "text": "AI agents come for biology?",
-      "url": "https://www.lesswrong.com/posts/8tDDEqmjo7N6Yj4dS/ai-agents-come-for-biology"
     }
   ],
   "leftColumn": [
     {
-      "text": "Orthogonalization Kind of Works for Reward Hacking",
-      "url": "https://www.lesswrong.com/posts/Xa4LYQyCPbakgQYW3/orthogonalization-kind-of-works-for-reward-hacking"
+      "text": "Which arguments about digital consciousness convince frontier LLMs?",
+      "url": "https://www.lesswrong.com/posts/jXrFWXqoQtNGgyWnr/which-arguments-about-digital-consciousness-convince"
     },
     {
-      "text": "A dialogue on AGI timelines",
-      "url": "https://www.lesswrong.com/posts/LBnfBtwxRPBwWMKFR/a-dialogue-on-agi-timelines"
+      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     {
       "text": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
       "url": "https://arxiv.org/abs/2612.31799"
     },
     {
+      "text": "MATHEMATICIANS CHALLENGE OPENAI TO SHOW ITS RECEIPTS",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    },
+    {
+      "text": "AI agents come for biology?",
+      "url": "https://www.lesswrong.com/posts/8tDDEqmjo7N6Yj4dS/ai-agents-come-for-biology"
+    },
+    {
+      "text": "Orthogonalization Kind of Works for Reward Hacking",
+      "url": "https://www.lesswrong.com/posts/Xa4LYQyCPbakgQYW3/orthogonalization-kind-of-works-for-reward-hacking"
+    },
+    {
       "text": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
       "url": "https://arxiv.org/abs/2612.32569"
     },
     {
-      "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
-      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2JOJQWdSFXEcrdFzV1f8Bl/db37a5dda46099b9759775b6120f9c3e/Ada_Typing_Beneath_Math_Equations.png?w=1200\u0026q=80",
-        "alt": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
-        "width": 600,
-        "height": 400
-      }
-    },
-    {
-      "text": "Anthropic tests a ‘speed limit’ on AI that builds better AI",
-      "url": "https://dailyai.com/2026/12/anthropic-model-8-speed-limit-ai-self-improvement/"
-    },
-    {
-      "text": "OPENING AN OPENAI OFFICE IN CANADA",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
-    },
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
+      "text": "Emergent (Nudge-Conditional) Misalignment from On-Policy Reward Hacks",
+      "url": "https://www.lesswrong.com/posts/ogyLkJ2ba9yCaEFxh/emergent-nudge-conditional-misalignment-from-on-policy-1"
     }
   ],
   "centerColumn": [
     {
-      "text": "Learning from Expert Factors: Trajectory-level Reward Shaping for Formulaic Alpha Mining",
-      "url": "https://arxiv.org/abs/2507.20263"
+      "text": "Differential privacy guarantees of Markov chain Monte Carlo algorithms",
+      "url": "https://arxiv.org/abs/2502.17150"
     },
     {
-      "text": "Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions",
-      "url": "https://arxiv.org/abs/2612.32070"
+      "text": "What Do We Mean by Trust in GenAI? Revisiting the Conceptual Boundaries of Human-GenAI Trust",
+      "url": "https://arxiv.org/abs/2510.10199"
     },
     {
-      "text": "Transformers Are Hard for Machines, Not Only for Circuits",
-      "url": "https://arxiv.org/abs/2612.33089"
-    },
-    {
-      "text": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
-      "url": "https://arxiv.org/abs/2612.33171"
+      "text": "ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry",
+      "url": "https://arxiv.org/abs/2612.34957"
     },
     {
       "text": "Conservative and entropy-constrained neural subgrid closures for discontinuous Galerkin discretizations of the compressible Navier--Stokes equations",
       "url": "https://arxiv.org/abs/2310.18897"
     },
     {
-      "text": "ToolSpace: Scaling Tool-Centric Environment Synthesis for Long-Horizon Agents",
-      "url": "https://arxiv.org/abs/2611.05036"
+      "text": "Improved Regret Bounds for Stochastic Contextual Bandits with General Constraints",
+      "url": "https://arxiv.org/abs/2612.35010"
     },
     {
-      "text": "Omni-Life: Benchmarking Omnimodal Real-Time AI Assistants in People's Daily Lives",
-      "url": "https://arxiv.org/abs/2611.02835"
+      "text": "Zero-Shot Cross-Lingual Face-Voice Association from Few Training Identities",
+      "url": "https://arxiv.org/abs/2612.32964"
     },
     {
-      "text": "Graph Transformers without Explicit Positional Encodings: Eigenformer Revisited",
-      "url": "https://arxiv.org/abs/2401.17791"
+      "text": "Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding",
+      "url": "https://arxiv.org/abs/2612.32974"
+    },
+    {
+      "text": "Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference",
+      "url": "https://arxiv.org/abs/2612.35034"
     }
   ],
   "rightColumn": [
     {
-      "text": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
-      "url": "https://arxiv.org/abs/2612.31557"
+      "text": "Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding Hierarchies",
+      "url": "https://arxiv.org/abs/2612.32595"
     },
     {
-      "text": "Theoretical Analysis of On-Policy Distillation: Generalization and Pass@k",
-      "url": "https://arxiv.org/abs/2612.33415"
+      "text": "Physics-Informed Neural Operator Surrogate for 3+1D Viscous Hydrodynamic Evolution of the Quark-Gluon Plasma",
+      "url": "https://arxiv.org/abs/2612.33735"
     },
     {
-      "text": "GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics",
-      "url": "https://arxiv.org/abs/2612.32310"
+      "text": "ARBITER: Keep What Persists, Catch What Changes in Longitudinal Radiology Report Generation",
+      "url": "https://arxiv.org/abs/2612.34226"
     },
     {
-      "text": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
-      "url": "https://arxiv.org/abs/2612.31546"
+      "text": "Advances in Neural Optimal Transport",
+      "url": "https://arxiv.org/abs/2612.12713"
     },
     {
-      "text": "GeneralMark: Residual-Guided Temporal Representation Learning for Generalized Audio Watermark Attribution",
-      "url": "https://arxiv.org/abs/2612.33448"
+      "text": "Certificate Transparency for ML Benchmarks",
+      "url": "https://arxiv.org/abs/2612.10314"
     },
     {
-      "text": "FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models",
-      "url": "https://arxiv.org/abs/2612.33476"
+      "text": "Fine-Tuning Language Models for Quantifier Elimination: Accuracy and Instability",
+      "url": "https://arxiv.org/abs/2612.32547"
     },
     {
-      "text": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
-      "url": "https://arxiv.org/abs/2612.31531"
+      "text": "Warped Wavelets Kolmogorov-Arnold Networks",
+      "url": "https://arxiv.org/abs/2612.08267"
     },
     {
-      "text": "Runtime Intervention for Reliable Coding Agents",
-      "url": "https://arxiv.org/abs/2612.32257"
+      "text": "Retrieving Historical Forecast Errors for Time Series Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.34302"
     }
   ],
-  "lastUpdated": "2026-12-22T18:33:21Z"
+  "lastUpdated": "2026-12-22T21:36:24Z"
 }

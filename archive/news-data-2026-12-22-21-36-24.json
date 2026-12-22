@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Shallow review of technical AI safety, 2026",
+    "url": "https://www.lesswrong.com/posts/efN4a9C534NToQoTg/shallow-review-of-technical-ai-safety-2026-1"
+  },
+  "topStories": [
+    {
+      "text": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "url": "https://www.lesswrong.com/posts/RDK3b9TAWhvS3iMAW/claude-opus-5-6-and-sonnet-5-6-the-system-card"
+    },
+    {
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "text": "OpenAI’s GPT-6.2 Cyber lands as AI hacks swamp security firms",
+      "url": "https://dailyai.com/2026/12/openai-gpt-6-2-cyber-ai-hacks-overwhelm-security-firms/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Which arguments about digital consciousness convince frontier LLMs?",
+      "url": "https://www.lesswrong.com/posts/jXrFWXqoQtNGgyWnr/which-arguments-about-digital-consciousness-convince"
+    },
+    {
+      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "text": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
+      "url": "https://arxiv.org/abs/2612.31799"
+    },
+    {
+      "text": "MATHEMATICIANS CHALLENGE OPENAI TO SHOW ITS RECEIPTS",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    },
+    {
+      "text": "AI agents come for biology?",
+      "url": "https://www.lesswrong.com/posts/8tDDEqmjo7N6Yj4dS/ai-agents-come-for-biology"
+    },
+    {
+      "text": "Orthogonalization Kind of Works for Reward Hacking",
+      "url": "https://www.lesswrong.com/posts/Xa4LYQyCPbakgQYW3/orthogonalization-kind-of-works-for-reward-hacking"
+    },
+    {
+      "text": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
+      "url": "https://arxiv.org/abs/2612.32569"
+    },
+    {
+      "text": "Emergent (Nudge-Conditional) Misalignment from On-Policy Reward Hacks",
+      "url": "https://www.lesswrong.com/posts/ogyLkJ2ba9yCaEFxh/emergent-nudge-conditional-misalignment-from-on-policy-1"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Differential privacy guarantees of Markov chain Monte Carlo algorithms",
+      "url": "https://arxiv.org/abs/2502.17150"
+    },
+    {
+      "text": "What Do We Mean by Trust in GenAI? Revisiting the Conceptual Boundaries of Human-GenAI Trust",
+      "url": "https://arxiv.org/abs/2510.10199"
+    },
+    {
+      "text": "ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry",
+      "url": "https://arxiv.org/abs/2612.34957"
+    },
+    {
+      "text": "Conservative and entropy-constrained neural subgrid closures for discontinuous Galerkin discretizations of the compressible Navier--Stokes equations",
+      "url": "https://arxiv.org/abs/2310.18897"
+    },
+    {
+      "text": "Improved Regret Bounds for Stochastic Contextual Bandits with General Constraints",
+      "url": "https://arxiv.org/abs/2612.35010"
+    },
+    {
+      "text": "Zero-Shot Cross-Lingual Face-Voice Association from Few Training Identities",
+      "url": "https://arxiv.org/abs/2612.32964"
+    },
+    {
+      "text": "Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding",
+      "url": "https://arxiv.org/abs/2612.32974"
+    },
+    {
+      "text": "Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference",
+      "url": "https://arxiv.org/abs/2612.35034"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding Hierarchies",
+      "url": "https://arxiv.org/abs/2612.32595"
+    },
+    {
+      "text": "Physics-Informed Neural Operator Surrogate for 3+1D Viscous Hydrodynamic Evolution of the Quark-Gluon Plasma",
+      "url": "https://arxiv.org/abs/2612.33735"
+    },
+    {
+      "text": "ARBITER: Keep What Persists, Catch What Changes in Longitudinal Radiology Report Generation",
+      "url": "https://arxiv.org/abs/2612.34226"
+    },
+    {
+      "text": "Advances in Neural Optimal Transport",
+      "url": "https://arxiv.org/abs/2612.12713"
+    },
+    {
+      "text": "Certificate Transparency for ML Benchmarks",
+      "url": "https://arxiv.org/abs/2612.10314"
+    },
+    {
+      "text": "Fine-Tuning Language Models for Quantifier Elimination: Accuracy and Instability",
+      "url": "https://arxiv.org/abs/2612.32547"
+    },
+    {
+      "text": "Warped Wavelets Kolmogorov-Arnold Networks",
+      "url": "https://arxiv.org/abs/2612.08267"
+    },
+    {
+      "text": "Retrieving Historical Forecast Errors for Time Series Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.34302"
+    }
+  ],
+  "lastUpdated": "2026-12-22T21:36:24Z"
+}
