@@ -1,0 +1,147 @@
+{
+  "mainHeadline": {
+    "text": "A dialogue on AGI timelines",
+    "url": "https://www.lesswrong.com/posts/LBnfBtwxRPBwWMKFR/a-dialogue-on-agi-timelines"
+  },
+  "topStories": [
+    {
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "text": "Deceit: The Oracle Lens can tell you why a model is lying (sometimes)",
+      "url": "https://www.lesswrong.com/posts/ydE79M2mxFMFiBL3c/deceit-the-oracle-lens-can-tell-you-why-a-model-is-lying"
+    },
+    {
+      "text": "Shared Value Bias: Can a Stereotype Justify Unfair Blame?",
+      "url": "https://www.lesswrong.com/posts/XwPxgEq8ArQiH367y/shared-value-bias-can-a-stereotype-justify-unfair-blame"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2JOJQWdSFXEcrdFzV1f8Bl/db37a5dda46099b9759775b6120f9c3e/Ada_Typing_Beneath_Math_Equations.png?w=1200\u0026q=80",
+        "alt": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OPENAI GIVES SELECT PARTNERS ITS UNRELEASED GPT-ADA MODEL",
+      "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/"
+    },
+    {
+      "text": "INTRODUCING OPENAI VOYAGER",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Anthropic’s Opus 5.6 tops coding tests and hits its bio-risk threshold",
+      "url": "https://dailyai.com/2026/12/anthropic-claude-opus-5-6-sonnet-5-6-release/"
+    },
+    {
+      "text": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1x566OW6sgtcg4LtwqOSNG/1a1bb0853345dd25b604329d48371da8/Conductor_and_robot_bassist__rising_toward_5.6.png?w=1200\u0026q=80",
+        "alt": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    },
+    {
+      "text": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Time to Influence the Future",
+      "url": "https://www.lesswrong.com/posts/RA9wynAz5LiHSZ9ys/time-to-influence-the-future"
+    },
+    {
+      "text": "We don't know if compute verification works against people who're hiding",
+      "url": "https://www.lesswrong.com/posts/pegSBPkfdxcDcjRXS/we-don-t-know-if-compute-verification-works-against-people"
+    },
+    {
+      "text": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+    },
+    {
+      "text": "Learning Continually from Inference Compute",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/"
+    },
+    {
+      "text": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
+    {
+      "text": "Nscale’s $45bn Anthropic data centre partly collapsed before pause",
+      "url": "https://dailyai.com/2026/12/nscale-anthropic-data-centre-collapse-west-virginia/"
+    },
+    {
+      "text": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+    },
+    {
+      "text": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Choosing an LLM Serving Stack",
+      "url": "https://machinelearningmastery.com/choosing-an-llm-serving-stack/"
+    },
+    {
+      "text": "GPT-6.2 Cyber",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+    },
+    {
+      "text": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/"
+    },
+    {
+      "text": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+    },
+    {
+      "text": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/"
+    },
+    {
+      "text": "How to cut AI agent costs without switching models or renegotiating contracts",
+      "url": "https://venturebeat.com/orchestration/how-to-cut-ai-agent-costs-without-switching-models-or-renegotiating-contracts",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2UBoXO6uIl2T6e81iVCY8I/70750749de64da87b03d542dc42d8439/u7277289442_AI_agents_are_running_off_the_rails_on_a_stream_o_a9be9635-5735-44b0-a23d-ed704fd100fd_0.png?w=1200\u0026q=80",
+        "alt": "How to cut AI agent costs without switching models or renegotiating contracts",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Meta’s Muse Glimmer 1.5 brings offline AI coding agents to a 32GB MacBook Pro and high-end Windows PCs",
+      "url": "https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/4GcBxFP2CZw3sj24OoMZWo/b3e7c5a856fab257ee6f421552686540/Starry_Midnight_Paper_Sky_and_Glowing_Laptop.png?w=1200\u0026q=80",
+        "alt": "Meta’s Muse Glimmer 1.5 brings offline AI coding agents to a 32GB MacBook Pro and high-end Windows PCs",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Inverse Problem Identifiability, Explained Through Constraint Sets",
+      "url": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/"
+    }
+  ],
+  "lastUpdated": "2026-12-22T09:29:30Z"
+}
