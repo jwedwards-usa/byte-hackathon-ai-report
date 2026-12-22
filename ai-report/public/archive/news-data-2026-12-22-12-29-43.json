@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+  },
+  "topStories": [
+    {
+      "text": "A dialogue on AGI timelines",
+      "url": "https://www.lesswrong.com/posts/LBnfBtwxRPBwWMKFR/a-dialogue-on-agi-timelines"
+    },
+    {
+      "text": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
+      "url": "https://arxiv.org/abs/2612.31799"
+    },
+    {
+      "text": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
+      "url": "https://arxiv.org/abs/2612.32569"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2JOJQWdSFXEcrdFzV1f8Bl/db37a5dda46099b9759775b6120f9c3e/Ada_Typing_Beneath_Math_Equations.png?w=1200\u0026q=80",
+        "alt": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OPENAI GIVES SELECT PARTNERS ITS UNRELEASED GPT-ADA MODEL",
+      "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/"
+    },
+    {
+      "text": "INTRODUCING OPENAI VOYAGER",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Google blames ‘editorial lapse’ for post saying AI cuts clicks",
+      "url": "https://dailyai.com/2026/12/google-cloud-post-ai-search-clicks-editorial-lapse/"
+    },
+    {
+      "text": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+    },
+    {
+      "text": "Shared Value Bias: Can a Stereotype Justify Unfair Blame?",
+      "url": "https://www.lesswrong.com/posts/XwPxgEq8ArQiH367y/shared-value-bias-can-a-stereotype-justify-unfair-blame"
+    },
+    {
+      "text": "SyntDiaLLM: Syntax-aware Continual Pre-training for Dialects of English",
+      "url": "https://arxiv.org/abs/2612.33838"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Differential privacy guarantees of Markov chain Monte Carlo algorithms",
+      "url": "https://arxiv.org/abs/2502.17150"
+    },
+    {
+      "text": "A2Eval: Agentic and Automated Evaluation for Embodied Brain",
+      "url": "https://arxiv.org/abs/2602.01640"
+    },
+    {
+      "text": "When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set",
+      "url": "https://arxiv.org/abs/2612.34865"
+    },
+    {
+      "text": "Instance Reweighting for Adversarial Training Helps Only Against the Training Attack",
+      "url": "https://arxiv.org/abs/2612.35310"
+    },
+    {
+      "text": "How AI Can Be Used To Contribute To Poverty Alleviation Without Deepening Inequality",
+      "url": "https://arxiv.org/abs/2612.35349"
+    },
+    {
+      "text": "Conservative and entropy-constrained neural subgrid closures for discontinuous Galerkin discretizations of the compressible Navier--Stokes equations",
+      "url": "https://arxiv.org/abs/2310.18897"
+    },
+    {
+      "text": "ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry",
+      "url": "https://arxiv.org/abs/2612.34957"
+    },
+    {
+      "text": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+      "url": "https://arxiv.org/abs/2612.35473"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "When Tool-Using Agents Write After Verification",
+      "url": "https://arxiv.org/abs/2612.34054"
+    },
+    {
+      "text": "Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding Hierarchies",
+      "url": "https://arxiv.org/abs/2612.32595"
+    },
+    {
+      "text": "PDE-Codesign: A Unified Framework for Joint Design-Control Optimization in PDE-Governed Systems",
+      "url": "https://arxiv.org/abs/2612.34102"
+    },
+    {
+      "text": "MatMicroBench: Towards Realistic Agentic Materials Microstructure Characterization",
+      "url": "https://arxiv.org/abs/2612.34108"
+    },
+    {
+      "text": "GRACE-Bench: Can Coding Agents Make Game Systems Work Together?",
+      "url": "https://arxiv.org/abs/2612.34164"
+    },
+    {
+      "text": "Designing Pooled Models for Families of Small Regression Tasks",
+      "url": "https://arxiv.org/abs/2612.33623"
+    },
+    {
+      "text": "Co-occurring Emotion Prototype Learning for Multi-label Emotion Recognition in Conversation",
+      "url": "https://arxiv.org/abs/2612.34190"
+    },
+    {
+      "text": "Correspondence-Free Camera Pose Estimation by Matching Moments",
+      "url": "https://arxiv.org/abs/2611.20797"
+    }
+  ],
+  "lastUpdated": "2026-12-22T12:29:43Z"
+}
