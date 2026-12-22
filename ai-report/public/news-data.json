@@ -5,12 +5,8 @@
   },
   "topStories": [
     {
-      "text": "THE US CAN SHAPE HOW URGENTLY CHINA ACTS ON AI RISK",
-      "url": "https://www.lesswrong.com/posts/ojhiMMTNcvue9sJvA/the-us-can-shape-how-urgently-china-acts-on-ai-risk"
-    },
-    {
-      "text": "No, Claude, GHR-KO 11C is not the longest-living mouse on record",
-      "url": "https://www.lesswrong.com/posts/e7kDXH6aEWqE39yhw/no-claude-ghr-ko-11c-is-not-the-longest-living-mouse-on"
+      "text": "Block-Sparse Featurizers Find Multidimensional Features in LLMs",
+      "url": "https://www.lesswrong.com/posts/MAmyupAuqesXzkKwu/block-sparse-featurizers-find-multidimensional-features-in"
     },
     {
       "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
@@ -21,9 +17,37 @@
         "width": 600,
         "height": 400
       }
+    },
+    {
+      "text": "OPENAI GIVES SELECT PARTNERS ITS UNRELEASED GPT-ADA MODEL",
+      "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/"
     }
   ],
   "leftColumn": [
+    {
+      "text": "Time to Influence the Future",
+      "url": "https://www.lesswrong.com/posts/RA9wynAz5LiHSZ9ys/time-to-influence-the-future"
+    },
+    {
+      "text": "INTRODUCING OPENAI VOYAGER",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "text": "Uni-GraphLLM: Unified Graph Large Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning",
+      "url": "https://arxiv.org/abs/2605.12197"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Reminder to Live: A highly opinionated piece of advice, based on personal downfalls, on how to make a comeback from mediocrity",
+      "url": "https://www.lesswrong.com/posts/hqbk47kqbdNu9K9nG/reminder-to-live-a-highly-opinionated-piece-of-advice-based"
+    },
+    {
+      "text": "\"Shut it all down\" is currently the best option for an international AI treaty",
+      "url": "https://www.lesswrong.com/posts/hbyZ4enqC9PpBwPuz/shut-it-all-down-is-currently-the-best-option-for-an"
+    },
     {
       "text": "Write Wedding",
       "url": "https://www.lesswrong.com/posts/kdfXXn9cJAZYhEZAC/write-wedding"
@@ -37,99 +61,75 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
-    },
-    {
-      "text": "Anthropic debuts new models with controversial restrictions on AI research",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
-    },
-    {
-      "text": "OPENAI GIVES SELECT PARTNERS ITS UNRELEASED GPT-ADA MODEL",
-      "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/"
-    },
-    {
-      "text": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
-    },
-    {
-      "text": "Hardening Neural Networks for Space",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
-    },
-    {
-      "text": "AI safeguards disproportionately harm defenders",
-      "url": "https://www.lesswrong.com/posts/b3iYGsPtjuHZ6Q3cp/ai-safeguards-disproportionately-harm-defenders"
     }
   ],
   "centerColumn": [
     {
-      "text": "MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning",
-      "url": "https://arxiv.org/abs/2612.29621"
+      "text": "OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos",
+      "url": "https://arxiv.org/abs/2612.30684"
     },
     {
-      "text": "Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation",
-      "url": "https://arxiv.org/abs/2612.30370"
+      "text": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+      "url": "https://arxiv.org/abs/2612.27884"
     },
     {
-      "text": "Beyond AI for Software Engineering: When Agent Skills Leave the Codebase",
-      "url": "https://arxiv.org/abs/2612.30917"
+      "text": "A Wrong Turn in Addition: Generation, Routing, and Correction of Arithmetic Errors in LLMs",
+      "url": "https://arxiv.org/abs/2612.30827"
     },
     {
-      "text": "Agents Don't Need a New Index: A Scientific Knowledge Layer over Lexical Search",
-      "url": "https://arxiv.org/abs/2607.28229"
+      "text": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+      "url": "https://arxiv.org/abs/2612.28288"
     },
     {
-      "text": "Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B",
-      "url": "https://arxiv.org/abs/2612.28947"
+      "text": "Understanding Edge of Stability in Rank-1 Linear Models for Binary Classification",
+      "url": "https://arxiv.org/abs/2612.29835"
     },
     {
-      "text": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
-      "url": "https://arxiv.org/abs/2612.28848"
+      "text": "Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.29898"
     },
     {
-      "text": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-      "url": "https://arxiv.org/abs/2612.29491"
+      "text": "Post-training World Models for Control",
+      "url": "https://arxiv.org/abs/2612.29520"
     },
     {
-      "text": "RF-Repair: Evidence-Qualified Soft Installation for WiFi CSI Human Activity Recognition",
-      "url": "https://arxiv.org/abs/2612.30586"
+      "text": "Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters",
+      "url": "https://arxiv.org/abs/2612.30999"
     }
   ],
   "rightColumn": [
     {
-      "text": "M3: A State-Event Generative Foundation Model for Market Microstructure Dynamics",
-      "url": "https://arxiv.org/abs/2608.19227"
+      "text": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
+      "url": "https://arxiv.org/abs/2612.30423"
     },
     {
-      "text": "Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning",
-      "url": "https://arxiv.org/abs/2612.31018"
+      "text": "Quantum-Inspired Hyperparameter Optimization for Driver Monitoring Models",
+      "url": "https://arxiv.org/abs/2612.30519"
     },
     {
-      "text": "QC PRISM Search: Quantum and Classical Query Methods for Finding Rare Dynamical Regimes",
-      "url": "https://arxiv.org/abs/2607.21995"
+      "text": "Action-coordinate world models for precise control from offline data",
+      "url": "https://arxiv.org/abs/2612.29612"
     },
     {
-      "text": "DiffusionMF: Discrete Diffusion with Mean-Field CRF Denoisers for Sequence Labelling",
-      "url": "https://arxiv.org/abs/2606.18856"
+      "text": "Generalized Tensor Factor Networks",
+      "url": "https://arxiv.org/abs/2612.30540"
     },
     {
-      "text": "Stable and Scalable Probabilistic Numerical Solvers for Stiff and High-Dimensional ODEs",
-      "url": "https://arxiv.org/abs/2606.08203"
+      "text": "The Cluster Count Conundrum: A Systematic Benchmark and Best Practices Guide for Determining the Number of Clusters",
+      "url": "https://arxiv.org/abs/2612.30845"
     },
     {
-      "text": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
-      "url": "https://arxiv.org/abs/2612.31107"
+      "text": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
+      "url": "https://arxiv.org/abs/2612.29594"
     },
     {
-      "text": "Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.31111"
+      "text": "Factored Q-Chunking",
+      "url": "https://arxiv.org/abs/2612.30343"
     },
     {
-      "text": "Tessera: Unlocking Heterogeneous GPUs through Kernel-Granularity Disaggregation",
-      "url": "https://arxiv.org/abs/2604.10180"
+      "text": "Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs",
+      "url": "https://arxiv.org/abs/2611.41181"
     }
   ],
-  "lastUpdated": "2026-12-22T00:43:16Z"
+  "lastUpdated": "2026-12-22T03:33:17Z"
 }

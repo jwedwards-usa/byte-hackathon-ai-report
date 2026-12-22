@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+  },
+  "topStories": [
+    {
+      "text": "Block-Sparse Featurizers Find Multidimensional Features in LLMs",
+      "url": "https://www.lesswrong.com/posts/MAmyupAuqesXzkKwu/block-sparse-featurizers-find-multidimensional-features-in"
+    },
+    {
+      "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2JOJQWdSFXEcrdFzV1f8Bl/db37a5dda46099b9759775b6120f9c3e/Ada_Typing_Beneath_Math_Equations.png?w=1200\u0026q=80",
+        "alt": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OPENAI GIVES SELECT PARTNERS ITS UNRELEASED GPT-ADA MODEL",
+      "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Time to Influence the Future",
+      "url": "https://www.lesswrong.com/posts/RA9wynAz5LiHSZ9ys/time-to-influence-the-future"
+    },
+    {
+      "text": "INTRODUCING OPENAI VOYAGER",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "text": "Uni-GraphLLM: Unified Graph Large Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning",
+      "url": "https://arxiv.org/abs/2605.12197"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Reminder to Live: A highly opinionated piece of advice, based on personal downfalls, on how to make a comeback from mediocrity",
+      "url": "https://www.lesswrong.com/posts/hqbk47kqbdNu9K9nG/reminder-to-live-a-highly-opinionated-piece-of-advice-based"
+    },
+    {
+      "text": "\"Shut it all down\" is currently the best option for an international AI treaty",
+      "url": "https://www.lesswrong.com/posts/hbyZ4enqC9PpBwPuz/shut-it-all-down-is-currently-the-best-option-for-an"
+    },
+    {
+      "text": "Write Wedding",
+      "url": "https://www.lesswrong.com/posts/kdfXXn9cJAZYhEZAC/write-wedding"
+    },
+    {
+      "text": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/1x566OW6sgtcg4LtwqOSNG/1a1bb0853345dd25b604329d48371da8/Conductor_and_robot_bassist__rising_toward_5.6.png?w=1200\u0026q=80",
+        "alt": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos",
+      "url": "https://arxiv.org/abs/2612.30684"
+    },
+    {
+      "text": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+      "url": "https://arxiv.org/abs/2612.27884"
+    },
+    {
+      "text": "A Wrong Turn in Addition: Generation, Routing, and Correction of Arithmetic Errors in LLMs",
+      "url": "https://arxiv.org/abs/2612.30827"
+    },
+    {
+      "text": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+      "url": "https://arxiv.org/abs/2612.28288"
+    },
+    {
+      "text": "Understanding Edge of Stability in Rank-1 Linear Models for Binary Classification",
+      "url": "https://arxiv.org/abs/2612.29835"
+    },
+    {
+      "text": "Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.29898"
+    },
+    {
+      "text": "Post-training World Models for Control",
+      "url": "https://arxiv.org/abs/2612.29520"
+    },
+    {
+      "text": "Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters",
+      "url": "https://arxiv.org/abs/2612.30999"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
+      "url": "https://arxiv.org/abs/2612.30423"
+    },
+    {
+      "text": "Quantum-Inspired Hyperparameter Optimization for Driver Monitoring Models",
+      "url": "https://arxiv.org/abs/2612.30519"
+    },
+    {
+      "text": "Action-coordinate world models for precise control from offline data",
+      "url": "https://arxiv.org/abs/2612.29612"
+    },
+    {
+      "text": "Generalized Tensor Factor Networks",
+      "url": "https://arxiv.org/abs/2612.30540"
+    },
+    {
+      "text": "The Cluster Count Conundrum: A Systematic Benchmark and Best Practices Guide for Determining the Number of Clusters",
+      "url": "https://arxiv.org/abs/2612.30845"
+    },
+    {
+      "text": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
+      "url": "https://arxiv.org/abs/2612.29594"
+    },
+    {
+      "text": "Factored Q-Chunking",
+      "url": "https://arxiv.org/abs/2612.30343"
+    },
+    {
+      "text": "Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs",
+      "url": "https://arxiv.org/abs/2611.41181"
+    }
+  ],
+  "lastUpdated": "2026-12-22T03:33:17Z"
+}
