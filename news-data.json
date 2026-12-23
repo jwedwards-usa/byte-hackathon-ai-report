@@ -1,7 +1,7 @@
 {
   "mainHeadline": {
-    "text": "Shallow review of technical AI safety, 2026",
-    "url": "https://www.lesswrong.com/posts/efN4a9C534NToQoTg/shallow-review-of-technical-ai-safety-2026-1"
+    "text": "You can care about AI systems before knowing whether they're conscious",
+    "url": "https://www.lesswrong.com/posts/uismuuDD64ZhmcTLJ/you-can-care-about-ai-systems-before-knowing-whether-they-re"
   },
   "topStories": [
     {
@@ -9,18 +9,18 @@
       "url": "https://www.lesswrong.com/posts/RDK3b9TAWhvS3iMAW/claude-opus-5-6-and-sonnet-5-6-the-system-card"
     },
     {
-      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+      "text": "Powerful Judges: Asymmetric Advantages for Detecting Reward Hacks",
+      "url": "https://www.lesswrong.com/posts/F6Z54L5QxSzbQSJjH/powerful-judges-asymmetric-advantages-for-detecting-reward"
     },
     {
-      "text": "OpenAI’s GPT-6.2 Cyber lands as AI hacks swamp security firms",
-      "url": "https://dailyai.com/2026/12/openai-gpt-6-2-cyber-ai-hacks-overwhelm-security-firms/"
+      "text": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
     }
   ],
   "leftColumn": [
     {
-      "text": "Which arguments about digital consciousness convince frontier LLMs?",
-      "url": "https://www.lesswrong.com/posts/jXrFWXqoQtNGgyWnr/which-arguments-about-digital-consciousness-convince"
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
     },
     {
       "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -31,93 +31,93 @@
       "url": "https://arxiv.org/abs/2612.31799"
     },
     {
+      "text": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
+      "url": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment"
+    },
+    {
       "text": "MATHEMATICIANS CHALLENGE OPENAI TO SHOW ITS RECEIPTS",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
     },
     {
-      "text": "AI agents come for biology?",
-      "url": "https://www.lesswrong.com/posts/8tDDEqmjo7N6Yj4dS/ai-agents-come-for-biology"
-    },
-    {
-      "text": "Orthogonalization Kind of Works for Reward Hacking",
-      "url": "https://www.lesswrong.com/posts/Xa4LYQyCPbakgQYW3/orthogonalization-kind-of-works-for-reward-hacking"
+      "text": "OpenAI’s GPT-6.2 Cyber lands as AI hacks swamp security firms",
+      "url": "https://dailyai.com/2026/12/openai-gpt-6-2-cyber-ai-hacks-overwhelm-security-firms/"
     },
     {
       "text": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
       "url": "https://arxiv.org/abs/2612.32569"
     },
     {
-      "text": "Emergent (Nudge-Conditional) Misalignment from On-Policy Reward Hacks",
-      "url": "https://www.lesswrong.com/posts/ogyLkJ2ba9yCaEFxh/emergent-nudge-conditional-misalignment-from-on-policy-1"
+      "text": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411"
     }
   ],
   "centerColumn": [
-    {
-      "text": "Differential privacy guarantees of Markov chain Monte Carlo algorithms",
-      "url": "https://arxiv.org/abs/2502.17150"
-    },
-    {
-      "text": "What Do We Mean by Trust in GenAI? Revisiting the Conceptual Boundaries of Human-GenAI Trust",
-      "url": "https://arxiv.org/abs/2510.10199"
-    },
     {
       "text": "ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry",
       "url": "https://arxiv.org/abs/2612.34957"
     },
     {
-      "text": "Conservative and entropy-constrained neural subgrid closures for discontinuous Galerkin discretizations of the compressible Navier--Stokes equations",
-      "url": "https://arxiv.org/abs/2310.18897"
+      "text": "A Complexity-Aware and Multidimensional Benchmark for Evaluating Large Language Models in Clinical Decision-Making and Hospital Operations",
+      "url": "https://arxiv.org/abs/2612.34210"
+    },
+    {
+      "text": "The Value of Training Data Is Not Static: Optimization-Aware Adaptive Selection for Multimodal Instruction Tuning",
+      "url": "https://arxiv.org/abs/2612.34209"
     },
     {
       "text": "Improved Regret Bounds for Stochastic Contextual Bandits with General Constraints",
       "url": "https://arxiv.org/abs/2612.35010"
     },
     {
-      "text": "Zero-Shot Cross-Lingual Face-Voice Association from Few Training Identities",
-      "url": "https://arxiv.org/abs/2612.32964"
+      "text": "Abstention-Aware Veracity Annotation of Multimodal Climate Posts",
+      "url": "https://arxiv.org/abs/2612.34175"
     },
     {
-      "text": "Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding",
-      "url": "https://arxiv.org/abs/2612.32974"
+      "text": "Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models",
+      "url": "https://arxiv.org/abs/2602.05897"
     },
     {
       "text": "Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference",
       "url": "https://arxiv.org/abs/2612.35034"
+    },
+    {
+      "text": "Learning to Stay Safe: Intervention-Guided Adaptive Regularization against Safety Degradation during Fine-Tuning",
+      "url": "https://arxiv.org/abs/2602.17546"
     }
   ],
   "rightColumn": [
     {
-      "text": "Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding Hierarchies",
-      "url": "https://arxiv.org/abs/2612.32595"
+      "text": "When Tool-Using Agents Write After Verification",
+      "url": "https://arxiv.org/abs/2612.34054"
     },
     {
-      "text": "Physics-Informed Neural Operator Surrogate for 3+1D Viscous Hydrodynamic Evolution of the Quark-Gluon Plasma",
-      "url": "https://arxiv.org/abs/2612.33735"
+      "text": "How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior",
+      "url": "https://arxiv.org/abs/2612.27328"
     },
     {
-      "text": "ARBITER: Keep What Persists, Catch What Changes in Longitudinal Radiology Report Generation",
-      "url": "https://arxiv.org/abs/2612.34226"
+      "text": "PDE-Codesign: A Unified Framework for Joint Design-Control Optimization in PDE-Governed Systems",
+      "url": "https://arxiv.org/abs/2612.34102"
     },
     {
-      "text": "Advances in Neural Optimal Transport",
-      "url": "https://arxiv.org/abs/2612.12713"
+      "text": "MatMicroBench: Towards Realistic Agentic Materials Microstructure Characterization",
+      "url": "https://arxiv.org/abs/2612.34108"
     },
     {
-      "text": "Certificate Transparency for ML Benchmarks",
-      "url": "https://arxiv.org/abs/2612.10314"
+      "text": "GRACE-Bench: Can Coding Agents Make Game Systems Work Together?",
+      "url": "https://arxiv.org/abs/2612.34164"
     },
     {
-      "text": "Fine-Tuning Language Models for Quantifier Elimination: Accuracy and Instability",
-      "url": "https://arxiv.org/abs/2612.32547"
+      "text": "A Unified Perspective on Cooperative Multi-Agent Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.35016"
     },
     {
-      "text": "Warped Wavelets Kolmogorov-Arnold Networks",
-      "url": "https://arxiv.org/abs/2612.08267"
+      "text": "Co-occurring Emotion Prototype Learning for Multi-label Emotion Recognition in Conversation",
+      "url": "https://arxiv.org/abs/2612.34190"
     },
     {
-      "text": "Retrieving Historical Forecast Errors for Time Series Anomaly Detection",
-      "url": "https://arxiv.org/abs/2612.34302"
+      "text": "FlowMesh: Deterministic Generative Transport of Physical Fields on Unstructured Meshes",
+      "url": "https://arxiv.org/abs/2610.33204"
     }
   ],
-  "lastUpdated": "2026-12-22T21:36:24Z"
+  "lastUpdated": "2026-12-23T00:41:43Z"
 }
