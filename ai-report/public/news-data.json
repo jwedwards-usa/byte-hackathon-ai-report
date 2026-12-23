@@ -1,20 +1,20 @@
 {
   "mainHeadline": {
-    "text": "Chain-of-Thought Controllability Evaluations are Underelicited",
-    "url": "https://www.lesswrong.com/posts/29mtzC7bvg4bh2do6/chain-of-thought-controllability-evaluations-are"
+    "text": "Analyzing the Moral Judgments of ChatGPT, Claude, and other common AIs",
+    "url": "https://www.lesswrong.com/posts/nFR75yz9mLs6NTpxd/analyzing-the-moral-judgments-of-chatgpt-claude-and-other"
   },
   "topStories": [
     {
+      "text": "Everyone's Asking for AI Guardrails. Most AI Guardrails Won’t Save Us.",
+      "url": "https://www.lesswrong.com/posts/wgLszjfwGG9WLFNhw/everyone-s-asking-for-ai-guardrails-most-ai-guardrails-won-t"
+    },
+    {
+      "text": "Chain-of-Thought Controllability Evaluations are Underelicited",
+      "url": "https://www.lesswrong.com/posts/29mtzC7bvg4bh2do6/chain-of-thought-controllability-evaluations-are"
+    },
+    {
       "text": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
       "url": "https://arxiv.org/abs/2603.26673"
-    },
-    {
-      "text": "I can help you with your AI safety writing",
-      "url": "https://www.lesswrong.com/posts/oyaKqhJXssLrNsaff/i-can-help-you-with-your-ai-safety-writing"
-    },
-    {
-      "text": "Dec 20-23, 2026: Business as usual",
-      "url": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual"
     }
   ],
   "leftColumn": [
@@ -23,28 +23,28 @@
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
     },
     {
-      "text": "Activation Plateaus Are the Norm, and Sharpen With Scale",
-      "url": "https://www.lesswrong.com/posts/fCABpFSbiFhPN37K9/activation-plateaus-are-the-norm-and-sharpen-with-scale"
+      "text": "I can help you with your AI safety writing",
+      "url": "https://www.lesswrong.com/posts/oyaKqhJXssLrNsaff/i-can-help-you-with-your-ai-safety-writing"
     },
     {
-      "text": "Comparing and Contrasting Oversight across Frontier Developers Near the End of 2026",
-      "url": "https://www.lesswrong.com/posts/EKcDSm8RburXgZDcq/comparing-and-contrasting-oversight-across-frontier"
+      "text": "To help, or not to help: when do agents help each other in the AI Village?",
+      "url": "https://www.lesswrong.com/posts/jwDaFFXvP58YSdDqy/to-help-or-not-to-help-when-do-agents-help-each-other-in-the"
+    },
+    {
+      "text": "Dec 20-23, 2026: Business as usual",
+      "url": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual"
     },
     {
       "text": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
     },
     {
-      "text": "Othello-GPT is already (kinda) clean",
-      "url": "https://www.lesswrong.com/posts/hRzCPRHrd7wCzGwZx/othello-gpt-is-already-kinda-clean"
-    },
-    {
       "text": "DailyAI Briefing: Anthropic notes send Zcash up 25%, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-anthropic-notes-zcash-plus-4-more/"
     },
     {
-      "text": "Uncertainty-aware deep learning for downscaling air quality concentrations",
-      "url": "https://arxiv.org/abs/2612.36653"
+      "text": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
+      "url": "https://arxiv.org/abs/2612.36356"
     },
     {
       "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
@@ -53,71 +53,71 @@
   ],
   "centerColumn": [
     {
-      "text": "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone",
-      "url": "https://arxiv.org/abs/2612.36106"
+      "text": "Predicting Neuromodulation Outcome for Parkinson's Disease with a Generative Brain Dynamics Model",
+      "url": "https://arxiv.org/abs/2603.29176"
     },
     {
-      "text": "Defending Against Partial-Label Backdoor Attacks via Feature Regularization and Label Confusion",
-      "url": "https://arxiv.org/abs/2612.37313"
+      "text": "MemoBrain: Executive Memory as an Agentic Brain for Reasoning",
+      "url": "https://arxiv.org/abs/2601.08079"
     },
     {
-      "text": "Measuring and Improving Sparse Autoencoder Monosemanticity",
-      "url": "https://arxiv.org/abs/2612.36745"
+      "text": "Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation",
+      "url": "https://arxiv.org/abs/2611.35558"
     },
     {
-      "text": "The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation",
-      "url": "https://arxiv.org/abs/2612.35915"
+      "text": "What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation",
+      "url": "https://arxiv.org/abs/2611.16246"
     },
     {
-      "text": "Uncertainty and Decision Reliability in Meta-Analysis under Study Heterogeneity and Directional Bias",
-      "url": "https://arxiv.org/abs/2612.37089"
+      "text": "Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation",
+      "url": "https://arxiv.org/abs/2609.15972"
     },
     {
-      "text": "Evolutionary AI Threat Assessment",
-      "url": "https://arxiv.org/abs/2612.35919"
+      "text": "MicroAgent: Agentic Learning for Microstructure Quantification from Diffusion MRI",
+      "url": "https://arxiv.org/abs/2612.36086"
     },
     {
-      "text": "Learning Hamiltonian dynamics on graphs with unobserved nodes",
-      "url": "https://arxiv.org/abs/2612.36737"
+      "text": "Learning When to Abstain: Jury Theorems for Epistemic Filtering",
+      "url": "https://arxiv.org/abs/2602.22413"
     },
     {
-      "text": "Rethinking Directional Constraints in Continual Learning through Spectral Capacity",
-      "url": "https://arxiv.org/abs/2612.36720"
+      "text": "Safety is Contextual, LLM-Judges Are Not: Navigating the Rigid Priors of Evaluators",
+      "url": "https://arxiv.org/abs/2606.07874"
     }
   ],
   "rightColumn": [
     {
-      "text": "Homotopy-Class Enumeration with Multi-Solution Jump Point Search",
-      "url": "https://arxiv.org/abs/2612.36028"
+      "text": "Conformal Inference on the Number of Changepoints with Corrupted Observations",
+      "url": "https://arxiv.org/abs/2612.36880"
     },
     {
-      "text": "LITHE: Lattice-Indexed Twin Hadamard Encoding for Diffusion Personalization",
-      "url": "https://arxiv.org/abs/2612.36193"
+      "text": "FinLean: Towards Autonomous Discovery and Formal Verification of Financial Theories",
+      "url": "https://arxiv.org/abs/2612.36966"
     },
     {
-      "text": "What Does a Fitted Temperature Measure?",
-      "url": "https://arxiv.org/abs/2612.36237"
+      "text": "Physics-Labeled Dataset and Benchmark for Diffractive Optical Element Mask Design",
+      "url": "https://arxiv.org/abs/2612.35570"
     },
     {
-      "text": "Correspondence, Not Similarity: What Transfers in Relational Distillation",
-      "url": "https://arxiv.org/abs/2612.36258"
+      "text": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
+      "url": "https://arxiv.org/abs/2612.37049"
     },
     {
-      "text": "BTS-Flow:Modeling Multimodal Sequences as Heterogeneous Observations of Continuous Latent Dynamics",
-      "url": "https://arxiv.org/abs/2612.36274"
+      "text": "A Topological Approach to Modeling Knowledge States",
+      "url": "https://arxiv.org/abs/2612.35719"
     },
     {
-      "text": "DualLog: Dual View Log Envelope Features for Multimodal EEG-EMG Classification",
-      "url": "https://arxiv.org/abs/2612.36401"
+      "text": "When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification",
+      "url": "https://arxiv.org/abs/2612.37559"
     },
     {
-      "text": "Rate-Optimal All-Time Wasserstein Generation by Fixed ReLU Recurrences",
-      "url": "https://arxiv.org/abs/2612.36284"
+      "text": "CatPaw: an agentic system for computational catalysis through graph engineering",
+      "url": "https://arxiv.org/abs/2612.37106"
     },
     {
-      "text": "How to Reuse a Representation",
-      "url": "https://arxiv.org/abs/2612.36293"
+      "text": "Controlled Mechanism Migration: Joint Intervention and Polyhedral Dynamic Control",
+      "url": "https://arxiv.org/abs/2612.37179"
     }
   ],
-  "lastUpdated": "2026-12-23T18:37:08Z"
+  "lastUpdated": "2026-12-23T21:33:16Z"
 }

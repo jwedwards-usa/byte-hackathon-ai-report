@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Analyzing the Moral Judgments of ChatGPT, Claude, and other common AIs",
+    "url": "https://www.lesswrong.com/posts/nFR75yz9mLs6NTpxd/analyzing-the-moral-judgments-of-chatgpt-claude-and-other"
+  },
+  "topStories": [
+    {
+      "text": "Everyone's Asking for AI Guardrails. Most AI Guardrails Won’t Save Us.",
+      "url": "https://www.lesswrong.com/posts/wgLszjfwGG9WLFNhw/everyone-s-asking-for-ai-guardrails-most-ai-guardrails-won-t"
+    },
+    {
+      "text": "Chain-of-Thought Controllability Evaluations are Underelicited",
+      "url": "https://www.lesswrong.com/posts/29mtzC7bvg4bh2do6/chain-of-thought-controllability-evaluations-are"
+    },
+    {
+      "text": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
+      "url": "https://arxiv.org/abs/2603.26673"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "text": "I can help you with your AI safety writing",
+      "url": "https://www.lesswrong.com/posts/oyaKqhJXssLrNsaff/i-can-help-you-with-your-ai-safety-writing"
+    },
+    {
+      "text": "To help, or not to help: when do agents help each other in the AI Village?",
+      "url": "https://www.lesswrong.com/posts/jwDaFFXvP58YSdDqy/to-help-or-not-to-help-when-do-agents-help-each-other-in-the"
+    },
+    {
+      "text": "Dec 20-23, 2026: Business as usual",
+      "url": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual"
+    },
+    {
+      "text": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    },
+    {
+      "text": "DailyAI Briefing: Anthropic notes send Zcash up 25%, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-anthropic-notes-zcash-plus-4-more/"
+    },
+    {
+      "text": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
+      "url": "https://arxiv.org/abs/2612.36356"
+    },
+    {
+      "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
+      "url": "https://arxiv.org/abs/2605.23497"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Predicting Neuromodulation Outcome for Parkinson's Disease with a Generative Brain Dynamics Model",
+      "url": "https://arxiv.org/abs/2603.29176"
+    },
+    {
+      "text": "MemoBrain: Executive Memory as an Agentic Brain for Reasoning",
+      "url": "https://arxiv.org/abs/2601.08079"
+    },
+    {
+      "text": "Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation",
+      "url": "https://arxiv.org/abs/2611.35558"
+    },
+    {
+      "text": "What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation",
+      "url": "https://arxiv.org/abs/2611.16246"
+    },
+    {
+      "text": "Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation",
+      "url": "https://arxiv.org/abs/2609.15972"
+    },
+    {
+      "text": "MicroAgent: Agentic Learning for Microstructure Quantification from Diffusion MRI",
+      "url": "https://arxiv.org/abs/2612.36086"
+    },
+    {
+      "text": "Learning When to Abstain: Jury Theorems for Epistemic Filtering",
+      "url": "https://arxiv.org/abs/2602.22413"
+    },
+    {
+      "text": "Safety is Contextual, LLM-Judges Are Not: Navigating the Rigid Priors of Evaluators",
+      "url": "https://arxiv.org/abs/2606.07874"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Conformal Inference on the Number of Changepoints with Corrupted Observations",
+      "url": "https://arxiv.org/abs/2612.36880"
+    },
+    {
+      "text": "FinLean: Towards Autonomous Discovery and Formal Verification of Financial Theories",
+      "url": "https://arxiv.org/abs/2612.36966"
+    },
+    {
+      "text": "Physics-Labeled Dataset and Benchmark for Diffractive Optical Element Mask Design",
+      "url": "https://arxiv.org/abs/2612.35570"
+    },
+    {
+      "text": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
+      "url": "https://arxiv.org/abs/2612.37049"
+    },
+    {
+      "text": "A Topological Approach to Modeling Knowledge States",
+      "url": "https://arxiv.org/abs/2612.35719"
+    },
+    {
+      "text": "When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification",
+      "url": "https://arxiv.org/abs/2612.37559"
+    },
+    {
+      "text": "CatPaw: an agentic system for computational catalysis through graph engineering",
+      "url": "https://arxiv.org/abs/2612.37106"
+    },
+    {
+      "text": "Controlled Mechanism Migration: Joint Intervention and Polyhedral Dynamic Control",
+      "url": "https://arxiv.org/abs/2612.37179"
+    }
+  ],
+  "lastUpdated": "2026-12-23T21:33:16Z"
+}
