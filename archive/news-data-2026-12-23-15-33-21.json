@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Digital Minds in 2026: A Year in Review - Digital Minds Newsletter #7",
+    "url": "https://www.lesswrong.com/posts/iWxNwsQpheAg9yXPF/digital-minds-in-2026-a-year-in-review-digital-minds"
+  },
+  "topStories": [
+    {
+      "text": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
+      "url": "https://arxiv.org/abs/2603.26673"
+    },
+    {
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "text": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Othello-GPT is already (kinda) clean",
+      "url": "https://www.lesswrong.com/posts/hRzCPRHrd7wCzGwZx/othello-gpt-is-already-kinda-clean"
+    },
+    {
+      "text": "OpenAI’s GPT-6.2 Cyber lands as AI hacks swamp security firms",
+      "url": "https://dailyai.com/2026/12/openai-gpt-6-2-cyber-ai-hacks-overwhelm-security-firms/"
+    },
+    {
+      "text": "Uncertainty-aware deep learning for downscaling air quality concentrations",
+      "url": "https://arxiv.org/abs/2612.36653"
+    },
+    {
+      "text": "Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains",
+      "url": "https://arxiv.org/abs/2612.35537"
+    },
+    {
+      "text": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
+      "url": "https://arxiv.org/abs/2612.36356"
+    },
+    {
+      "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
+      "url": "https://arxiv.org/abs/2605.23497"
+    },
+    {
+      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2JOJQWdSFXEcrdFzV1f8Bl/db37a5dda46099b9759775b6120f9c3e/Ada_Typing_Beneath_Math_Equations.png?w=1200\u0026q=80",
+        "alt": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Do LLM Debaters Mention the Votes That Change Their Answers?",
+      "url": "https://arxiv.org/abs/2612.37633"
+    },
+    {
+      "text": "Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning",
+      "url": "https://arxiv.org/abs/2612.30824"
+    },
+    {
+      "text": "Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation",
+      "url": "https://arxiv.org/abs/2611.35558"
+    },
+    {
+      "text": "What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation",
+      "url": "https://arxiv.org/abs/2611.16246"
+    },
+    {
+      "text": "When the Editing Intent Is Split: A Cross-Modal Jailbreak Attack for Large Image Editing Models",
+      "url": "https://arxiv.org/abs/2610.23909"
+    },
+    {
+      "text": "Revealing what benchmark scores hide: Jointly measuring the breadth and reliability of LLM capabilities using accessibility profiles",
+      "url": "https://arxiv.org/abs/2610.24957"
+    },
+    {
+      "text": "Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation",
+      "url": "https://arxiv.org/abs/2609.15972"
+    },
+    {
+      "text": "MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2602.21442"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification",
+      "url": "https://arxiv.org/abs/2612.37559"
+    },
+    {
+      "text": "How Much Does Label Smoothing Help?",
+      "url": "https://arxiv.org/abs/2612.36649"
+    },
+    {
+      "text": "HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models",
+      "url": "https://arxiv.org/abs/2612.36753"
+    },
+    {
+      "text": "Certified Directional Re-Screening for Real-Time Planning With Learned World Models",
+      "url": "https://arxiv.org/abs/2612.36767"
+    },
+    {
+      "text": "SAFE: A Shared-Anchored Framework with Reliable Residual Correction for Incomplete Multimodal Learning",
+      "url": "https://arxiv.org/abs/2612.14638"
+    },
+    {
+      "text": "Manifold-Based Alignment and Integration of Multi-Batch High-Dimensional Noisy Data: A Diffusion Perspective",
+      "url": "https://arxiv.org/abs/2612.12142"
+    },
+    {
+      "text": "What the Weights Say and What the Model Knows",
+      "url": "https://arxiv.org/abs/2612.35664"
+    },
+    {
+      "text": "From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review",
+      "url": "https://arxiv.org/abs/2612.35723"
+    }
+  ],
+  "lastUpdated": "2026-12-23T15:33:21Z"
+}
