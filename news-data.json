@@ -1,30 +1,38 @@
 {
   "mainHeadline": {
-    "text": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
-    "url": "https://arxiv.org/abs/2603.26673"
+    "text": "Digital Minds in 2026: A Year in Review - Digital Minds Newsletter #7",
+    "url": "https://www.lesswrong.com/posts/iWxNwsQpheAg9yXPF/digital-minds-in-2026-a-year-in-review-digital-minds"
   },
   "topStories": [
     {
-      "text": "You can care about AI systems before knowing whether they're conscious",
-      "url": "https://www.lesswrong.com/posts/uismuuDD64ZhmcTLJ/you-can-care-about-ai-systems-before-knowing-whether-they-re"
+      "text": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
+      "url": "https://arxiv.org/abs/2603.26673"
     },
+    {
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "text": "Be Seeing You",
+      "url": "https://www.lesswrong.com/posts/oPrPW89cdAaotMyAp/be-seeing-you"
+    }
+  ],
+  "leftColumn": [
     {
       "text": "Fiction As Skill Training",
       "url": "https://www.lesswrong.com/posts/Ckhc76P2CtQ9fsTmj/fiction-as-skill-training"
     },
     {
-      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-    }
-  ],
-  "leftColumn": [
+      "text": "OpenAI’s GPT-6.2 Cyber lands as AI hacks swamp security firms",
+      "url": "https://dailyai.com/2026/12/openai-gpt-6-2-cyber-ai-hacks-overwhelm-security-firms/"
+    },
+    {
+      "text": "OpenAI now blocks AI research jobs without an approved safety case",
+      "url": "https://dailyai.com/2026/12/openai-safety-cases-control-room-41-pauses/"
+    },
     {
       "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
       "url": "https://arxiv.org/abs/2605.23497"
-    },
-    {
-      "text": "Uncertainty-aware deep learning for downscaling air quality concentrations",
-      "url": "https://arxiv.org/abs/2612.36653"
     },
     {
       "text": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
@@ -35,89 +43,81 @@
       "url": "https://arxiv.org/abs/2612.35537"
     },
     {
-      "text": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
-      "url": "https://arxiv.org/abs/2612.36154"
+      "text": "Uncertainty-aware deep learning for downscaling air quality concentrations",
+      "url": "https://arxiv.org/abs/2612.36653"
     },
     {
-      "text": "Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated",
-      "url": "https://arxiv.org/abs/2612.36092"
-    },
-    {
-      "text": "Are You an Agent? MAC-Layer Detection of LLM-Agent Traffic with O-RAN dApps",
-      "url": "https://arxiv.org/abs/2612.36490"
-    },
-    {
-      "text": "Do LLMs Fail for the Same Reason? Diagnosing Reasoning Weaknesses Through Physics",
-      "url": "https://arxiv.org/abs/2612.36769"
+      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
     }
   ],
   "centerColumn": [
     {
-      "text": "Do LLM Debaters Mention the Votes That Change Their Answers?",
-      "url": "https://arxiv.org/abs/2612.37633"
+      "text": "Separating Benign Micro-Slip from Grasp Failure with Tactile-Wrist Fusion",
+      "url": "https://arxiv.org/abs/2612.25707"
     },
     {
-      "text": "FaceDefense: Decoy-Free Proactive Defense Against Diffusion-Based Face Swapping via Protection-Constrained $\\mathcal{W}^+$ Reorganization",
-      "url": "https://arxiv.org/abs/2601.22744"
+      "text": "A reliable AI-powered Kaplan-Meier estimator",
+      "url": "https://arxiv.org/abs/2612.17321"
     },
     {
-      "text": "DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs",
-      "url": "https://arxiv.org/abs/2612.36208"
+      "text": "How Much of a Retrieval Gain Is Noise?",
+      "url": "https://arxiv.org/abs/2612.10224"
     },
     {
-      "text": "Beyond Semantic Relevance: Constraint-Aware Reranking for Industrial Product Matching",
-      "url": "https://arxiv.org/abs/2612.36186"
+      "text": "Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation",
+      "url": "https://arxiv.org/abs/2611.35558"
     },
     {
-      "text": "Learning When to Abstain: Jury Theorems for Epistemic Filtering",
-      "url": "https://arxiv.org/abs/2602.22413"
+      "text": "Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports",
+      "url": "https://arxiv.org/abs/2610.20417"
     },
     {
-      "text": "What pass@k Cannot Measure: Evaluating Diversity and Capability Retention after Post-Training",
-      "url": "https://arxiv.org/abs/2610.07405"
+      "text": "AlphaFolding: 4D Diffusion for Dynamic Protein Structure Prediction with Reference and Motion Guidance",
+      "url": "https://arxiv.org/abs/2408.12419"
     },
     {
-      "text": "Forecasting How RLHF Responds to Reward-Model Edits Before Training",
-      "url": "https://arxiv.org/abs/2611.03244"
+      "text": "When Does Looping Help? Adaptive Depth and Risk Reversal in Neural Networks",
+      "url": "https://arxiv.org/abs/2612.36453"
     },
     {
-      "text": "Local Constraint-Based Causal Discovery in the Presence of Cycles and Latent Variables",
-      "url": "https://arxiv.org/abs/2612.36205"
+      "text": "What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation",
+      "url": "https://arxiv.org/abs/2611.16246"
     }
   ],
   "rightColumn": [
     {
-      "text": "Learning the Logical Construction of Concepts: Autonomous, Completely Reducible and Intervenable Hierarchies",
-      "url": "https://arxiv.org/abs/2612.36155"
+      "text": "From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review",
+      "url": "https://arxiv.org/abs/2612.35723"
     },
     {
-      "text": "Matching Subsequence Counts Does Not Determine Whether a Network Learns",
-      "url": "https://arxiv.org/abs/2612.36159"
+      "text": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition",
+      "url": "https://arxiv.org/abs/2612.37223"
     },
     {
-      "text": "From Rules to Concepts and Back: Learning Relational Abstractions for Multi-Hop Reasoning",
-      "url": "https://arxiv.org/abs/2612.36184"
+      "text": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis",
+      "url": "https://arxiv.org/abs/2612.37228"
     },
     {
-      "text": "Zero-shot World Models Are Developmentally Efficient Learners",
-      "url": "https://arxiv.org/abs/2604.10333"
+      "text": "One Label to Identify, Not to Supervise: Escaping Majority Lock-in in Label-Free Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.37014"
     },
     {
-      "text": "LITHE: Lattice-Indexed Twin Hadamard Encoding for Diffusion Personalization",
-      "url": "https://arxiv.org/abs/2612.36193"
+      "text": "GUST: Graph-Guided Continual Adaptation of Weather and Climate Foundation Models",
+      "url": "https://arxiv.org/abs/2612.36999"
     },
     {
-      "text": "RecNet: Self-Evolving Preference Propagation for Agentic Recommender Systems",
-      "url": "https://arxiv.org/abs/2601.21609"
+      "text": "Keep the Whole in Mind: Metacognition-guided Visual Evidence Selection for Edge--Cloud Inference",
+      "url": "https://arxiv.org/abs/2612.37344"
     },
     {
-      "text": "What Does a Fitted Temperature Measure?",
-      "url": "https://arxiv.org/abs/2612.36237"
+      "text": "StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations",
+      "url": "https://arxiv.org/abs/2612.37361"
     },
     {
-      "text": "Correspondence, Not Similarity: What Transfers in Relational Distillation",
-      "url": "https://arxiv.org/abs/2612.36258"
+      "text": "Info-Store: Multimodal Information Stores for Long Context Compression",
+      "url": "https://arxiv.org/abs/2612.37363"
     }
   ],
-  "lastUpdated": "2026-12-23T09:29:39Z"
+  "lastUpdated": "2026-12-23T12:44:10Z"
 }
