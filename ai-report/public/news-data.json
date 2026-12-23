@@ -1,16 +1,16 @@
 {
   "mainHeadline": {
-    "text": "You can care about AI systems before knowing whether they're conscious",
-    "url": "https://www.lesswrong.com/posts/uismuuDD64ZhmcTLJ/you-can-care-about-ai-systems-before-knowing-whether-they-re"
+    "text": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
+    "url": "https://arxiv.org/abs/2603.26673"
   },
   "topStories": [
     {
-      "text": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
-      "url": "https://www.lesswrong.com/posts/RDK3b9TAWhvS3iMAW/claude-opus-5-6-and-sonnet-5-6-the-system-card"
+      "text": "You can care about AI systems before knowing whether they're conscious",
+      "url": "https://www.lesswrong.com/posts/uismuuDD64ZhmcTLJ/you-can-care-about-ai-systems-before-knowing-whether-they-re"
     },
     {
-      "text": "Powerful Judges: Asymmetric Advantages for Detecting Reward Hacks",
-      "url": "https://www.lesswrong.com/posts/F6Z54L5QxSzbQSJjH/powerful-judges-asymmetric-advantages-for-detecting-reward"
+      "text": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "url": "https://www.lesswrong.com/posts/RDK3b9TAWhvS3iMAW/claude-opus-5-6-and-sonnet-5-6-the-system-card"
     },
     {
       "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -19,111 +19,105 @@
   ],
   "leftColumn": [
     {
-      "text": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
-      "url": "https://arxiv.org/abs/2612.31799"
+      "text": "Uncertainty-aware deep learning for downscaling air quality concentrations",
+      "url": "https://arxiv.org/abs/2612.36653"
     },
     {
-      "text": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
+      "text": "Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains",
+      "url": "https://arxiv.org/abs/2612.35537"
     },
     {
-      "text": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
-      "url": "https://www.lesswrong.com/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment"
+      "text": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
+      "url": "https://arxiv.org/abs/2612.36356"
     },
     {
-      "text": "OpenAI’s GPT-6.2 Cyber lands as AI hacks swamp security firms",
-      "url": "https://dailyai.com/2026/12/openai-gpt-6-2-cyber-ai-hacks-overwhelm-security-firms/"
+      "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
+      "url": "https://arxiv.org/abs/2605.23497"
     },
     {
-      "text": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
-      "url": "https://arxiv.org/abs/2612.32569"
+      "text": "Powerful Judges: Asymmetric Advantages for Detecting Reward Hacks",
+      "url": "https://www.lesswrong.com/posts/F6Z54L5QxSzbQSJjH/powerful-judges-asymmetric-advantages-for-detecting-reward"
     },
     {
-      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+      "text": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+      "url": "https://arxiv.org/abs/2612.37493"
     },
     {
-      "text": "AN UPDATE ON OPENAI’S APPROACH TO SAFETY CASES",
-      "url": "https://openai.com/index/openai-safety-cases-update"
+      "text": "Do LLMs Fail for the Same Reason? Diagnosing Reasoning Weaknesses Through Physics",
+      "url": "https://arxiv.org/abs/2612.36769"
     },
     {
-      "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
-      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2JOJQWdSFXEcrdFzV1f8Bl/db37a5dda46099b9759775b6120f9c3e/Ada_Typing_Beneath_Math_Equations.png?w=1200\u0026q=80",
-        "alt": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
-        "width": 600,
-        "height": 400
-      }
+      "text": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
+      "url": "https://arxiv.org/abs/2612.36154"
     }
   ],
   "centerColumn": [
     {
-      "text": "Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate",
-      "url": "https://arxiv.org/abs/2612.33732"
+      "text": "Evolution Strategies in Place of Diffusion Generate Tabular Data in CPU Seconds",
+      "url": "https://arxiv.org/abs/2612.35702"
     },
     {
-      "text": "Emergent Effective Physics Inside Frozen Neural World Models",
-      "url": "https://arxiv.org/abs/2612.25794"
+      "text": "RadoGen: Clinically Rewarded Radiology Report Generation with Cross-Model Uncertainty Checking",
+      "url": "https://arxiv.org/abs/2612.32074"
     },
     {
-      "text": "Measuring the Edit, Not the Document: Instruction Leakage in the Evaluation of AI Text Editing",
-      "url": "https://arxiv.org/abs/2612.31887"
+      "text": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+      "url": "https://arxiv.org/abs/2612.33451"
     },
     {
-      "text": "IG-Search: Step-Level Information Gain Rewards for Search-Augmented Reasoning",
-      "url": "https://arxiv.org/abs/2604.15148"
+      "text": "VESTIGE: A Knowledge-Guided Masking Strategy for Corruption-Aware Fine-Tuning of Genomic Transformers, Validated on Ancient DNA Reconstruction",
+      "url": "https://arxiv.org/abs/2607.27712"
     },
     {
-      "text": "Budget-constrained Sequential Active Learning to Efficiently De-censor Survival Data",
-      "url": "https://arxiv.org/abs/2510.12144"
+      "text": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "url": "https://arxiv.org/abs/2612.37744"
     },
     {
-      "text": "What Do We Mean by Trust in GenAI? Revisiting the Conceptual Boundaries of Human-GenAI Trust",
-      "url": "https://arxiv.org/abs/2510.10199"
+      "text": "Uncertainty-Aware Quantized Latent Space Representation for Offline Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2602.07889"
     },
     {
-      "text": "Learning from Expert Factors: Trajectory-level Reward Shaping for Formulaic Alpha Mining",
-      "url": "https://arxiv.org/abs/2507.20263"
+      "text": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
+      "url": "https://arxiv.org/abs/2612.24820"
     },
     {
-      "text": "SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2603.28730"
+      "text": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "url": "https://arxiv.org/abs/2612.35591"
     }
   ],
   "rightColumn": [
     {
-      "text": "ROAR: Random-Order Autoregressive Time Series Forecasting from a Visual Perspective",
-      "url": "https://arxiv.org/abs/2612.33311"
+      "text": "What the Weights Say and What the Model Knows",
+      "url": "https://arxiv.org/abs/2612.35664"
     },
     {
-      "text": "MiaodaBench: Benchmarking End-to-End Application Construction",
-      "url": "https://arxiv.org/abs/2612.32326"
+      "text": "What Does a Fitted Temperature Measure?",
+      "url": "https://arxiv.org/abs/2612.36237"
     },
     {
-      "text": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
-      "url": "https://arxiv.org/abs/2612.31546"
+      "text": "Correspondence, Not Similarity: What Transfers in Relational Distillation",
+      "url": "https://arxiv.org/abs/2612.36258"
     },
     {
-      "text": "Theoretical Analysis of On-Policy Distillation: Generalization and Pass@k",
-      "url": "https://arxiv.org/abs/2612.33415"
+      "text": "BTS-Flow:Modeling Multimodal Sequences as Heterogeneous Observations of Continuous Latent Dynamics",
+      "url": "https://arxiv.org/abs/2612.36274"
     },
     {
-      "text": "GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics",
-      "url": "https://arxiv.org/abs/2612.32310"
+      "text": "Broken Promises: Agent Abuse in the ERC-8004 Ecosystem",
+      "url": "https://arxiv.org/abs/2612.34920"
     },
     {
-      "text": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
-      "url": "https://arxiv.org/abs/2612.31531"
+      "text": "Rate-Optimal All-Time Wasserstein Generation by Fixed ReLU Recurrences",
+      "url": "https://arxiv.org/abs/2612.36284"
     },
     {
-      "text": "GeneralMark: Residual-Guided Temporal Representation Learning for Generalized Audio Watermark Attribution",
-      "url": "https://arxiv.org/abs/2612.33448"
+      "text": "How to Reuse a Representation",
+      "url": "https://arxiv.org/abs/2612.36293"
     },
     {
-      "text": "FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models",
-      "url": "https://arxiv.org/abs/2612.33476"
+      "text": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "url": "https://arxiv.org/abs/2612.29411"
     }
   ],
-  "lastUpdated": "2026-12-23T03:34:24Z"
+  "lastUpdated": "2026-12-23T06:41:48Z"
 }
