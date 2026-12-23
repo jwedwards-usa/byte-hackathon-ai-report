@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Chain-of-Thought Controllability Evaluations are Underelicited",
+    "url": "https://www.lesswrong.com/posts/29mtzC7bvg4bh2do6/chain-of-thought-controllability-evaluations-are"
+  },
+  "topStories": [
+    {
+      "text": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
+      "url": "https://arxiv.org/abs/2603.26673"
+    },
+    {
+      "text": "I can help you with your AI safety writing",
+      "url": "https://www.lesswrong.com/posts/oyaKqhJXssLrNsaff/i-can-help-you-with-your-ai-safety-writing"
+    },
+    {
+      "text": "Dec 20-23, 2026: Business as usual",
+      "url": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "text": "Activation Plateaus Are the Norm, and Sharpen With Scale",
+      "url": "https://www.lesswrong.com/posts/fCABpFSbiFhPN37K9/activation-plateaus-are-the-norm-and-sharpen-with-scale"
+    },
+    {
+      "text": "Comparing and Contrasting Oversight across Frontier Developers Near the End of 2026",
+      "url": "https://www.lesswrong.com/posts/EKcDSm8RburXgZDcq/comparing-and-contrasting-oversight-across-frontier"
+    },
+    {
+      "text": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    },
+    {
+      "text": "Othello-GPT is already (kinda) clean",
+      "url": "https://www.lesswrong.com/posts/hRzCPRHrd7wCzGwZx/othello-gpt-is-already-kinda-clean"
+    },
+    {
+      "text": "DailyAI Briefing: Anthropic notes send Zcash up 25%, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-anthropic-notes-zcash-plus-4-more/"
+    },
+    {
+      "text": "Uncertainty-aware deep learning for downscaling air quality concentrations",
+      "url": "https://arxiv.org/abs/2612.36653"
+    },
+    {
+      "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
+      "url": "https://arxiv.org/abs/2605.23497"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone",
+      "url": "https://arxiv.org/abs/2612.36106"
+    },
+    {
+      "text": "Defending Against Partial-Label Backdoor Attacks via Feature Regularization and Label Confusion",
+      "url": "https://arxiv.org/abs/2612.37313"
+    },
+    {
+      "text": "Measuring and Improving Sparse Autoencoder Monosemanticity",
+      "url": "https://arxiv.org/abs/2612.36745"
+    },
+    {
+      "text": "The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation",
+      "url": "https://arxiv.org/abs/2612.35915"
+    },
+    {
+      "text": "Uncertainty and Decision Reliability in Meta-Analysis under Study Heterogeneity and Directional Bias",
+      "url": "https://arxiv.org/abs/2612.37089"
+    },
+    {
+      "text": "Evolutionary AI Threat Assessment",
+      "url": "https://arxiv.org/abs/2612.35919"
+    },
+    {
+      "text": "Learning Hamiltonian dynamics on graphs with unobserved nodes",
+      "url": "https://arxiv.org/abs/2612.36737"
+    },
+    {
+      "text": "Rethinking Directional Constraints in Continual Learning through Spectral Capacity",
+      "url": "https://arxiv.org/abs/2612.36720"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Homotopy-Class Enumeration with Multi-Solution Jump Point Search",
+      "url": "https://arxiv.org/abs/2612.36028"
+    },
+    {
+      "text": "LITHE: Lattice-Indexed Twin Hadamard Encoding for Diffusion Personalization",
+      "url": "https://arxiv.org/abs/2612.36193"
+    },
+    {
+      "text": "What Does a Fitted Temperature Measure?",
+      "url": "https://arxiv.org/abs/2612.36237"
+    },
+    {
+      "text": "Correspondence, Not Similarity: What Transfers in Relational Distillation",
+      "url": "https://arxiv.org/abs/2612.36258"
+    },
+    {
+      "text": "BTS-Flow:Modeling Multimodal Sequences as Heterogeneous Observations of Continuous Latent Dynamics",
+      "url": "https://arxiv.org/abs/2612.36274"
+    },
+    {
+      "text": "DualLog: Dual View Log Envelope Features for Multimodal EEG-EMG Classification",
+      "url": "https://arxiv.org/abs/2612.36401"
+    },
+    {
+      "text": "Rate-Optimal All-Time Wasserstein Generation by Fixed ReLU Recurrences",
+      "url": "https://arxiv.org/abs/2612.36284"
+    },
+    {
+      "text": "How to Reuse a Representation",
+      "url": "https://arxiv.org/abs/2612.36293"
+    }
+  ],
+  "lastUpdated": "2026-12-23T18:37:08Z"
+}

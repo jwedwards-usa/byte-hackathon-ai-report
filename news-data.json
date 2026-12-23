@@ -1,7 +1,7 @@
 {
   "mainHeadline": {
-    "text": "Digital Minds in 2026: A Year in Review - Digital Minds Newsletter #7",
-    "url": "https://www.lesswrong.com/posts/iWxNwsQpheAg9yXPF/digital-minds-in-2026-a-year-in-review-digital-minds"
+    "text": "Chain-of-Thought Controllability Evaluations are Underelicited",
+    "url": "https://www.lesswrong.com/posts/29mtzC7bvg4bh2do6/chain-of-thought-controllability-evaluations-are"
   },
   "topStories": [
     {
@@ -9,121 +9,115 @@
       "url": "https://arxiv.org/abs/2603.26673"
     },
     {
+      "text": "I can help you with your AI safety writing",
+      "url": "https://www.lesswrong.com/posts/oyaKqhJXssLrNsaff/i-can-help-you-with-your-ai-safety-writing"
+    },
+    {
+      "text": "Dec 20-23, 2026: Business as usual",
+      "url": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual"
+    }
+  ],
+  "leftColumn": [
+    {
       "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
     },
     {
-      "text": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
-    }
-  ],
-  "leftColumn": [
+      "text": "Activation Plateaus Are the Norm, and Sharpen With Scale",
+      "url": "https://www.lesswrong.com/posts/fCABpFSbiFhPN37K9/activation-plateaus-are-the-norm-and-sharpen-with-scale"
+    },
+    {
+      "text": "Comparing and Contrasting Oversight across Frontier Developers Near the End of 2026",
+      "url": "https://www.lesswrong.com/posts/EKcDSm8RburXgZDcq/comparing-and-contrasting-oversight-across-frontier"
+    },
+    {
+      "text": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    },
     {
       "text": "Othello-GPT is already (kinda) clean",
       "url": "https://www.lesswrong.com/posts/hRzCPRHrd7wCzGwZx/othello-gpt-is-already-kinda-clean"
     },
     {
-      "text": "OpenAI’s GPT-6.2 Cyber lands as AI hacks swamp security firms",
-      "url": "https://dailyai.com/2026/12/openai-gpt-6-2-cyber-ai-hacks-overwhelm-security-firms/"
+      "text": "DailyAI Briefing: Anthropic notes send Zcash up 25%, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-anthropic-notes-zcash-plus-4-more/"
     },
     {
       "text": "Uncertainty-aware deep learning for downscaling air quality concentrations",
       "url": "https://arxiv.org/abs/2612.36653"
     },
     {
-      "text": "Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains",
-      "url": "https://arxiv.org/abs/2612.35537"
-    },
-    {
-      "text": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
-      "url": "https://arxiv.org/abs/2612.36356"
-    },
-    {
       "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
       "url": "https://arxiv.org/abs/2605.23497"
-    },
-    {
-      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates"
-    },
-    {
-      "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
-      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
-      "image": {
-        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2JOJQWdSFXEcrdFzV1f8Bl/db37a5dda46099b9759775b6120f9c3e/Ada_Typing_Beneath_Math_Equations.png?w=1200\u0026q=80",
-        "alt": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
-        "width": 600,
-        "height": 400
-      }
     }
   ],
   "centerColumn": [
     {
-      "text": "Do LLM Debaters Mention the Votes That Change Their Answers?",
-      "url": "https://arxiv.org/abs/2612.37633"
+      "text": "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone",
+      "url": "https://arxiv.org/abs/2612.36106"
     },
     {
-      "text": "Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning",
-      "url": "https://arxiv.org/abs/2612.30824"
+      "text": "Defending Against Partial-Label Backdoor Attacks via Feature Regularization and Label Confusion",
+      "url": "https://arxiv.org/abs/2612.37313"
     },
     {
-      "text": "Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation",
-      "url": "https://arxiv.org/abs/2611.35558"
+      "text": "Measuring and Improving Sparse Autoencoder Monosemanticity",
+      "url": "https://arxiv.org/abs/2612.36745"
     },
     {
-      "text": "What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation",
-      "url": "https://arxiv.org/abs/2611.16246"
+      "text": "The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation",
+      "url": "https://arxiv.org/abs/2612.35915"
     },
     {
-      "text": "When the Editing Intent Is Split: A Cross-Modal Jailbreak Attack for Large Image Editing Models",
-      "url": "https://arxiv.org/abs/2610.23909"
+      "text": "Uncertainty and Decision Reliability in Meta-Analysis under Study Heterogeneity and Directional Bias",
+      "url": "https://arxiv.org/abs/2612.37089"
     },
     {
-      "text": "Revealing what benchmark scores hide: Jointly measuring the breadth and reliability of LLM capabilities using accessibility profiles",
-      "url": "https://arxiv.org/abs/2610.24957"
+      "text": "Evolutionary AI Threat Assessment",
+      "url": "https://arxiv.org/abs/2612.35919"
     },
     {
-      "text": "Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation",
-      "url": "https://arxiv.org/abs/2609.15972"
+      "text": "Learning Hamiltonian dynamics on graphs with unobserved nodes",
+      "url": "https://arxiv.org/abs/2612.36737"
     },
     {
-      "text": "MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning",
-      "url": "https://arxiv.org/abs/2602.21442"
+      "text": "Rethinking Directional Constraints in Continual Learning through Spectral Capacity",
+      "url": "https://arxiv.org/abs/2612.36720"
     }
   ],
   "rightColumn": [
     {
-      "text": "When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification",
-      "url": "https://arxiv.org/abs/2612.37559"
+      "text": "Homotopy-Class Enumeration with Multi-Solution Jump Point Search",
+      "url": "https://arxiv.org/abs/2612.36028"
     },
     {
-      "text": "How Much Does Label Smoothing Help?",
-      "url": "https://arxiv.org/abs/2612.36649"
+      "text": "LITHE: Lattice-Indexed Twin Hadamard Encoding for Diffusion Personalization",
+      "url": "https://arxiv.org/abs/2612.36193"
     },
     {
-      "text": "HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models",
-      "url": "https://arxiv.org/abs/2612.36753"
+      "text": "What Does a Fitted Temperature Measure?",
+      "url": "https://arxiv.org/abs/2612.36237"
     },
     {
-      "text": "Certified Directional Re-Screening for Real-Time Planning With Learned World Models",
-      "url": "https://arxiv.org/abs/2612.36767"
+      "text": "Correspondence, Not Similarity: What Transfers in Relational Distillation",
+      "url": "https://arxiv.org/abs/2612.36258"
     },
     {
-      "text": "SAFE: A Shared-Anchored Framework with Reliable Residual Correction for Incomplete Multimodal Learning",
-      "url": "https://arxiv.org/abs/2612.14638"
+      "text": "BTS-Flow:Modeling Multimodal Sequences as Heterogeneous Observations of Continuous Latent Dynamics",
+      "url": "https://arxiv.org/abs/2612.36274"
     },
     {
-      "text": "Manifold-Based Alignment and Integration of Multi-Batch High-Dimensional Noisy Data: A Diffusion Perspective",
-      "url": "https://arxiv.org/abs/2612.12142"
+      "text": "DualLog: Dual View Log Envelope Features for Multimodal EEG-EMG Classification",
+      "url": "https://arxiv.org/abs/2612.36401"
     },
     {
-      "text": "What the Weights Say and What the Model Knows",
-      "url": "https://arxiv.org/abs/2612.35664"
+      "text": "Rate-Optimal All-Time Wasserstein Generation by Fixed ReLU Recurrences",
+      "url": "https://arxiv.org/abs/2612.36284"
     },
     {
-      "text": "From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review",
-      "url": "https://arxiv.org/abs/2612.35723"
+      "text": "How to Reuse a Representation",
+      "url": "https://arxiv.org/abs/2612.36293"
     }
   ],
-  "lastUpdated": "2026-12-23T15:33:21Z"
+  "lastUpdated": "2026-12-23T18:37:08Z"
 }
