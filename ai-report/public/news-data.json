@@ -13,30 +13,22 @@
       "url": "https://www.lesswrong.com/posts/F6Z54L5QxSzbQSJjH/powerful-judges-asymmetric-advantages-for-detecting-reward"
     },
     {
-      "text": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
     }
   ],
   "leftColumn": [
-    {
-      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-    },
-    {
-      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates"
-    },
     {
       "text": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
       "url": "https://arxiv.org/abs/2612.31799"
     },
     {
-      "text": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
-      "url": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment"
+      "text": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
     },
     {
-      "text": "MATHEMATICIANS CHALLENGE OPENAI TO SHOW ITS RECEIPTS",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+      "text": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
+      "url": "https://www.lesswrong.com/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment"
     },
     {
       "text": "OpenAI’s GPT-6.2 Cyber lands as AI hacks swamp security firms",
@@ -47,77 +39,91 @@
       "url": "https://arxiv.org/abs/2612.32569"
     },
     {
-      "text": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411"
+      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "text": "AN UPDATE ON OPENAI’S APPROACH TO SAFETY CASES",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "text": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/2JOJQWdSFXEcrdFzV1f8Bl/db37a5dda46099b9759775b6120f9c3e/Ada_Typing_Beneath_Math_Equations.png?w=1200\u0026q=80",
+        "alt": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+        "width": 600,
+        "height": 400
+      }
     }
   ],
   "centerColumn": [
     {
-      "text": "ATG for LLMs: A Lightweight Approach to Backpropagation-Free Fine-Tuning Inspired by Arithmetic Tensor Geometry",
-      "url": "https://arxiv.org/abs/2612.34957"
+      "text": "Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate",
+      "url": "https://arxiv.org/abs/2612.33732"
     },
     {
-      "text": "A Complexity-Aware and Multidimensional Benchmark for Evaluating Large Language Models in Clinical Decision-Making and Hospital Operations",
-      "url": "https://arxiv.org/abs/2612.34210"
+      "text": "Emergent Effective Physics Inside Frozen Neural World Models",
+      "url": "https://arxiv.org/abs/2612.25794"
     },
     {
-      "text": "The Value of Training Data Is Not Static: Optimization-Aware Adaptive Selection for Multimodal Instruction Tuning",
-      "url": "https://arxiv.org/abs/2612.34209"
+      "text": "Measuring the Edit, Not the Document: Instruction Leakage in the Evaluation of AI Text Editing",
+      "url": "https://arxiv.org/abs/2612.31887"
     },
     {
-      "text": "Improved Regret Bounds for Stochastic Contextual Bandits with General Constraints",
-      "url": "https://arxiv.org/abs/2612.35010"
+      "text": "IG-Search: Step-Level Information Gain Rewards for Search-Augmented Reasoning",
+      "url": "https://arxiv.org/abs/2604.15148"
     },
     {
-      "text": "Abstention-Aware Veracity Annotation of Multimodal Climate Posts",
-      "url": "https://arxiv.org/abs/2612.34175"
+      "text": "Budget-constrained Sequential Active Learning to Efficiently De-censor Survival Data",
+      "url": "https://arxiv.org/abs/2510.12144"
     },
     {
-      "text": "Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models",
-      "url": "https://arxiv.org/abs/2602.05897"
+      "text": "What Do We Mean by Trust in GenAI? Revisiting the Conceptual Boundaries of Human-GenAI Trust",
+      "url": "https://arxiv.org/abs/2510.10199"
     },
     {
-      "text": "Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference",
-      "url": "https://arxiv.org/abs/2612.35034"
+      "text": "Learning from Expert Factors: Trajectory-level Reward Shaping for Formulaic Alpha Mining",
+      "url": "https://arxiv.org/abs/2507.20263"
     },
     {
-      "text": "Learning to Stay Safe: Intervention-Guided Adaptive Regularization against Safety Degradation during Fine-Tuning",
-      "url": "https://arxiv.org/abs/2602.17546"
+      "text": "SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2603.28730"
     }
   ],
   "rightColumn": [
     {
-      "text": "When Tool-Using Agents Write After Verification",
-      "url": "https://arxiv.org/abs/2612.34054"
+      "text": "ROAR: Random-Order Autoregressive Time Series Forecasting from a Visual Perspective",
+      "url": "https://arxiv.org/abs/2612.33311"
     },
     {
-      "text": "How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior",
-      "url": "https://arxiv.org/abs/2612.27328"
+      "text": "MiaodaBench: Benchmarking End-to-End Application Construction",
+      "url": "https://arxiv.org/abs/2612.32326"
     },
     {
-      "text": "PDE-Codesign: A Unified Framework for Joint Design-Control Optimization in PDE-Governed Systems",
-      "url": "https://arxiv.org/abs/2612.34102"
+      "text": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
+      "url": "https://arxiv.org/abs/2612.31546"
     },
     {
-      "text": "MatMicroBench: Towards Realistic Agentic Materials Microstructure Characterization",
-      "url": "https://arxiv.org/abs/2612.34108"
+      "text": "Theoretical Analysis of On-Policy Distillation: Generalization and Pass@k",
+      "url": "https://arxiv.org/abs/2612.33415"
     },
     {
-      "text": "GRACE-Bench: Can Coding Agents Make Game Systems Work Together?",
-      "url": "https://arxiv.org/abs/2612.34164"
+      "text": "GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics",
+      "url": "https://arxiv.org/abs/2612.32310"
     },
     {
-      "text": "A Unified Perspective on Cooperative Multi-Agent Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.35016"
+      "text": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
+      "url": "https://arxiv.org/abs/2612.31531"
     },
     {
-      "text": "Co-occurring Emotion Prototype Learning for Multi-label Emotion Recognition in Conversation",
-      "url": "https://arxiv.org/abs/2612.34190"
+      "text": "GeneralMark: Residual-Guided Temporal Representation Learning for Generalized Audio Watermark Attribution",
+      "url": "https://arxiv.org/abs/2612.33448"
     },
     {
-      "text": "FlowMesh: Deterministic Generative Transport of Physical Fields on Unstructured Meshes",
-      "url": "https://arxiv.org/abs/2610.33204"
+      "text": "FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models",
+      "url": "https://arxiv.org/abs/2612.33476"
     }
   ],
-  "lastUpdated": "2026-12-23T00:41:43Z"
+  "lastUpdated": "2026-12-23T03:34:24Z"
 }
