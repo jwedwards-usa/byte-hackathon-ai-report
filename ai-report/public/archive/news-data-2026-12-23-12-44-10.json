@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Digital Minds in 2026: A Year in Review - Digital Minds Newsletter #7",
+    "url": "https://www.lesswrong.com/posts/iWxNwsQpheAg9yXPF/digital-minds-in-2026-a-year-in-review-digital-minds"
+  },
+  "topStories": [
+    {
+      "text": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
+      "url": "https://arxiv.org/abs/2603.26673"
+    },
+    {
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "text": "Be Seeing You",
+      "url": "https://www.lesswrong.com/posts/oPrPW89cdAaotMyAp/be-seeing-you"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Fiction As Skill Training",
+      "url": "https://www.lesswrong.com/posts/Ckhc76P2CtQ9fsTmj/fiction-as-skill-training"
+    },
+    {
+      "text": "OpenAI’s GPT-6.2 Cyber lands as AI hacks swamp security firms",
+      "url": "https://dailyai.com/2026/12/openai-gpt-6-2-cyber-ai-hacks-overwhelm-security-firms/"
+    },
+    {
+      "text": "OpenAI now blocks AI research jobs without an approved safety case",
+      "url": "https://dailyai.com/2026/12/openai-safety-cases-control-room-41-pauses/"
+    },
+    {
+      "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
+      "url": "https://arxiv.org/abs/2605.23497"
+    },
+    {
+      "text": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
+      "url": "https://arxiv.org/abs/2612.36356"
+    },
+    {
+      "text": "Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains",
+      "url": "https://arxiv.org/abs/2612.35537"
+    },
+    {
+      "text": "Uncertainty-aware deep learning for downscaling air quality concentrations",
+      "url": "https://arxiv.org/abs/2612.36653"
+    },
+    {
+      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Separating Benign Micro-Slip from Grasp Failure with Tactile-Wrist Fusion",
+      "url": "https://arxiv.org/abs/2612.25707"
+    },
+    {
+      "text": "A reliable AI-powered Kaplan-Meier estimator",
+      "url": "https://arxiv.org/abs/2612.17321"
+    },
+    {
+      "text": "How Much of a Retrieval Gain Is Noise?",
+      "url": "https://arxiv.org/abs/2612.10224"
+    },
+    {
+      "text": "Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation",
+      "url": "https://arxiv.org/abs/2611.35558"
+    },
+    {
+      "text": "Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports",
+      "url": "https://arxiv.org/abs/2610.20417"
+    },
+    {
+      "text": "AlphaFolding: 4D Diffusion for Dynamic Protein Structure Prediction with Reference and Motion Guidance",
+      "url": "https://arxiv.org/abs/2408.12419"
+    },
+    {
+      "text": "When Does Looping Help? Adaptive Depth and Risk Reversal in Neural Networks",
+      "url": "https://arxiv.org/abs/2612.36453"
+    },
+    {
+      "text": "What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation",
+      "url": "https://arxiv.org/abs/2611.16246"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review",
+      "url": "https://arxiv.org/abs/2612.35723"
+    },
+    {
+      "text": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition",
+      "url": "https://arxiv.org/abs/2612.37223"
+    },
+    {
+      "text": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis",
+      "url": "https://arxiv.org/abs/2612.37228"
+    },
+    {
+      "text": "One Label to Identify, Not to Supervise: Escaping Majority Lock-in in Label-Free Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.37014"
+    },
+    {
+      "text": "GUST: Graph-Guided Continual Adaptation of Weather and Climate Foundation Models",
+      "url": "https://arxiv.org/abs/2612.36999"
+    },
+    {
+      "text": "Keep the Whole in Mind: Metacognition-guided Visual Evidence Selection for Edge--Cloud Inference",
+      "url": "https://arxiv.org/abs/2612.37344"
+    },
+    {
+      "text": "StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations",
+      "url": "https://arxiv.org/abs/2612.37361"
+    },
+    {
+      "text": "Info-Store: Multimodal Information Stores for Long Context Compression",
+      "url": "https://arxiv.org/abs/2612.37363"
+    }
+  ],
+  "lastUpdated": "2026-12-23T12:44:10Z"
+}
