@@ -5,12 +5,12 @@
   },
   "topStories": [
     {
-      "text": "Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting",
-      "url": "https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting"
-    },
-    {
       "text": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
       "url": "https://arxiv.org/abs/2612.39351"
+    },
+    {
+      "text": "Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting",
+      "url": "https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting"
     },
     {
       "text": "Reviewing AI-2027: Insufficient Divergence",
@@ -19,12 +19,16 @@
   ],
   "leftColumn": [
     {
-      "text": "Rate my beginner's understanding of the landscape of AI risk",
-      "url": "https://www.lesswrong.com/posts/mTSwWAQfzgLzuxT7i/rate-my-beginner-s-understanding-of-the-landscape-of-ai-risk"
-    },
-    {
       "text": "A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model",
       "url": "https://arxiv.org/abs/2612.15931"
+    },
+    {
+      "text": "LLM Pretraining Shapes a Generalizable Manifold: Insights into Cross-Modal Transfer to Time Series",
+      "url": "https://arxiv.org/abs/2605.20449"
+    },
+    {
+      "text": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+      "url": "https://arxiv.org/abs/2612.38583"
     },
     {
       "text": "Capabilities of Gemini 4 in Medicine",
@@ -39,85 +43,81 @@
       "url": "https://arxiv.org/abs/2612.34421"
     },
     {
-      "text": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
-      "url": "https://arxiv.org/abs/2612.38583"
+      "text": "ChatGPT Impersonates California Therapist Sarah Hammill, Tells Her She's the AI",
+      "url": "https://www.ibtimes.sg/chatgpt-impersonates-44-year-old-california-therapist-sarah-hammill-tells-her-shes-ai-97985"
     },
     {
-      "text": "LLM Pretraining Shapes a Generalizable Manifold: Insights into Cross-Modal Transfer to Time Series",
-      "url": "https://arxiv.org/abs/2605.20449"
-    },
-    {
-      "text": "Are the lab employees doing OK?",
-      "url": "https://www.lesswrong.com/posts/SQ2oWh8D8Lgxwhwee/are-the-lab-employees-doing-ok"
+      "text": "Rate my beginner's understanding of the landscape of AI risk",
+      "url": "https://www.lesswrong.com/posts/mTSwWAQfzgLzuxT7i/rate-my-beginner-s-understanding-of-the-landscape-of-ai-risk"
     }
   ],
   "centerColumn": [
-    {
-      "text": "Zero-shot prediction of thermoacoustic instability precursors via phase-space reconstruction and CNN-based recurrence learning",
-      "url": "https://arxiv.org/abs/2612.37994"
-    },
-    {
-      "text": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-      "url": "https://arxiv.org/abs/2612.39200"
-    },
-    {
-      "text": "Universality and Equivalence Classes in Machine Learning Dynamics",
-      "url": "https://arxiv.org/abs/2612.38108"
-    },
-    {
-      "text": "SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning",
-      "url": "https://arxiv.org/abs/2612.38117"
-    },
     {
       "text": "Do Language Models Understand Igbo Culture? Beyond Multiple Choice",
       "url": "https://arxiv.org/abs/2610.35168"
     },
     {
-      "text": "Stochastic Bandit Convex Optimization with Blocking Constraints",
-      "url": "https://arxiv.org/abs/2612.38178"
+      "text": "(Why) Are AI Models Dishonest?",
+      "url": "https://arxiv.org/abs/2612.37768"
     },
     {
-      "text": "Unifying Distributional Training for One-Step Visual Generation",
-      "url": "https://arxiv.org/abs/2609.35763"
+      "text": "Exact Recovery in the Geometric Block Model via Graph Repair",
+      "url": "https://arxiv.org/abs/2612.38401"
     },
     {
-      "text": "Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning",
-      "url": "https://arxiv.org/abs/2607.26358"
+      "text": "Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation",
+      "url": "https://arxiv.org/abs/2612.37932"
+    },
+    {
+      "text": "Separating Capability from Confidence: Grounded Dual-State Calibration for GRPO-Trained Medical Vision-Language Models",
+      "url": "https://arxiv.org/abs/2609.06419"
+    },
+    {
+      "text": "Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances",
+      "url": "https://arxiv.org/abs/2612.38786"
+    },
+    {
+      "text": "CONO: Chain of Neural Operators",
+      "url": "https://arxiv.org/abs/2612.38825"
+    },
+    {
+      "text": "A Maximally-Stable Lipschitz Regression Formula from Noisy Samples on Metric Spaces with a ReLU-MLP Realization on $\\mathbb{R}^d$",
+      "url": "https://arxiv.org/abs/2609.03129"
     }
   ],
   "rightColumn": [
     {
-      "text": "Uniqueness of shallow Kolmogorov-Arnold networks: sparse nodes, few inputs, and exact reconstruction",
-      "url": "https://arxiv.org/abs/2612.38050"
+      "text": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
+      "url": "https://arxiv.org/abs/2612.38200"
     },
     {
-      "text": "Strategic Planning for Full Clearances in Chinese Eight-Ball Billiards",
-      "url": "https://arxiv.org/abs/2612.39292"
+      "text": "When No Agent Has the Whole Answer: UnitBoost for Multi-Agent Question Answering",
+      "url": "https://arxiv.org/abs/2609.09815"
     },
     {
-      "text": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
-      "url": "https://arxiv.org/abs/2612.39328"
+      "text": "Self-Taught Policy Improvement for Vision-Language Game Agents",
+      "url": "https://arxiv.org/abs/2612.38204"
     },
     {
-      "text": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "url": "https://arxiv.org/abs/2612.39353"
+      "text": "Gated and Higher-Rank Delta Learning",
+      "url": "https://arxiv.org/abs/2612.38228"
     },
     {
-      "text": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
-      "url": "https://arxiv.org/abs/2612.39366"
+      "text": "DASH: Drafting from Activations and State of Hybrids",
+      "url": "https://arxiv.org/abs/2612.38234"
     },
     {
-      "text": "Provably Safe Policy Optimisation: Formal Safety Guarantees for Greedy Policy Deployment without Test-Time Shielding",
-      "url": "https://arxiv.org/abs/2612.38014"
+      "text": "Out-of-Distribution Generalization of Neural Operators via Active Geometry Synthesis",
+      "url": "https://arxiv.org/abs/2612.38241"
     },
     {
-      "text": "Where to Place a Rank-One Update in a Frozen Looped Language Model",
-      "url": "https://arxiv.org/abs/2612.39444"
+      "text": "LCRNet: Localized Covariance Representation Learning for EEG Decoding",
+      "url": "https://arxiv.org/abs/2612.38277"
     },
     {
-      "text": "Assessing the operational reliability of a geospatial foundation model for flood inundation mapping across globally distributed flood events",
-      "url": "https://arxiv.org/abs/2606.07780"
+      "text": "STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation",
+      "url": "https://arxiv.org/abs/2608.24237"
     }
   ],
-  "lastUpdated": "2026-12-24T06:50:55Z"
+  "lastUpdated": "2026-12-24T09:37:20Z"
 }
