@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Reviewing AI-2027: Insufficient Divergence",
+    "url": "https://www.lesswrong.com/posts/r9zmKxd8cZBese3cd/reviewing-ai-2027-insufficient-divergence"
+  },
+  "topStories": [
+    {
+      "text": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
+      "url": "https://arxiv.org/abs/2603.26673"
+    },
+    {
+      "text": "Are the lab employees doing OK?",
+      "url": "https://www.lesswrong.com/posts/SQ2oWh8D8Lgxwhwee/are-the-lab-employees-doing-ok"
+    },
+    {
+      "text": "Quantitative Analysis and Case Studies of California’s Influence on Chinese AI Policy",
+      "url": "https://www.lesswrong.com/posts/AB3FoNgtBDpmgeLZX/quantitative-analysis-and-case-studies-of-california-s"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Instead of P(doom) predict AI Safety Subproblems",
+      "url": "https://www.lesswrong.com/posts/Mur5whnHkhdhCYyNa/instead-of-p-doom-predict-ai-safety-subproblems"
+    },
+    {
+      "text": "For most US AI safety donors, I recommend political giving",
+      "url": "https://www.lesswrong.com/posts/5Z5TeCBkaxeAa2p3v/for-most-us-ai-safety-donors-i-recommend-political-giving"
+    },
+    {
+      "text": "How Not To Torture Minds",
+      "url": "https://www.lesswrong.com/posts/MfXxjgWbFrHskuFTf/how-not-to-torture-minds"
+    },
+    {
+      "text": "Uncertainty-aware deep learning for downscaling air quality concentrations",
+      "url": "https://arxiv.org/abs/2612.36653"
+    },
+    {
+      "text": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
+      "url": "https://arxiv.org/abs/2612.36356"
+    },
+    {
+      "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
+      "url": "https://arxiv.org/abs/2605.23497"
+    },
+    {
+      "text": "Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains",
+      "url": "https://arxiv.org/abs/2612.35537"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "FreeDIA: Search-Free Pretraining for DIA De Novo Peptide Sequencing",
+      "url": "https://arxiv.org/abs/2612.36468"
+    },
+    {
+      "text": "Separating Benign Micro-Slip from Grasp Failure with Tactile-Wrist Fusion",
+      "url": "https://arxiv.org/abs/2612.25707"
+    },
+    {
+      "text": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "url": "https://arxiv.org/abs/2612.36899"
+    },
+    {
+      "text": "Certified Private Task Adaptation for Trustworthy AI: A Model-Agnostic Framework",
+      "url": "https://arxiv.org/abs/2612.36569"
+    },
+    {
+      "text": "Aligning and Folding: What Networks Do Before They Learn",
+      "url": "https://arxiv.org/abs/2612.28867"
+    },
+    {
+      "text": "Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve",
+      "url": "https://arxiv.org/abs/2612.37318"
+    },
+    {
+      "text": "Dendritic gating and persistent activity enable local learning in recurrent neural networks",
+      "url": "https://arxiv.org/abs/2612.30184"
+    },
+    {
+      "text": "Accelerating R3GANs",
+      "url": "https://arxiv.org/abs/2612.36603"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Evidence Grounding Without the Global Caution Shortcut",
+      "url": "https://arxiv.org/abs/2612.37616"
+    },
+    {
+      "text": "PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science",
+      "url": "https://arxiv.org/abs/2612.37372"
+    },
+    {
+      "text": "KV Thickets: Task Experts from Random Prefix-Cache Perturbations",
+      "url": "https://arxiv.org/abs/2612.37173"
+    },
+    {
+      "text": "One Label to Identify, Not to Supervise: Escaping Majority Lock-in in Label-Free Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.37014"
+    },
+    {
+      "text": "Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence",
+      "url": "https://arxiv.org/abs/2612.36859"
+    },
+    {
+      "text": "A Quantitative Strategic Logic for Reasoning about Bias in Probabilistic Multiagent Systems",
+      "url": "https://arxiv.org/abs/2612.36864"
+    },
+    {
+      "text": "Evaluating Any-to-Any Instruction Following with Omni-modal Instruction",
+      "url": "https://arxiv.org/abs/2612.36905"
+    },
+    {
+      "text": "HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval",
+      "url": "https://arxiv.org/abs/2612.36907"
+    }
+  ],
+  "lastUpdated": "2026-12-24T03:33:04Z"
+}
