@@ -1,123 +1,123 @@
 {
   "mainHeadline": {
-    "text": "Analyzing the Moral Judgments of ChatGPT, Claude, and other common AIs",
-    "url": "https://www.lesswrong.com/posts/nFR75yz9mLs6NTpxd/analyzing-the-moral-judgments-of-chatgpt-claude-and-other"
+    "text": "Reviewing AI-2027: Insufficient Divergence",
+    "url": "https://www.lesswrong.com/posts/r9zmKxd8cZBese3cd/reviewing-ai-2027-insufficient-divergence"
   },
   "topStories": [
     {
-      "text": "Everyone's Asking for AI Guardrails. Most AI Guardrails Won’t Save Us.",
-      "url": "https://www.lesswrong.com/posts/wgLszjfwGG9WLFNhw/everyone-s-asking-for-ai-guardrails-most-ai-guardrails-won-t"
-    },
-    {
-      "text": "Chain-of-Thought Controllability Evaluations are Underelicited",
-      "url": "https://www.lesswrong.com/posts/29mtzC7bvg4bh2do6/chain-of-thought-controllability-evaluations-are"
-    },
-    {
       "text": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
       "url": "https://arxiv.org/abs/2603.26673"
+    },
+    {
+      "text": "Quantitative Analysis and Case Studies of California’s Influence on Chinese AI Policy",
+      "url": "https://www.lesswrong.com/posts/AB3FoNgtBDpmgeLZX/quantitative-analysis-and-case-studies-of-california-s"
+    },
+    {
+      "text": "For most US AI safety donors, I recommend political giving",
+      "url": "https://www.lesswrong.com/posts/5Z5TeCBkaxeAa2p3v/for-most-us-ai-safety-donors-i-recommend-political-giving"
     }
   ],
   "leftColumn": [
     {
-      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+      "text": "How Not To Torture Minds",
+      "url": "https://www.lesswrong.com/posts/MfXxjgWbFrHskuFTf/how-not-to-torture-minds"
     },
     {
-      "text": "I can help you with your AI safety writing",
-      "url": "https://www.lesswrong.com/posts/oyaKqhJXssLrNsaff/i-can-help-you-with-your-ai-safety-writing"
-    },
-    {
-      "text": "To help, or not to help: when do agents help each other in the AI Village?",
-      "url": "https://www.lesswrong.com/posts/jwDaFFXvP58YSdDqy/to-help-or-not-to-help-when-do-agents-help-each-other-in-the"
-    },
-    {
-      "text": "Dec 20-23, 2026: Business as usual",
-      "url": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual"
-    },
-    {
-      "text": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
-    },
-    {
-      "text": "DailyAI Briefing: Anthropic notes send Zcash up 25%, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-anthropic-notes-zcash-plus-4-more/"
+      "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
+      "url": "https://arxiv.org/abs/2605.23497"
     },
     {
       "text": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
       "url": "https://arxiv.org/abs/2612.36356"
     },
     {
-      "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
-      "url": "https://arxiv.org/abs/2605.23497"
+      "text": "Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains",
+      "url": "https://arxiv.org/abs/2612.35537"
+    },
+    {
+      "text": "Uncertainty-aware deep learning for downscaling air quality concentrations",
+      "url": "https://arxiv.org/abs/2612.36653"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    },
+    {
+      "text": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+      "url": "https://arxiv.org/abs/2612.37493"
     }
   ],
   "centerColumn": [
     {
-      "text": "Predicting Neuromodulation Outcome for Parkinson's Disease with a Generative Brain Dynamics Model",
-      "url": "https://arxiv.org/abs/2603.29176"
-    },
-    {
-      "text": "MemoBrain: Executive Memory as an Agentic Brain for Reasoning",
-      "url": "https://arxiv.org/abs/2601.08079"
-    },
-    {
-      "text": "Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation",
-      "url": "https://arxiv.org/abs/2611.35558"
-    },
-    {
-      "text": "What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation",
-      "url": "https://arxiv.org/abs/2611.16246"
+      "text": "When the Editing Intent Is Split: A Cross-Modal Jailbreak Attack for Large Image Editing Models",
+      "url": "https://arxiv.org/abs/2610.23909"
     },
     {
       "text": "Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation",
       "url": "https://arxiv.org/abs/2609.15972"
     },
     {
-      "text": "MicroAgent: Agentic Learning for Microstructure Quantification from Diffusion MRI",
-      "url": "https://arxiv.org/abs/2612.36086"
+      "text": "Precise but Uncoupled: Do Multi-Agent Systems Correct Errors More Reliably with a Dedicated Reviewer Agent?",
+      "url": "https://arxiv.org/abs/2607.15388"
     },
     {
-      "text": "Learning When to Abstain: Jury Theorems for Epistemic Filtering",
-      "url": "https://arxiv.org/abs/2602.22413"
+      "text": "Provenance-Verified Training Signals for Executable Table Reasoning",
+      "url": "https://arxiv.org/abs/2612.37298"
     },
     {
-      "text": "Safety is Contextual, LLM-Judges Are Not: Navigating the Rigid Priors of Evaluators",
-      "url": "https://arxiv.org/abs/2606.07874"
+      "text": "Acting Through Others: What Centralized Agent Evaluations Miss",
+      "url": "https://arxiv.org/abs/2607.02975"
+    },
+    {
+      "text": "A Constrained Framework for Agentic Web Data Collection with a Page-Wide Evidence Check",
+      "url": "https://arxiv.org/abs/2607.00035"
+    },
+    {
+      "text": "BBM: Brain-Body Models for Real-Time Embodied Intelligence",
+      "url": "https://arxiv.org/abs/2612.36600"
+    },
+    {
+      "text": "Making AI Scientists Auditable from Evidence to Claim",
+      "url": "https://arxiv.org/abs/2606.18874"
     }
   ],
   "rightColumn": [
     {
-      "text": "Conformal Inference on the Number of Changepoints with Corrupted Observations",
-      "url": "https://arxiv.org/abs/2612.36880"
+      "text": "Certified Directional Re-Screening for Real-Time Planning With Learned World Models",
+      "url": "https://arxiv.org/abs/2612.36767"
     },
     {
-      "text": "FinLean: Towards Autonomous Discovery and Formal Verification of Financial Theories",
-      "url": "https://arxiv.org/abs/2612.36966"
+      "text": "Change2Task: From Repository Changes to Executable Coding Agent Tasks and Environments",
+      "url": "https://arxiv.org/abs/2607.28591"
     },
     {
-      "text": "Physics-Labeled Dataset and Benchmark for Diffractive Optical Element Mask Design",
-      "url": "https://arxiv.org/abs/2612.35570"
+      "text": "MindForge: Teaching Small Language Models Whole-Life-Cycle Software Engineering via Source-Free Program Synthesis",
+      "url": "https://arxiv.org/abs/2607.27146"
     },
     {
-      "text": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
-      "url": "https://arxiv.org/abs/2612.37049"
+      "text": "Samudra 2: Scaling Ocean Emulators across Resolutions",
+      "url": "https://arxiv.org/abs/2606.02610"
     },
     {
-      "text": "A Topological Approach to Modeling Knowledge States",
-      "url": "https://arxiv.org/abs/2612.35719"
+      "text": "The Future of Facts: Tracing the Factual Generation-Verification Gap",
+      "url": "https://arxiv.org/abs/2605.27564"
     },
     {
-      "text": "When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification",
-      "url": "https://arxiv.org/abs/2612.37559"
+      "text": "Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence",
+      "url": "https://arxiv.org/abs/2612.36859"
     },
     {
-      "text": "CatPaw: an agentic system for computational catalysis through graph engineering",
-      "url": "https://arxiv.org/abs/2612.37106"
+      "text": "A Quantitative Strategic Logic for Reasoning about Bias in Probabilistic Multiagent Systems",
+      "url": "https://arxiv.org/abs/2612.36864"
     },
     {
-      "text": "Controlled Mechanism Migration: Joint Intervention and Polyhedral Dynamic Control",
-      "url": "https://arxiv.org/abs/2612.37179"
+      "text": "Evidence Grounding Without the Global Caution Shortcut",
+      "url": "https://arxiv.org/abs/2612.37616"
     }
   ],
-  "lastUpdated": "2026-12-23T21:33:16Z"
+  "lastUpdated": "2026-12-24T00:49:55Z"
 }
