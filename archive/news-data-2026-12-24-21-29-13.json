@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+    "url": "https://arxiv.org/abs/2612.37917"
+  },
+  "topStories": [
+    {
+      "text": "MY OPENAI PREPAREDNESS CHALLENGE SUBMISSION",
+      "url": "https://www.lesswrong.com/posts/9bHW64Xdmg8m3Musf/my-openai-preparedness-challenge-submission"
+    },
+    {
+      "text": "Are We Doing Anything About \"Danger-First\" Agent Swarms?",
+      "url": "https://www.lesswrong.com/posts/r62JsPuruK6nECmJB/are-we-doing-anything-about-danger-first-agent-swarms"
+    },
+    {
+      "text": "Please be careful with the band-aids",
+      "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Attunement as an alternative to Optimization",
+      "url": "https://www.lesswrong.com/posts/kuw9ai8cz3GvqcqXy/attunement-as-an-alternative-to-optimization"
+    },
+    {
+      "text": "RL can update models’ verbalised beliefs about graders: two empirical illustrations",
+      "url": "https://www.lesswrong.com/posts/n25RZmfkxpcEHiNGj/rl-can-update-models-verbalised-beliefs-about-graders-two"
+    },
+    {
+      "text": "I don't give my Claudes rules, and they behave better for it",
+      "url": "https://www.lesswrong.com/posts/vsf2E3prmoisAGfrm/i-don-t-give-my-claudes-rules-and-they-behave-better-for-it"
+    },
+    {
+      "text": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.39351"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI’s agents held a wedding, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-agents-wedding-plus-4-more/"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    },
+    {
+      "text": "Mix Merge: Improving LLM Pre-Training by Merging Across Data Mixtures",
+      "url": "https://arxiv.org/abs/2612.34421"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation",
+      "url": "https://arxiv.org/abs/2612.37932"
+    },
+    {
+      "text": "UniFinEval: Towards Unified Evaluation of Financial Multimodal Models across Text, Images and Videos",
+      "url": "https://arxiv.org/abs/2601.22162"
+    },
+    {
+      "text": "Model and Harness: Execution Repairs and Policy Adaptation in Pac-M",
+      "url": "https://arxiv.org/abs/2612.38505"
+    },
+    {
+      "text": "Approximate Scaled Idempotence in Transformer OV Matrices",
+      "url": "https://arxiv.org/abs/2609.01129"
+    },
+    {
+      "text": "Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning",
+      "url": "https://arxiv.org/abs/2607.26358"
+    },
+    {
+      "text": "Pretrain-Then-Calibrate: Enhancing Optimality-Feasibility Tradeoff in Chance-Constrained Contextual Optimization",
+      "url": "https://arxiv.org/abs/2612.37981"
+    },
+    {
+      "text": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+      "url": "https://arxiv.org/abs/2612.38059"
+    },
+    {
+      "text": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "url": "https://arxiv.org/abs/2612.39200"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Gated and Higher-Rank Delta Learning",
+      "url": "https://arxiv.org/abs/2612.38228"
+    },
+    {
+      "text": "DASH: Drafting from Activations and State of Hybrids",
+      "url": "https://arxiv.org/abs/2612.38234"
+    },
+    {
+      "text": "Out-of-Distribution Generalization of Neural Operators via Active Geometry Synthesis",
+      "url": "https://arxiv.org/abs/2612.38241"
+    },
+    {
+      "text": "LCRNet: Localized Covariance Representation Learning for EEG Decoding",
+      "url": "https://arxiv.org/abs/2612.38277"
+    },
+    {
+      "text": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+      "url": "https://arxiv.org/abs/2612.37891"
+    },
+    {
+      "text": "Discovering Hidden Nanoscale Features with Agent-Reviewed Active Learning Across Heterogeneous Parameter Spaces in Autonomous Microscopy",
+      "url": "https://arxiv.org/abs/2612.38313"
+    },
+    {
+      "text": "Learning Actions from Few Demonstrations: Evidence Sufficiency, Prediction Certification, and Representational Limits",
+      "url": "https://arxiv.org/abs/2612.38138"
+    },
+    {
+      "text": "Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments",
+      "url": "https://arxiv.org/abs/2612.38067"
+    }
+  ],
+  "lastUpdated": "2026-12-24T21:29:13Z"
+}
