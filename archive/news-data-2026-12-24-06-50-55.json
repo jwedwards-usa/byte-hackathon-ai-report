@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+    "url": "https://arxiv.org/abs/2612.37917"
+  },
+  "topStories": [
+    {
+      "text": "Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting",
+      "url": "https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting"
+    },
+    {
+      "text": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.39351"
+    },
+    {
+      "text": "Reviewing AI-2027: Insufficient Divergence",
+      "url": "https://www.lesswrong.com/posts/r9zmKxd8cZBese3cd/reviewing-ai-2027-insufficient-divergence"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Rate my beginner's understanding of the landscape of AI risk",
+      "url": "https://www.lesswrong.com/posts/mTSwWAQfzgLzuxT7i/rate-my-beginner-s-understanding-of-the-landscape-of-ai-risk"
+    },
+    {
+      "text": "A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model",
+      "url": "https://arxiv.org/abs/2612.15931"
+    },
+    {
+      "text": "Capabilities of Gemini 4 in Medicine",
+      "url": "https://arxiv.org/abs/2612.38225"
+    },
+    {
+      "text": "From Uncertain to Safe: Conformal Adaptation of Diffusion Models for Safe PDE Control",
+      "url": "https://arxiv.org/abs/2502.02205"
+    },
+    {
+      "text": "Mix Merge: Improving LLM Pre-Training by Merging Across Data Mixtures",
+      "url": "https://arxiv.org/abs/2612.34421"
+    },
+    {
+      "text": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+      "url": "https://arxiv.org/abs/2612.38583"
+    },
+    {
+      "text": "LLM Pretraining Shapes a Generalizable Manifold: Insights into Cross-Modal Transfer to Time Series",
+      "url": "https://arxiv.org/abs/2605.20449"
+    },
+    {
+      "text": "Are the lab employees doing OK?",
+      "url": "https://www.lesswrong.com/posts/SQ2oWh8D8Lgxwhwee/are-the-lab-employees-doing-ok"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Zero-shot prediction of thermoacoustic instability precursors via phase-space reconstruction and CNN-based recurrence learning",
+      "url": "https://arxiv.org/abs/2612.37994"
+    },
+    {
+      "text": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "url": "https://arxiv.org/abs/2612.39200"
+    },
+    {
+      "text": "Universality and Equivalence Classes in Machine Learning Dynamics",
+      "url": "https://arxiv.org/abs/2612.38108"
+    },
+    {
+      "text": "SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning",
+      "url": "https://arxiv.org/abs/2612.38117"
+    },
+    {
+      "text": "Do Language Models Understand Igbo Culture? Beyond Multiple Choice",
+      "url": "https://arxiv.org/abs/2610.35168"
+    },
+    {
+      "text": "Stochastic Bandit Convex Optimization with Blocking Constraints",
+      "url": "https://arxiv.org/abs/2612.38178"
+    },
+    {
+      "text": "Unifying Distributional Training for One-Step Visual Generation",
+      "url": "https://arxiv.org/abs/2609.35763"
+    },
+    {
+      "text": "Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning",
+      "url": "https://arxiv.org/abs/2607.26358"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Uniqueness of shallow Kolmogorov-Arnold networks: sparse nodes, few inputs, and exact reconstruction",
+      "url": "https://arxiv.org/abs/2612.38050"
+    },
+    {
+      "text": "Strategic Planning for Full Clearances in Chinese Eight-Ball Billiards",
+      "url": "https://arxiv.org/abs/2612.39292"
+    },
+    {
+      "text": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.39328"
+    },
+    {
+      "text": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "url": "https://arxiv.org/abs/2612.39353"
+    },
+    {
+      "text": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+      "url": "https://arxiv.org/abs/2612.39366"
+    },
+    {
+      "text": "Provably Safe Policy Optimisation: Formal Safety Guarantees for Greedy Policy Deployment without Test-Time Shielding",
+      "url": "https://arxiv.org/abs/2612.38014"
+    },
+    {
+      "text": "Where to Place a Rank-One Update in a Frozen Looped Language Model",
+      "url": "https://arxiv.org/abs/2612.39444"
+    },
+    {
+      "text": "Assessing the operational reliability of a geospatial foundation model for flood inundation mapping across globally distributed flood events",
+      "url": "https://arxiv.org/abs/2606.07780"
+    }
+  ],
+  "lastUpdated": "2026-12-24T06:50:55Z"
+}

@@ -1,123 +1,123 @@
 {
   "mainHeadline": {
-    "text": "Reviewing AI-2027: Insufficient Divergence",
-    "url": "https://www.lesswrong.com/posts/r9zmKxd8cZBese3cd/reviewing-ai-2027-insufficient-divergence"
+    "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+    "url": "https://arxiv.org/abs/2612.37917"
   },
   "topStories": [
     {
-      "text": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
-      "url": "https://arxiv.org/abs/2603.26673"
+      "text": "Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting",
+      "url": "https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting"
     },
     {
-      "text": "Are the lab employees doing OK?",
-      "url": "https://www.lesswrong.com/posts/SQ2oWh8D8Lgxwhwee/are-the-lab-employees-doing-ok"
+      "text": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.39351"
     },
     {
-      "text": "Quantitative Analysis and Case Studies of California’s Influence on Chinese AI Policy",
-      "url": "https://www.lesswrong.com/posts/AB3FoNgtBDpmgeLZX/quantitative-analysis-and-case-studies-of-california-s"
+      "text": "Reviewing AI-2027: Insufficient Divergence",
+      "url": "https://www.lesswrong.com/posts/r9zmKxd8cZBese3cd/reviewing-ai-2027-insufficient-divergence"
     }
   ],
   "leftColumn": [
     {
-      "text": "Instead of P(doom) predict AI Safety Subproblems",
-      "url": "https://www.lesswrong.com/posts/Mur5whnHkhdhCYyNa/instead-of-p-doom-predict-ai-safety-subproblems"
+      "text": "Rate my beginner's understanding of the landscape of AI risk",
+      "url": "https://www.lesswrong.com/posts/mTSwWAQfzgLzuxT7i/rate-my-beginner-s-understanding-of-the-landscape-of-ai-risk"
     },
     {
-      "text": "For most US AI safety donors, I recommend political giving",
-      "url": "https://www.lesswrong.com/posts/5Z5TeCBkaxeAa2p3v/for-most-us-ai-safety-donors-i-recommend-political-giving"
+      "text": "A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model",
+      "url": "https://arxiv.org/abs/2612.15931"
     },
     {
-      "text": "How Not To Torture Minds",
-      "url": "https://www.lesswrong.com/posts/MfXxjgWbFrHskuFTf/how-not-to-torture-minds"
+      "text": "Capabilities of Gemini 4 in Medicine",
+      "url": "https://arxiv.org/abs/2612.38225"
     },
     {
-      "text": "Uncertainty-aware deep learning for downscaling air quality concentrations",
-      "url": "https://arxiv.org/abs/2612.36653"
+      "text": "From Uncertain to Safe: Conformal Adaptation of Diffusion Models for Safe PDE Control",
+      "url": "https://arxiv.org/abs/2502.02205"
     },
     {
-      "text": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
-      "url": "https://arxiv.org/abs/2612.36356"
+      "text": "Mix Merge: Improving LLM Pre-Training by Merging Across Data Mixtures",
+      "url": "https://arxiv.org/abs/2612.34421"
     },
     {
-      "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
-      "url": "https://arxiv.org/abs/2605.23497"
+      "text": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+      "url": "https://arxiv.org/abs/2612.38583"
     },
     {
-      "text": "Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains",
-      "url": "https://arxiv.org/abs/2612.35537"
+      "text": "LLM Pretraining Shapes a Generalizable Manifold: Insights into Cross-Modal Transfer to Time Series",
+      "url": "https://arxiv.org/abs/2605.20449"
     },
     {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
+      "text": "Are the lab employees doing OK?",
+      "url": "https://www.lesswrong.com/posts/SQ2oWh8D8Lgxwhwee/are-the-lab-employees-doing-ok"
     }
   ],
   "centerColumn": [
     {
-      "text": "FreeDIA: Search-Free Pretraining for DIA De Novo Peptide Sequencing",
-      "url": "https://arxiv.org/abs/2612.36468"
+      "text": "Zero-shot prediction of thermoacoustic instability precursors via phase-space reconstruction and CNN-based recurrence learning",
+      "url": "https://arxiv.org/abs/2612.37994"
     },
     {
-      "text": "Separating Benign Micro-Slip from Grasp Failure with Tactile-Wrist Fusion",
-      "url": "https://arxiv.org/abs/2612.25707"
+      "text": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "url": "https://arxiv.org/abs/2612.39200"
     },
     {
-      "text": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-      "url": "https://arxiv.org/abs/2612.36899"
+      "text": "Universality and Equivalence Classes in Machine Learning Dynamics",
+      "url": "https://arxiv.org/abs/2612.38108"
     },
     {
-      "text": "Certified Private Task Adaptation for Trustworthy AI: A Model-Agnostic Framework",
-      "url": "https://arxiv.org/abs/2612.36569"
+      "text": "SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning",
+      "url": "https://arxiv.org/abs/2612.38117"
     },
     {
-      "text": "Aligning and Folding: What Networks Do Before They Learn",
-      "url": "https://arxiv.org/abs/2612.28867"
+      "text": "Do Language Models Understand Igbo Culture? Beyond Multiple Choice",
+      "url": "https://arxiv.org/abs/2610.35168"
     },
     {
-      "text": "Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve",
-      "url": "https://arxiv.org/abs/2612.37318"
+      "text": "Stochastic Bandit Convex Optimization with Blocking Constraints",
+      "url": "https://arxiv.org/abs/2612.38178"
     },
     {
-      "text": "Dendritic gating and persistent activity enable local learning in recurrent neural networks",
-      "url": "https://arxiv.org/abs/2612.30184"
+      "text": "Unifying Distributional Training for One-Step Visual Generation",
+      "url": "https://arxiv.org/abs/2609.35763"
     },
     {
-      "text": "Accelerating R3GANs",
-      "url": "https://arxiv.org/abs/2612.36603"
+      "text": "Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning",
+      "url": "https://arxiv.org/abs/2607.26358"
     }
   ],
   "rightColumn": [
     {
-      "text": "Evidence Grounding Without the Global Caution Shortcut",
-      "url": "https://arxiv.org/abs/2612.37616"
+      "text": "Uniqueness of shallow Kolmogorov-Arnold networks: sparse nodes, few inputs, and exact reconstruction",
+      "url": "https://arxiv.org/abs/2612.38050"
     },
     {
-      "text": "PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science",
-      "url": "https://arxiv.org/abs/2612.37372"
+      "text": "Strategic Planning for Full Clearances in Chinese Eight-Ball Billiards",
+      "url": "https://arxiv.org/abs/2612.39292"
     },
     {
-      "text": "KV Thickets: Task Experts from Random Prefix-Cache Perturbations",
-      "url": "https://arxiv.org/abs/2612.37173"
+      "text": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.39328"
     },
     {
-      "text": "One Label to Identify, Not to Supervise: Escaping Majority Lock-in in Label-Free Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.37014"
+      "text": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "url": "https://arxiv.org/abs/2612.39353"
     },
     {
-      "text": "Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence",
-      "url": "https://arxiv.org/abs/2612.36859"
+      "text": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+      "url": "https://arxiv.org/abs/2612.39366"
     },
     {
-      "text": "A Quantitative Strategic Logic for Reasoning about Bias in Probabilistic Multiagent Systems",
-      "url": "https://arxiv.org/abs/2612.36864"
+      "text": "Provably Safe Policy Optimisation: Formal Safety Guarantees for Greedy Policy Deployment without Test-Time Shielding",
+      "url": "https://arxiv.org/abs/2612.38014"
     },
     {
-      "text": "Evaluating Any-to-Any Instruction Following with Omni-modal Instruction",
-      "url": "https://arxiv.org/abs/2612.36905"
+      "text": "Where to Place a Rank-One Update in a Frozen Looped Language Model",
+      "url": "https://arxiv.org/abs/2612.39444"
     },
     {
-      "text": "HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval",
-      "url": "https://arxiv.org/abs/2612.36907"
+      "text": "Assessing the operational reliability of a geospatial foundation model for flood inundation mapping across globally distributed flood events",
+      "url": "https://arxiv.org/abs/2606.07780"
     }
   ],
-  "lastUpdated": "2026-12-24T03:33:04Z"
+  "lastUpdated": "2026-12-24T06:50:55Z"
 }
