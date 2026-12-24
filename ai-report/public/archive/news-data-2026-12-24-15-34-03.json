@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "AI #200: Inside the OODA Loop",
+    "url": "https://www.lesswrong.com/posts/EksMGJ3ZLpwNMpz95/ai-200-inside-the-ooda-loop"
+  },
+  "topStories": [
+    {
+      "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+      "url": "https://arxiv.org/abs/2612.37917"
+    },
+    {
+      "text": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.39351"
+    },
+    {
+      "text": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting",
+      "url": "https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting"
+    },
+    {
+      "text": "Better verification tech is not the current bottleneck",
+      "url": "https://www.lesswrong.com/posts/beLsNgEetWX6zfxGm/better-verification-tech-is-not-the-current-bottleneck"
+    },
+    {
+      "text": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Sovereigns Are Coming: Keeping Them Sane Is Necessary For Good Outcomes",
+      "url": "https://www.lesswrong.com/posts/tbz3LhvkN5epzFojY/sovereigns-are-coming-keeping-them-sane-is-necessary-for"
+    },
+    {
+      "text": "Capabilities of Gemini 4 in Medicine",
+      "url": "https://arxiv.org/abs/2612.38225"
+    },
+    {
+      "text": "LLM Pretraining Shapes a Generalizable Manifold: Insights into Cross-Modal Transfer to Time Series",
+      "url": "https://arxiv.org/abs/2605.20449"
+    },
+    {
+      "text": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+      "url": "https://arxiv.org/abs/2612.38583"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://arxiv.org/abs/2612.25063"
+    },
+    {
+      "text": "Zero-shot prediction of thermoacoustic instability precursors via phase-space reconstruction and CNN-based recurrence learning",
+      "url": "https://arxiv.org/abs/2612.37994"
+    },
+    {
+      "text": "Model and Harness: Execution Repairs and Policy Adaptation in Pac-M",
+      "url": "https://arxiv.org/abs/2612.38505"
+    },
+    {
+      "text": "Universality and Equivalence Classes in Machine Learning Dynamics",
+      "url": "https://arxiv.org/abs/2612.38108"
+    },
+    {
+      "text": "SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning",
+      "url": "https://arxiv.org/abs/2612.38117"
+    },
+    {
+      "text": "Optimal Spend Perturbation for Campaign Budget Allocation",
+      "url": "https://arxiv.org/abs/2612.38547"
+    },
+    {
+      "text": "Replications and specification range analyses with selectively blinded AI agents",
+      "url": "https://arxiv.org/abs/2612.38654"
+    },
+    {
+      "text": "Stochastic Bandit Convex Optimization with Blocking Constraints",
+      "url": "https://arxiv.org/abs/2612.38178"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks",
+      "url": "https://arxiv.org/abs/2608.06352"
+    },
+    {
+      "text": "CoCaRS: Correlation Calibration-Based Redundancy Suppression for Heterogeneous Knowledge Distillation",
+      "url": "https://arxiv.org/abs/2607.27054"
+    },
+    {
+      "text": "Agentic Symbolic Search: Explicit, Analyzable Approximate Solutions of Nonlinear PDEs",
+      "url": "https://arxiv.org/abs/2606.20467"
+    },
+    {
+      "text": "FlowBank: Query-Adaptive Agentic Workflows Optimization through Precompute-and-Reuse",
+      "url": "https://arxiv.org/abs/2606.11290"
+    },
+    {
+      "text": "Restless bandits with one-sided binary feedback: PCL-indexability analysis and computation",
+      "url": "https://arxiv.org/abs/2606.11192"
+    },
+    {
+      "text": "When Tools Drift: Learning Self-Recovery in Multimodal Agents",
+      "url": "https://arxiv.org/abs/2612.38997"
+    },
+    {
+      "text": "Flexible Flows for Biological Sequence Design",
+      "url": "https://arxiv.org/abs/2606.10543"
+    },
+    {
+      "text": "Partially Performative Prediction",
+      "url": "https://arxiv.org/abs/2606.07890"
+    }
+  ],
+  "lastUpdated": "2026-12-24T15:34:03Z"
+}
