@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Reviewing AI-2027: Insufficient Divergence",
+    "url": "https://www.lesswrong.com/posts/r9zmKxd8cZBese3cd/reviewing-ai-2027-insufficient-divergence"
+  },
+  "topStories": [
+    {
+      "text": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
+      "url": "https://arxiv.org/abs/2603.26673"
+    },
+    {
+      "text": "Quantitative Analysis and Case Studies of California’s Influence on Chinese AI Policy",
+      "url": "https://www.lesswrong.com/posts/AB3FoNgtBDpmgeLZX/quantitative-analysis-and-case-studies-of-california-s"
+    },
+    {
+      "text": "For most US AI safety donors, I recommend political giving",
+      "url": "https://www.lesswrong.com/posts/5Z5TeCBkaxeAa2p3v/for-most-us-ai-safety-donors-i-recommend-political-giving"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "How Not To Torture Minds",
+      "url": "https://www.lesswrong.com/posts/MfXxjgWbFrHskuFTf/how-not-to-torture-minds"
+    },
+    {
+      "text": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
+      "url": "https://arxiv.org/abs/2605.23497"
+    },
+    {
+      "text": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
+      "url": "https://arxiv.org/abs/2612.36356"
+    },
+    {
+      "text": "Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains",
+      "url": "https://arxiv.org/abs/2612.35537"
+    },
+    {
+      "text": "Uncertainty-aware deep learning for downscaling air quality concentrations",
+      "url": "https://arxiv.org/abs/2612.36653"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    },
+    {
+      "text": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+      "url": "https://arxiv.org/abs/2612.37493"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "When the Editing Intent Is Split: A Cross-Modal Jailbreak Attack for Large Image Editing Models",
+      "url": "https://arxiv.org/abs/2610.23909"
+    },
+    {
+      "text": "Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation",
+      "url": "https://arxiv.org/abs/2609.15972"
+    },
+    {
+      "text": "Precise but Uncoupled: Do Multi-Agent Systems Correct Errors More Reliably with a Dedicated Reviewer Agent?",
+      "url": "https://arxiv.org/abs/2607.15388"
+    },
+    {
+      "text": "Provenance-Verified Training Signals for Executable Table Reasoning",
+      "url": "https://arxiv.org/abs/2612.37298"
+    },
+    {
+      "text": "Acting Through Others: What Centralized Agent Evaluations Miss",
+      "url": "https://arxiv.org/abs/2607.02975"
+    },
+    {
+      "text": "A Constrained Framework for Agentic Web Data Collection with a Page-Wide Evidence Check",
+      "url": "https://arxiv.org/abs/2607.00035"
+    },
+    {
+      "text": "BBM: Brain-Body Models for Real-Time Embodied Intelligence",
+      "url": "https://arxiv.org/abs/2612.36600"
+    },
+    {
+      "text": "Making AI Scientists Auditable from Evidence to Claim",
+      "url": "https://arxiv.org/abs/2606.18874"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Certified Directional Re-Screening for Real-Time Planning With Learned World Models",
+      "url": "https://arxiv.org/abs/2612.36767"
+    },
+    {
+      "text": "Change2Task: From Repository Changes to Executable Coding Agent Tasks and Environments",
+      "url": "https://arxiv.org/abs/2607.28591"
+    },
+    {
+      "text": "MindForge: Teaching Small Language Models Whole-Life-Cycle Software Engineering via Source-Free Program Synthesis",
+      "url": "https://arxiv.org/abs/2607.27146"
+    },
+    {
+      "text": "Samudra 2: Scaling Ocean Emulators across Resolutions",
+      "url": "https://arxiv.org/abs/2606.02610"
+    },
+    {
+      "text": "The Future of Facts: Tracing the Factual Generation-Verification Gap",
+      "url": "https://arxiv.org/abs/2605.27564"
+    },
+    {
+      "text": "Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence",
+      "url": "https://arxiv.org/abs/2612.36859"
+    },
+    {
+      "text": "A Quantitative Strategic Logic for Reasoning about Bias in Probabilistic Multiagent Systems",
+      "url": "https://arxiv.org/abs/2612.36864"
+    },
+    {
+      "text": "Evidence Grounding Without the Global Caution Shortcut",
+      "url": "https://arxiv.org/abs/2612.37616"
+    }
+  ],
+  "lastUpdated": "2026-12-24T00:49:55Z"
+}
