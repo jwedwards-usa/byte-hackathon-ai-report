@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+    "url": "https://arxiv.org/abs/2612.37917"
+  },
+  "topStories": [
+    {
+      "text": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.39351"
+    },
+    {
+      "text": "Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting",
+      "url": "https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting"
+    },
+    {
+      "text": "Reviewing AI-2027: Insufficient Divergence",
+      "url": "https://www.lesswrong.com/posts/r9zmKxd8cZBese3cd/reviewing-ai-2027-insufficient-divergence"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model",
+      "url": "https://arxiv.org/abs/2612.15931"
+    },
+    {
+      "text": "LLM Pretraining Shapes a Generalizable Manifold: Insights into Cross-Modal Transfer to Time Series",
+      "url": "https://arxiv.org/abs/2605.20449"
+    },
+    {
+      "text": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+      "url": "https://arxiv.org/abs/2612.38583"
+    },
+    {
+      "text": "Capabilities of Gemini 4 in Medicine",
+      "url": "https://arxiv.org/abs/2612.38225"
+    },
+    {
+      "text": "From Uncertain to Safe: Conformal Adaptation of Diffusion Models for Safe PDE Control",
+      "url": "https://arxiv.org/abs/2502.02205"
+    },
+    {
+      "text": "Mix Merge: Improving LLM Pre-Training by Merging Across Data Mixtures",
+      "url": "https://arxiv.org/abs/2612.34421"
+    },
+    {
+      "text": "ChatGPT Impersonates California Therapist Sarah Hammill, Tells Her She's the AI",
+      "url": "https://www.ibtimes.sg/chatgpt-impersonates-44-year-old-california-therapist-sarah-hammill-tells-her-shes-ai-97985"
+    },
+    {
+      "text": "Rate my beginner's understanding of the landscape of AI risk",
+      "url": "https://www.lesswrong.com/posts/mTSwWAQfzgLzuxT7i/rate-my-beginner-s-understanding-of-the-landscape-of-ai-risk"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Do Language Models Understand Igbo Culture? Beyond Multiple Choice",
+      "url": "https://arxiv.org/abs/2610.35168"
+    },
+    {
+      "text": "(Why) Are AI Models Dishonest?",
+      "url": "https://arxiv.org/abs/2612.37768"
+    },
+    {
+      "text": "Exact Recovery in the Geometric Block Model via Graph Repair",
+      "url": "https://arxiv.org/abs/2612.38401"
+    },
+    {
+      "text": "Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation",
+      "url": "https://arxiv.org/abs/2612.37932"
+    },
+    {
+      "text": "Separating Capability from Confidence: Grounded Dual-State Calibration for GRPO-Trained Medical Vision-Language Models",
+      "url": "https://arxiv.org/abs/2609.06419"
+    },
+    {
+      "text": "Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances",
+      "url": "https://arxiv.org/abs/2612.38786"
+    },
+    {
+      "text": "CONO: Chain of Neural Operators",
+      "url": "https://arxiv.org/abs/2612.38825"
+    },
+    {
+      "text": "A Maximally-Stable Lipschitz Regression Formula from Noisy Samples on Metric Spaces with a ReLU-MLP Realization on $\\mathbb{R}^d$",
+      "url": "https://arxiv.org/abs/2609.03129"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
+      "url": "https://arxiv.org/abs/2612.38200"
+    },
+    {
+      "text": "When No Agent Has the Whole Answer: UnitBoost for Multi-Agent Question Answering",
+      "url": "https://arxiv.org/abs/2609.09815"
+    },
+    {
+      "text": "Self-Taught Policy Improvement for Vision-Language Game Agents",
+      "url": "https://arxiv.org/abs/2612.38204"
+    },
+    {
+      "text": "Gated and Higher-Rank Delta Learning",
+      "url": "https://arxiv.org/abs/2612.38228"
+    },
+    {
+      "text": "DASH: Drafting from Activations and State of Hybrids",
+      "url": "https://arxiv.org/abs/2612.38234"
+    },
+    {
+      "text": "Out-of-Distribution Generalization of Neural Operators via Active Geometry Synthesis",
+      "url": "https://arxiv.org/abs/2612.38241"
+    },
+    {
+      "text": "LCRNet: Localized Covariance Representation Learning for EEG Decoding",
+      "url": "https://arxiv.org/abs/2612.38277"
+    },
+    {
+      "text": "STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation",
+      "url": "https://arxiv.org/abs/2608.24237"
+    }
+  ],
+  "lastUpdated": "2026-12-24T09:37:20Z"
+}
