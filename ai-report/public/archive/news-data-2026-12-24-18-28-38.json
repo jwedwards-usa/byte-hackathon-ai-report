@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "AI #200: Inside the OODA Loop",
+    "url": "https://www.lesswrong.com/posts/EksMGJ3ZLpwNMpz95/ai-200-inside-the-ooda-loop"
+  },
+  "topStories": [
+    {
+      "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+      "url": "https://arxiv.org/abs/2612.37917"
+    },
+    {
+      "text": "Attunement as an alternative to Optimization",
+      "url": "https://www.lesswrong.com/posts/kuw9ai8cz3GvqcqXy/attunement-as-an-alternative-to-optimization"
+    },
+    {
+      "text": "RL can update models’ verbalised beliefs about graders: two empirical illustrations",
+      "url": "https://www.lesswrong.com/posts/n25RZmfkxpcEHiNGj/rl-can-update-models-verbalised-beliefs-about-graders-two"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "I don't give my Claudes rules, and they behave better for it",
+      "url": "https://www.lesswrong.com/posts/vsf2E3prmoisAGfrm/i-don-t-give-my-claudes-rules-and-they-behave-better-for-it"
+    },
+    {
+      "text": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.39351"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI’s agents held a wedding, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-agents-wedding-plus-4-more/"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    },
+    {
+      "text": "From Uncertain to Safe: Conformal Adaptation of Diffusion Models for Safe PDE Control",
+      "url": "https://arxiv.org/abs/2502.02205"
+    },
+    {
+      "text": "LLM Pretraining Shapes a Generalizable Manifold: Insights into Cross-Modal Transfer to Time Series",
+      "url": "https://arxiv.org/abs/2605.20449"
+    },
+    {
+      "text": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+      "url": "https://arxiv.org/abs/2612.38583"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses",
+      "url": "https://arxiv.org/abs/2612.03227"
+    },
+    {
+      "text": "Do Language Models Understand Igbo Culture? Beyond Multiple Choice",
+      "url": "https://arxiv.org/abs/2610.35168"
+    },
+    {
+      "text": "Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather",
+      "url": "https://arxiv.org/abs/2612.38912"
+    },
+    {
+      "text": "CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration",
+      "url": "https://arxiv.org/abs/2612.38711"
+    },
+    {
+      "text": "Pretrain-Then-Calibrate: Enhancing Optimality-Feasibility Tradeoff in Chance-Constrained Contextual Optimization",
+      "url": "https://arxiv.org/abs/2612.37981"
+    },
+    {
+      "text": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "url": "https://arxiv.org/abs/2612.39124"
+    },
+    {
+      "text": "Zero-shot prediction of thermoacoustic instability precursors via phase-space reconstruction and CNN-based recurrence learning",
+      "url": "https://arxiv.org/abs/2612.37994"
+    },
+    {
+      "text": "Unifying Distributional Training for One-Step Visual Generation",
+      "url": "https://arxiv.org/abs/2609.35763"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "DASC: Decay-Aware State Compression for Hybrid Linear-Attention Serving",
+      "url": "https://arxiv.org/abs/2608.30386"
+    },
+    {
+      "text": "DOW-KE: Anchor-Free Multi-Layer Knowledge Editing via Direct End-to-End Weight Optimization",
+      "url": "https://arxiv.org/abs/2608.16932"
+    },
+    {
+      "text": "CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks",
+      "url": "https://arxiv.org/abs/2608.06352"
+    },
+    {
+      "text": "Visual Coding: From Human Intent to Executable Visual Artifacts",
+      "url": "https://arxiv.org/abs/2612.39129"
+    },
+    {
+      "text": "CoCaRS: Correlation Calibration-Based Redundancy Suppression for Heterogeneous Knowledge Distillation",
+      "url": "https://arxiv.org/abs/2607.27054"
+    },
+    {
+      "text": "Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization",
+      "url": "https://arxiv.org/abs/2612.39160"
+    },
+    {
+      "text": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+      "url": "https://arxiv.org/abs/2612.39179"
+    },
+    {
+      "text": "Agentic Symbolic Search: Explicit, Analyzable Approximate Solutions of Nonlinear PDEs",
+      "url": "https://arxiv.org/abs/2606.20467"
+    }
+  ],
+  "lastUpdated": "2026-12-24T18:28:38Z"
+}
