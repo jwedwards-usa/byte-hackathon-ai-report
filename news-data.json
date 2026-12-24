@@ -5,119 +5,119 @@
   },
   "topStories": [
     {
-      "text": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
-      "url": "https://arxiv.org/abs/2612.39351"
-    },
-    {
       "text": "Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting",
       "url": "https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting"
     },
     {
-      "text": "Reviewing AI-2027: Insufficient Divergence",
-      "url": "https://www.lesswrong.com/posts/r9zmKxd8cZBese3cd/reviewing-ai-2027-insufficient-divergence"
+      "text": "Better verification tech is not the current bottleneck",
+      "url": "https://www.lesswrong.com/posts/beLsNgEetWX6zfxGm/better-verification-tech-is-not-the-current-bottleneck"
+    },
+    {
+      "text": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.39351"
     }
   ],
   "leftColumn": [
     {
-      "text": "A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model",
-      "url": "https://arxiv.org/abs/2612.15931"
+      "text": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
-      "text": "LLM Pretraining Shapes a Generalizable Manifold: Insights into Cross-Modal Transfer to Time Series",
-      "url": "https://arxiv.org/abs/2605.20449"
+      "text": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
     },
     {
-      "text": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
-      "url": "https://arxiv.org/abs/2612.38583"
+      "text": "Rate my beginner's understanding of the landscape of AI risk",
+      "url": "https://www.lesswrong.com/posts/mTSwWAQfzgLzuxT7i/rate-my-beginner-s-understanding-of-the-landscape-of-ai-risk"
     },
     {
-      "text": "Capabilities of Gemini 4 in Medicine",
-      "url": "https://arxiv.org/abs/2612.38225"
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "From Uncertain to Safe: Conformal Adaptation of Diffusion Models for Safe PDE Control",
-      "url": "https://arxiv.org/abs/2502.02205"
+      "text": "I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.",
+      "url": "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/"
+    },
+    {
+      "text": "Sovereigns Are Coming: Keeping Them Sane Is Necessary For Good Outcomes",
+      "url": "https://www.lesswrong.com/posts/tbz3LhvkN5epzFojY/sovereigns-are-coming-keeping-them-sane-is-necessary-for"
     },
     {
       "text": "Mix Merge: Improving LLM Pre-Training by Merging Across Data Mixtures",
       "url": "https://arxiv.org/abs/2612.34421"
     },
     {
-      "text": "ChatGPT Impersonates California Therapist Sarah Hammill, Tells Her She's the AI",
-      "url": "https://www.ibtimes.sg/chatgpt-impersonates-44-year-old-california-therapist-sarah-hammill-tells-her-shes-ai-97985"
-    },
-    {
-      "text": "Rate my beginner's understanding of the landscape of AI risk",
-      "url": "https://www.lesswrong.com/posts/mTSwWAQfzgLzuxT7i/rate-my-beginner-s-understanding-of-the-landscape-of-ai-risk"
+      "text": "From Uncertain to Safe: Conformal Adaptation of Diffusion Models for Safe PDE Control",
+      "url": "https://arxiv.org/abs/2502.02205"
     }
   ],
   "centerColumn": [
-    {
-      "text": "Do Language Models Understand Igbo Culture? Beyond Multiple Choice",
-      "url": "https://arxiv.org/abs/2610.35168"
-    },
-    {
-      "text": "(Why) Are AI Models Dishonest?",
-      "url": "https://arxiv.org/abs/2612.37768"
-    },
-    {
-      "text": "Exact Recovery in the Geometric Block Model via Graph Repair",
-      "url": "https://arxiv.org/abs/2612.38401"
-    },
     {
       "text": "Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation",
       "url": "https://arxiv.org/abs/2612.37932"
     },
     {
-      "text": "Separating Capability from Confidence: Grounded Dual-State Calibration for GRPO-Trained Medical Vision-Language Models",
-      "url": "https://arxiv.org/abs/2609.06419"
+      "text": "Whether to Distill Across Modalities: An Exact Gain Identity and a Decision Rule",
+      "url": "https://arxiv.org/abs/2612.33771"
     },
     {
-      "text": "Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances",
-      "url": "https://arxiv.org/abs/2612.38786"
+      "text": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+      "url": "https://arxiv.org/abs/2612.38059"
     },
     {
-      "text": "CONO: Chain of Neural Operators",
-      "url": "https://arxiv.org/abs/2612.38825"
+      "text": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
+      "url": "https://arxiv.org/abs/2612.38649"
     },
     {
-      "text": "A Maximally-Stable Lipschitz Regression Formula from Noisy Samples on Metric Spaces with a ReLU-MLP Realization on $\\mathbb{R}^d$",
-      "url": "https://arxiv.org/abs/2609.03129"
+      "text": "Relaxation times of hidden memory from solvable random walks to language-model agents",
+      "url": "https://arxiv.org/abs/2612.09719"
+    },
+    {
+      "text": "Path-Aligned Constraint Equivariance",
+      "url": "https://arxiv.org/abs/2611.22873"
+    },
+    {
+      "text": "VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning",
+      "url": "https://arxiv.org/abs/2612.38122"
+    },
+    {
+      "text": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.39602"
     }
   ],
   "rightColumn": [
     {
-      "text": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
-      "url": "https://arxiv.org/abs/2612.38200"
+      "text": "Characterizing task-dependent reservoir performance with Koopman-based descriptors",
+      "url": "https://arxiv.org/abs/2612.38073"
     },
     {
-      "text": "When No Agent Has the Whole Answer: UnitBoost for Multi-Agent Question Answering",
-      "url": "https://arxiv.org/abs/2609.09815"
+      "text": "Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models",
+      "url": "https://arxiv.org/abs/2612.38057"
     },
     {
-      "text": "Self-Taught Policy Improvement for Vision-Language Game Agents",
-      "url": "https://arxiv.org/abs/2612.38204"
+      "text": "Uniqueness of shallow Kolmogorov-Arnold networks: sparse nodes, few inputs, and exact reconstruction",
+      "url": "https://arxiv.org/abs/2612.38050"
     },
     {
-      "text": "Gated and Higher-Rank Delta Learning",
-      "url": "https://arxiv.org/abs/2612.38228"
+      "text": "ERP-JEPA: A Latent World Model for Planning in Enterprise Software",
+      "url": "https://arxiv.org/abs/2612.38630"
     },
     {
-      "text": "DASH: Drafting from Activations and State of Hybrids",
-      "url": "https://arxiv.org/abs/2612.38234"
+      "text": "Provably Safe Policy Optimisation: Formal Safety Guarantees for Greedy Policy Deployment without Test-Time Shielding",
+      "url": "https://arxiv.org/abs/2612.38014"
     },
     {
-      "text": "Out-of-Distribution Generalization of Neural Operators via Active Geometry Synthesis",
-      "url": "https://arxiv.org/abs/2612.38241"
+      "text": "Tensor Geometry of Shared Representations: Information, Realizability, and Learning",
+      "url": "https://arxiv.org/abs/2612.37997"
     },
     {
-      "text": "LCRNet: Localized Covariance Representation Learning for EEG Decoding",
-      "url": "https://arxiv.org/abs/2612.38277"
+      "text": "Select Before You Act: Pre-Commitment Guidance for Agentic On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2612.38783"
     },
     {
-      "text": "STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation",
-      "url": "https://arxiv.org/abs/2608.24237"
+      "text": "Learning When to Stop: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning",
+      "url": "https://arxiv.org/abs/2612.37991"
     }
   ],
-  "lastUpdated": "2026-12-24T09:37:20Z"
+  "lastUpdated": "2026-12-24T12:39:14Z"
 }
