@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Socializing p(doom) and privatizing p(god)",
+    "url": "https://www.lesswrong.com/posts/d5RJD3h3kCQghXjSz/socializing-p-doom-and-privatizing-p-god"
+  },
+  "topStories": [
+    {
+      "text": "AI as Normal Technology: When Does Complexity Prevent Extreme Outcomes?",
+      "url": "https://www.lesswrong.com/posts/WXjCfjpfcGRZ5sjJQ/ai-as-normal-technology-when-does-complexity-prevent-extreme"
+    },
+    {
+      "text": "What is going to happen by Christmas?",
+      "url": "https://www.lesswrong.com/posts/SxnudX4uMXgGF4G7t/what-is-going-to-happen-by-christmas"
+    },
+    {
+      "text": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
+      "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification",
+      "url": "https://arxiv.org/abs/2612.40656"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+      "url": "https://arxiv.org/abs/2612.40457"
+    },
+    {
+      "text": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.41432"
+    },
+    {
+      "text": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "url": "https://arxiv.org/abs/2612.40160"
+    },
+    {
+      "text": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
+      "url": "https://arxiv.org/abs/2612.40610"
+    },
+    {
+      "text": "Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review",
+      "url": "https://arxiv.org/abs/2408.14491"
+    },
+    {
+      "text": "8 Ideas about Agent-Human Communication",
+      "url": "https://www.lesswrong.com/posts/ZGJLn6ZjsgvNmdxgb/8-ideas-about-agent-human-communication"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Recovering Predictions without Regretting Decisions: A Cone-Constrained Prediction Recovery for Decision-Focused Learning",
+      "url": "https://arxiv.org/abs/2612.10859"
+    },
+    {
+      "text": "Scenario-Based Stochastic Optimal Control of Low-Thrust Trajectories Against Multiple Missed-Thrust Events",
+      "url": "https://arxiv.org/abs/2612.39842"
+    },
+    {
+      "text": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+      "url": "https://arxiv.org/abs/2612.40628"
+    },
+    {
+      "text": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+      "url": "https://arxiv.org/abs/2612.14827"
+    },
+    {
+      "text": "FedNAP: Nuisance-Aware Federated Preference Learning for LLM Alignment",
+      "url": "https://arxiv.org/abs/2612.00961"
+    },
+    {
+      "text": "Loop-JEPA: Training Large Language Models as Predictive Radar World Models",
+      "url": "https://arxiv.org/abs/2611.32113"
+    },
+    {
+      "text": "Do LLMs Open Negotiations Like Humans? Opening Behavior, Anchoring, and Debiasing",
+      "url": "https://arxiv.org/abs/2612.40817"
+    },
+    {
+      "text": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.40649"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
+      "url": "https://arxiv.org/abs/2612.23073"
+    },
+    {
+      "text": "Separation-Dependent Inverse Stability and Minimax Calibration of Bernoulli--Gaussian Dictionaries",
+      "url": "https://arxiv.org/abs/2612.26997"
+    },
+    {
+      "text": "When Is Online Policy Learning Sample-Efficient? A Minimax Characterization and Sharp Thresholds for Spanning Capacity",
+      "url": "https://arxiv.org/abs/2612.24588"
+    },
+    {
+      "text": "Loop or Ask? Where Decision Models Should Spend Extra Compute",
+      "url": "https://arxiv.org/abs/2612.40766"
+    },
+    {
+      "text": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+      "url": "https://arxiv.org/abs/2612.20844"
+    },
+    {
+      "text": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models",
+      "url": "https://arxiv.org/abs/2612.40778"
+    },
+    {
+      "text": "MemoFlow: Memory-Anchored Flow Matching for Coupled Trajectory Imputation and Forecasting",
+      "url": "https://arxiv.org/abs/2612.20403"
+    },
+    {
+      "text": "AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis",
+      "url": "https://arxiv.org/abs/2612.40784"
+    }
+  ],
+  "lastUpdated": "2026-12-25T12:30:39Z"
+}
