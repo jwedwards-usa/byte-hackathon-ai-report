@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+    "url": "https://arxiv.org/abs/2612.37917"
+  },
+  "topStories": [
+    {
+      "text": "What is going to happen by Christmas?",
+      "url": "https://www.lesswrong.com/posts/SxnudX4uMXgGF4G7t/what-is-going-to-happen-by-christmas"
+    },
+    {
+      "text": "Non-political AI safety donation recommendations",
+      "url": "https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations"
+    },
+    {
+      "text": "MY OPENAI PREPAREDNESS CHALLENGE SUBMISSION",
+      "url": "https://www.lesswrong.com/posts/9bHW64Xdmg8m3Musf/my-openai-preparedness-challenge-submission"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Are We Doing Anything About \"Danger-First\" Agent Swarms?",
+      "url": "https://www.lesswrong.com/posts/r62JsPuruK6nECmJB/are-we-doing-anything-about-danger-first-agent-swarms"
+    },
+    {
+      "text": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.39351"
+    },
+    {
+      "text": "8 Ideas about Agent-Human Communication",
+      "url": "https://www.lesswrong.com/posts/ZGJLn6ZjsgvNmdxgb/8-ideas-about-agent-human-communication"
+    },
+    {
+      "text": "Please be careful with the band-aids",
+      "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI’s agents held a wedding, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-agents-wedding-plus-4-more/"
+    },
+    {
+      "text": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    },
+    {
+      "text": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+      "url": "https://arxiv.org/abs/2612.38583"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Human-Centered Learning Mechanics: Observable Entropy Control under Protected-Risk Constraints",
+      "url": "https://arxiv.org/abs/2605.22940"
+    },
+    {
+      "text": "FRED-SemBench: Evaluating Semantic Reliability in LLM Access to Macroeconomic Data",
+      "url": "https://arxiv.org/abs/2612.38919"
+    },
+    {
+      "text": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "url": "https://arxiv.org/abs/2612.39200"
+    },
+    {
+      "text": "Separating Capability from Confidence: Grounded Dual-State Calibration for GRPO-Trained Medical Vision-Language Models",
+      "url": "https://arxiv.org/abs/2609.06419"
+    },
+    {
+      "text": "Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation",
+      "url": "https://arxiv.org/abs/2612.37932"
+    },
+    {
+      "text": "Do Language Models Understand Igbo Culture? Beyond Multiple Choice",
+      "url": "https://arxiv.org/abs/2610.35168"
+    },
+    {
+      "text": "Unifying Distributional Training for One-Step Visual Generation",
+      "url": "https://arxiv.org/abs/2609.35763"
+    },
+    {
+      "text": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+      "url": "https://arxiv.org/abs/2612.38059"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Self-Taught Policy Improvement for Vision-Language Game Agents",
+      "url": "https://arxiv.org/abs/2612.38204"
+    },
+    {
+      "text": "Gated and Higher-Rank Delta Learning",
+      "url": "https://arxiv.org/abs/2612.38228"
+    },
+    {
+      "text": "DASH: Drafting from Activations and State of Hybrids",
+      "url": "https://arxiv.org/abs/2612.38234"
+    },
+    {
+      "text": "Out-of-Distribution Generalization of Neural Operators via Active Geometry Synthesis",
+      "url": "https://arxiv.org/abs/2612.38241"
+    },
+    {
+      "text": "LCRNet: Localized Covariance Representation Learning for EEG Decoding",
+      "url": "https://arxiv.org/abs/2612.38277"
+    },
+    {
+      "text": "Learning Actions from Few Demonstrations: Evidence Sufficiency, Prediction Certification, and Representational Limits",
+      "url": "https://arxiv.org/abs/2612.38138"
+    },
+    {
+      "text": "Beyond Uniform Fisher Non-Degeneracy: Exploratory Compatible Regression for Policy Optimization",
+      "url": "https://arxiv.org/abs/2612.38297"
+    },
+    {
+      "text": "Discovering Hidden Nanoscale Features with Agent-Reviewed Active Learning Across Heterogeneous Parameter Spaces in Autonomous Microscopy",
+      "url": "https://arxiv.org/abs/2612.38313"
+    }
+  ],
+  "lastUpdated": "2026-12-25T03:35:43Z"
+}
