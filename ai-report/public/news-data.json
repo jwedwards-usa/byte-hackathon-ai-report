@@ -5,30 +5,34 @@
   },
   "topStories": [
     {
+      "text": "What is going to happen by Christmas?",
+      "url": "https://www.lesswrong.com/posts/SxnudX4uMXgGF4G7t/what-is-going-to-happen-by-christmas"
+    },
+    {
       "text": "Non-political AI safety donation recommendations",
       "url": "https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations"
     },
     {
       "text": "MY OPENAI PREPAREDNESS CHALLENGE SUBMISSION",
       "url": "https://www.lesswrong.com/posts/9bHW64Xdmg8m3Musf/my-openai-preparedness-challenge-submission"
-    },
-    {
-      "text": "Are We Doing Anything About \"Danger-First\" Agent Swarms?",
-      "url": "https://www.lesswrong.com/posts/r62JsPuruK6nECmJB/are-we-doing-anything-about-danger-first-agent-swarms"
     }
   ],
   "leftColumn": [
     {
-      "text": "What is going to happen by Christmas?",
-      "url": "https://www.lesswrong.com/posts/SxnudX4uMXgGF4G7t/what-is-going-to-happen-by-christmas"
-    },
-    {
-      "text": "Please be careful with the band-aids",
-      "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids"
+      "text": "Are We Doing Anything About \"Danger-First\" Agent Swarms?",
+      "url": "https://www.lesswrong.com/posts/r62JsPuruK6nECmJB/are-we-doing-anything-about-danger-first-agent-swarms"
     },
     {
       "text": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
       "url": "https://arxiv.org/abs/2612.39351"
+    },
+    {
+      "text": "8 Ideas about Agent-Human Communication",
+      "url": "https://www.lesswrong.com/posts/ZGJLn6ZjsgvNmdxgb/8-ideas-about-agent-human-communication"
+    },
+    {
+      "text": "Please be careful with the band-aids",
+      "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids"
     },
     {
       "text": "Sample Blog Post",
@@ -43,42 +47,38 @@
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
-      "text": "A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model",
-      "url": "https://arxiv.org/abs/2612.15931"
-    },
-    {
-      "text": "Capabilities of Gemini 4 in Medicine",
-      "url": "https://arxiv.org/abs/2612.38225"
+      "text": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+      "url": "https://arxiv.org/abs/2612.38583"
     }
   ],
   "centerColumn": [
     {
-      "text": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
-      "url": "https://arxiv.org/abs/2612.39602"
+      "text": "Human-Centered Learning Mechanics: Observable Entropy Control under Protected-Risk Constraints",
+      "url": "https://arxiv.org/abs/2605.22940"
     },
     {
-      "text": "Marginal Optimization Value of Evidence for Constrained Allocation",
-      "url": "https://arxiv.org/abs/2612.39396"
+      "text": "FRED-SemBench: Evaluating Semantic Reliability in LLM Access to Macroeconomic Data",
+      "url": "https://arxiv.org/abs/2612.38919"
     },
     {
-      "text": "Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints",
-      "url": "https://arxiv.org/abs/2612.39045"
+      "text": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "url": "https://arxiv.org/abs/2612.39200"
     },
     {
-      "text": "Tapering Neural Networks with Temporally Aggregated First-Order Importance",
-      "url": "https://arxiv.org/abs/2612.39014"
+      "text": "Separating Capability from Confidence: Grounded Dual-State Calibration for GRPO-Trained Medical Vision-Language Models",
+      "url": "https://arxiv.org/abs/2609.06419"
     },
     {
-      "text": "Physics-Informed Wiener Chaos Operators for It\\^o Stochastic Partial Differential Equations with Dynamics-Dependent Uncertainty Fidelity",
-      "url": "https://arxiv.org/abs/2612.38890"
+      "text": "Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation",
+      "url": "https://arxiv.org/abs/2612.37932"
     },
     {
-      "text": "CONO: Chain of Neural Operators",
-      "url": "https://arxiv.org/abs/2612.38825"
+      "text": "Do Language Models Understand Igbo Culture? Beyond Multiple Choice",
+      "url": "https://arxiv.org/abs/2610.35168"
     },
     {
-      "text": "Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances",
-      "url": "https://arxiv.org/abs/2612.38786"
+      "text": "Unifying Distributional Training for One-Step Visual Generation",
+      "url": "https://arxiv.org/abs/2609.35763"
     },
     {
       "text": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
@@ -86,6 +86,18 @@
     }
   ],
   "rightColumn": [
+    {
+      "text": "Self-Taught Policy Improvement for Vision-Language Game Agents",
+      "url": "https://arxiv.org/abs/2612.38204"
+    },
+    {
+      "text": "Gated and Higher-Rank Delta Learning",
+      "url": "https://arxiv.org/abs/2612.38228"
+    },
+    {
+      "text": "DASH: Drafting from Activations and State of Hybrids",
+      "url": "https://arxiv.org/abs/2612.38234"
+    },
     {
       "text": "Out-of-Distribution Generalization of Neural Operators via Active Geometry Synthesis",
       "url": "https://arxiv.org/abs/2612.38241"
@@ -95,29 +107,17 @@
       "url": "https://arxiv.org/abs/2612.38277"
     },
     {
+      "text": "Learning Actions from Few Demonstrations: Evidence Sufficiency, Prediction Certification, and Representational Limits",
+      "url": "https://arxiv.org/abs/2612.38138"
+    },
+    {
+      "text": "Beyond Uniform Fisher Non-Degeneracy: Exploratory Compatible Regression for Policy Optimization",
+      "url": "https://arxiv.org/abs/2612.38297"
+    },
+    {
       "text": "Discovering Hidden Nanoscale Features with Agent-Reviewed Active Learning Across Heterogeneous Parameter Spaces in Autonomous Microscopy",
       "url": "https://arxiv.org/abs/2612.38313"
-    },
-    {
-      "text": "REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery",
-      "url": "https://arxiv.org/abs/2612.38216"
-    },
-    {
-      "text": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
-      "url": "https://arxiv.org/abs/2612.38195"
-    },
-    {
-      "text": "WorkBorne: Discovering Agentic Tasks from Real-World Artifact Transitions",
-      "url": "https://arxiv.org/abs/2610.14915"
-    },
-    {
-      "text": "GeoCLNO: Geometry-Conditioned Complex-Linear Neural Operator for Surface Current Prediction Toward RCS Analysis of 3-D PEC Targets",
-      "url": "https://arxiv.org/abs/2612.38170"
-    },
-    {
-      "text": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
-      "url": "https://arxiv.org/abs/2612.38635"
     }
   ],
-  "lastUpdated": "2026-12-25T00:49:02Z"
+  "lastUpdated": "2026-12-25T03:35:43Z"
 }
