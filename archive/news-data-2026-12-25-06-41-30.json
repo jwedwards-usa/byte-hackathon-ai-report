@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Non-political AI safety donation recommendations",
+    "url": "https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations"
+  },
+  "topStories": [
+    {
+      "text": "RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification",
+      "url": "https://arxiv.org/abs/2612.40656"
+    },
+    {
+      "text": "MY OPENAI PREPAREDNESS CHALLENGE SUBMISSION",
+      "url": "https://www.lesswrong.com/posts/9bHW64Xdmg8m3Musf/my-openai-preparedness-challenge-submission"
+    },
+    {
+      "text": "Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review",
+      "url": "https://arxiv.org/abs/2408.14491"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+      "url": "https://arxiv.org/abs/2612.40457"
+    },
+    {
+      "text": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "url": "https://arxiv.org/abs/2612.40160"
+    },
+    {
+      "text": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.41432"
+    },
+    {
+      "text": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
+      "url": "https://arxiv.org/abs/2612.40610"
+    },
+    {
+      "text": "8 Ideas about Agent-Human Communication",
+      "url": "https://www.lesswrong.com/posts/ZGJLn6ZjsgvNmdxgb/8-ideas-about-agent-human-communication"
+    },
+    {
+      "text": "What is going to happen by Christmas?",
+      "url": "https://www.lesswrong.com/posts/SxnudX4uMXgGF4G7t/what-is-going-to-happen-by-christmas"
+    },
+    {
+      "text": "Proxy-Robust Training-free Detection of LLM-Generated Text via Calibrated Neuron-Level Evidence",
+      "url": "https://arxiv.org/abs/2612.40944"
+    },
+    {
+      "text": "Stop Fixating on Prompts: Reasoning Hijacking and Constraint Tightening for Red-Teaming LLM Agents",
+      "url": "https://arxiv.org/abs/2604.05549"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Language Models Mishear Their Own Accents: Stable, Situational and Contagious Writing Habits in Frontier Models",
+      "url": "https://arxiv.org/abs/2612.40636"
+    },
+    {
+      "text": "Label leakage through file headers: geometry and batch confounds in public mammography datasets, and a pre-training acceptance gate",
+      "url": "https://arxiv.org/abs/2611.32899"
+    },
+    {
+      "text": "MLCommons Jailbreak Benchmark v1.0",
+      "url": "https://arxiv.org/abs/2610.02827"
+    },
+    {
+      "text": "Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers",
+      "url": "https://arxiv.org/abs/2612.40216"
+    },
+    {
+      "text": "A Cost Audit of Model Calls, Consensus and Review in an Open-Source Agent System",
+      "url": "https://arxiv.org/abs/2612.40969"
+    },
+    {
+      "text": "PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects",
+      "url": "https://arxiv.org/abs/2612.40383"
+    },
+    {
+      "text": "Beyond Suspicious Steps: Delegation Trust in Long-Horizon Agents",
+      "url": "https://arxiv.org/abs/2608.17718"
+    },
+    {
+      "text": "A Scalable Deep Graph Generative Framework for Digital Twin Networks",
+      "url": "https://arxiv.org/abs/2612.40400"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Directed Kernel Regression of Gradient Boosted Decision Tree Margins for Spatiotemporal Forecasting",
+      "url": "https://arxiv.org/abs/2612.40352"
+    },
+    {
+      "text": "Ideomimicry: Language Models Adopt the Political Stance of What They Read and Whom They Talk To",
+      "url": "https://arxiv.org/abs/2612.40735"
+    },
+    {
+      "text": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+      "url": "https://arxiv.org/abs/2612.40753"
+    },
+    {
+      "text": "Fusing Zero-Shot Foundation Model Forecasts with Arrival Hazards for Serverless Keep-Alive Decisions",
+      "url": "https://arxiv.org/abs/2612.40401"
+    },
+    {
+      "text": "WithinGRPO: Adaptive Within-View Policy Optimization for Medical Image Segmentation",
+      "url": "https://arxiv.org/abs/2612.40407"
+    },
+    {
+      "text": "OpCredit: Operation-Aware Policy Learning for Agentic Knowledge Graph Question Answering",
+      "url": "https://arxiv.org/abs/2610.21345"
+    },
+    {
+      "text": "Can a Discovery Improve the Next Improver?",
+      "url": "https://arxiv.org/abs/2612.40618"
+    },
+    {
+      "text": "Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis",
+      "url": "https://arxiv.org/abs/2612.40441"
+    }
+  ],
+  "lastUpdated": "2026-12-25T06:41:30Z"
+}
