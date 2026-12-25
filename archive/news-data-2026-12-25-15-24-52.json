@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "METR at Anthropic: The Control Report",
+    "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report"
+  },
+  "topStories": [
+    {
+      "text": "RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification",
+      "url": "https://arxiv.org/abs/2612.40656"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Socializing p(doom) and privatizing p(god)",
+      "url": "https://www.lesswrong.com/posts/d5RJD3h3kCQghXjSz/socializing-p-doom-and-privatizing-p-god"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "AI as Normal Technology: When Does Complexity Prevent Extreme Outcomes?",
+      "url": "https://www.lesswrong.com/posts/WXjCfjpfcGRZ5sjJQ/ai-as-normal-technology-when-does-complexity-prevent-extreme"
+    },
+    {
+      "text": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.41432"
+    },
+    {
+      "text": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "url": "https://arxiv.org/abs/2612.40160"
+    },
+    {
+      "text": "Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review",
+      "url": "https://arxiv.org/abs/2408.14491"
+    },
+    {
+      "text": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+      "url": "https://arxiv.org/abs/2612.40457"
+    },
+    {
+      "text": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
+      "url": "https://arxiv.org/abs/2612.40610"
+    },
+    {
+      "text": "8 Ideas about Agent-Human Communication",
+      "url": "https://www.lesswrong.com/posts/ZGJLn6ZjsgvNmdxgb/8-ideas-about-agent-human-communication"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI’s agents held a wedding, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-agents-wedding-plus-4-more/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Transformers Are Hard for Machines, Not Only for Circuits",
+      "url": "https://arxiv.org/abs/2612.33089"
+    },
+    {
+      "text": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
+      "url": "https://arxiv.org/abs/2612.40874"
+    },
+    {
+      "text": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+      "url": "https://arxiv.org/abs/2612.40869"
+    },
+    {
+      "text": "Do LLMs Open Negotiations Like Humans? Opening Behavior, Anchoring, and Debiasing",
+      "url": "https://arxiv.org/abs/2612.40817"
+    },
+    {
+      "text": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
+      "url": "https://arxiv.org/abs/2612.40651"
+    },
+    {
+      "text": "TorchSpec: A Framework for Disaggregated Speculative Decode Training",
+      "url": "https://arxiv.org/abs/2612.40677"
+    },
+    {
+      "text": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+      "url": "https://arxiv.org/abs/2612.40776"
+    },
+    {
+      "text": "How Visual Encoder Features Shape Interpretations of Ambiguous Figures",
+      "url": "https://arxiv.org/abs/2612.40730"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts",
+      "url": "https://arxiv.org/abs/2612.40461"
+    },
+    {
+      "text": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
+      "url": "https://arxiv.org/abs/2612.40458"
+    },
+    {
+      "text": "Reversing the Matthew Split in KV Retention",
+      "url": "https://arxiv.org/abs/2612.41245"
+    },
+    {
+      "text": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+      "url": "https://arxiv.org/abs/2612.39938"
+    },
+    {
+      "text": "Densely Annealed Importance Sampling: Asymptotic Normality, Adaptive Schedules and Parallel-in-Time Implementation",
+      "url": "https://arxiv.org/abs/2612.40430"
+    },
+    {
+      "text": "RL4BEM: a Reinforcement Learning Framework for Building Energy Management",
+      "url": "https://arxiv.org/abs/2612.41278"
+    },
+    {
+      "text": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.41283"
+    },
+    {
+      "text": "Hypergraph-phase quantum kernels with 3-body terms: a measured concentration window, a closed-form surrogate and a pre-specified benchmark on simulated mammograms",
+      "url": "https://arxiv.org/abs/2612.20056"
+    }
+  ],
+  "lastUpdated": "2026-12-25T15:24:52Z"
+}
