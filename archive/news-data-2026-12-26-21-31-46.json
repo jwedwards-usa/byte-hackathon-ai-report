@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "METR at Anthropic: The Misalignment Report",
+    "url": "https://www.lesswrong.com/posts/LmTb6FHxAvzF6Sc9t/metr-at-anthropic-the-misalignment-report"
+  },
+  "topStories": [
+    {
+      "text": "Is AI prose actually worse than human written prose (in Pride and Prejudice variations published on Amazon)?",
+      "url": "https://www.lesswrong.com/posts/Y3s2ytS8rX9Z6buvr/is-ai-prose-actually-worse-than-human-written-prose-in-pride"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "O(my god)",
+      "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Transformer MLPs Are Not Black Boxes",
+      "url": "https://www.lesswrong.com/posts/AfHCfMxL42q9JxxSm/transformer-mlps-are-not-black-boxes"
+    },
+    {
+      "text": "End Discontinuity \u0026 Never Look Back",
+      "url": "https://www.lesswrong.com/posts/58t6syE9ffY5eSuKE/end-discontinuity-and-never-look-back"
+    },
+    {
+      "text": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
+      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
+    },
+    {
+      "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
+      "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
+    },
+    {
+      "text": "Surprise is all you need",
+      "url": "https://www.lesswrong.com/posts/sKHxC7GKHvDYNfHHf/surprise-is-all-you-need"
+    },
+    {
+      "text": "I do not consent",
+      "url": "https://www.lesswrong.com/posts/XZ76quQSTtRznuQpn/i-do-not-consent"
+    },
+    {
+      "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
+      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "I Will Pay You Up To $100 To Read My EA Forum Post on AI",
+      "url": "https://www.lesswrong.com/posts/576HfqzmdEfssgz8C/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai"
+    },
+    {
+      "text": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
+      "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/"
+    },
+    {
+      "text": "Pope Leo XIV warns about AI in his Christmas Day homily",
+      "url": "https://dailyai.com/2026/12/pope-leo-christmas-homily-ai-warning/"
+    },
+    {
+      "text": "10-411: Compilers for Machine Learning",
+      "url": "https://10-411.com/"
+    },
+    {
+      "text": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+    },
+    {
+      "text": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+    },
+    {
+      "text": "Suspected AI hack exposes data on 860,000 travellers to South Korea",
+      "url": "https://dailyai.com/2026/12/south-korea-customs-ai-hack-860000-travellers/"
+    },
+    {
+      "text": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "The Noble Savage Theory of Human Interaction",
+      "url": "https://www.lesswrong.com/posts/aGxyAkG589Y9aXWct/the-noble-savage-theory-of-human-interaction"
+    },
+    {
+      "text": "The spirit of winter 2022",
+      "url": "https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022"
+    },
+    {
+      "text": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "url": "https://news.ycombinator.com/item?id=51053043"
+    },
+    {
+      "text": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+    },
+    {
+      "text": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+    },
+    {
+      "text": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
+    },
+    {
+      "text": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+    },
+    {
+      "text": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+    }
+  ],
+  "lastUpdated": "2026-12-26T21:31:46Z"
+}
