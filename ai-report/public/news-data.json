@@ -9,15 +9,19 @@
       "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report"
     },
     {
-      "text": "I Will Pay You Up To $100 To Read My EA Forum Post on AI Safety",
-      "url": "https://www.lesswrong.com/posts/fbDZnxhTy9pWGv3Au/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai-1"
+      "text": "Transformer MLPs Are Not Black Boxes",
+      "url": "https://www.lesswrong.com/posts/AfHCfMxL42q9JxxSm/transformer-mlps-are-not-black-boxes"
     },
     {
-      "text": "End Discontinuity \u0026 Never Look Back",
-      "url": "https://www.lesswrong.com/posts/58t6syE9ffY5eSuKE/end-discontinuity-and-never-look-back"
+      "text": "I Will Pay You Up To $100 To Read My EA Forum Post on AI Safety",
+      "url": "https://www.lesswrong.com/posts/fbDZnxhTy9pWGv3Au/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai-1"
     }
   ],
   "leftColumn": [
+    {
+      "text": "End Discontinuity \u0026 Never Look Back",
+      "url": "https://www.lesswrong.com/posts/58t6syE9ffY5eSuKE/end-discontinuity-and-never-look-back"
+    },
     {
       "text": "Quoting Sholto Douglas, Anthropic",
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
@@ -27,12 +31,8 @@
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "Socializing p(doom) and privatizing p(god)",
-      "url": "https://www.lesswrong.com/posts/d5RJD3h3kCQghXjSz/socializing-p-doom-and-privatizing-p-god"
-    },
-    {
-      "text": "AI as Normal Technology: When Does Complexity Prevent Extreme Outcomes?",
-      "url": "https://www.lesswrong.com/posts/WXjCfjpfcGRZ5sjJQ/ai-as-normal-technology-when-does-complexity-prevent-extreme"
+      "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
+      "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
     },
     {
       "text": "DailyAI Briefing: OpenAI’s agents held a wedding, plus 4 more",
@@ -43,15 +43,23 @@
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
-      "text": "I Will Pay You Up To $100 To Read My EA Forum Post on AI",
-      "url": "https://www.lesswrong.com/posts/576HfqzmdEfssgz8C/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai"
-    },
-    {
       "text": "You Don’t Need Anthropics to Get Lazy Adam",
       "url": "https://www.lesswrong.com/posts/AKAiJAKvyoYqSXbYx/you-don-t-need-anthropics-to-get-lazy-adam"
+    },
+    {
+      "text": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
     }
   ],
   "centerColumn": [
+    {
+      "text": "The Noble Savage Theory of Human Interaction",
+      "url": "https://www.lesswrong.com/posts/aGxyAkG589Y9aXWct/the-noble-savage-theory-of-human-interaction"
+    },
+    {
+      "text": "I Will Pay You Up To $100 To Read My EA Forum Post on AI",
+      "url": "https://www.lesswrong.com/posts/576HfqzmdEfssgz8C/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai"
+    },
     {
       "text": "Suspected AI hack exposes data on 860,000 travellers to South Korea",
       "url": "https://dailyai.com/2026/12/south-korea-customs-ai-hack-860000-travellers/"
@@ -59,10 +67,6 @@
     {
       "text": "Tiny trackers are unlocking the lives of insects",
       "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
-    },
-    {
-      "text": "Intro to Modeling RSI, Part 1: Rising Effort, Falling Productivity",
-      "url": "https://www.lesswrong.com/posts/uArHfNkLidZPihM25/intro-to-modeling-rsi-part-1-rising-effort-falling"
     },
     {
       "text": "Hardening Neural Networks for Space",
@@ -79,16 +83,16 @@
     {
       "text": "Ask HN: How to use left over tokens of LLM subscriptions",
       "url": "https://news.ycombinator.com/item?id=51053043"
-    },
-    {
-      "text": "Trump says he’ll sign the AI chip export bill despite doubts",
-      "url": "https://dailyai.com/2026/12/trump-will-sign-ai-chip-export-controls-bill/"
     }
   ],
   "rightColumn": [
     {
-      "text": "Cloudflare says AI hacking tools sent its emergency calls up 3,000%",
-      "url": "https://dailyai.com/2026/12/cloudflare-ai-attacks-incident-response-3000/"
+      "text": "I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.",
+      "url": "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/"
+    },
+    {
+      "text": "Hackers ran a five-day AI attack on 25 banks for about $30",
+      "url": "https://dailyai.com/2026/12/microsoft-ai-agent-attackers-30-dollars/"
     },
     {
       "text": "Pelican brass band Christmas carols",
@@ -113,11 +117,7 @@
     {
       "text": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
-    },
-    {
-      "text": "I Spent 2026 Evaluating 39 Engines for OCR",
-      "url": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/"
     }
   ],
-  "lastUpdated": "2026-12-26T06:42:36Z"
+  "lastUpdated": "2026-12-26T09:27:06Z"
 }
