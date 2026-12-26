@@ -1,23 +1,27 @@
 {
   "mainHeadline": {
-    "text": "METR at Anthropic: The Control Report",
-    "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report"
+    "text": "Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
+    "url": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3"
   },
   "topStories": [
     {
-      "text": "Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT",
-      "url": "https://aprompt.org/"
+      "text": "METR at Anthropic: The Control Report",
+      "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report"
+    },
+    {
+      "text": "You Don’t Need Anthropics to Get Lazy Adam",
+      "url": "https://www.lesswrong.com/posts/AKAiJAKvyoYqSXbYx/you-don-t-need-anthropics-to-get-lazy-adam"
     },
     {
       "text": "RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification",
       "url": "https://arxiv.org/abs/2612.40656"
-    },
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
     }
   ],
   "leftColumn": [
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
     {
       "text": "Socializing p(doom) and privatizing p(god)",
       "url": "https://www.lesswrong.com/posts/d5RJD3h3kCQghXjSz/socializing-p-doom-and-privatizing-p-god"
@@ -35,89 +39,85 @@
       "url": "https://arxiv.org/abs/2612.41432"
     },
     {
-      "text": "Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review",
-      "url": "https://arxiv.org/abs/2408.14491"
+      "text": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "url": "https://arxiv.org/abs/2612.40160"
     },
     {
       "text": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
       "url": "https://arxiv.org/abs/2612.40610"
     },
     {
-      "text": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-      "url": "https://arxiv.org/abs/2612.40160"
-    },
-    {
-      "text": "8 Ideas about Agent-Human Communication",
-      "url": "https://www.lesswrong.com/posts/ZGJLn6ZjsgvNmdxgb/8-ideas-about-agent-human-communication"
+      "text": "Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review",
+      "url": "https://arxiv.org/abs/2408.14491"
     }
   ],
   "centerColumn": [
     {
-      "text": "Do LLMs Open Negotiations Like Humans? Opening Behavior, Anchoring, and Debiasing",
-      "url": "https://arxiv.org/abs/2612.40817"
+      "text": "Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark",
+      "url": "https://arxiv.org/abs/2612.40475"
     },
     {
-      "text": "Recovering Predictions without Regretting Decisions: A Cone-Constrained Prediction Recovery for Decision-Focused Learning",
-      "url": "https://arxiv.org/abs/2612.10859"
+      "text": "Decision-Aware Evaluation of Covariance Estimators under Heavy Tails, with Application to Minimum-Variance Portfolios",
+      "url": "https://arxiv.org/abs/2606.27462"
     },
     {
-      "text": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling",
-      "url": "https://arxiv.org/abs/2612.40834"
+      "text": "AutoMOOSE: An Agentic AI for Autonomous Phase-Field Simulation",
+      "url": "https://arxiv.org/abs/2603.20986"
     },
     {
-      "text": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
-      "url": "https://arxiv.org/abs/2612.40869"
+      "text": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory",
+      "url": "https://arxiv.org/abs/2612.40020"
     },
     {
-      "text": "Segment-Level Mandarin Chinese Speech-Based Cognitive Impairment Detection via an Autoencoder with Contrastive Learning",
-      "url": "https://arxiv.org/abs/2606.19996"
+      "text": "A Tensor-Train Framework for Bayesian Inference in High-Dimensional Systems: Applications to MIMO Detection and Channel Decoding",
+      "url": "https://arxiv.org/abs/2604.05890"
     },
     {
-      "text": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
-      "url": "https://arxiv.org/abs/2612.40874"
+      "text": "Beyond Suspicious Steps: Delegation Trust in Long-Horizon Agents",
+      "url": "https://arxiv.org/abs/2608.17718"
     },
     {
-      "text": "FedNAP: Nuisance-Aware Federated Preference Learning for LLM Alignment",
-      "url": "https://arxiv.org/abs/2612.00961"
+      "text": "MLCommons Jailbreak Benchmark v1.0",
+      "url": "https://arxiv.org/abs/2610.02827"
     },
     {
-      "text": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
-      "url": "https://arxiv.org/abs/2612.40764"
+      "text": "Dual-Gated Epistemic Time-Dilation: Autonomous Compute Modulation in Asynchronous MARL",
+      "url": "https://arxiv.org/abs/2603.23722"
     }
   ],
   "rightColumn": [
     {
-      "text": "UniRL: A Unified Framework for Generative Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.35213"
+      "text": "Cross-Dataset EEG Independent Component Classification Using Bag-of-Waves Features",
+      "url": "https://arxiv.org/abs/2612.40213"
+    },
+    {
+      "text": "Improved Analysis of Stein Variational Gradient Descent",
+      "url": "https://arxiv.org/abs/2612.41400"
     },
     {
       "text": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models",
       "url": "https://arxiv.org/abs/2612.40778"
     },
     {
-      "text": "BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory",
-      "url": "https://arxiv.org/abs/2612.36217"
+      "text": "Learning to Trade Efficiently with Financial World Models",
+      "url": "https://arxiv.org/abs/2612.41421"
     },
     {
       "text": "AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis",
       "url": "https://arxiv.org/abs/2612.40784"
     },
     {
-      "text": "Separation-Dependent Inverse Stability and Minimax Calibration of Bernoulli--Gaussian Dictionaries",
-      "url": "https://arxiv.org/abs/2612.26997"
+      "text": "ORBIT: Offset-based Activation Steering for Cross-lingual Multimodal Fact Verification",
+      "url": "https://arxiv.org/abs/2611.27421"
     },
     {
-      "text": "When Is Online Policy Learning Sample-Efficient? A Minimax Characterization and Sharp Thresholds for Spanning Capacity",
-      "url": "https://arxiv.org/abs/2612.24588"
+      "text": "When Value Differences Lose Precision in Continuous-Time Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.40149"
     },
     {
       "text": "Manushya-7B: Full-Duplex Spoken Dialogue in Hindi",
       "url": "https://arxiv.org/abs/2612.40799"
-    },
-    {
-      "text": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
-      "url": "https://arxiv.org/abs/2612.23073"
     }
   ],
-  "lastUpdated": "2026-12-25T21:33:57Z"
+  "lastUpdated": "2026-12-26T00:50:09Z"
 }
