@@ -9,12 +9,12 @@
       "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report"
     },
     {
-      "text": "Transformer MLPs Are Not Black Boxes",
-      "url": "https://www.lesswrong.com/posts/AfHCfMxL42q9JxxSm/transformer-mlps-are-not-black-boxes"
+      "text": "Is AI prose actually worse than human written prose (in Pride and Prejudice variations published on Amazon)?",
+      "url": "https://www.lesswrong.com/posts/Y3s2ytS8rX9Z6buvr/is-ai-prose-actually-worse-than-human-written-prose-in-pride"
     },
     {
-      "text": "I do not consent",
-      "url": "https://www.lesswrong.com/posts/XZ76quQSTtRznuQpn/i-do-not-consent"
+      "text": "O(my god)",
+      "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god"
     }
   ],
   "leftColumn": [
@@ -23,8 +23,12 @@
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
-      "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
+      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
+    },
+    {
+      "text": "Transformer MLPs Are Not Black Boxes",
+      "url": "https://www.lesswrong.com/posts/AfHCfMxL42q9JxxSm/transformer-mlps-are-not-black-boxes"
     },
     {
       "text": "End Discontinuity \u0026 Never Look Back",
@@ -35,20 +39,16 @@
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
     },
     {
-      "text": "DailyAI Briefing: OpenAI’s agents held a wedding, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-agents-wedding-plus-4-more/"
-    },
-    {
       "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
       "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/"
     },
     {
-      "text": "You Don’t Need Anthropics to Get Lazy Adam",
-      "url": "https://www.lesswrong.com/posts/AKAiJAKvyoYqSXbYx/you-don-t-need-anthropics-to-get-lazy-adam"
+      "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
+      "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
     },
     {
-      "text": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
+      "text": "You Don’t Need Anthropics to Get Lazy Adam",
+      "url": "https://www.lesswrong.com/posts/AKAiJAKvyoYqSXbYx/you-don-t-need-anthropics-to-get-lazy-adam"
     }
   ],
   "centerColumn": [
@@ -91,12 +91,8 @@
       "url": "https://dailyai.com/2026/12/trump-will-sign-ai-chip-export-controls-bill/"
     },
     {
-      "text": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-    },
-    {
-      "text": "The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026",
-      "url": "https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agents-our-26-most-read-articles-of-2026/"
+      "text": "The Noble Savage Theory of Human Interaction",
+      "url": "https://www.lesswrong.com/posts/aGxyAkG589Y9aXWct/the-noble-savage-theory-of-human-interaction"
     },
     {
       "text": "Pelican brass band Christmas carols",
@@ -111,6 +107,10 @@
       "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
     },
     {
+      "text": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
+    },
+    {
       "text": "New York signs one of the strictest US data centre laws",
       "url": "https://dailyai.com/2026/12/new-york-hochul-data-centre-moratorium-law/"
     },
@@ -119,5 +119,5 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
     }
   ],
-  "lastUpdated": "2026-12-26T12:38:26Z"
+  "lastUpdated": "2026-12-26T15:41:53Z"
 }
