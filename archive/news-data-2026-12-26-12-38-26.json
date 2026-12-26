@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
+    "url": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3"
+  },
+  "topStories": [
+    {
+      "text": "METR at Anthropic: The Control Report",
+      "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report"
+    },
+    {
+      "text": "Transformer MLPs Are Not Black Boxes",
+      "url": "https://www.lesswrong.com/posts/AfHCfMxL42q9JxxSm/transformer-mlps-are-not-black-boxes"
+    },
+    {
+      "text": "I do not consent",
+      "url": "https://www.lesswrong.com/posts/XZ76quQSTtRznuQpn/i-do-not-consent"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
+      "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
+    },
+    {
+      "text": "End Discontinuity \u0026 Never Look Back",
+      "url": "https://www.lesswrong.com/posts/58t6syE9ffY5eSuKE/end-discontinuity-and-never-look-back"
+    },
+    {
+      "text": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI’s agents held a wedding, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-agents-wedding-plus-4-more/"
+    },
+    {
+      "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
+      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/"
+    },
+    {
+      "text": "You Don’t Need Anthropics to Get Lazy Adam",
+      "url": "https://www.lesswrong.com/posts/AKAiJAKvyoYqSXbYx/you-don-t-need-anthropics-to-get-lazy-adam"
+    },
+    {
+      "text": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Suspected AI hack exposes data on 860,000 travellers to South Korea",
+      "url": "https://dailyai.com/2026/12/south-korea-customs-ai-hack-860000-travellers/"
+    },
+    {
+      "text": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
+      "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/"
+    },
+    {
+      "text": "Pope Leo XIV warns about AI in his Christmas Day homily",
+      "url": "https://dailyai.com/2026/12/pope-leo-christmas-homily-ai-warning/"
+    },
+    {
+      "text": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+    },
+    {
+      "text": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+    },
+    {
+      "text": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+    },
+    {
+      "text": "The spirit of winter 2022",
+      "url": "https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022"
+    },
+    {
+      "text": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "url": "https://news.ycombinator.com/item?id=51053043"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Trump says he’ll sign the AI chip export bill despite doubts",
+      "url": "https://dailyai.com/2026/12/trump-will-sign-ai-chip-export-controls-bill/"
+    },
+    {
+      "text": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+      "text": "The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026",
+      "url": "https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agents-our-26-most-read-articles-of-2026/"
+    },
+    {
+      "text": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+    },
+    {
+      "text": "MIT at COP31: Progress beyond the negotiating table",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"
+    },
+    {
+      "text": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+    },
+    {
+      "text": "New York signs one of the strictest US data centre laws",
+      "url": "https://dailyai.com/2026/12/new-york-hochul-data-centre-moratorium-law/"
+    },
+    {
+      "text": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    }
+  ],
+  "lastUpdated": "2026-12-26T12:38:26Z"
+}
