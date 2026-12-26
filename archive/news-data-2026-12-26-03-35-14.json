@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "I Will Pay You Up To $100 To Read My EA Forum Post on AI Safety",
+    "url": "https://www.lesswrong.com/posts/fbDZnxhTy9pWGv3Au/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai-1"
+  },
+  "topStories": [
+    {
+      "text": "Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
+      "url": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3"
+    },
+    {
+      "text": "METR at Anthropic: The Control Report",
+      "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report"
+    },
+    {
+      "text": "RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification",
+      "url": "https://arxiv.org/abs/2612.40656"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "You Don’t Need Anthropics to Get Lazy Adam",
+      "url": "https://www.lesswrong.com/posts/AKAiJAKvyoYqSXbYx/you-don-t-need-anthropics-to-get-lazy-adam"
+    },
+    {
+      "text": "Socializing p(doom) and privatizing p(god)",
+      "url": "https://www.lesswrong.com/posts/d5RJD3h3kCQghXjSz/socializing-p-doom-and-privatizing-p-god"
+    },
+    {
+      "text": "AI as Normal Technology: When Does Complexity Prevent Extreme Outcomes?",
+      "url": "https://www.lesswrong.com/posts/WXjCfjpfcGRZ5sjJQ/ai-as-normal-technology-when-does-complexity-prevent-extreme"
+    },
+    {
+      "text": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.41432"
+    },
+    {
+      "text": "Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review",
+      "url": "https://arxiv.org/abs/2408.14491"
+    },
+    {
+      "text": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "url": "https://arxiv.org/abs/2612.40160"
+    },
+    {
+      "text": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+      "url": "https://arxiv.org/abs/2612.40457"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+      "url": "https://arxiv.org/abs/2612.40619"
+    },
+    {
+      "text": "Credit-Risk Screening Under Fixed Review Capacity: An Uncertainty-Aware Comparison of Random Forest and Logistic Regression",
+      "url": "https://arxiv.org/abs/2612.40481"
+    },
+    {
+      "text": "From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents?",
+      "url": "https://arxiv.org/abs/2612.40515"
+    },
+    {
+      "text": "Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark",
+      "url": "https://arxiv.org/abs/2612.40475"
+    },
+    {
+      "text": "TorchSpec: A Framework for Disaggregated Speculative Decode Training",
+      "url": "https://arxiv.org/abs/2612.40677"
+    },
+    {
+      "text": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
+      "url": "https://arxiv.org/abs/2612.40651"
+    },
+    {
+      "text": "On Federated Averaging with Partial Participation under the ABC Variance Condition",
+      "url": "https://arxiv.org/abs/2611.14239"
+    },
+    {
+      "text": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+      "url": "https://arxiv.org/abs/2612.40628"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "What Accuracy and Gradient Cosine Miss: Evaluating Feedback Alignment via Scale Stability, Reference Validity, and Depth Utility",
+      "url": "https://arxiv.org/abs/2606.21126"
+    },
+    {
+      "text": "The Christoffel Degree of Robust Halfspace Learning: Sum-of-Squares Barriers and Margin Tradeoffs",
+      "url": "https://arxiv.org/abs/2606.17215"
+    },
+    {
+      "text": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models",
+      "url": "https://arxiv.org/abs/2612.40778"
+    },
+    {
+      "text": "Multi-Fidelity SINDy: Sparse Discovery of Nonlinear Dynamical Systems with Fidelity-Weighted Measurements",
+      "url": "https://arxiv.org/abs/2606.15690"
+    },
+    {
+      "text": "AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis",
+      "url": "https://arxiv.org/abs/2612.40784"
+    },
+    {
+      "text": "smqBERT: A small, specialized encoder for the Kazakh language",
+      "url": "https://arxiv.org/abs/2612.40523"
+    },
+    {
+      "text": "When the Same Coefficients Reach Different Places: Asymmetric Realizability in Transplanting Tokenizers across Large Language Models",
+      "url": "https://arxiv.org/abs/2601.00065"
+    },
+    {
+      "text": "TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models",
+      "url": "https://arxiv.org/abs/2605.26161"
+    }
+  ],
+  "lastUpdated": "2026-12-26T03:35:14Z"
+}
