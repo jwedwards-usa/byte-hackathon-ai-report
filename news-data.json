@@ -5,8 +5,8 @@
   },
   "topStories": [
     {
-      "text": "METR at Anthropic: The Control Report",
-      "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report"
+      "text": "METR at Anthropic: The Misalignment Report",
+      "url": "https://www.lesswrong.com/posts/LmTb6FHxAvzF6Sc9t/metr-at-anthropic-the-misalignment-report"
     },
     {
       "text": "Is AI prose actually worse than human written prose (in Pride and Prejudice variations published on Amazon)?",
@@ -23,10 +23,6 @@
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
-    },
-    {
       "text": "Transformer MLPs Are Not Black Boxes",
       "url": "https://www.lesswrong.com/posts/AfHCfMxL42q9JxxSm/transformer-mlps-are-not-black-boxes"
     },
@@ -39,19 +35,27 @@
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
     },
     {
-      "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
-      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/"
+      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
     },
     {
       "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
       "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
     },
     {
-      "text": "You Don’t Need Anthropics to Get Lazy Adam",
-      "url": "https://www.lesswrong.com/posts/AKAiJAKvyoYqSXbYx/you-don-t-need-anthropics-to-get-lazy-adam"
+      "text": "Surprise is all you need",
+      "url": "https://www.lesswrong.com/posts/sKHxC7GKHvDYNfHHf/surprise-is-all-you-need"
+    },
+    {
+      "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
+      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/"
     }
   ],
   "centerColumn": [
+    {
+      "text": "I Will Pay You Up To $100 To Read My EA Forum Post on AI",
+      "url": "https://www.lesswrong.com/posts/576HfqzmdEfssgz8C/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai"
+    },
     {
       "text": "Suspected AI hack exposes data on 860,000 travellers to South Korea",
       "url": "https://dailyai.com/2026/12/south-korea-customs-ai-hack-860000-travellers/"
@@ -79,13 +83,17 @@
     {
       "text": "The spirit of winter 2022",
       "url": "https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022"
-    },
-    {
-      "text": "Ask HN: How to use left over tokens of LLM subscriptions",
-      "url": "https://news.ycombinator.com/item?id=51053043"
     }
   ],
   "rightColumn": [
+    {
+      "text": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "url": "https://news.ycombinator.com/item?id=51053043"
+    },
+    {
+      "text": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+    },
     {
       "text": "Trump says he’ll sign the AI chip export bill despite doubts",
       "url": "https://dailyai.com/2026/12/trump-will-sign-ai-chip-export-controls-bill/"
@@ -99,10 +107,6 @@
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
     },
     {
-      "text": "MIT at COP31: Progress beyond the negotiating table",
-      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"
-    },
-    {
       "text": "How I build and release Datasette plugins (Datasette Advent Day 25)",
       "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
     },
@@ -113,11 +117,7 @@
     {
       "text": "New York signs one of the strictest US data centre laws",
       "url": "https://dailyai.com/2026/12/new-york-hochul-data-centre-moratorium-law/"
-    },
-    {
-      "text": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
     }
   ],
-  "lastUpdated": "2026-12-26T15:41:53Z"
+  "lastUpdated": "2026-12-26T18:31:28Z"
 }
