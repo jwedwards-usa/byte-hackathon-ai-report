@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
+    "url": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3"
+  },
+  "topStories": [
+    {
+      "text": "METR at Anthropic: The Control Report",
+      "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report"
+    },
+    {
+      "text": "Transformer MLPs Are Not Black Boxes",
+      "url": "https://www.lesswrong.com/posts/AfHCfMxL42q9JxxSm/transformer-mlps-are-not-black-boxes"
+    },
+    {
+      "text": "I Will Pay You Up To $100 To Read My EA Forum Post on AI Safety",
+      "url": "https://www.lesswrong.com/posts/fbDZnxhTy9pWGv3Au/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai-1"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "End Discontinuity \u0026 Never Look Back",
+      "url": "https://www.lesswrong.com/posts/58t6syE9ffY5eSuKE/end-discontinuity-and-never-look-back"
+    },
+    {
+      "text": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
+      "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
+    },
+    {
+      "text": "DailyAI Briefing: OpenAI’s agents held a wedding, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-openai-agents-wedding-plus-4-more/"
+    },
+    {
+      "text": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    },
+    {
+      "text": "You Don’t Need Anthropics to Get Lazy Adam",
+      "url": "https://www.lesswrong.com/posts/AKAiJAKvyoYqSXbYx/you-don-t-need-anthropics-to-get-lazy-adam"
+    },
+    {
+      "text": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "The Noble Savage Theory of Human Interaction",
+      "url": "https://www.lesswrong.com/posts/aGxyAkG589Y9aXWct/the-noble-savage-theory-of-human-interaction"
+    },
+    {
+      "text": "I Will Pay You Up To $100 To Read My EA Forum Post on AI",
+      "url": "https://www.lesswrong.com/posts/576HfqzmdEfssgz8C/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai"
+    },
+    {
+      "text": "Suspected AI hack exposes data on 860,000 travellers to South Korea",
+      "url": "https://dailyai.com/2026/12/south-korea-customs-ai-hack-860000-travellers/"
+    },
+    {
+      "text": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+    },
+    {
+      "text": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+    },
+    {
+      "text": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+    },
+    {
+      "text": "The spirit of winter 2022",
+      "url": "https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022"
+    },
+    {
+      "text": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "url": "https://news.ycombinator.com/item?id=51053043"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.",
+      "url": "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/"
+    },
+    {
+      "text": "Hackers ran a five-day AI attack on 25 banks for about $30",
+      "url": "https://dailyai.com/2026/12/microsoft-ai-agent-attackers-30-dollars/"
+    },
+    {
+      "text": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+    },
+    {
+      "text": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+    },
+    {
+      "text": "MIT at COP31: Progress beyond the negotiating table",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"
+    },
+    {
+      "text": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+    },
+    {
+      "text": "New York signs one of the strictest US data centre laws",
+      "url": "https://dailyai.com/2026/12/new-york-hochul-data-centre-moratorium-law/"
+    },
+    {
+      "text": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    }
+  ],
+  "lastUpdated": "2026-12-26T09:27:06Z"
+}
