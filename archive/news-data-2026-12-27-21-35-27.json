@@ -1,0 +1,107 @@
+{
+  "mainHeadline": {
+    "text": "A task AGI RSI plan",
+    "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan"
+  },
+  "topStories": [
+    {
+      "text": "What reward hacking looks like",
+      "url": "https://www.lesswrong.com/posts/m4m4R5NQMMJi7t6my/what-reward-hacking-looks-like"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Ode to a Wedding",
+      "url": "https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Has the death of ex vivo cell therapy been greatly exaggerated?",
+      "url": "https://www.lesswrong.com/posts/Zt5H5yiHGvL3B8JqJ/has-the-death-of-ex-vivo-cell-therapy-been-greatly"
+    },
+    {
+      "text": "Steering Toward the Assistant Axis Suppresses Reward Hacking",
+      "url": "https://www.lesswrong.com/posts/dCyDsa6tLsRcyfpN4/steering-toward-the-assistant-axis-suppresses-reward-hacking"
+    },
+    {
+      "text": "Order, vNM Utility, and Markov Rewards: An Illustrated Explainer for Preference Representation",
+      "url": "https://www.lesswrong.com/posts/wbXY2AhyJrmNjsLoC/order-vnm-utility-and-markov-rewards-an-illustrated"
+    },
+    {
+      "text": "The Irony of Interpretability",
+      "url": "https://www.lesswrong.com/posts/iXLkpmrAwEkaRpSFQ/the-irony-of-interpretability"
+    },
+    {
+      "text": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
+      "text": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "GOOGLE DEEPMIND: FROM AGI TO ASI",
+      "url": "https://arxiv.org/abs/2606.12683"
+    },
+    {
+      "text": "Containment isn't a Moat",
+      "url": "https://www.lesswrong.com/posts/Y3SpK2BguukmdWMBp/containment-isn-t-a-moat"
+    },
+    {
+      "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
+      "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
+    },
+    {
+      "text": "One in a Trillion: we need a social contract for agents",
+      "url": "https://www.lesswrong.com/posts/RMckLtiAwdoBuAbSn/one-in-a-trillion-we-need-a-social-contract-for-agents"
+    },
+    {
+      "text": "Hackers used AI to break into 50 Chinese payment firms",
+      "url": "https://dailyai.com/2026/12/ai-hack-chinese-payment-firms/"
+    },
+    {
+      "text": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
+      "url": "https://dailyai.com/2026/12/sk-hynix-starts-mass-producing-hbm4e/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Mapping Somerville School Catchments",
+      "url": "https://www.lesswrong.com/posts/CJmPJHkrRdyeoA5Bu/mapping-somerville-school-catchments"
+    },
+    {
+      "text": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+      "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"
+    },
+    {
+      "text": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+    },
+    {
+      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
+    },
+    {
+      "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
+      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/"
+    },
+    {
+      "text": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+    },
+    {
+      "text": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+    },
+    {
+      "text": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+    }
+  ],
+  "lastUpdated": "2026-12-27T21:35:27Z"
+}
