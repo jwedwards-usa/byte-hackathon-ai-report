@@ -5,16 +5,16 @@
   },
   "topStories": [
     {
-      "text": "AI Safety Poland End of 2026 Updates",
-      "url": "https://www.lesswrong.com/posts/MGD6SKSjjCqNxiSWx/ai-safety-poland-end-of-2026-updates"
+      "text": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     },
     {
-      "text": "Here are the strongest arguments in AI safety from my debate curation (announcing SPAR project results)",
-      "url": "https://www.lesswrong.com/posts/sRrYc5cgGGbLd44TP/here-are-the-strongest-arguments-in-ai-safety-from-my-debate"
+      "text": "Containment isn't a Moat",
+      "url": "https://www.lesswrong.com/posts/Y3SpK2BguukmdWMBp/containment-isn-t-a-moat"
     },
     {
-      "text": "A misaligned Claude could already materially affect safety research",
-      "url": "https://www.lesswrong.com/posts/ho4uzav4MJ7MnMbGn/a-misaligned-claude-could-already-materially-affect-safety"
+      "text": "Order, vNM Utility, and Markov Rewards: An Illustrated Explainer for Preference Representation",
+      "url": "https://www.lesswrong.com/posts/wbXY2AhyJrmNjsLoC/order-vnm-utility-and-markov-rewards-an-illustrated"
     }
   ],
   "leftColumn": [
@@ -23,9 +23,31 @@
       "url": "https://www.anthropic.com/news"
     },
     {
+      "text": "The Irony of Interpretability",
+      "url": "https://www.lesswrong.com/posts/iXLkpmrAwEkaRpSFQ/the-irony-of-interpretability"
+    },
+    {
+      "text": "Hackers used AI to break into 50 Chinese payment firms",
+      "url": "https://dailyai.com/2026/12/ai-hack-chinese-payment-firms/"
+    },
+    {
       "text": "The Barista Economy",
       "url": "https://www.lesswrong.com/posts/ZmkweJdjewWzLPhTp/the-barista-economy"
     },
+    {
+      "text": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
+      "text": "Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/"
+    },
+    {
+      "text": "Mapping Somerville School Catchments",
+      "url": "https://www.lesswrong.com/posts/CJmPJHkrRdyeoA5Bu/mapping-somerville-school-catchments"
+    }
+  ],
+  "centerColumn": [
     {
       "text": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
       "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"
@@ -33,24 +55,6 @@
     {
       "text": "Endings and Beginnings",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
-    },
-    {
-      "text": "Hackers used AI to break into 50 Chinese payment firms",
-      "url": "https://dailyai.com/2026/12/ai-hack-chinese-payment-firms/"
-    },
-    {
-      "text": "Quoting Sholto Douglas, Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
-    },
-    {
-      "text": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
-    }
-  ],
-  "centerColumn": [
-    {
-      "text": "Narrative Is All We Need",
-      "url": "https://www.lesswrong.com/posts/vuMHrvp7kZJEiTLCM/narrative-is-all-we-need"
     },
     {
       "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
@@ -69,18 +73,22 @@
       "url": "https://www.lesswrong.com/posts/GjsGQ5aTR3twsvWWW/the-fda-and-citizen-s-petitions"
     },
     {
-      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
-    },
-    {
-      "text": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+      "text": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
     }
   ],
   "rightColumn": [
     {
+      "text": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+    },
+    {
       "text": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
       "url": "https://github.com/MuhammadSadiyev/zllm"
+    },
+    {
+      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
     },
     {
       "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
@@ -101,11 +109,7 @@
     {
       "text": "Abandonment of safe medical advice by LLMs under patient resistance",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
-    },
-    {
-      "text": "Pelican brass band Christmas carols",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
     }
   ],
-  "lastUpdated": "2026-12-27T12:41:47Z"
+  "lastUpdated": "2026-12-27T15:36:51Z"
 }
