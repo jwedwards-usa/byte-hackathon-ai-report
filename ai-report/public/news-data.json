@@ -1,60 +1,64 @@
 {
   "mainHeadline": {
-    "text": "METR at Anthropic: The Misalignment Report",
-    "url": "https://www.lesswrong.com/posts/LmTb6FHxAvzF6Sc9t/metr-at-anthropic-the-misalignment-report"
+    "text": "A misaligned Claude could already materially affect safety research",
+    "url": "https://www.lesswrong.com/posts/ho4uzav4MJ7MnMbGn/a-misaligned-claude-could-already-materially-affect-safety"
   },
   "topStories": [
+    {
+      "text": "The virtues in Claude’s new Constitution",
+      "url": "https://www.lesswrong.com/posts/WdLXWnPEPEzbs4Cfa/the-virtues-in-claude-s-new-constitution"
+    },
+    {
+      "text": "METR at Anthropic: The Misalignment Report",
+      "url": "https://www.lesswrong.com/posts/LmTb6FHxAvzF6Sc9t/metr-at-anthropic-the-misalignment-report"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    }
+  ],
+  "leftColumn": [
     {
       "text": "Is AI prose actually worse than human written prose (in Pride and Prejudice variations published on Amazon)?",
       "url": "https://www.lesswrong.com/posts/Y3s2ytS8rX9Z6buvr/is-ai-prose-actually-worse-than-human-written-prose-in-pride"
     },
     {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
-    },
-    {
       "text": "O(my god)",
       "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "Transformer MLPs Are Not Black Boxes",
-      "url": "https://www.lesswrong.com/posts/AfHCfMxL42q9JxxSm/transformer-mlps-are-not-black-boxes"
-    },
-    {
-      "text": "End Discontinuity \u0026 Never Look Back",
-      "url": "https://www.lesswrong.com/posts/58t6syE9ffY5eSuKE/end-discontinuity-and-never-look-back"
     },
     {
       "text": "Quoting Sholto Douglas, Anthropic",
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
     },
     {
-      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
+      "text": "Religion is for making people predictable?",
+      "url": "https://www.lesswrong.com/posts/nFLkKqXhhLhBizrLB/religion-is-for-making-people-predictable"
+    },
+    {
+      "text": "A model denied knowing the answer, but its activations seem to disagree.",
+      "url": "https://www.lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem"
     },
     {
       "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
       "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
     },
     {
-      "text": "Surprise is all you need",
-      "url": "https://www.lesswrong.com/posts/sKHxC7GKHvDYNfHHf/surprise-is-all-you-need"
-    },
+      "text": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "url": "https://github.com/MuhammadSadiyev/zllm"
+    }
+  ],
+  "centerColumn": [
     {
       "text": "I do not consent",
       "url": "https://www.lesswrong.com/posts/XZ76quQSTtRznuQpn/i-do-not-consent"
     },
     {
+      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
+    },
+    {
       "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
       "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/"
-    }
-  ],
-  "centerColumn": [
-    {
-      "text": "I Will Pay You Up To $100 To Read My EA Forum Post on AI",
-      "url": "https://www.lesswrong.com/posts/576HfqzmdEfssgz8C/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai"
     },
     {
       "text": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
@@ -65,17 +69,15 @@
       "url": "https://dailyai.com/2026/12/pope-leo-christmas-homily-ai-warning/"
     },
     {
-      "text": "10-411: Compilers for Machine Learning",
-      "url": "https://10-411.com/"
+      "text": "Surprise is all you need",
+      "url": "https://www.lesswrong.com/posts/sKHxC7GKHvDYNfHHf/surprise-is-all-you-need"
     },
     {
       "text": "Abandonment of safe medical advice by LLMs under patient resistance",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
-    },
-    {
-      "text": "Hardening Neural Networks for Space",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
-    },
+    }
+  ],
+  "rightColumn": [
     {
       "text": "Suspected AI hack exposes data on 860,000 travellers to South Korea",
       "url": "https://dailyai.com/2026/12/south-korea-customs-ai-hack-860000-travellers/"
@@ -83,16 +85,10 @@
     {
       "text": "Tiny trackers are unlocking the lives of insects",
       "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
-    }
-  ],
-  "rightColumn": [
+    },
     {
       "text": "The Noble Savage Theory of Human Interaction",
       "url": "https://www.lesswrong.com/posts/aGxyAkG589Y9aXWct/the-noble-savage-theory-of-human-interaction"
-    },
-    {
-      "text": "The spirit of winter 2022",
-      "url": "https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022"
     },
     {
       "text": "Ask HN: How to use left over tokens of LLM subscriptions",
@@ -113,11 +109,7 @@
     {
       "text": "Jensen Huang and the dark side of the founder myth",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
-    },
-    {
-      "text": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
     }
   ],
-  "lastUpdated": "2026-12-26T21:31:46Z"
+  "lastUpdated": "2026-12-27T00:42:51Z"
 }
