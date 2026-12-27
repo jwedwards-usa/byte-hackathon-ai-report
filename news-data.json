@@ -1,26 +1,60 @@
 {
   "mainHeadline": {
-    "text": "AI Safety Poland End of 2026 Updates",
-    "url": "https://www.lesswrong.com/posts/MGD6SKSjjCqNxiSWx/ai-safety-poland-end-of-2026-updates"
+    "text": "A task AGI RSI plan",
+    "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan"
   },
   "topStories": [
     {
-      "text": "The virtues in Claude’s new Constitution",
-      "url": "https://www.lesswrong.com/posts/WdLXWnPEPEzbs4Cfa/the-virtues-in-claude-s-new-constitution"
+      "text": "AI Safety Poland End of 2026 Updates",
+      "url": "https://www.lesswrong.com/posts/MGD6SKSjjCqNxiSWx/ai-safety-poland-end-of-2026-updates"
+    },
+    {
+      "text": "Here are the strongest arguments in AI safety from my debate curation (announcing SPAR project results)",
+      "url": "https://www.lesswrong.com/posts/sRrYc5cgGGbLd44TP/here-are-the-strongest-arguments-in-ai-safety-from-my-debate"
     },
     {
       "text": "A misaligned Claude could already materially affect safety research",
       "url": "https://www.lesswrong.com/posts/ho4uzav4MJ7MnMbGn/a-misaligned-claude-could-already-materially-affect-safety"
-    },
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
     }
   ],
   "leftColumn": [
     {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
       "text": "The Barista Economy",
       "url": "https://www.lesswrong.com/posts/ZmkweJdjewWzLPhTp/the-barista-economy"
+    },
+    {
+      "text": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+      "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"
+    },
+    {
+      "text": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+    },
+    {
+      "text": "Hackers used AI to break into 50 Chinese payment firms",
+      "url": "https://dailyai.com/2026/12/ai-hack-chinese-payment-firms/"
+    },
+    {
+      "text": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
+      "text": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Narrative Is All We Need",
+      "url": "https://www.lesswrong.com/posts/vuMHrvp7kZJEiTLCM/narrative-is-all-we-need"
+    },
+    {
+      "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
+      "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
     },
     {
       "text": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
@@ -35,19 +69,27 @@
       "url": "https://www.lesswrong.com/posts/GjsGQ5aTR3twsvWWW/the-fda-and-citizen-s-petitions"
     },
     {
-      "text": "Quoting Sholto Douglas, Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
     },
     {
-      "text": "Narrative Is All We Need",
-      "url": "https://www.lesswrong.com/posts/vuMHrvp7kZJEiTLCM/narrative-is-all-we-need"
-    },
-    {
-      "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
-      "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
+      "text": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
     }
   ],
-  "centerColumn": [
+  "rightColumn": [
+    {
+      "text": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "url": "https://github.com/MuhammadSadiyev/zllm"
+    },
+    {
+      "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
+      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/"
+    },
+    {
+      "text": "Suspected AI hack exposes data on 860,000 travellers to South Korea",
+      "url": "https://dailyai.com/2026/12/south-korea-customs-ai-hack-860000-travellers/"
+    },
     {
       "text": "Humanity has not already lost control",
       "url": "https://www.lesswrong.com/posts/uK3xxpiMfzXMiH5rz/humanity-has-not-already-lost-control"
@@ -57,55 +99,13 @@
       "url": "https://www.lesswrong.com/posts/4cCEX7dvGw7XYqpMS/futurists-are-vulnerable-to-catastrophic-cancellation"
     },
     {
-      "text": "Religion is for making people predictable?",
-      "url": "https://www.lesswrong.com/posts/nFLkKqXhhLhBizrLB/religion-is-for-making-people-predictable"
-    },
-    {
-      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
-    },
-    {
-      "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
-      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/"
-    },
-    {
-      "text": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
-      "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/"
-    },
-    {
-      "text": "Pope Leo XIV warns about AI in his Christmas Day homily",
-      "url": "https://dailyai.com/2026/12/pope-leo-christmas-homily-ai-warning/"
-    }
-  ],
-  "rightColumn": [
-    {
-      "text": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-      "url": "https://github.com/MuhammadSadiyev/zllm"
-    },
-    {
-      "text": "Suspected AI hack exposes data on 860,000 travellers to South Korea",
-      "url": "https://dailyai.com/2026/12/south-korea-customs-ai-hack-860000-travellers/"
-    },
-    {
-      "text": "Tiny trackers are unlocking the lives of insects",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
-    },
-    {
       "text": "Abandonment of safe medical advice by LLMs under patient resistance",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
     },
     {
       "text": "Pelican brass band Christmas carols",
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
-    },
-    {
-      "text": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
-    },
-    {
-      "text": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
     }
   ],
-  "lastUpdated": "2026-12-27T09:35:44Z"
+  "lastUpdated": "2026-12-27T12:41:47Z"
 }
