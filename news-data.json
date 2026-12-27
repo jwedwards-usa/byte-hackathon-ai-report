@@ -1,7 +1,7 @@
 {
   "mainHeadline": {
-    "text": "A misaligned Claude could already materially affect safety research",
-    "url": "https://www.lesswrong.com/posts/ho4uzav4MJ7MnMbGn/a-misaligned-claude-could-already-materially-affect-safety"
+    "text": "AI Safety Poland End of 2026 Updates",
+    "url": "https://www.lesswrong.com/posts/MGD6SKSjjCqNxiSWx/ai-safety-poland-end-of-2026-updates"
   },
   "topStories": [
     {
@@ -9,15 +9,19 @@
       "url": "https://www.lesswrong.com/posts/WdLXWnPEPEzbs4Cfa/the-virtues-in-claude-s-new-constitution"
     },
     {
-      "text": "METR at Anthropic: The Misalignment Report",
-      "url": "https://www.lesswrong.com/posts/LmTb6FHxAvzF6Sc9t/metr-at-anthropic-the-misalignment-report"
+      "text": "A misaligned Claude could already materially affect safety research",
+      "url": "https://www.lesswrong.com/posts/ho4uzav4MJ7MnMbGn/a-misaligned-claude-could-already-materially-affect-safety"
     },
     {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
+      "text": "METR at Anthropic: The Misalignment Report",
+      "url": "https://www.lesswrong.com/posts/LmTb6FHxAvzF6Sc9t/metr-at-anthropic-the-misalignment-report"
     }
   ],
   "leftColumn": [
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
     {
       "text": "Is AI prose actually worse than human written prose (in Pride and Prejudice variations published on Amazon)?",
       "url": "https://www.lesswrong.com/posts/Y3s2ytS8rX9Z6buvr/is-ai-prose-actually-worse-than-human-written-prose-in-pride"
@@ -41,17 +45,9 @@
     {
       "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
       "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
-    },
-    {
-      "text": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-      "url": "https://github.com/MuhammadSadiyev/zllm"
     }
   ],
   "centerColumn": [
-    {
-      "text": "I do not consent",
-      "url": "https://www.lesswrong.com/posts/XZ76quQSTtRznuQpn/i-do-not-consent"
-    },
     {
       "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
       "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
@@ -69,15 +65,23 @@
       "url": "https://dailyai.com/2026/12/pope-leo-christmas-homily-ai-warning/"
     },
     {
-      "text": "Surprise is all you need",
-      "url": "https://www.lesswrong.com/posts/sKHxC7GKHvDYNfHHf/surprise-is-all-you-need"
+      "text": "A clearer explanation as to why football coaches should go for it on 4th and 1 from everywhere",
+      "url": "https://www.lesswrong.com/posts/sEXzYBnL4ADii5ErQ/a-clearer-explanation-as-to-why-football-coaches-should-go"
     },
     {
-      "text": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+      "text": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "url": "https://github.com/MuhammadSadiyev/zllm"
+    },
+    {
+      "text": "Surprise is all you need",
+      "url": "https://www.lesswrong.com/posts/sKHxC7GKHvDYNfHHf/surprise-is-all-you-need"
     }
   ],
   "rightColumn": [
+    {
+      "text": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+    },
     {
       "text": "Suspected AI hack exposes data on 860,000 travellers to South Korea",
       "url": "https://dailyai.com/2026/12/south-korea-customs-ai-hack-860000-travellers/"
@@ -85,14 +89,6 @@
     {
       "text": "Tiny trackers are unlocking the lives of insects",
       "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
-    },
-    {
-      "text": "The Noble Savage Theory of Human Interaction",
-      "url": "https://www.lesswrong.com/posts/aGxyAkG589Y9aXWct/the-noble-savage-theory-of-human-interaction"
-    },
-    {
-      "text": "Ask HN: How to use left over tokens of LLM subscriptions",
-      "url": "https://news.ycombinator.com/item?id=51053043"
     },
     {
       "text": "Pelican brass band Christmas carols",
@@ -111,5 +107,5 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
     }
   ],
-  "lastUpdated": "2026-12-27T00:42:51Z"
+  "lastUpdated": "2026-12-27T03:34:31Z"
 }
