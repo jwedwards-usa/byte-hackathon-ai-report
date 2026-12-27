@@ -9,56 +9,56 @@
       "url": "https://www.lesswrong.com/posts/m4m4R5NQMMJi7t6my/what-reward-hacking-looks-like"
     },
     {
-      "text": "Ode to a Wedding",
-      "url": "https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding"
-    },
-    {
-      "text": "Order, vNM Utility, and Markov Rewards: An Illustrated Explainer for Preference Representation",
-      "url": "https://www.lesswrong.com/posts/wbXY2AhyJrmNjsLoC/order-vnm-utility-and-markov-rewards-an-illustrated"
-    }
-  ],
-  "leftColumn": [
-    {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "The Irony of Interpretability",
-      "url": "https://www.lesswrong.com/posts/iXLkpmrAwEkaRpSFQ/the-irony-of-interpretability"
+      "text": "Ode to a Wedding",
+      "url": "https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Has the death of ex vivo cell therapy been greatly exaggerated?",
+      "url": "https://www.lesswrong.com/posts/Zt5H5yiHGvL3B8JqJ/has-the-death-of-ex-vivo-cell-therapy-been-greatly"
     },
     {
       "text": "Steering Toward the Assistant Axis Suppresses Reward Hacking",
       "url": "https://www.lesswrong.com/posts/dCyDsa6tLsRcyfpN4/steering-toward-the-assistant-axis-suppresses-reward-hacking"
     },
     {
+      "text": "Order, vNM Utility, and Markov Rewards: An Illustrated Explainer for Preference Representation",
+      "url": "https://www.lesswrong.com/posts/wbXY2AhyJrmNjsLoC/order-vnm-utility-and-markov-rewards-an-illustrated"
+    },
+    {
+      "text": "The Irony of Interpretability",
+      "url": "https://www.lesswrong.com/posts/iXLkpmrAwEkaRpSFQ/the-irony-of-interpretability"
+    },
+    {
+      "text": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
       "text": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "GOOGLE DEEPMIND: FROM AGI TO ASI",
+      "url": "https://arxiv.org/abs/2606.12683"
     },
     {
       "text": "Containment isn't a Moat",
       "url": "https://www.lesswrong.com/posts/Y3SpK2BguukmdWMBp/containment-isn-t-a-moat"
     },
     {
-      "text": "One in a Trillion: we need a social contract for agents",
-      "url": "https://www.lesswrong.com/posts/RMckLtiAwdoBuAbSn/one-in-a-trillion-we-need-a-social-contract-for-agents"
-    },
-    {
-      "text": "The Barista Economy",
-      "url": "https://www.lesswrong.com/posts/ZmkweJdjewWzLPhTp/the-barista-economy"
-    }
-  ],
-  "centerColumn": [
-    {
-      "text": "Quoting Sholto Douglas, Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
-    },
-    {
-      "text": "Mapping Somerville School Catchments",
-      "url": "https://www.lesswrong.com/posts/CJmPJHkrRdyeoA5Bu/mapping-somerville-school-catchments"
-    },
-    {
       "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
       "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
+    },
+    {
+      "text": "One in a Trillion: we need a social contract for agents",
+      "url": "https://www.lesswrong.com/posts/RMckLtiAwdoBuAbSn/one-in-a-trillion-we-need-a-social-contract-for-agents"
     },
     {
       "text": "Hackers used AI to break into 50 Chinese payment firms",
@@ -67,6 +67,12 @@
     {
       "text": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
       "url": "https://dailyai.com/2026/12/sk-hynix-starts-mass-producing-hbm4e/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Mapping Somerville School Catchments",
+      "url": "https://www.lesswrong.com/posts/CJmPJHkrRdyeoA5Bu/mapping-somerville-school-catchments"
     },
     {
       "text": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
@@ -75,12 +81,6 @@
     {
       "text": "Endings and Beginnings",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
-    }
-  ],
-  "rightColumn": [
-    {
-      "text": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-      "url": "https://github.com/MuhammadSadiyev/zllm"
     },
     {
       "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
@@ -89,10 +89,6 @@
     {
       "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
       "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/"
-    },
-    {
-      "text": "Suspected AI hack exposes data on 860,000 travellers to South Korea",
-      "url": "https://dailyai.com/2026/12/south-korea-customs-ai-hack-860000-travellers/"
     },
     {
       "text": "Abandonment of safe medical advice by LLMs under patient resistance",
@@ -107,5 +103,5 @@
       "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
     }
   ],
-  "lastUpdated": "2026-12-27T18:33:55Z"
+  "lastUpdated": "2026-12-27T21:35:27Z"
 }
