@@ -1,0 +1,115 @@
+{
+  "mainHeadline": {
+    "text": "A task AGI RSI plan",
+    "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan"
+  },
+  "topStories": [
+    {
+      "text": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "text": "Containment isn't a Moat",
+      "url": "https://www.lesswrong.com/posts/Y3SpK2BguukmdWMBp/containment-isn-t-a-moat"
+    },
+    {
+      "text": "Order, vNM Utility, and Markov Rewards: An Illustrated Explainer for Preference Representation",
+      "url": "https://www.lesswrong.com/posts/wbXY2AhyJrmNjsLoC/order-vnm-utility-and-markov-rewards-an-illustrated"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "The Irony of Interpretability",
+      "url": "https://www.lesswrong.com/posts/iXLkpmrAwEkaRpSFQ/the-irony-of-interpretability"
+    },
+    {
+      "text": "Hackers used AI to break into 50 Chinese payment firms",
+      "url": "https://dailyai.com/2026/12/ai-hack-chinese-payment-firms/"
+    },
+    {
+      "text": "The Barista Economy",
+      "url": "https://www.lesswrong.com/posts/ZmkweJdjewWzLPhTp/the-barista-economy"
+    },
+    {
+      "text": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
+      "text": "Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/"
+    },
+    {
+      "text": "Mapping Somerville School Catchments",
+      "url": "https://www.lesswrong.com/posts/CJmPJHkrRdyeoA5Bu/mapping-somerville-school-catchments"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+      "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"
+    },
+    {
+      "text": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+    },
+    {
+      "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
+      "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
+    },
+    {
+      "text": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
+      "url": "https://dailyai.com/2026/12/sk-hynix-starts-mass-producing-hbm4e/"
+    },
+    {
+      "text": "The Wish Network",
+      "url": "https://www.lesswrong.com/posts/bcjXXhBcfgH5Hqvcf/the-wish-network"
+    },
+    {
+      "text": "The FDA and Citizen's Petitions",
+      "url": "https://www.lesswrong.com/posts/GjsGQ5aTR3twsvWWW/the-fda-and-citizen-s-petitions"
+    },
+    {
+      "text": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+    },
+    {
+      "text": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "url": "https://github.com/MuhammadSadiyev/zllm"
+    },
+    {
+      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
+    },
+    {
+      "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
+      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/"
+    },
+    {
+      "text": "Suspected AI hack exposes data on 860,000 travellers to South Korea",
+      "url": "https://dailyai.com/2026/12/south-korea-customs-ai-hack-860000-travellers/"
+    },
+    {
+      "text": "Humanity has not already lost control",
+      "url": "https://www.lesswrong.com/posts/uK3xxpiMfzXMiH5rz/humanity-has-not-already-lost-control"
+    },
+    {
+      "text": "Futurists Are Vulnerable To Catastrophic Cancellation",
+      "url": "https://www.lesswrong.com/posts/4cCEX7dvGw7XYqpMS/futurists-are-vulnerable-to-catastrophic-cancellation"
+    },
+    {
+      "text": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+    }
+  ],
+  "lastUpdated": "2026-12-27T15:36:51Z"
+}
