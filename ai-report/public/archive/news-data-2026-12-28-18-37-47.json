@@ -1,0 +1,159 @@
+{
+  "mainHeadline": {
+    "text": "The State of Corrigibility at the End of 2026 (and Prizes!)",
+    "url": "https://www.lesswrong.com/posts/WE7n32ZggAJsGxnfA/the-state-of-corrigibility-at-the-end-of-2026-and-prizes"
+  },
+  "topStories": [
+    {
+      "text": "Claude Opus 5.6 Is Capable But Troubled",
+      "url": "https://www.lesswrong.com/posts/unH7hniKxLozs4qdh/claude-opus-5-6-is-capable-but-troubled"
+    },
+    {
+      "text": "Asking AI How to Align AI",
+      "url": "https://www.lesswrong.com/posts/gDYdbLJc3caEdR3WE/asking-ai-how-to-align-ai"
+    },
+    {
+      "text": "Don’t Lock Down the Textbooks",
+      "url": "https://www.lesswrong.com/posts/47NhqXGs3B23CyhTx/don-t-lock-down-the-textbooks"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "NLAs Rarely Catch Hidden Misbehavior",
+      "url": "https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-rarely-catch-hidden-misbehavior"
+    },
+    {
+      "text": "Persistent Sandbagging via Quantization Awareness",
+      "url": "https://www.lesswrong.com/posts/Lgk6szsaNsERsPsGe/persistent-sandbagging-via-quantization-awareness-1"
+    },
+    {
+      "text": "The Best AI Safety Plan Might Be Civilizational Resilience",
+      "url": "https://www.lesswrong.com/posts/ZsLod9Jng4HNNZnya/the-best-ai-safety-plan-might-be-civilizational-resilience"
+    },
+    {
+      "text": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+      "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
+    },
+    {
+      "text": "Anthropic turns off hidden Claude Desktop check that scanned PCs",
+      "url": "https://dailyai.com/2026/12/anthropic-claude-desktop-hidden-device-check-umber-finch/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18511.jpg",
+        "alt": "Anthropic turns off hidden Claude Desktop check that scanned PCs",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
+      "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "DailyAI Briefing: Taiwan hits back at Trump chip warning, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-taiwan-trump-chip-warning-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18522.jpg",
+        "alt": "DailyAI Briefing: Taiwan hits back at Trump chip warning, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/"
+    },
+    {
+      "text": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
+    {
+      "text": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    },
+    {
+      "text": "An Honest Attempt to Envision 203X",
+      "url": "https://www.lesswrong.com/posts/9fzpdAnofMzfM7Fov/an-honest-attempt-to-envision-203x"
+    },
+    {
+      "text": "Build a Local AI Agent Over the Holidays: A Weekend Project with Small Language Models",
+      "url": "https://machinelearningmastery.com/build-a-local-ai-agent-over-the-holidays-a-weekend-project-with-small-language-models/"
+    },
+    {
+      "text": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+    },
+    {
+      "text": "Magic the Gathering and D\u0026D staff have unionized",
+      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory"
+    },
+    {
+      "text": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
+      "url": "https://dailyai.com/2026/12/trump-wont-sign-ai-chip-export-bill-becomes-law/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18497.jpg",
+        "alt": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Contra Habryka on Banning Awful Dating Posts",
+      "url": "https://www.lesswrong.com/posts/cLaxyqSE6d2qpTqWv/contra-habryka-on-banning-awful-dating-posts"
+    },
+    {
+      "text": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-kawasaki-humanoid-robots-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18494.jpg",
+        "alt": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "text": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+    },
+    {
+      "text": "Hackers used AI to break into 50 Chinese payment firms",
+      "url": "https://dailyai.com/2026/12/ai-hack-chinese-payment-firms/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18491.jpg",
+        "alt": "Hackers used AI to break into 50 Chinese payment firms",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
+      "url": "https://dailyai.com/2026/12/sk-hynix-starts-mass-producing-hbm4e/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18488.jpg",
+        "alt": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+      "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"
+    }
+  ],
+  "lastUpdated": "2026-12-28T18:37:47Z"
+}
