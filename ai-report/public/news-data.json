@@ -1,12 +1,30 @@
 {
   "mainHeadline": {
-    "text": "Sample Blog Post",
-    "url": "https://www.anthropic.com/news"
+    "text": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+    "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
   },
   "topStories": [
     {
-      "text": "Orlando Health hospitals still on paper after AI hacking tool attack",
-      "url": "https://dailyai.com/2026/12/orlando-health-artex-ai-cyberattack-pen-and-paper/"
+      "text": "On The Noosphere and Artificial Intelligence",
+      "url": "https://www.lesswrong.com/posts/dkqgC4syRjpvsMuiN/on-the-noosphere-and-artificial-intelligence"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+    },
+    {
+      "text": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
     },
     {
       "text": "A fishy gamble: LLM agents do as their fellows say, not as they do",
@@ -15,20 +33,30 @@
     {
       "text": "Investigating how LoRAs make an LLM better at arithmetic + how numbers are represented",
       "url": "https://www.lesswrong.com/posts/5GziPfX7iNyipodsk/investigating-how-loras-make-an-llm-better-at-arithmetic-how"
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "What reward hacking looks like",
       "url": "https://www.lesswrong.com/posts/m4m4R5NQMMJi7t6my/what-reward-hacking-looks-like"
     },
     {
-      "text": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
-      "url": "https://dailyai.com/2026/12/trump-wont-sign-ai-chip-export-bill-becomes-law/"
+      "text": "Orlando Health hospitals still on paper after AI hacking tool attack",
+      "url": "https://dailyai.com/2026/12/orlando-health-artex-ai-cyberattack-pen-and-paper/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18500.jpg",
+        "alt": "Orlando Health hospitals still on paper after AI hacking tool attack",
+        "width": 600,
+        "height": 400
+      }
     },
     {
       "text": "Ode to a Wedding",
       "url": "https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
     },
     {
       "text": "Steering Toward the Assistant Axis Suppresses Reward Hacking",
@@ -39,27 +67,35 @@
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     },
     {
-      "text": "Containment isn't a Moat",
-      "url": "https://www.lesswrong.com/posts/Y3SpK2BguukmdWMBp/containment-isn-t-a-moat"
-    }
-  ],
-  "centerColumn": [
+      "text": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
+      "url": "https://dailyai.com/2026/12/trump-wont-sign-ai-chip-export-bill-becomes-law/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18497.jpg",
+        "alt": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
+        "width": 600,
+        "height": 400
+      }
+    },
     {
       "text": "Contra Habryka on Banning Awful Dating Posts",
       "url": "https://www.lesswrong.com/posts/cLaxyqSE6d2qpTqWv/contra-habryka-on-banning-awful-dating-posts"
     },
     {
       "text": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-kawasaki-humanoid-robots-plus-4-more/"
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-kawasaki-humanoid-robots-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18494.jpg",
+        "alt": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
     },
     {
       "text": "One in a Trillion: we need a social contract for agents",
       "url": "https://www.lesswrong.com/posts/RMckLtiAwdoBuAbSn/one-in-a-trillion-we-need-a-social-contract-for-agents"
-    },
-    {
-      "text": "Hackers used AI to break into 50 Chinese payment firms",
-      "url": "https://dailyai.com/2026/12/ai-hack-chinese-payment-firms/"
-    },
+    }
+  ],
+  "rightColumn": [
     {
       "text": "Expected utility maximisation for halfer copies",
       "url": "https://www.lesswrong.com/posts/rD6re7EEqEoKqPf92/expected-utility-maximisation-for-halfer-copies"
@@ -67,9 +103,37 @@
     {
       "text": "Has the death of ex vivo cell therapy been greatly exaggerated?",
       "url": "https://www.lesswrong.com/posts/Zt5H5yiHGvL3B8JqJ/has-the-death-of-ex-vivo-cell-therapy-been-greatly"
-    }
-  ],
-  "rightColumn": [
+    },
+    {
+      "text": "Hackers used AI to break into 50 Chinese payment firms",
+      "url": "https://dailyai.com/2026/12/ai-hack-chinese-payment-firms/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18491.jpg",
+        "alt": "Hackers used AI to break into 50 Chinese payment firms",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
+      "url": "https://dailyai.com/2026/12/sk-hynix-starts-mass-producing-hbm4e/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18488.jpg",
+        "alt": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18485.jpg",
+        "alt": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    },
     {
       "text": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
       "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"
@@ -79,25 +143,9 @@
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
     },
     {
-      "text": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
-      "url": "https://dailyai.com/2026/12/sk-hynix-starts-mass-producing-hbm4e/"
-    },
-    {
-      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/"
-    },
-    {
-      "text": "Teaching Claude My Dashboard Style With One Reusable Skill",
-      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/"
-    },
-    {
       "text": "Publishing Git repos with a static site generator",
       "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
-    },
-    {
-      "text": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
     }
   ],
-  "lastUpdated": "2026-12-28T09:31:23Z"
+  "lastUpdated": "2026-12-28T12:38:37Z"
 }
