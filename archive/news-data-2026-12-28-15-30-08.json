@@ -1,0 +1,159 @@
+{
+  "mainHeadline": {
+    "text": "Claude Opus 5.6 Is Capable But Troubled",
+    "url": "https://www.lesswrong.com/posts/unH7hniKxLozs4qdh/claude-opus-5-6-is-capable-but-troubled"
+  },
+  "topStories": [
+    {
+      "text": "Asking AI How to Align AI",
+      "url": "https://www.lesswrong.com/posts/gDYdbLJc3caEdR3WE/asking-ai-how-to-align-ai"
+    },
+    {
+      "text": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+      "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
+    },
+    {
+      "text": "Is it true that most efforts to push AI capabilities forward come from EA/rationalists?",
+      "url": "https://www.lesswrong.com/posts/AFdBjfw3mJqBuDYSq/is-it-true-that-most-efforts-to-push-ai-capabilities-forward"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
+      "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/"
+    },
+    {
+      "text": "Anthropic turns off hidden Claude Desktop check that scanned PCs",
+      "url": "https://dailyai.com/2026/12/anthropic-claude-desktop-hidden-device-check-umber-finch/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18511.jpg",
+        "alt": "Anthropic turns off hidden Claude Desktop check that scanned PCs",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    },
+    {
+      "text": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+    },
+    {
+      "text": "A fishy gamble: LLM agents do as their fellows say, not as they do",
+      "url": "https://www.lesswrong.com/posts/QfWsiQWnn3b4KFsJe/a-fishy-gamble-llm-agents-do-as-their-fellows-say-not-as"
+    },
+    {
+      "text": "Investigating how LoRAs make an LLM better at arithmetic + how numbers are represented",
+      "url": "https://www.lesswrong.com/posts/5GziPfX7iNyipodsk/investigating-how-loras-make-an-llm-better-at-arithmetic-how"
+    },
+    {
+      "text": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "An Honest Attempt to Envision 203X",
+      "url": "https://www.lesswrong.com/posts/9fzpdAnofMzfM7Fov/an-honest-attempt-to-envision-203x"
+    },
+    {
+      "text": "Build a Local AI Agent Over the Holidays: A Weekend Project with Small Language Models",
+      "url": "https://machinelearningmastery.com/build-a-local-ai-agent-over-the-holidays-a-weekend-project-with-small-language-models/"
+    },
+    {
+      "text": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+    },
+    {
+      "text": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+    },
+    {
+      "text": "Ode to a Wedding",
+      "url": "https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding"
+    },
+    {
+      "text": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+    },
+    {
+      "text": "Expected utility maximisation for observation-consistent anthropic probability",
+      "url": "https://www.lesswrong.com/posts/rD6re7EEqEoKqPf92/expected-utility-maximisation-for-observation-consistent"
+    },
+    {
+      "text": "Orlando Health hospitals still on paper after AI hacking tool attack",
+      "url": "https://dailyai.com/2026/12/orlando-health-artex-ai-cyberattack-pen-and-paper/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18500.jpg",
+        "alt": "Orlando Health hospitals still on paper after AI hacking tool attack",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Contra Habryka on Banning Awful Dating Posts",
+      "url": "https://www.lesswrong.com/posts/cLaxyqSE6d2qpTqWv/contra-habryka-on-banning-awful-dating-posts"
+    },
+    {
+      "text": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-kawasaki-humanoid-robots-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18494.jpg",
+        "alt": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "text": "Has the death of ex vivo cell therapy been greatly exaggerated?",
+      "url": "https://www.lesswrong.com/posts/Zt5H5yiHGvL3B8JqJ/has-the-death-of-ex-vivo-cell-therapy-been-greatly"
+    },
+    {
+      "text": "Hackers used AI to break into 50 Chinese payment firms",
+      "url": "https://dailyai.com/2026/12/ai-hack-chinese-payment-firms/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18491.jpg",
+        "alt": "Hackers used AI to break into 50 Chinese payment firms",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
+      "url": "https://dailyai.com/2026/12/sk-hynix-starts-mass-producing-hbm4e/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18488.jpg",
+        "alt": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18485.jpg",
+        "alt": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+      "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"
+    }
+  ],
+  "lastUpdated": "2026-12-28T15:30:08Z"
+}
