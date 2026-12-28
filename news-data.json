@@ -1,30 +1,26 @@
 {
   "mainHeadline": {
-    "text": "The State of Corrigibility at the End of 2026 (and Prizes!)",
-    "url": "https://www.lesswrong.com/posts/WE7n32ZggAJsGxnfA/the-state-of-corrigibility-at-the-end-of-2026-and-prizes"
+    "text": "My takeaways from the METR embedded assessments of Anthropic",
+    "url": "https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic"
   },
   "topStories": [
     {
-      "text": "Claude Opus 5.6 Is Capable But Troubled",
-      "url": "https://www.lesswrong.com/posts/unH7hniKxLozs4qdh/claude-opus-5-6-is-capable-but-troubled"
+      "text": "The State of Corrigibility at the End of 2026 (and Prizes!)",
+      "url": "https://www.lesswrong.com/posts/WE7n32ZggAJsGxnfA/the-state-of-corrigibility-at-the-end-of-2026-and-prizes"
     },
     {
-      "text": "Asking AI How to Align AI",
-      "url": "https://www.lesswrong.com/posts/gDYdbLJc3caEdR3WE/asking-ai-how-to-align-ai"
+      "text": "A DeepSeek employee's year-end review; insight into a specific current Chinese lab employee viewpoint",
+      "url": "https://www.lesswrong.com/posts/sbDACByuSCFoTMtrX/a-deepseek-employee-s-year-end-review-insight-into-a"
     },
     {
-      "text": "Don’t Lock Down the Textbooks",
-      "url": "https://www.lesswrong.com/posts/47NhqXGs3B23CyhTx/don-t-lock-down-the-textbooks"
+      "text": "Thoughts on Anthropic's Waiting Period Pilot",
+      "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot"
     }
   ],
   "leftColumn": [
     {
-      "text": "NLAs Rarely Catch Hidden Misbehavior",
-      "url": "https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-rarely-catch-hidden-misbehavior"
-    },
-    {
-      "text": "Persistent Sandbagging via Quantization Awareness",
-      "url": "https://www.lesswrong.com/posts/Lgk6szsaNsERsPsGe/persistent-sandbagging-via-quantization-awareness-1"
+      "text": "Beijing would see a US slowdown as evidence of AI risk",
+      "url": "https://www.lesswrong.com/posts/awzE4Phstto7ebMJQ/beijing-would-see-a-us-slowdown-as-evidence-of-ai-risk"
     },
     {
       "text": "The Best AI Safety Plan Might Be Civilizational Resilience",
@@ -35,18 +31,12 @@
       "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
     },
     {
-      "text": "Anthropic turns off hidden Claude Desktop check that scanned PCs",
-      "url": "https://dailyai.com/2026/12/anthropic-claude-desktop-hidden-device-check-umber-finch/",
-      "image": {
-        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18511.jpg",
-        "alt": "Anthropic turns off hidden Claude Desktop check that scanned PCs",
-        "width": 600,
-        "height": 400
-      }
+      "text": "NLAs Have Rarely Caught Hidden Misbehavior",
+      "url": "https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-have-rarely-caught-hidden-misbehavior"
     },
     {
-      "text": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
-      "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/"
+      "text": "Persistent Sandbagging via Quantization Awareness",
+      "url": "https://www.lesswrong.com/posts/Lgk6szsaNsERsPsGe/persistent-sandbagging-via-quantization-awareness-1"
     },
     {
       "text": "Sample Blog Post",
@@ -61,28 +51,26 @@
         "width": 600,
         "height": 400
       }
+    },
+    {
+      "text": "Anthropic turns off hidden Claude Desktop check that scanned PCs",
+      "url": "https://dailyai.com/2026/12/anthropic-claude-desktop-hidden-device-check-umber-finch/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18511.jpg",
+        "alt": "Anthropic turns off hidden Claude Desktop check that scanned PCs",
+        "width": 600,
+        "height": 400
+      }
     }
   ],
   "centerColumn": [
     {
-      "text": "SomebodyGPT – Humans Replace AI",
-      "url": "https://somebodygpt.com/"
+      "text": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
+      "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/"
     },
     {
       "text": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
-    },
-    {
-      "text": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
-    },
-    {
-      "text": "An Honest Attempt to Envision 203X",
-      "url": "https://www.lesswrong.com/posts/9fzpdAnofMzfM7Fov/an-honest-attempt-to-envision-203x"
-    },
-    {
-      "text": "Build a Local AI Agent Over the Holidays: A Weekend Project with Small Language Models",
-      "url": "https://machinelearningmastery.com/build-a-local-ai-agent-over-the-holidays-a-weekend-project-with-small-language-models/"
     },
     {
       "text": "This invisible light could make indoor air safer",
@@ -93,11 +81,33 @@
       "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory"
     },
     {
-      "text": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+      "text": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+    },
+    {
+      "text": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/"
+    },
+    {
+      "text": "Prior-dependent Updates",
+      "url": "https://www.lesswrong.com/posts/nAsL7bYqAnWGAs823/prior-dependent-updates"
+    },
+    {
+      "text": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     }
   ],
   "rightColumn": [
+    {
+      "text": "Orlando Health hospitals still on paper after AI hacking tool attack",
+      "url": "https://dailyai.com/2026/12/orlando-health-artex-ai-cyberattack-pen-and-paper/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18500.jpg",
+        "alt": "Orlando Health hospitals still on paper after AI hacking tool attack",
+        "width": 600,
+        "height": 400
+      }
+    },
     {
       "text": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
       "url": "https://dailyai.com/2026/12/trump-wont-sign-ai-chip-export-bill-becomes-law/",
@@ -107,10 +117,6 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "Contra Habryka on Banning Awful Dating Posts",
-      "url": "https://www.lesswrong.com/posts/cLaxyqSE6d2qpTqWv/contra-habryka-on-banning-awful-dating-posts"
     },
     {
       "text": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
@@ -155,5 +161,5 @@
       "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"
     }
   ],
-  "lastUpdated": "2026-12-28T18:37:47Z"
+  "lastUpdated": "2026-12-28T21:33:22Z"
 }
