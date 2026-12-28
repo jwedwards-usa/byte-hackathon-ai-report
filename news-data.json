@@ -1,16 +1,16 @@
 {
   "mainHeadline": {
-    "text": "A fishy gamble: LLM agents do as their fellows say, not as they do",
-    "url": "https://www.lesswrong.com/posts/QfWsiQWnn3b4KFsJe/a-fishy-gamble-llm-agents-do-as-their-fellows-say-not-as"
+    "text": "Sample Blog Post",
+    "url": "https://www.anthropic.com/news"
   },
   "topStories": [
     {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
+      "text": "Orlando Health hospitals still on paper after AI hacking tool attack",
+      "url": "https://dailyai.com/2026/12/orlando-health-artex-ai-cyberattack-pen-and-paper/"
     },
     {
-      "text": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
-      "url": "https://dailyai.com/2026/12/trump-wont-sign-ai-chip-export-bill-becomes-law/"
+      "text": "A fishy gamble: LLM agents do as their fellows say, not as they do",
+      "url": "https://www.lesswrong.com/posts/QfWsiQWnn3b4KFsJe/a-fishy-gamble-llm-agents-do-as-their-fellows-say-not-as"
     },
     {
       "text": "Investigating how LoRAs make an LLM better at arithmetic + how numbers are represented",
@@ -23,8 +23,8 @@
       "url": "https://www.lesswrong.com/posts/m4m4R5NQMMJi7t6my/what-reward-hacking-looks-like"
     },
     {
-      "text": "Contra Habryka on Banning Awful Dating Posts",
-      "url": "https://www.lesswrong.com/posts/cLaxyqSE6d2qpTqWv/contra-habryka-on-banning-awful-dating-posts"
+      "text": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
+      "url": "https://dailyai.com/2026/12/trump-wont-sign-ai-chip-export-bill-becomes-law/"
     },
     {
       "text": "Ode to a Wedding",
@@ -45,8 +45,8 @@
   ],
   "centerColumn": [
     {
-      "text": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
-      "url": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/"
+      "text": "Contra Habryka on Banning Awful Dating Posts",
+      "url": "https://www.lesswrong.com/posts/cLaxyqSE6d2qpTqWv/contra-habryka-on-banning-awful-dating-posts"
     },
     {
       "text": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
@@ -99,5 +99,5 @@
       "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
     }
   ],
-  "lastUpdated": "2026-12-28T06:41:40Z"
+  "lastUpdated": "2026-12-28T09:31:23Z"
 }
