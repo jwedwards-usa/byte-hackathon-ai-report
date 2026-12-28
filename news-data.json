@@ -1,34 +1,26 @@
 {
   "mainHeadline": {
-    "text": "A task AGI RSI plan",
-    "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan"
+    "text": "Investigating how LoRAs make an LLM better at arithmetic + how numbers are represented",
+    "url": "https://www.lesswrong.com/posts/5GziPfX7iNyipodsk/investigating-how-loras-make-an-llm-better-at-arithmetic-how"
   },
   "topStories": [
-    {
-      "text": "What reward hacking looks like",
-      "url": "https://www.lesswrong.com/posts/m4m4R5NQMMJi7t6my/what-reward-hacking-looks-like"
-    },
     {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "Ode to a Wedding",
-      "url": "https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding"
+      "text": "What reward hacking looks like",
+      "url": "https://www.lesswrong.com/posts/m4m4R5NQMMJi7t6my/what-reward-hacking-looks-like"
+    },
+    {
+      "text": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-kawasaki-humanoid-robots-plus-4-more/"
     }
   ],
   "leftColumn": [
     {
-      "text": "Has the death of ex vivo cell therapy been greatly exaggerated?",
-      "url": "https://www.lesswrong.com/posts/Zt5H5yiHGvL3B8JqJ/has-the-death-of-ex-vivo-cell-therapy-been-greatly"
-    },
-    {
-      "text": "Steering Toward the Assistant Axis Suppresses Reward Hacking",
-      "url": "https://www.lesswrong.com/posts/dCyDsa6tLsRcyfpN4/steering-toward-the-assistant-axis-suppresses-reward-hacking"
-    },
-    {
-      "text": "Order, vNM Utility, and Markov Rewards: An Illustrated Explainer for Preference Representation",
-      "url": "https://www.lesswrong.com/posts/wbXY2AhyJrmNjsLoC/order-vnm-utility-and-markov-rewards-an-illustrated"
+      "text": "Ode to a Wedding",
+      "url": "https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding"
     },
     {
       "text": "The Irony of Interpretability",
@@ -37,6 +29,18 @@
     {
       "text": "Quoting Sholto Douglas, Anthropic",
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
+      "text": "Expected utility maximisation for halfer copies",
+      "url": "https://www.lesswrong.com/posts/rD6re7EEqEoKqPf92/expected-utility-maximisation-for-halfer-copies"
+    },
+    {
+      "text": "Has the death of ex vivo cell therapy been greatly exaggerated?",
+      "url": "https://www.lesswrong.com/posts/Zt5H5yiHGvL3B8JqJ/has-the-death-of-ex-vivo-cell-therapy-been-greatly"
+    },
+    {
+      "text": "Steering Toward the Assistant Axis Suppresses Reward Hacking",
+      "url": "https://www.lesswrong.com/posts/dCyDsa6tLsRcyfpN4/steering-toward-the-assistant-axis-suppresses-reward-hacking"
     },
     {
       "text": "Dedicated cryptanalysis safeguards for Gemini",
@@ -67,13 +71,13 @@
     {
       "text": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
       "url": "https://dailyai.com/2026/12/sk-hynix-starts-mass-producing-hbm4e/"
-    }
-  ],
-  "rightColumn": [
+    },
     {
       "text": "Mapping Somerville School Catchments",
       "url": "https://www.lesswrong.com/posts/CJmPJHkrRdyeoA5Bu/mapping-somerville-school-catchments"
-    },
+    }
+  ],
+  "rightColumn": [
     {
       "text": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
       "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"
@@ -103,5 +107,5 @@
       "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
     }
   ],
-  "lastUpdated": "2026-12-27T21:35:27Z"
+  "lastUpdated": "2026-12-28T00:47:55Z"
 }
