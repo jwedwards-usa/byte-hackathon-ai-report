@@ -1,23 +1,27 @@
 {
   "mainHeadline": {
-    "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
-    "url": "https://arxiv.org/abs/2612.37917"
+    "text": "List of AI safety people still at AI companies, and those who quit.",
+    "url": "https://www.lesswrong.com/posts/bw6mMtrKfKZGG8fD2/list-of-ai-safety-people-still-at-ai-companies-and-those-who"
   },
   "topStories": [
     {
-      "text": "My takeaways from the METR embedded assessments of Anthropic",
-      "url": "https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic"
+      "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+      "url": "https://arxiv.org/abs/2612.37917"
+    },
+    {
+      "text": "Reward X and get more Y as a side effect",
+      "url": "https://www.lesswrong.com/posts/iJgyZYajjB6ASujps/reward-x-and-get-more-y-as-a-side-effect"
     },
     {
       "text": "Toward a Foundation Model for NAION Risk Stratification in GLP-1 Receptor Agonist Users: Machine Learning, Graph Neural Networks and Synthetic Digital Twins Built from PubMed-Indexed Evidence",
       "url": "https://arxiv.org/abs/2612.43718"
-    },
-    {
-      "text": "The Optimal Amount of AI Intelligence ",
-      "url": "https://www.lesswrong.com/posts/u8YmcHX9KkRhjSrJc/the-optimal-amount-of-ai-intelligence"
     }
   ],
   "leftColumn": [
+    {
+      "text": "The Optimal Amount of AI Intelligence ",
+      "url": "https://www.lesswrong.com/posts/u8YmcHX9KkRhjSrJc/the-optimal-amount-of-ai-intelligence"
+    },
     {
       "text": "PrefixGPT: Prefix Adder Optimization by a Generative Pre-trained Transformer",
       "url": "https://arxiv.org/abs/2511.19472"
@@ -31,27 +35,47 @@
       "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
     },
     {
+      "text": "ASK HN: WITH CHEAP CRACKED LLMS – WILL JAILBREAKING \"FREEMIUM\" SERVICES BLOOM?",
+      "url": "https://news.ycombinator.com/item?id=51104172"
+    },
+    {
+      "text": "The Seven Deadly Sins of AI Policy",
+      "url": "https://www.lesswrong.com/posts/LNkg7BtuwLkhbJqwi/the-seven-deadly-sins-of-ai-policy"
+    },
+    {
       "text": "Anthropic removes Claude feature that silently scanned your devices",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
     },
     {
       "text": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
       "url": "https://arxiv.org/abs/2612.44934"
-    },
-    {
-      "text": "ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models",
-      "url": "https://arxiv.org/abs/2609.34457"
-    },
-    {
-      "text": "Post-Training LLMs as Better Decision-Making Agents: A Regret-Minimization Approach",
-      "url": "https://arxiv.org/abs/2511.04393"
-    },
-    {
-      "text": "Thoughts on Anthropic's Waiting Period Pilot",
-      "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot"
     }
   ],
   "centerColumn": [
+    {
+      "text": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+      "url": "https://arxiv.org/abs/2612.45380"
+    },
+    {
+      "text": "Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining",
+      "url": "https://arxiv.org/abs/2611.01565"
+    },
+    {
+      "text": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+      "url": "https://arxiv.org/abs/2612.45300"
+    },
+    {
+      "text": "Testing rates for rotary transformers",
+      "url": "https://arxiv.org/abs/2612.44736"
+    },
+    {
+      "text": "TAPS: Task Aware Proposal Distributions for Speculative Sampling",
+      "url": "https://arxiv.org/abs/2603.27027"
+    },
+    {
+      "text": "Human vs. AI Qualitative Coding Groups: Agreement, Accuracy, and Abstention",
+      "url": "https://arxiv.org/abs/2612.41829"
+    },
     {
       "text": "IAU-Bench: A New Benchmark Towards Fine-Grained Industrial Anomaly Understanding with Multimodal Large Language Models",
       "url": "https://arxiv.org/abs/2612.43678"
@@ -59,65 +83,41 @@
     {
       "text": "Retail robots: ethical and political inquiries",
       "url": "https://arxiv.org/abs/2612.43681"
-    },
-    {
-      "text": "When Your Own Output Becomes Your Training Data: Noise-to-Meaning Loops and a Formal RSI Trigger",
-      "url": "https://arxiv.org/abs/2505.02888"
-    },
-    {
-      "text": "$\\Delta$-Learning Evolution for Chemical Discovery",
-      "url": "https://arxiv.org/abs/2612.43427"
-    },
-    {
-      "text": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
-      "url": "https://arxiv.org/abs/2612.45380"
-    },
-    {
-      "text": "Critical Damping as a Momentum Schedule: Negative Results on Training Speed, Hybrid Switching, and Surgical Layer Selection",
-      "url": "https://arxiv.org/abs/2603.28921"
-    },
-    {
-      "text": "TAPS: Task Aware Proposal Distributions for Speculative Sampling",
-      "url": "https://arxiv.org/abs/2603.27027"
-    },
-    {
-      "text": "Scaling Attention via Feature Sparsity",
-      "url": "https://arxiv.org/abs/2603.22300"
     }
   ],
   "rightColumn": [
     {
-      "text": "Local Boxes Are Not Enough: Forced Classifications and Complexity of Box Models for Metric-Temporal Rules",
-      "url": "https://arxiv.org/abs/2612.45112"
+      "text": "CST: Lightweight Risk Triage with Source-Grounded Evidence for Web Discussions",
+      "url": "https://arxiv.org/abs/2611.01710"
     },
     {
-      "text": "Lookup Is Not All You Need",
-      "url": "https://arxiv.org/abs/2612.42224"
+      "text": "The cost of selective labeling in sequential risk monitoring",
+      "url": "https://arxiv.org/abs/2611.00576"
     },
     {
-      "text": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
-      "url": "https://arxiv.org/abs/2612.41200"
+      "text": "Extremely Sparse-View Computed Tomography from 2D Projections via Pose-Aware Diffusion Priors",
+      "url": "https://arxiv.org/abs/2610.38319"
     },
     {
-      "text": "Models and Their Worlds: Representation, Generation, and Biological Discovery",
-      "url": "https://arxiv.org/abs/2612.43757"
+      "text": "HGPRGDel: GPR-Aware Learning and Ranking for Growth-Coupled Gene Deletion Design",
+      "url": "https://arxiv.org/abs/2610.37478"
     },
     {
-      "text": "In Search of Lost Consistency in Dataset Distillation",
-      "url": "https://arxiv.org/abs/2612.43762"
+      "text": "TAS-Prune: Reducing Redundant Reasoning in Large Reasoning Models via Thought-Aware Structured Pruning",
+      "url": "https://arxiv.org/abs/2610.34336"
     },
     {
-      "text": "GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations",
-      "url": "https://arxiv.org/abs/2612.41519"
+      "text": "Privacy-Preserving Adaptive-Regularized Federated Latent Factorization of Tensors for Large-Scale Dynamic Weighted Directed Networks",
+      "url": "https://arxiv.org/abs/2612.43684"
     },
     {
-      "text": "Estimator-Aware Residual Transport Couplings for Multilevel MCMC",
-      "url": "https://arxiv.org/abs/2612.40816"
+      "text": "Policy Search in Code Space for Multi-Agent Pathfinding",
+      "url": "https://arxiv.org/abs/2610.25946"
     },
     {
-      "text": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.43788"
+      "text": "PreSO: Privileged Representation Isolation for On-Policy Self-Distillation",
+      "url": "https://arxiv.org/abs/2610.14001"
     }
   ],
-  "lastUpdated": "2026-12-29T12:34:04Z"
+  "lastUpdated": "2026-12-29T15:35:24Z"
 }
