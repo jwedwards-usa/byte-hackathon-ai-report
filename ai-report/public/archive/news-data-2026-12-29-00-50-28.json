@@ -1,0 +1,165 @@
+{
+  "mainHeadline": {
+    "text": "My takeaways from the METR embedded assessments of Anthropic",
+    "url": "https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic"
+  },
+  "topStories": [
+    {
+      "text": "The State of Corrigibility at the End of 2026 (and Prizes!)",
+      "url": "https://www.lesswrong.com/posts/WE7n32ZggAJsGxnfA/the-state-of-corrigibility-at-the-end-of-2026-and-prizes"
+    },
+    {
+      "text": "What the hell is going on at the other labs?",
+      "url": "https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs"
+    },
+    {
+      "text": "Thoughts on Anthropic's Waiting Period Pilot",
+      "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Beijing would see a US slowdown as evidence of AI risk",
+      "url": "https://www.lesswrong.com/posts/awzE4Phstto7ebMJQ/beijing-would-see-a-us-slowdown-as-evidence-of-ai-risk"
+    },
+    {
+      "text": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+      "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
+    },
+    {
+      "text": "A DeepSeek employee's year-end review; insight into a specific current Chinese lab employee viewpoint",
+      "url": "https://www.lesswrong.com/posts/sbDACByuSCFoTMtrX/a-deepseek-employee-s-year-end-review-insight-into-a"
+    },
+    {
+      "text": "The Best AI Safety Plan Might Be Civilizational Resilience",
+      "url": "https://www.lesswrong.com/posts/ZsLod9Jng4HNNZnya/the-best-ai-safety-plan-might-be-civilizational-resilience"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+      "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/5GibjWCBjss625OiNRnaV0/5775fa896f011150900d548a11d9cb60/Gemini_Generated_Image_70c9455efb9542ac.jpeg?w=1200\u0026q=80",
+        "alt": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Anthropic turns off hidden Claude Desktop check that scanned PCs",
+      "url": "https://dailyai.com/2026/12/anthropic-claude-desktop-hidden-device-check-umber-finch/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18511.jpg",
+        "alt": "Anthropic turns off hidden Claude Desktop check that scanned PCs",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "DailyAI Briefing: Taiwan hits back at Trump chip warning, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-taiwan-trump-chip-warning-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18522.jpg",
+        "alt": "DailyAI Briefing: Taiwan hits back at Trump chip warning, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+    },
+    {
+      "text": "LLMs compel us to do more and more, faster and faster, less and less well",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2625657124"
+    },
+    {
+      "text": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+    },
+    {
+      "text": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/"
+    },
+    {
+      "text": "Prior-dependent Updates",
+      "url": "https://www.lesswrong.com/posts/nAsL7bYqAnWGAs823/prior-dependent-updates"
+    },
+    {
+      "text": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
+    {
+      "text": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
+      "url": "https://dailyai.com/2026/12/trump-wont-sign-ai-chip-export-bill-becomes-law/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18497.jpg",
+        "alt": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "text": "Magic the Gathering and D\u0026D staff have unionized",
+      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory"
+    },
+    {
+      "text": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+    },
+    {
+      "text": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-kawasaki-humanoid-robots-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18494.jpg",
+        "alt": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Hackers used AI to break into 50 Chinese payment firms",
+      "url": "https://dailyai.com/2026/12/ai-hack-chinese-payment-firms/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18491.jpg",
+        "alt": "Hackers used AI to break into 50 Chinese payment firms",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
+      "url": "https://dailyai.com/2026/12/sk-hynix-starts-mass-producing-hbm4e/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18488.jpg",
+        "alt": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+      "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"
+    }
+  ],
+  "lastUpdated": "2026-12-29T00:50:28Z"
+}
