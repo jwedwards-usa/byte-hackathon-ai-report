@@ -5,16 +5,16 @@
   },
   "topStories": [
     {
-      "text": "List of AI safety people still at AI companies, and those who quit.",
-      "url": "https://www.lesswrong.com/posts/bw6mMtrKfKZGG8fD2/list-of-ai-safety-people-still-at-ai-companies-and-those-who"
-    },
-    {
       "text": "An LHC for Pretraining",
       "url": "https://www.lesswrong.com/posts/joNPLtzCphtTTkbfF/an-lhc-for-pretraining"
     },
     {
-      "text": "Reward X and get more Y as a side effect",
-      "url": "https://www.lesswrong.com/posts/iJgyZYajjB6ASujps/reward-x-and-get-more-y-as-a-side-effect"
+      "text": "List of AI safety people still at AI companies, and those who quit.",
+      "url": "https://www.lesswrong.com/posts/bw6mMtrKfKZGG8fD2/list-of-ai-safety-people-still-at-ai-companies-and-those-who"
+    },
+    {
+      "text": "We Should Expect Domestication",
+      "url": "https://www.lesswrong.com/posts/YcwjTi59e8892MJWG/we-should-expect-domestication"
     }
   ],
   "leftColumn": [
@@ -43,8 +43,8 @@
       "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
     },
     {
-      "text": "A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct",
-      "url": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/"
+      "text": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
     },
     {
       "text": "Estimating the True Quality of Your AI Application With an Imperfect LLM Judge",
@@ -53,8 +53,16 @@
   ],
   "centerColumn": [
     {
+      "text": "Domain-Specific Pruning of Large Mixture-of-Experts Models with Few-shot Demonstrations",
+      "url": "https://arxiv.org/abs/2504.06792"
+    },
+    {
       "text": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
       "url": "https://arxiv.org/abs/2612.41823"
+    },
+    {
+      "text": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+      "url": "https://arxiv.org/abs/2612.45073"
     },
     {
       "text": "Towards Empowerment Gain through Causal Structure Learning in Model-Based RL",
@@ -65,59 +73,51 @@
       "url": "https://arxiv.org/abs/2502.00753"
     },
     {
-      "text": "Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion",
-      "url": "https://arxiv.org/abs/2612.45000"
-    },
-    {
-      "text": "Bird's Eye View Based Pretrained World model for Visual Navigation",
-      "url": "https://arxiv.org/abs/2310.18847"
+      "text": "LogAction: Consistent Cross-system Anomaly Detection through Logs via Active Domain Adaptation",
+      "url": "https://arxiv.org/abs/2510.03288"
     },
     {
       "text": "Spatial Localized Approach for LLM Watermarks Detection under Human Edits",
       "url": "https://arxiv.org/abs/2612.41934"
     },
     {
-      "text": "MBrain: A Multi-channel Self-Supervised Learning Framework for Brain Signals",
-      "url": "https://arxiv.org/abs/2306.13102"
-    },
-    {
-      "text": "AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba",
-      "url": "https://arxiv.org/abs/2106.01686"
+      "text": "Bird's Eye View Based Pretrained World model for Visual Navigation",
+      "url": "https://arxiv.org/abs/2310.18847"
     }
   ],
   "rightColumn": [
     {
-      "text": "Validating Identifying Functionals Across Causal Diagrams",
-      "url": "https://arxiv.org/abs/2612.07232"
+      "text": "CallCleaner: Lightweight Bioacoustic Denoising from an Audio Foundation Model",
+      "url": "https://arxiv.org/abs/2611.11491"
     },
     {
-      "text": "Beyond Trajectory Imitation: Behaviorally Aligned Synthetic Mobility Generation",
-      "url": "https://arxiv.org/abs/2612.44724"
+      "text": "Optimal Polynomial-Query Approximation for Consistent Submodular Maximization with Short Lookahead",
+      "url": "https://arxiv.org/abs/2611.11124"
     },
     {
-      "text": "Physical Gym: Co-designing computation and control for physical systems",
-      "url": "https://arxiv.org/abs/2612.44726"
+      "text": "BEND 2.0: Benchmarking the Capabilities Needed to Design DNA",
+      "url": "https://arxiv.org/abs/2611.03806"
     },
     {
-      "text": "A Landscape Theory of Association: Paths and Choices in Representation Space",
-      "url": "https://arxiv.org/abs/2612.43353"
+      "text": "Beyond Value Prediction: Local Action Fidelity in Centralized Action-Value Critics for Multi-Agent Continuous Control",
+      "url": "https://arxiv.org/abs/2612.44787"
     },
     {
       "text": "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
       "url": "https://arxiv.org/abs/2612.44407"
     },
     {
-      "text": "TIDEmark: Joint Token Watermarking for Diffusion Language Models via Multi-Marginal Optimal Transport",
-      "url": "https://arxiv.org/abs/2611.39168"
+      "text": "A Landscape Theory of Association: Paths and Choices in Representation Space",
+      "url": "https://arxiv.org/abs/2612.43353"
     },
     {
       "text": "CCMamba: Rank-Aware State-Space Modeling from Causal Scans to Incidence-Structured Mixing on Combinatorial Complexes",
       "url": "https://arxiv.org/abs/2612.44429"
     },
     {
-      "text": "Equivariance and Minimum Head Counts in Looped Self-Attention",
-      "url": "https://arxiv.org/abs/2612.43344"
+      "text": "Does Noise Hide the Prompt? Provable Injectivity and Prompt Recovery in Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.44796"
     }
   ],
-  "lastUpdated": "2026-12-29T18:42:37Z"
+  "lastUpdated": "2026-12-29T21:39:46Z"
 }
