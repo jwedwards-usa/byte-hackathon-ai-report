@@ -1,0 +1,171 @@
+{
+  "mainHeadline": {
+    "text": "My takeaways from the METR embedded assessments of Anthropic",
+    "url": "https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic"
+  },
+  "topStories": [
+    {
+      "text": "The Optimal Amount of AI Intelligence ",
+      "url": "https://www.lesswrong.com/posts/u8YmcHX9KkRhjSrJc/the-optimal-amount-of-ai-intelligence"
+    },
+    {
+      "text": "After Claude Desktop check, Anthropic says phone apps had one too",
+      "url": "https://dailyai.com/2026/12/anthropic-claude-phone-apps-device-check-deleting-data/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18528.jpg",
+        "alt": "After Claude Desktop check, Anthropic says phone apps had one too",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+      "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Unilateral Pause/Slowdown Is Fine, Actually",
+      "url": "https://www.lesswrong.com/posts/fHESCKrahZLTi3vCd/unilateral-pause-slowdown-is-fine-actually"
+    },
+    {
+      "text": "Thoughts on Anthropic's Waiting Period Pilot",
+      "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "What the hell is going on at the other labs?",
+      "url": "https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs"
+    },
+    {
+      "text": "A DeepSeek employee's year-end review; insight into a specific current Chinese lab employee viewpoint",
+      "url": "https://www.lesswrong.com/posts/sbDACByuSCFoTMtrX/a-deepseek-employee-s-year-end-review-insight-into-a"
+    },
+    {
+      "text": "Anthropic turns off hidden Claude Desktop check that scanned PCs",
+      "url": "https://dailyai.com/2026/12/anthropic-claude-desktop-hidden-device-check-umber-finch/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18511.jpg",
+        "alt": "Anthropic turns off hidden Claude Desktop check that scanned PCs",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "On Consciousness: Don't Dismiss IIT Based on Intuition Alone",
+      "url": "https://www.lesswrong.com/posts/5KhDHTvEtCp9YE3Lu/on-consciousness-don-t-dismiss-iit-based-on-intuition-alone"
+    },
+    {
+      "text": "The Claude-onic Representation Hypothesis",
+      "url": "https://www.lesswrong.com/posts/pNyF8sp4mp3mhjzkY/the-claude-onic-representation-hypothesis"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "DailyAI Briefing: Taiwan hits back at Trump chip warning, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-taiwan-trump-chip-warning-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18522.jpg",
+        "alt": "DailyAI Briefing: Taiwan hits back at Trump chip warning, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+    },
+    {
+      "text": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist"
+    },
+    {
+      "text": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+    },
+    {
+      "text": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/"
+    },
+    {
+      "text": "Can we trust what language models say about their wants?",
+      "url": "https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/can-we-trust-what-language-models-say-about-their-wants"
+    },
+    {
+      "text": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+      "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+      "image": {
+        "src": "https://images.ctfassets.net/jdtwqhzvc2n1/5GibjWCBjss625OiNRnaV0/5775fa896f011150900d548a11d9cb60/Gemini_Generated_Image_70c9455efb9542ac.jpeg?w=1200\u0026q=80",
+        "alt": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+    },
+    {
+      "text": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+    },
+    {
+      "text": "Orlando Health hospitals still on paper after AI hacking tool attack",
+      "url": "https://dailyai.com/2026/12/orlando-health-artex-ai-cyberattack-pen-and-paper/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18500.jpg",
+        "alt": "Orlando Health hospitals still on paper after AI hacking tool attack",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "text": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+    },
+    {
+      "text": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
+      "url": "https://dailyai.com/2026/12/trump-wont-sign-ai-chip-export-bill-becomes-law/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18497.jpg",
+        "alt": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-kawasaki-humanoid-robots-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18494.jpg",
+        "alt": "DailyAI Briefing: Kawasaki’s boss pans humanoid robots, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Hackers used AI to break into 50 Chinese payment firms",
+      "url": "https://dailyai.com/2026/12/ai-hack-chinese-payment-firms/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18491.jpg",
+        "alt": "Hackers used AI to break into 50 Chinese payment firms",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "lastUpdated": "2026-12-29T06:37:23Z"
+}
