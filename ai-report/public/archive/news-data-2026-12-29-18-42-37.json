@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+    "url": "https://arxiv.org/abs/2612.37917"
+  },
+  "topStories": [
+    {
+      "text": "List of AI safety people still at AI companies, and those who quit.",
+      "url": "https://www.lesswrong.com/posts/bw6mMtrKfKZGG8fD2/list-of-ai-safety-people-still-at-ai-companies-and-those-who"
+    },
+    {
+      "text": "An LHC for Pretraining",
+      "url": "https://www.lesswrong.com/posts/joNPLtzCphtTTkbfF/an-lhc-for-pretraining"
+    },
+    {
+      "text": "Reward X and get more Y as a side effect",
+      "url": "https://www.lesswrong.com/posts/iJgyZYajjB6ASujps/reward-x-and-get-more-y-as-a-side-effect"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Toward a Foundation Model for NAION Risk Stratification in GLP-1 Receptor Agonist Users: Machine Learning, Graph Neural Networks and Synthetic Digital Twins Built from PubMed-Indexed Evidence",
+      "url": "https://arxiv.org/abs/2612.43718"
+    },
+    {
+      "text": "Against safety case based pacing",
+      "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing"
+    },
+    {
+      "text": "Localizing Emergent Misalignment in Qwen2.5-7B-Instruct",
+      "url": "https://www.lesswrong.com/posts/iuJ94cbqksohNSvba/localizing-emergent-misalignment-in-qwen2-5-7b-instruct"
+    },
+    {
+      "text": "PrefixGPT: Prefix Adder Optimization by a Generative Pre-trained Transformer",
+      "url": "https://arxiv.org/abs/2511.19472"
+    },
+    {
+      "text": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+      "url": "https://arxiv.org/abs/2612.43316"
+    },
+    {
+      "text": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+      "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
+    },
+    {
+      "text": "A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct",
+      "url": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/"
+    },
+    {
+      "text": "Estimating the True Quality of Your AI Application With an Imperfect LLM Judge",
+      "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+      "url": "https://arxiv.org/abs/2612.41823"
+    },
+    {
+      "text": "Towards Empowerment Gain through Causal Structure Learning in Model-Based RL",
+      "url": "https://arxiv.org/abs/2502.10077"
+    },
+    {
+      "text": "Mirror Descent Under Generalized Smoothness",
+      "url": "https://arxiv.org/abs/2502.00753"
+    },
+    {
+      "text": "Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion",
+      "url": "https://arxiv.org/abs/2612.45000"
+    },
+    {
+      "text": "Bird's Eye View Based Pretrained World model for Visual Navigation",
+      "url": "https://arxiv.org/abs/2310.18847"
+    },
+    {
+      "text": "Spatial Localized Approach for LLM Watermarks Detection under Human Edits",
+      "url": "https://arxiv.org/abs/2612.41934"
+    },
+    {
+      "text": "MBrain: A Multi-channel Self-Supervised Learning Framework for Brain Signals",
+      "url": "https://arxiv.org/abs/2306.13102"
+    },
+    {
+      "text": "AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba",
+      "url": "https://arxiv.org/abs/2106.01686"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Validating Identifying Functionals Across Causal Diagrams",
+      "url": "https://arxiv.org/abs/2612.07232"
+    },
+    {
+      "text": "Beyond Trajectory Imitation: Behaviorally Aligned Synthetic Mobility Generation",
+      "url": "https://arxiv.org/abs/2612.44724"
+    },
+    {
+      "text": "Physical Gym: Co-designing computation and control for physical systems",
+      "url": "https://arxiv.org/abs/2612.44726"
+    },
+    {
+      "text": "A Landscape Theory of Association: Paths and Choices in Representation Space",
+      "url": "https://arxiv.org/abs/2612.43353"
+    },
+    {
+      "text": "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
+      "url": "https://arxiv.org/abs/2612.44407"
+    },
+    {
+      "text": "TIDEmark: Joint Token Watermarking for Diffusion Language Models via Multi-Marginal Optimal Transport",
+      "url": "https://arxiv.org/abs/2611.39168"
+    },
+    {
+      "text": "CCMamba: Rank-Aware State-Space Modeling from Causal Scans to Incidence-Structured Mixing on Combinatorial Complexes",
+      "url": "https://arxiv.org/abs/2612.44429"
+    },
+    {
+      "text": "Equivariance and Minimum Head Counts in Looped Self-Attention",
+      "url": "https://arxiv.org/abs/2612.43344"
+    }
+  ],
+  "lastUpdated": "2026-12-29T18:42:37Z"
+}

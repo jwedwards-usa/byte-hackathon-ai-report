@@ -1,26 +1,34 @@
 {
   "mainHeadline": {
-    "text": "List of AI safety people still at AI companies, and those who quit.",
-    "url": "https://www.lesswrong.com/posts/bw6mMtrKfKZGG8fD2/list-of-ai-safety-people-still-at-ai-companies-and-those-who"
+    "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+    "url": "https://arxiv.org/abs/2612.37917"
   },
   "topStories": [
     {
-      "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
-      "url": "https://arxiv.org/abs/2612.37917"
+      "text": "List of AI safety people still at AI companies, and those who quit.",
+      "url": "https://www.lesswrong.com/posts/bw6mMtrKfKZGG8fD2/list-of-ai-safety-people-still-at-ai-companies-and-those-who"
+    },
+    {
+      "text": "An LHC for Pretraining",
+      "url": "https://www.lesswrong.com/posts/joNPLtzCphtTTkbfF/an-lhc-for-pretraining"
     },
     {
       "text": "Reward X and get more Y as a side effect",
       "url": "https://www.lesswrong.com/posts/iJgyZYajjB6ASujps/reward-x-and-get-more-y-as-a-side-effect"
-    },
-    {
-      "text": "Toward a Foundation Model for NAION Risk Stratification in GLP-1 Receptor Agonist Users: Machine Learning, Graph Neural Networks and Synthetic Digital Twins Built from PubMed-Indexed Evidence",
-      "url": "https://arxiv.org/abs/2612.43718"
     }
   ],
   "leftColumn": [
     {
-      "text": "The Optimal Amount of AI Intelligence ",
-      "url": "https://www.lesswrong.com/posts/u8YmcHX9KkRhjSrJc/the-optimal-amount-of-ai-intelligence"
+      "text": "Toward a Foundation Model for NAION Risk Stratification in GLP-1 Receptor Agonist Users: Machine Learning, Graph Neural Networks and Synthetic Digital Twins Built from PubMed-Indexed Evidence",
+      "url": "https://arxiv.org/abs/2612.43718"
+    },
+    {
+      "text": "Against safety case based pacing",
+      "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing"
+    },
+    {
+      "text": "Localizing Emergent Misalignment in Qwen2.5-7B-Instruct",
+      "url": "https://www.lesswrong.com/posts/iuJ94cbqksohNSvba/localizing-emergent-misalignment-in-qwen2-5-7b-instruct"
     },
     {
       "text": "PrefixGPT: Prefix Adder Optimization by a Generative Pre-trained Transformer",
@@ -35,89 +43,81 @@
       "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
     },
     {
-      "text": "ASK HN: WITH CHEAP CRACKED LLMS – WILL JAILBREAKING \"FREEMIUM\" SERVICES BLOOM?",
-      "url": "https://news.ycombinator.com/item?id=51104172"
+      "text": "A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct",
+      "url": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/"
     },
     {
-      "text": "The Seven Deadly Sins of AI Policy",
-      "url": "https://www.lesswrong.com/posts/LNkg7BtuwLkhbJqwi/the-seven-deadly-sins-of-ai-policy"
-    },
-    {
-      "text": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-    },
-    {
-      "text": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
-      "url": "https://arxiv.org/abs/2612.44934"
+      "text": "Estimating the True Quality of Your AI Application With an Imperfect LLM Judge",
+      "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/"
     }
   ],
   "centerColumn": [
     {
-      "text": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
-      "url": "https://arxiv.org/abs/2612.45380"
+      "text": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+      "url": "https://arxiv.org/abs/2612.41823"
     },
     {
-      "text": "Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining",
-      "url": "https://arxiv.org/abs/2611.01565"
+      "text": "Towards Empowerment Gain through Causal Structure Learning in Model-Based RL",
+      "url": "https://arxiv.org/abs/2502.10077"
     },
     {
-      "text": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
-      "url": "https://arxiv.org/abs/2612.45300"
+      "text": "Mirror Descent Under Generalized Smoothness",
+      "url": "https://arxiv.org/abs/2502.00753"
     },
     {
-      "text": "Testing rates for rotary transformers",
-      "url": "https://arxiv.org/abs/2612.44736"
+      "text": "Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion",
+      "url": "https://arxiv.org/abs/2612.45000"
     },
     {
-      "text": "TAPS: Task Aware Proposal Distributions for Speculative Sampling",
-      "url": "https://arxiv.org/abs/2603.27027"
+      "text": "Bird's Eye View Based Pretrained World model for Visual Navigation",
+      "url": "https://arxiv.org/abs/2310.18847"
     },
     {
-      "text": "Human vs. AI Qualitative Coding Groups: Agreement, Accuracy, and Abstention",
-      "url": "https://arxiv.org/abs/2612.41829"
+      "text": "Spatial Localized Approach for LLM Watermarks Detection under Human Edits",
+      "url": "https://arxiv.org/abs/2612.41934"
     },
     {
-      "text": "IAU-Bench: A New Benchmark Towards Fine-Grained Industrial Anomaly Understanding with Multimodal Large Language Models",
-      "url": "https://arxiv.org/abs/2612.43678"
+      "text": "MBrain: A Multi-channel Self-Supervised Learning Framework for Brain Signals",
+      "url": "https://arxiv.org/abs/2306.13102"
     },
     {
-      "text": "Retail robots: ethical and political inquiries",
-      "url": "https://arxiv.org/abs/2612.43681"
+      "text": "AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba",
+      "url": "https://arxiv.org/abs/2106.01686"
     }
   ],
   "rightColumn": [
     {
-      "text": "CST: Lightweight Risk Triage with Source-Grounded Evidence for Web Discussions",
-      "url": "https://arxiv.org/abs/2611.01710"
+      "text": "Validating Identifying Functionals Across Causal Diagrams",
+      "url": "https://arxiv.org/abs/2612.07232"
     },
     {
-      "text": "The cost of selective labeling in sequential risk monitoring",
-      "url": "https://arxiv.org/abs/2611.00576"
+      "text": "Beyond Trajectory Imitation: Behaviorally Aligned Synthetic Mobility Generation",
+      "url": "https://arxiv.org/abs/2612.44724"
     },
     {
-      "text": "Extremely Sparse-View Computed Tomography from 2D Projections via Pose-Aware Diffusion Priors",
-      "url": "https://arxiv.org/abs/2610.38319"
+      "text": "Physical Gym: Co-designing computation and control for physical systems",
+      "url": "https://arxiv.org/abs/2612.44726"
     },
     {
-      "text": "HGPRGDel: GPR-Aware Learning and Ranking for Growth-Coupled Gene Deletion Design",
-      "url": "https://arxiv.org/abs/2610.37478"
+      "text": "A Landscape Theory of Association: Paths and Choices in Representation Space",
+      "url": "https://arxiv.org/abs/2612.43353"
     },
     {
-      "text": "TAS-Prune: Reducing Redundant Reasoning in Large Reasoning Models via Thought-Aware Structured Pruning",
-      "url": "https://arxiv.org/abs/2610.34336"
+      "text": "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
+      "url": "https://arxiv.org/abs/2612.44407"
     },
     {
-      "text": "Privacy-Preserving Adaptive-Regularized Federated Latent Factorization of Tensors for Large-Scale Dynamic Weighted Directed Networks",
-      "url": "https://arxiv.org/abs/2612.43684"
+      "text": "TIDEmark: Joint Token Watermarking for Diffusion Language Models via Multi-Marginal Optimal Transport",
+      "url": "https://arxiv.org/abs/2611.39168"
     },
     {
-      "text": "Policy Search in Code Space for Multi-Agent Pathfinding",
-      "url": "https://arxiv.org/abs/2610.25946"
+      "text": "CCMamba: Rank-Aware State-Space Modeling from Causal Scans to Incidence-Structured Mixing on Combinatorial Complexes",
+      "url": "https://arxiv.org/abs/2612.44429"
     },
     {
-      "text": "PreSO: Privileged Representation Isolation for On-Policy Self-Distillation",
-      "url": "https://arxiv.org/abs/2610.14001"
+      "text": "Equivariance and Minimum Head Counts in Looped Self-Attention",
+      "url": "https://arxiv.org/abs/2612.43344"
     }
   ],
-  "lastUpdated": "2026-12-29T15:35:24Z"
+  "lastUpdated": "2026-12-29T18:42:37Z"
 }
