@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+    "url": "https://arxiv.org/abs/2612.37917"
+  },
+  "topStories": [
+    {
+      "text": "An LHC for Pretraining",
+      "url": "https://www.lesswrong.com/posts/joNPLtzCphtTTkbfF/an-lhc-for-pretraining"
+    },
+    {
+      "text": "List of AI safety people still at AI companies, and those who quit.",
+      "url": "https://www.lesswrong.com/posts/bw6mMtrKfKZGG8fD2/list-of-ai-safety-people-still-at-ai-companies-and-those-who"
+    },
+    {
+      "text": "We Should Expect Domestication",
+      "url": "https://www.lesswrong.com/posts/YcwjTi59e8892MJWG/we-should-expect-domestication"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Toward a Foundation Model for NAION Risk Stratification in GLP-1 Receptor Agonist Users: Machine Learning, Graph Neural Networks and Synthetic Digital Twins Built from PubMed-Indexed Evidence",
+      "url": "https://arxiv.org/abs/2612.43718"
+    },
+    {
+      "text": "Against safety case based pacing",
+      "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing"
+    },
+    {
+      "text": "Localizing Emergent Misalignment in Qwen2.5-7B-Instruct",
+      "url": "https://www.lesswrong.com/posts/iuJ94cbqksohNSvba/localizing-emergent-misalignment-in-qwen2-5-7b-instruct"
+    },
+    {
+      "text": "PrefixGPT: Prefix Adder Optimization by a Generative Pre-trained Transformer",
+      "url": "https://arxiv.org/abs/2511.19472"
+    },
+    {
+      "text": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+      "url": "https://arxiv.org/abs/2612.43316"
+    },
+    {
+      "text": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+      "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
+    },
+    {
+      "text": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+    },
+    {
+      "text": "Estimating the True Quality of Your AI Application With an Imperfect LLM Judge",
+      "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Domain-Specific Pruning of Large Mixture-of-Experts Models with Few-shot Demonstrations",
+      "url": "https://arxiv.org/abs/2504.06792"
+    },
+    {
+      "text": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+      "url": "https://arxiv.org/abs/2612.41823"
+    },
+    {
+      "text": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+      "url": "https://arxiv.org/abs/2612.45073"
+    },
+    {
+      "text": "Towards Empowerment Gain through Causal Structure Learning in Model-Based RL",
+      "url": "https://arxiv.org/abs/2502.10077"
+    },
+    {
+      "text": "Mirror Descent Under Generalized Smoothness",
+      "url": "https://arxiv.org/abs/2502.00753"
+    },
+    {
+      "text": "LogAction: Consistent Cross-system Anomaly Detection through Logs via Active Domain Adaptation",
+      "url": "https://arxiv.org/abs/2510.03288"
+    },
+    {
+      "text": "Spatial Localized Approach for LLM Watermarks Detection under Human Edits",
+      "url": "https://arxiv.org/abs/2612.41934"
+    },
+    {
+      "text": "Bird's Eye View Based Pretrained World model for Visual Navigation",
+      "url": "https://arxiv.org/abs/2310.18847"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "CallCleaner: Lightweight Bioacoustic Denoising from an Audio Foundation Model",
+      "url": "https://arxiv.org/abs/2611.11491"
+    },
+    {
+      "text": "Optimal Polynomial-Query Approximation for Consistent Submodular Maximization with Short Lookahead",
+      "url": "https://arxiv.org/abs/2611.11124"
+    },
+    {
+      "text": "BEND 2.0: Benchmarking the Capabilities Needed to Design DNA",
+      "url": "https://arxiv.org/abs/2611.03806"
+    },
+    {
+      "text": "Beyond Value Prediction: Local Action Fidelity in Centralized Action-Value Critics for Multi-Agent Continuous Control",
+      "url": "https://arxiv.org/abs/2612.44787"
+    },
+    {
+      "text": "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
+      "url": "https://arxiv.org/abs/2612.44407"
+    },
+    {
+      "text": "A Landscape Theory of Association: Paths and Choices in Representation Space",
+      "url": "https://arxiv.org/abs/2612.43353"
+    },
+    {
+      "text": "CCMamba: Rank-Aware State-Space Modeling from Causal Scans to Incidence-Structured Mixing on Combinatorial Complexes",
+      "url": "https://arxiv.org/abs/2612.44429"
+    },
+    {
+      "text": "Does Noise Hide the Prompt? Provable Injectivity and Prompt Recovery in Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.44796"
+    }
+  ],
+  "lastUpdated": "2026-12-29T21:39:46Z"
+}
