@@ -9,6 +9,10 @@
       "url": "https://www.lesswrong.com/posts/u8YmcHX9KkRhjSrJc/the-optimal-amount-of-ai-intelligence"
     },
     {
+      "text": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+      "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
+    },
+    {
       "text": "After Claude Desktop check, Anthropic says phone apps had one too",
       "url": "https://dailyai.com/2026/12/anthropic-claude-phone-apps-device-check-deleting-data/",
       "image": {
@@ -17,10 +21,6 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
-      "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
     }
   ],
   "leftColumn": [
@@ -35,6 +35,16 @@
     {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Amazon’s Health AI was talked into describing its own flaws",
+      "url": "https://dailyai.com/2026/12/amazon-health-ai-assistant-rein-security-flaws/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18532.jpg",
+        "alt": "Amazon’s Health AI was talked into describing its own flaws",
+        "width": 600,
+        "height": 400
+      }
     },
     {
       "text": "What the hell is going on at the other labs?",
@@ -55,28 +65,14 @@
       }
     },
     {
-      "text": "On Consciousness: Don't Dismiss IIT Based on Intuition Alone",
-      "url": "https://www.lesswrong.com/posts/5KhDHTvEtCp9YE3Lu/on-consciousness-don-t-dismiss-iit-based-on-intuition-alone"
-    },
-    {
       "text": "The Claude-onic Representation Hypothesis",
       "url": "https://www.lesswrong.com/posts/pNyF8sp4mp3mhjzkY/the-claude-onic-representation-hypothesis"
     }
   ],
   "centerColumn": [
     {
-      "text": "DailyAI Briefing: Taiwan hits back at Trump chip warning, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-taiwan-trump-chip-warning-plus-4-more/",
-      "image": {
-        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18522.jpg",
-        "alt": "DailyAI Briefing: Taiwan hits back at Trump chip warning, plus 4 more",
-        "width": 600,
-        "height": 400
-      }
-    },
-    {
-      "text": "This invisible light could make indoor air safer",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+      "text": "On Consciousness: Don't Dismiss IIT Based on Intuition Alone",
+      "url": "https://www.lesswrong.com/posts/5KhDHTvEtCp9YE3Lu/on-consciousness-don-t-dismiss-iit-based-on-intuition-alone"
     },
     {
       "text": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
@@ -91,8 +87,8 @@
       "url": "https://somebodygpt.com/"
     },
     {
-      "text": "Can we trust what language models say about their wants?",
-      "url": "https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/can-we-trust-what-language-models-say-about-their-wants"
+      "text": "Thoughts on AI supercontrol",
+      "url": "https://www.lesswrong.com/posts/AaMEB3gPKWREpWjDA/thoughts-on-ai-supercontrol"
     },
     {
       "text": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
@@ -107,16 +103,24 @@
     {
       "text": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
+    {
+      "text": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     }
   ],
   "rightColumn": [
     {
-      "text": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+      "text": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     },
     {
-      "text": "The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+      "text": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "url": "https://iamtechartist.com/medical-imaging/"
+    },
+    {
+      "text": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
     },
     {
       "text": "Orlando Health hospitals still on paper after AI hacking tool attack",
@@ -127,14 +131,6 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-    },
-    {
-      "text": "What’s next in space for 2027",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
     },
     {
       "text": "Trump now won’t sign the AI chip bill he backed on Christmas Eve",
@@ -165,7 +161,11 @@
         "width": 600,
         "height": 400
       }
+    },
+    {
+      "text": "Should we believe what language models say they want?",
+      "url": "https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/should-we-believe-what-language-models-say-they-want"
     }
   ],
-  "lastUpdated": "2026-12-29T06:37:23Z"
+  "lastUpdated": "2026-12-29T09:36:01Z"
 }
