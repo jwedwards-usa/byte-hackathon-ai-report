@@ -1,34 +1,36 @@
 {
   "mainHeadline": {
-    "text": "Could Chinese IP theft destroy the US AI lead?",
-    "url": "https://www.lesswrong.com/posts/CWTf8vz8HFHv2DHGY/could-chinese-ip-theft-destroy-the-us-ai-lead"
+    "text": "Anthropic’s trust problem: two more Claude checks and a refund row",
+    "url": "https://dailyai.com/2026/12/anthropic-trust-problem-claude-sift-glistening-summit-refund/",
+    "image": {
+      "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18568.jpg",
+      "alt": "Anthropic’s trust problem: two more Claude checks and a refund row",
+      "width": 600,
+      "height": 400
+    }
   },
   "topStories": [
-    {
-      "text": "Someone should make: AI safety talent map",
-      "url": "https://www.lesswrong.com/posts/zP9s9ootnZAgsD76n/someone-should-make-ai-safety-talent-map"
-    },
     {
       "text": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
       "url": "https://arxiv.org/abs/2601.10527"
     },
     {
-      "text": "Little Creature Guys as a Service",
-      "url": "https://www.lesswrong.com/posts/tnsKroHS4pt9A6ZiZ/little-creature-guys-as-a-service"
+      "text": "Free Speech, Dead Dogma",
+      "url": "https://www.lesswrong.com/posts/ojpD9Fu2cGvkywqdG/free-speech-dead-dogma"
+    },
+    {
+      "text": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     }
   ],
   "leftColumn": [
     {
+      "text": "Someone should make: AI safety talent map",
+      "url": "https://www.lesswrong.com/posts/zP9s9ootnZAgsD76n/someone-should-make-ai-safety-talent-map"
+    },
+    {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
-    },
-    {
-      "text": "The year AI hacked it all",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
-    },
-    {
-      "text": "Affine Transformations and Homography, Explained",
-      "url": "https://towardsdatascience.com/affine-transformations-and-homography-explained/"
     },
     {
       "text": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
@@ -39,85 +41,89 @@
       "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
     },
     {
-      "text": "Machine Learning-Based Day-Ahead Renewable Curtailment Forecasting",
-      "url": "https://arxiv.org/abs/2612.45550"
+      "text": "What Anthropic Employees Really Think",
+      "url": "https://www.lesswrong.com/posts/GWg4LkvkSrHMNJXFB/what-anthropic-employees-really-think"
+    },
+    {
+      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "url": "https://arxiv.org/abs/2612.45919"
+    },
+    {
+      "text": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
+      "url": "https://arxiv.org/abs/2612.45877"
     },
     {
       "text": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
       "url": "https://arxiv.org/abs/2612.46406"
-    },
-    {
-      "text": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
-      "url": "https://arxiv.org/abs/2612.45939"
     }
   ],
   "centerColumn": [
     {
-      "text": "CARVE: Certified Affordable Repair of Vetoed Maneuvers via Envelopes for Interactive Driving",
-      "url": "https://arxiv.org/abs/2606.02641"
+      "text": "Priority-Aware Cooperative Semantic Communication for Resource-Constrained Edge Networks",
+      "url": "https://arxiv.org/abs/2612.45566"
     },
     {
-      "text": "From Training to Formulas: Rethinking Linear Probing",
-      "url": "https://arxiv.org/abs/2612.46473"
+      "text": "Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments",
+      "url": "https://arxiv.org/abs/2612.46058"
     },
     {
-      "text": "A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift",
-      "url": "https://arxiv.org/abs/2612.46883"
+      "text": "Conversational DNA: A Visual Language and Interactive Atlas of Human and AI Dialogue",
+      "url": "https://arxiv.org/abs/2508.07520"
     },
     {
-      "text": "Ersatz tastes: assessing the ecological, relational, and positional fidelity of cultural tastes from silicon samples",
-      "url": "https://arxiv.org/abs/2606.30085"
+      "text": "Alto: Orchestrating Distributed Compound AI Systems with Nested Ancestry",
+      "url": "https://arxiv.org/abs/2403.04311"
     },
     {
-      "text": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-      "url": "https://arxiv.org/abs/2612.46914"
+      "text": "LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance",
+      "url": "https://arxiv.org/abs/2603.00200"
     },
     {
-      "text": "Emergence of Consciousness Traits in a SLM",
-      "url": "https://arxiv.org/abs/2612.46902"
+      "text": "AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba",
+      "url": "https://arxiv.org/abs/2106.01686"
     },
     {
-      "text": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
-      "url": "https://arxiv.org/abs/2612.47028"
+      "text": "POSITION-BASED TIE-BREAKING DISTORTS RANK-BASED COMPONENT SELECTION EVEN AFTER RECALIBRATION",
+      "url": "https://arxiv.org/abs/2612.45779"
     },
     {
-      "text": "One Capability or Many? How the Scale of Benchmark Scores Shapes What AI Leaderboards Appear to Measure",
-      "url": "https://arxiv.org/abs/2608.29420"
+      "text": "Post-Training a Russian-Language Model for Corporate Documents: Experiments, Skill Transfer, and a Comparison with T-Pro 2.0",
+      "url": "https://arxiv.org/abs/2612.43270"
     }
   ],
   "rightColumn": [
     {
-      "text": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
-      "url": "https://arxiv.org/abs/2612.46021"
+      "text": "What Does It Cost to Trust a Prediction? An Efficient Frontier for Best-Arm Identification with Advice",
+      "url": "https://arxiv.org/abs/2612.46213"
     },
     {
-      "text": "When the Martingale Never Stops Firing: Anytime-Valid Gating on Real Forecast Streams",
-      "url": "https://arxiv.org/abs/2608.30502"
+      "text": "Forecast: Today's Query Is Tomorrow's Key",
+      "url": "https://arxiv.org/abs/2612.46228"
     },
     {
-      "text": "vNeuro: Foundation for EEG Vision Models",
-      "url": "https://arxiv.org/abs/2612.46051"
+      "text": "Seen but Not Acted Upon: Vision-Language Models Compute Compositional Risk Yet Rarely Act on It",
+      "url": "https://arxiv.org/abs/2612.46242"
     },
     {
-      "text": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
-      "url": "https://arxiv.org/abs/2612.46053"
+      "text": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+      "url": "https://arxiv.org/abs/2612.46254"
     },
     {
-      "text": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
-      "url": "https://arxiv.org/abs/2612.46057"
+      "text": "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
+      "url": "https://arxiv.org/abs/2611.35059"
     },
     {
-      "text": "Fiber Fingerprints of Hidden Learning-State Dynamics",
-      "url": "https://arxiv.org/abs/2608.15976"
+      "text": "Quantum learning survives any memory loss short of total",
+      "url": "https://arxiv.org/abs/2611.34474"
     },
     {
-      "text": "Weak-to-Strong Generalization via Direct On-Policy Distillation",
-      "url": "https://arxiv.org/abs/2607.05394"
+      "text": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
+      "url": "https://arxiv.org/abs/2612.46309"
     },
     {
-      "text": "CertMix: Certified, Data-Efficient Metamaterial Design by Affine Mixing of Aligned Neural-Implicit Weight Spaces",
-      "url": "https://arxiv.org/abs/2607.04123"
+      "text": "A Proper SQ PTAS for Agnostic Learning of Arbitrarily Biased ReLUs",
+      "url": "https://arxiv.org/abs/2612.46328"
     }
   ],
-  "lastUpdated": "2026-12-30T12:36:01Z"
+  "lastUpdated": "2026-12-30T15:35:39Z"
 }
