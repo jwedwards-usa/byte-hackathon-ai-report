@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Could Chinese IP theft destroy the US AI lead?",
+    "url": "https://www.lesswrong.com/posts/CWTf8vz8HFHv2DHGY/could-chinese-ip-theft-destroy-the-us-ai-lead"
+  },
+  "topStories": [
+    {
+      "text": "What Anthropic Employees Really Think",
+      "url": "https://www.lesswrong.com/posts/GWg4LkvkSrHMNJXFB/what-anthropic-employees-really-think"
+    },
+    {
+      "text": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
+      "url": "https://arxiv.org/abs/2601.10527"
+    },
+    {
+      "text": "Little Creature Guys as a Service",
+      "url": "https://www.lesswrong.com/posts/tnsKroHS4pt9A6ZiZ/little-creature-guys-as-a-service"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Diligence: a target for superintelligence",
+      "url": "https://www.lesswrong.com/posts/9RyxFq2sAGb32C6oF/diligence-a-target-for-superintelligence"
+    },
+    {
+      "text": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "url": "https://arxiv.org/abs/2612.45520"
+    },
+    {
+      "text": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "url": "https://arxiv.org/abs/2612.46406"
+    },
+    {
+      "text": "Machine Learning-Based Day-Ahead Renewable Curtailment Forecasting",
+      "url": "https://arxiv.org/abs/2612.45550"
+    },
+    {
+      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "url": "https://arxiv.org/abs/2612.45919"
+    },
+    {
+      "text": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
+      "url": "https://arxiv.org/abs/2612.45877"
+    },
+    {
+      "text": "Political Cycles in AI Safety Research",
+      "url": "https://arxiv.org/abs/2612.46833"
+    },
+    {
+      "text": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "url": "https://arxiv.org/abs/2612.45939"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Scaling General Architectures and Optimizers with Automatic Parameterization",
+      "url": "https://arxiv.org/abs/2612.46437"
+    },
+    {
+      "text": "Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments",
+      "url": "https://arxiv.org/abs/2612.46058"
+    },
+    {
+      "text": "Late-Life Prediction of Turbofan Remaining Useful Life from Multisensor Records across Operating Regimes",
+      "url": "https://arxiv.org/abs/2612.45985"
+    },
+    {
+      "text": "Train on the Detour: Forward-Efficient Data Selection from Label-Anchored Flows",
+      "url": "https://arxiv.org/abs/2612.45975"
+    },
+    {
+      "text": "Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents",
+      "url": "https://arxiv.org/abs/2612.45476"
+    },
+    {
+      "text": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.03091"
+    },
+    {
+      "text": "Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation",
+      "url": "https://arxiv.org/abs/2612.45514"
+    },
+    {
+      "text": "Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis",
+      "url": "https://arxiv.org/abs/2612.46587"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Forecast: Today's Query Is Tomorrow's Key",
+      "url": "https://arxiv.org/abs/2612.46228"
+    },
+    {
+      "text": "Seen but Not Acted Upon: Vision-Language Models Compute Compositional Risk Yet Rarely Act on It",
+      "url": "https://arxiv.org/abs/2612.46242"
+    },
+    {
+      "text": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+      "url": "https://arxiv.org/abs/2612.46254"
+    },
+    {
+      "text": "What Does MMLU Actually Measure? A Psychometric Audit of Difficulty Structure in Aggregate Benchmark Scores",
+      "url": "https://arxiv.org/abs/2609.09372"
+    },
+    {
+      "text": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
+      "url": "https://arxiv.org/abs/2612.46309"
+    },
+    {
+      "text": "A Proper SQ PTAS for Agnostic Learning of Arbitrarily Biased ReLUs",
+      "url": "https://arxiv.org/abs/2612.46328"
+    },
+    {
+      "text": "The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives",
+      "url": "https://arxiv.org/abs/2612.46421"
+    },
+    {
+      "text": "TideSVC: Disentangled Bilingual Singing Voice Conversion with Pitch-Aware Interaction and Unified Streaming",
+      "url": "https://arxiv.org/abs/2612.45736"
+    }
+  ],
+  "lastUpdated": "2026-12-30T06:42:54Z"
+}

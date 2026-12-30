@@ -5,12 +5,12 @@
   },
   "topStories": [
     {
-      "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
-      "url": "https://arxiv.org/abs/2612.37917"
+      "text": "What Anthropic Employees Really Think",
+      "url": "https://www.lesswrong.com/posts/GWg4LkvkSrHMNJXFB/what-anthropic-employees-really-think"
     },
     {
-      "text": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
-      "url": "https://www.lesswrong.com/posts/oAcymDHiRguZWqtRb/catching-schemers-in-the-act-training-online-monitors-to"
+      "text": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
+      "url": "https://arxiv.org/abs/2601.10527"
     },
     {
       "text": "Little Creature Guys as a Service",
@@ -23,101 +23,101 @@
       "url": "https://www.lesswrong.com/posts/9RyxFq2sAGb32C6oF/diligence-a-target-for-superintelligence"
     },
     {
-      "text": "Toward a Foundation Model for NAION Risk Stratification in GLP-1 Receptor Agonist Users: Machine Learning, Graph Neural Networks and Synthetic Digital Twins Built from PubMed-Indexed Evidence",
-      "url": "https://arxiv.org/abs/2612.43718"
+      "text": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "url": "https://arxiv.org/abs/2612.45520"
     },
     {
-      "text": "China in the Last Normal Year",
-      "url": "https://www.lesswrong.com/posts/P47eHEA4mQBvSsYbp/china-in-the-last-normal-year"
+      "text": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "url": "https://arxiv.org/abs/2612.46406"
     },
     {
-      "text": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
-      "url": "https://arxiv.org/abs/2612.43316"
+      "text": "Machine Learning-Based Day-Ahead Renewable Curtailment Forecasting",
+      "url": "https://arxiv.org/abs/2612.45550"
     },
     {
-      "text": "PrefixGPT: Prefix Adder Optimization by a Generative Pre-trained Transformer",
-      "url": "https://arxiv.org/abs/2511.19472"
+      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "url": "https://arxiv.org/abs/2612.45919"
     },
     {
-      "text": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
-      "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
+      "text": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
+      "url": "https://arxiv.org/abs/2612.45877"
     },
     {
-      "text": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
-      "url": "https://arxiv.org/abs/2612.44934"
+      "text": "Political Cycles in AI Safety Research",
+      "url": "https://arxiv.org/abs/2612.46833"
     },
     {
-      "text": "ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models",
-      "url": "https://arxiv.org/abs/2609.34457"
+      "text": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "url": "https://arxiv.org/abs/2612.45939"
     }
   ],
   "centerColumn": [
     {
-      "text": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "url": "https://arxiv.org/abs/2612.45387"
+      "text": "Scaling General Architectures and Optimizers with Automatic Parameterization",
+      "url": "https://arxiv.org/abs/2612.46437"
     },
     {
-      "text": "Human vs. AI Qualitative Coding Groups: Agreement, Accuracy, and Abstention",
-      "url": "https://arxiv.org/abs/2612.41829"
+      "text": "Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments",
+      "url": "https://arxiv.org/abs/2612.46058"
     },
     {
-      "text": "Training thermodynamic computers by backpropagation",
-      "url": "https://arxiv.org/abs/2612.42035"
+      "text": "Late-Life Prediction of Turbofan Remaining Useful Life from Multisensor Records across Operating Regimes",
+      "url": "https://arxiv.org/abs/2612.45985"
     },
     {
-      "text": "LTD3: Long-Tailed Dataset Distillation with Diverse Experts",
-      "url": "https://arxiv.org/abs/2612.16219"
+      "text": "Train on the Detour: Forward-Efficient Data Selection from Label-Anchored Flows",
+      "url": "https://arxiv.org/abs/2612.45975"
     },
     {
-      "text": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
-      "url": "https://arxiv.org/abs/2612.39004"
+      "text": "Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents",
+      "url": "https://arxiv.org/abs/2612.45476"
     },
     {
-      "text": "IAU-Bench: A New Benchmark Towards Fine-Grained Industrial Anomaly Understanding with Multimodal Large Language Models",
-      "url": "https://arxiv.org/abs/2612.43678"
+      "text": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.03091"
     },
     {
-      "text": "Retail robots: ethical and political inquiries",
-      "url": "https://arxiv.org/abs/2612.43681"
+      "text": "Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation",
+      "url": "https://arxiv.org/abs/2612.45514"
     },
     {
-      "text": "Silent Failures in Continual Object Detection: A Microcontroller-Scale Case Study",
-      "url": "https://arxiv.org/abs/2604.09576"
+      "text": "Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis",
+      "url": "https://arxiv.org/abs/2612.46587"
     }
   ],
   "rightColumn": [
     {
-      "text": "Loop-Aware Compression for Looped Mixture-of-Experts: Pass-Stratified Expert Pruning and L2-Anchored Differentiable GGUF Block-Scale Distillation",
-      "url": "https://arxiv.org/abs/2612.43567"
+      "text": "Forecast: Today's Query Is Tomorrow's Key",
+      "url": "https://arxiv.org/abs/2612.46228"
     },
     {
-      "text": "EMBER: Benchmarking EEG-to-Multimodal Retrieval and Reconstruction",
-      "url": "https://arxiv.org/abs/2612.43585"
+      "text": "Seen but Not Acted Upon: Vision-Language Models Compute Compositional Risk Yet Rarely Act on It",
+      "url": "https://arxiv.org/abs/2612.46242"
     },
     {
-      "text": "An Axiomatic Framework for Reinforcement Learning in Open Multi-Agent Systems",
-      "url": "https://arxiv.org/abs/2611.03301"
+      "text": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+      "url": "https://arxiv.org/abs/2612.46254"
     },
     {
-      "text": "Where Is a Prediction Model Miscalibrated, and for Whom? Local Audits in Outcome-Learned Pockets",
-      "url": "https://arxiv.org/abs/2611.02639"
+      "text": "What Does MMLU Actually Measure? A Psychometric Audit of Difficulty Structure in Aggregate Benchmark Scores",
+      "url": "https://arxiv.org/abs/2609.09372"
     },
     {
-      "text": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-      "url": "https://arxiv.org/abs/2611.02440"
+      "text": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
+      "url": "https://arxiv.org/abs/2612.46309"
     },
     {
-      "text": "Exploiting Textual Semantics for Robust Cross-View Object Correspondence",
-      "url": "https://arxiv.org/abs/2611.02356"
+      "text": "A Proper SQ PTAS for Agnostic Learning of Arbitrarily Biased ReLUs",
+      "url": "https://arxiv.org/abs/2612.46328"
     },
     {
-      "text": "CST: Lightweight Risk Triage with Source-Grounded Evidence for Web Discussions",
-      "url": "https://arxiv.org/abs/2611.01710"
+      "text": "The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives",
+      "url": "https://arxiv.org/abs/2612.46421"
     },
     {
-      "text": "Privacy-Preserving Adaptive-Regularized Federated Latent Factorization of Tensors for Large-Scale Dynamic Weighted Directed Networks",
-      "url": "https://arxiv.org/abs/2612.43684"
+      "text": "TideSVC: Disentangled Bilingual Singing Voice Conversion with Pitch-Aware Interaction and Unified Streaming",
+      "url": "https://arxiv.org/abs/2612.45736"
     }
   ],
-  "lastUpdated": "2026-12-30T03:40:07Z"
+  "lastUpdated": "2026-12-30T06:42:54Z"
 }
