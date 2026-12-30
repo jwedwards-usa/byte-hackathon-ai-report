@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "Anthropic’s trust problem: two more Claude checks and a refund row",
+    "url": "https://dailyai.com/2026/12/anthropic-trust-problem-claude-sift-glistening-summit-refund/",
+    "image": {
+      "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18568.jpg",
+      "alt": "Anthropic’s trust problem: two more Claude checks and a refund row",
+      "width": 600,
+      "height": 400
+    }
+  },
+  "topStories": [
+    {
+      "text": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
+      "url": "https://arxiv.org/abs/2601.10527"
+    },
+    {
+      "text": "Free Speech, Dead Dogma",
+      "url": "https://www.lesswrong.com/posts/ojpD9Fu2cGvkywqdG/free-speech-dead-dogma"
+    },
+    {
+      "text": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Someone should make: AI safety talent map",
+      "url": "https://www.lesswrong.com/posts/zP9s9ootnZAgsD76n/someone-should-make-ai-safety-talent-map"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/"
+    },
+    {
+      "text": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
+    },
+    {
+      "text": "What Anthropic Employees Really Think",
+      "url": "https://www.lesswrong.com/posts/GWg4LkvkSrHMNJXFB/what-anthropic-employees-really-think"
+    },
+    {
+      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "url": "https://arxiv.org/abs/2612.45919"
+    },
+    {
+      "text": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
+      "url": "https://arxiv.org/abs/2612.45877"
+    },
+    {
+      "text": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "url": "https://arxiv.org/abs/2612.46406"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Priority-Aware Cooperative Semantic Communication for Resource-Constrained Edge Networks",
+      "url": "https://arxiv.org/abs/2612.45566"
+    },
+    {
+      "text": "Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments",
+      "url": "https://arxiv.org/abs/2612.46058"
+    },
+    {
+      "text": "Conversational DNA: A Visual Language and Interactive Atlas of Human and AI Dialogue",
+      "url": "https://arxiv.org/abs/2508.07520"
+    },
+    {
+      "text": "Alto: Orchestrating Distributed Compound AI Systems with Nested Ancestry",
+      "url": "https://arxiv.org/abs/2403.04311"
+    },
+    {
+      "text": "LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance",
+      "url": "https://arxiv.org/abs/2603.00200"
+    },
+    {
+      "text": "AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba",
+      "url": "https://arxiv.org/abs/2106.01686"
+    },
+    {
+      "text": "POSITION-BASED TIE-BREAKING DISTORTS RANK-BASED COMPONENT SELECTION EVEN AFTER RECALIBRATION",
+      "url": "https://arxiv.org/abs/2612.45779"
+    },
+    {
+      "text": "Post-Training a Russian-Language Model for Corporate Documents: Experiments, Skill Transfer, and a Comparison with T-Pro 2.0",
+      "url": "https://arxiv.org/abs/2612.43270"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "What Does It Cost to Trust a Prediction? An Efficient Frontier for Best-Arm Identification with Advice",
+      "url": "https://arxiv.org/abs/2612.46213"
+    },
+    {
+      "text": "Forecast: Today's Query Is Tomorrow's Key",
+      "url": "https://arxiv.org/abs/2612.46228"
+    },
+    {
+      "text": "Seen but Not Acted Upon: Vision-Language Models Compute Compositional Risk Yet Rarely Act on It",
+      "url": "https://arxiv.org/abs/2612.46242"
+    },
+    {
+      "text": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+      "url": "https://arxiv.org/abs/2612.46254"
+    },
+    {
+      "text": "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
+      "url": "https://arxiv.org/abs/2611.35059"
+    },
+    {
+      "text": "Quantum learning survives any memory loss short of total",
+      "url": "https://arxiv.org/abs/2611.34474"
+    },
+    {
+      "text": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
+      "url": "https://arxiv.org/abs/2612.46309"
+    },
+    {
+      "text": "A Proper SQ PTAS for Agnostic Learning of Arbitrarily Biased ReLUs",
+      "url": "https://arxiv.org/abs/2612.46328"
+    }
+  ],
+  "lastUpdated": "2026-12-30T15:35:39Z"
+}
