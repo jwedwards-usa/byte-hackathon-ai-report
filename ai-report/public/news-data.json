@@ -19,11 +19,27 @@
       }
     },
     {
-      "text": "LoRA Cramming: You can fit 100 behaviours into one LoRA",
-      "url": "https://www.lesswrong.com/posts/Hx83RWiEdsBwRjpDG/lora-cramming-you-can-fit-100-behaviours-into-one-lora"
+      "text": "Telling LLMs what their episode is for reduces reward hacking",
+      "url": "https://www.lesswrong.com/posts/7LfhXy7YKpsNeTL6R/telling-llms-what-their-episode-is-for-reduces-reward"
     }
   ],
   "leftColumn": [
+    {
+      "text": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
+      "url": "https://arxiv.org/abs/2601.10527"
+    },
+    {
+      "text": "LoRA Cramming: You can hide 100 behaviours in one LoRA at different strengths",
+      "url": "https://www.lesswrong.com/posts/Hx83RWiEdsBwRjpDG/lora-cramming-you-can-hide-100-behaviours-in-one-lora-at"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "HPMOR Illustrated Audiobook",
+      "url": "https://www.lesswrong.com/posts/vjAGA3kY4mYEn6n2w/hpmor-illustrated-audiobook"
+    },
     {
       "text": "Anthropic’s trust problem: two more Claude checks and a refund row",
       "url": "https://dailyai.com/2026/12/anthropic-trust-problem-claude-sift-glistening-summit-refund/",
@@ -35,101 +51,85 @@
       }
     },
     {
-      "text": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
-      "url": "https://arxiv.org/abs/2601.10527"
+      "text": "Machine Learning-Based Day-Ahead Renewable Curtailment Forecasting",
+      "url": "https://arxiv.org/abs/2612.45550"
     },
     {
-      "text": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-    },
-    {
-      "text": "Someone should make: AI safety talent map",
-      "url": "https://www.lesswrong.com/posts/zP9s9ootnZAgsD76n/someone-should-make-ai-safety-talent-map"
-    },
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
-    },
-    {
-      "text": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
-      "url": "https://arxiv.org/abs/2612.46406"
+      "text": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "url": "https://arxiv.org/abs/2612.45520"
     },
     {
       "text": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
       "url": "https://arxiv.org/abs/2612.45939"
-    },
-    {
-      "text": "Machine Learning-Based Day-Ahead Renewable Curtailment Forecasting",
-      "url": "https://arxiv.org/abs/2612.45550"
     }
   ],
   "centerColumn": [
     {
-      "text": "Inverse design of the transmission matrix in a random system using Machine Learning",
-      "url": "https://arxiv.org/abs/2506.13057"
-    },
-    {
-      "text": "Why Silicon Sampling Fails",
-      "url": "https://arxiv.org/abs/2612.45751"
+      "text": "The Feedback Hamiltonian is the Score Function: A Diffusion-Model Framework for Quantum Trajectory Reversal",
+      "url": "https://arxiv.org/abs/2604.21210"
     },
     {
       "text": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
       "url": "https://arxiv.org/abs/2612.45905"
     },
     {
-      "text": "What Does a Training Token Buy? Contextual Information Gain Beyond Perplexity Across Open Model Suites",
-      "url": "https://arxiv.org/abs/2612.45730"
+      "text": "Optimal Calibration and Power Limits for Large Language Model Watermark Detection",
+      "url": "https://arxiv.org/abs/2612.46062"
     },
     {
-      "text": "Alto: Orchestrating Distributed Compound AI Systems with Nested Ancestry",
-      "url": "https://arxiv.org/abs/2403.04311"
+      "text": "Rare or Absent? Label-Shift Correction for Source-Free Domain Adaptation with Possibly Missing Classes",
+      "url": "https://arxiv.org/abs/2612.46109"
     },
     {
-      "text": "AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba",
-      "url": "https://arxiv.org/abs/2106.01686"
+      "text": "SurfaceGen: Surface-by-Surface Lens Design and Continuation with Ray-Tracing Feedback",
+      "url": "https://arxiv.org/abs/2612.46196"
     },
     {
-      "text": "LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance",
-      "url": "https://arxiv.org/abs/2603.00200"
+      "text": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.03091"
     },
     {
-      "text": "Global Virtual Node-Enhanced Graph Neural Networks for AC Power Flow Prediction",
-      "url": "https://arxiv.org/abs/2612.45963"
+      "text": "MOLDCAST: Finding and Explaining Contradictions with a Single Inner Product",
+      "url": "https://arxiv.org/abs/2611.38271"
+    },
+    {
+      "text": "From Training to Formulas: Rethinking Linear Probing",
+      "url": "https://arxiv.org/abs/2612.46473"
     }
   ],
   "rightColumn": [
     {
-      "text": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
-      "url": "https://arxiv.org/abs/2612.46254"
+      "text": "Synapo: Contrastive Character Learning for Image-Based Phylogenetic Inference",
+      "url": "https://arxiv.org/abs/2612.46814"
     },
     {
-      "text": "Learning Transferable Representations Across Distributional Shifts via Koopman Operator and Optimal Transport",
-      "url": "https://arxiv.org/abs/2611.40883"
+      "text": "TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps",
+      "url": "https://arxiv.org/abs/2612.46826"
     },
     {
-      "text": "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
-      "url": "https://arxiv.org/abs/2611.35059"
+      "text": "Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models",
+      "url": "https://arxiv.org/abs/2612.46404"
     },
     {
-      "text": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
-      "url": "https://arxiv.org/abs/2612.46309"
+      "text": "Agentic Control of Post-Drift Evolutionary Adaptation for Streaming Data-Driven Optimization",
+      "url": "https://arxiv.org/abs/2612.45967"
     },
     {
-      "text": "A Proper SQ PTAS for Agnostic Learning of Arbitrarily Biased ReLUs",
-      "url": "https://arxiv.org/abs/2612.46328"
+      "text": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes",
+      "url": "https://arxiv.org/abs/2612.45929"
     },
     {
-      "text": "Content and context in a computational model of cortical hierarchy",
-      "url": "https://arxiv.org/abs/2612.46620"
+      "text": "Where does learning beat classical solvers on long-range interactions? An equal-accuracy frontier across seven cases",
+      "url": "https://arxiv.org/abs/2612.46479"
     },
     {
       "text": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
       "url": "https://arxiv.org/abs/2612.45890"
     },
     {
-      "text": "Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models",
-      "url": "https://arxiv.org/abs/2612.46404"
+      "text": "GO-Flow: Positive-Only Graph Learning from Conditional Flow Fields",
+      "url": "https://arxiv.org/abs/2612.46515"
     }
   ],
-  "lastUpdated": "2026-12-30T18:39:06Z"
+  "lastUpdated": "2026-12-30T21:32:09Z"
 }
