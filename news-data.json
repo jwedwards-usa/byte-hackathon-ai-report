@@ -1,23 +1,39 @@
 {
   "mainHeadline": {
-    "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
-    "url": "https://arxiv.org/abs/2612.37917"
+    "text": "Could Chinese IP theft destroy the US AI lead?",
+    "url": "https://www.lesswrong.com/posts/CWTf8vz8HFHv2DHGY/could-chinese-ip-theft-destroy-the-us-ai-lead"
   },
   "topStories": [
     {
-      "text": "China in the Last Normal Year",
-      "url": "https://www.lesswrong.com/posts/P47eHEA4mQBvSsYbp/china-in-the-last-normal-year"
+      "text": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+      "url": "https://arxiv.org/abs/2612.37917"
+    },
+    {
+      "text": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+      "url": "https://www.lesswrong.com/posts/oAcymDHiRguZWqtRb/catching-schemers-in-the-act-training-online-monitors-to"
+    },
+    {
+      "text": "Little Creature Guys as a Service",
+      "url": "https://www.lesswrong.com/posts/tnsKroHS4pt9A6ZiZ/little-creature-guys-as-a-service"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Diligence: a target for superintelligence",
+      "url": "https://www.lesswrong.com/posts/9RyxFq2sAGb32C6oF/diligence-a-target-for-superintelligence"
     },
     {
       "text": "Toward a Foundation Model for NAION Risk Stratification in GLP-1 Receptor Agonist Users: Machine Learning, Graph Neural Networks and Synthetic Digital Twins Built from PubMed-Indexed Evidence",
       "url": "https://arxiv.org/abs/2612.43718"
     },
     {
+      "text": "China in the Last Normal Year",
+      "url": "https://www.lesswrong.com/posts/P47eHEA4mQBvSsYbp/china-in-the-last-normal-year"
+    },
+    {
       "text": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
       "url": "https://arxiv.org/abs/2612.43316"
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "PrefixGPT: Prefix Adder Optimization by a Generative Pre-trained Transformer",
       "url": "https://arxiv.org/abs/2511.19472"
@@ -27,97 +43,81 @@
       "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/"
     },
     {
-      "text": "We Should Expect Domestication",
-      "url": "https://www.lesswrong.com/posts/YcwjTi59e8892MJWG/we-should-expect-domestication"
-    },
-    {
-      "text": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
-    },
-    {
       "text": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
       "url": "https://arxiv.org/abs/2612.44934"
     },
     {
       "text": "ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models",
       "url": "https://arxiv.org/abs/2609.34457"
-    },
-    {
-      "text": "Post-Training LLMs as Better Decision-Making Agents: A Regret-Minimization Approach",
-      "url": "https://arxiv.org/abs/2511.04393"
-    },
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
     }
   ],
   "centerColumn": [
     {
-      "text": "Is It the Edit or the Rerun? Decomposing Recorded Repairs in Reflective Prompt Optimization",
-      "url": "https://arxiv.org/abs/2612.42874"
+      "text": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.45387"
     },
     {
-      "text": "Anchor-TDF: Coupling Temporal-Difference Flows through Discrete Occupancy",
-      "url": "https://arxiv.org/abs/2612.45045"
+      "text": "Human vs. AI Qualitative Coding Groups: Agreement, Accuracy, and Abstention",
+      "url": "https://arxiv.org/abs/2612.41829"
     },
     {
-      "text": "Human-Scene Graph: Agentic Body-Aware Spatial Reasoning",
-      "url": "https://arxiv.org/abs/2612.43410"
+      "text": "Training thermodynamic computers by backpropagation",
+      "url": "https://arxiv.org/abs/2612.42035"
     },
     {
-      "text": "Testing rates for rotary transformers",
-      "url": "https://arxiv.org/abs/2612.44736"
+      "text": "LTD3: Long-Tailed Dataset Distillation with Diverse Experts",
+      "url": "https://arxiv.org/abs/2612.16219"
     },
     {
-      "text": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
-      "url": "https://arxiv.org/abs/2612.44685"
+      "text": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+      "url": "https://arxiv.org/abs/2612.39004"
     },
     {
-      "text": "Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model",
-      "url": "https://arxiv.org/abs/2612.44665"
+      "text": "IAU-Bench: A New Benchmark Towards Fine-Grained Industrial Anomaly Understanding with Multimodal Large Language Models",
+      "url": "https://arxiv.org/abs/2612.43678"
     },
     {
-      "text": "Approximate Graph Networks Contain Exact Dynamic Programs",
-      "url": "https://arxiv.org/abs/2612.44607"
+      "text": "Retail robots: ethical and political inquiries",
+      "url": "https://arxiv.org/abs/2612.43681"
     },
     {
-      "text": "Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds",
-      "url": "https://arxiv.org/abs/2612.43546"
+      "text": "Silent Failures in Continual Object Detection: A Microcontroller-Scale Case Study",
+      "url": "https://arxiv.org/abs/2604.09576"
     }
   ],
   "rightColumn": [
     {
-      "text": "HoldFire: Beyond Per-Frame Reweighting for Proactive Streaming Video Dialogue",
-      "url": "https://arxiv.org/abs/2612.44318"
+      "text": "Loop-Aware Compression for Looped Mixture-of-Experts: Pass-Stratified Expert Pruning and L2-Anchored Differentiable GGUF Block-Scale Distillation",
+      "url": "https://arxiv.org/abs/2612.43567"
     },
     {
-      "text": "Business Context Inference for Autonomous Cyber Defense",
-      "url": "https://arxiv.org/abs/2612.43714"
+      "text": "EMBER: Benchmarking EEG-to-Multimodal Retrieval and Reconstruction",
+      "url": "https://arxiv.org/abs/2612.43585"
+    },
+    {
+      "text": "An Axiomatic Framework for Reinforcement Learning in Open Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2611.03301"
+    },
+    {
+      "text": "Where Is a Prediction Model Miscalibrated, and for Whom? Local Audits in Outcome-Learned Pockets",
+      "url": "https://arxiv.org/abs/2611.02639"
+    },
+    {
+      "text": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "url": "https://arxiv.org/abs/2611.02440"
+    },
+    {
+      "text": "Exploiting Textual Semantics for Robust Cross-View Object Correspondence",
+      "url": "https://arxiv.org/abs/2611.02356"
+    },
+    {
+      "text": "CST: Lightweight Risk Triage with Source-Grounded Evidence for Web Discussions",
+      "url": "https://arxiv.org/abs/2611.01710"
     },
     {
       "text": "Privacy-Preserving Adaptive-Regularized Federated Latent Factorization of Tensors for Large-Scale Dynamic Weighted Directed Networks",
       "url": "https://arxiv.org/abs/2612.43684"
-    },
-    {
-      "text": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.41557"
-    },
-    {
-      "text": "Knowing the Time Is Not Keeping Time: Temporal Commitments for Streaming Video-Language Models",
-      "url": "https://arxiv.org/abs/2612.44261"
-    },
-    {
-      "text": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
-      "url": "https://arxiv.org/abs/2612.41200"
-    },
-    {
-      "text": "Models and Their Worlds: Representation, Generation, and Biological Discovery",
-      "url": "https://arxiv.org/abs/2612.43757"
-    },
-    {
-      "text": "In Search of Lost Consistency in Dataset Distillation",
-      "url": "https://arxiv.org/abs/2612.43762"
     }
   ],
-  "lastUpdated": "2026-12-30T00:46:56Z"
+  "lastUpdated": "2026-12-30T03:40:07Z"
 }
