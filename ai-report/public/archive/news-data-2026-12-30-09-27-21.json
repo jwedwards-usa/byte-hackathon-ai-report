@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "Could Chinese IP theft destroy the US AI lead?",
+    "url": "https://www.lesswrong.com/posts/CWTf8vz8HFHv2DHGY/could-chinese-ip-theft-destroy-the-us-ai-lead"
+  },
+  "topStories": [
+    {
+      "text": "Someone should make: AI safety talent map",
+      "url": "https://www.lesswrong.com/posts/zP9s9ootnZAgsD76n/someone-should-make-ai-safety-talent-map"
+    },
+    {
+      "text": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
+      "url": "https://arxiv.org/abs/2601.10527"
+    },
+    {
+      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "url": "https://arxiv.org/abs/2612.45919"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "url": "https://arxiv.org/abs/2612.46406"
+    },
+    {
+      "text": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "url": "https://arxiv.org/abs/2612.45520"
+    },
+    {
+      "text": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "url": "https://arxiv.org/abs/2612.45939"
+    },
+    {
+      "text": "Political Cycles in AI Safety Research",
+      "url": "https://arxiv.org/abs/2612.46833"
+    },
+    {
+      "text": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
+      "url": "https://arxiv.org/abs/2612.45877"
+    },
+    {
+      "text": "Machine Learning-Based Day-Ahead Renewable Curtailment Forecasting",
+      "url": "https://arxiv.org/abs/2612.45550"
+    },
+    {
+      "text": "Collusion through conventions",
+      "url": "https://www.lesswrong.com/posts/qRYfgqCufXS9qdDk7/collusion-through-conventions"
+    },
+    {
+      "text": "Little Creature Guys as a Service",
+      "url": "https://www.lesswrong.com/posts/tnsKroHS4pt9A6ZiZ/little-creature-guys-as-a-service"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Same Checkpoints, Opposite Conclusions: How Evaluation Choices Shape Measured Evidence Use Across Post-Training",
+      "url": "https://arxiv.org/abs/2612.46119"
+    },
+    {
+      "text": "Neural networks in contact geometry",
+      "url": "https://arxiv.org/abs/2612.47119"
+    },
+    {
+      "text": "First-order propagation of subspace-induced uncertainty in parameter estimation using stochastic reduced-order models for linear steady and transient problems",
+      "url": "https://arxiv.org/abs/2612.46962"
+    },
+    {
+      "text": "A Multi-Metric, Cost-Sensitive, and Representation-Separability Transfer Learning Framework for MRI",
+      "url": "https://arxiv.org/abs/2612.46926"
+    },
+    {
+      "text": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "url": "https://arxiv.org/abs/2612.47169"
+    },
+    {
+      "text": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "url": "https://arxiv.org/abs/2612.47173"
+    },
+    {
+      "text": "Toner: Improving Muon and AdamW with Input Geometry",
+      "url": "https://arxiv.org/abs/2612.47176"
+    },
+    {
+      "text": "Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin",
+      "url": "https://arxiv.org/abs/2612.45470"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Orbit: State Tracking with Orthogonal and Triangular State-Space Models",
+      "url": "https://arxiv.org/abs/2612.47027"
+    },
+    {
+      "text": "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
+      "url": "https://arxiv.org/abs/2611.35059"
+    },
+    {
+      "text": "From Queries to Missions: Learning When and What to Assess in Disaster Agents",
+      "url": "https://arxiv.org/abs/2612.46636"
+    },
+    {
+      "text": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "url": "https://arxiv.org/abs/2612.46643"
+    },
+    {
+      "text": "Learn from Your Better Self: On-Policy Recovery for Sparse Language Models",
+      "url": "https://arxiv.org/abs/2612.45180"
+    },
+    {
+      "text": "PRISM: Prior Relational Information for Self-supervised Modeling to Enhance Solubility OOD Generalization",
+      "url": "https://arxiv.org/abs/2610.25605"
+    },
+    {
+      "text": "Activation-Adjacent Layer Normalization: Effects on Approximation Power",
+      "url": "https://arxiv.org/abs/2610.21527"
+    },
+    {
+      "text": "Kolmogorov-Arnold Networks: Curse of Dimensionality and Structural Bias",
+      "url": "https://arxiv.org/abs/2610.21480"
+    }
+  ],
+  "lastUpdated": "2026-12-30T09:27:21Z"
+}
