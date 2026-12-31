@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "My 2027 Bingo Card",
+    "url": "https://www.lesswrong.com/posts/zDqYwkLYbT8gG9Qzg/my-2027-bingo-card"
+  },
+  "topStories": [
+    {
+      "text": "User Message Fine-tuning:  Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+      "url": "https://www.lesswrong.com/posts/4HGmPMSKEX6xzig8g/user-message-fine-tuning-implanting-beliefs-preferences-and"
+    },
+    {
+      "text": "Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs",
+      "url": "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/"
+    },
+    {
+      "text": "An attempt to model AI-induced growth in individual research productivity",
+      "url": "https://www.lesswrong.com/posts/Z3iwBCYfZuLw6ehFd/an-attempt-to-model-ai-induced-growth-in-individual-research"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+      "url": "https://arxiv.org/abs/2612.48724"
+    },
+    {
+      "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
+      "url": "https://dailyai.com/2026/12/anthropic-cuts-off-spacex-tesla-claude-grok-distillation/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18588.jpg",
+        "alt": "Anthropic cut off SpaceX after Claude was used to train Grok",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "url": "https://arxiv.org/abs/2612.47830"
+    },
+    {
+      "text": "Cuba Strikes, Military AI, and Silicon Valley",
+      "url": "https://www.lesswrong.com/posts/nkbyPJxoR5zvds5gx/cuba-strikes-military-ai-and-silicon-valley"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+      "url": "https://arxiv.org/abs/2612.49047"
+    },
+    {
+      "text": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency",
+      "url": "https://arxiv.org/abs/2612.48404"
+    },
+    {
+      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "url": "https://arxiv.org/abs/2612.45919"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "SFed-LoRA: A Client-Size and Rank-Aware Scaling Law for the Stability of Linear Federated Low-Rank Adaptation",
+      "url": "https://arxiv.org/abs/2603.08058"
+    },
+    {
+      "text": "Temporal Straightening for Latent Planning",
+      "url": "https://arxiv.org/abs/2603.12231"
+    },
+    {
+      "text": "AI Agents Replacing Human Players: Application in Game Balancing",
+      "url": "https://arxiv.org/abs/2612.48927"
+    },
+    {
+      "text": "Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima",
+      "url": "https://arxiv.org/abs/2604.09258"
+    },
+    {
+      "text": "Mean Flow Policy Optimization",
+      "url": "https://arxiv.org/abs/2604.14698"
+    },
+    {
+      "text": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+      "url": "https://arxiv.org/abs/2612.48956"
+    },
+    {
+      "text": "Dutch ModernBERT: Pretraining, Design Ablations, and Text-and-Data-Mining Opt-Out Filtering",
+      "url": "https://arxiv.org/abs/2612.48583"
+    },
+    {
+      "text": "Binary Attention: Towards Computationally Efficient Large Language Models",
+      "url": "https://arxiv.org/abs/2612.48556"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads",
+      "url": "https://arxiv.org/abs/2612.47859"
+    },
+    {
+      "text": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+      "url": "https://arxiv.org/abs/2612.48089"
+    },
+    {
+      "text": "NEBULA: A Spherical Representation for Panoramic Depth Estimation",
+      "url": "https://arxiv.org/abs/2612.47882"
+    },
+    {
+      "text": "Certified Deep Large-Margin SVDD for Robust Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.48106"
+    },
+    {
+      "text": "Inferring Interatomic Potentials from Dynamical Observables without Differentiating Trajectories",
+      "url": "https://arxiv.org/abs/2611.32851"
+    },
+    {
+      "text": "Strategic Perspective Activation in Argumentation: Removal versus Reversal of Blocked Attacks",
+      "url": "https://arxiv.org/abs/2612.47918"
+    },
+    {
+      "text": "Sparse-to-Sparse Feature Learning for Cross-Layer Analysis and Steering",
+      "url": "https://arxiv.org/abs/2611.33640"
+    },
+    {
+      "text": "FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents",
+      "url": "https://arxiv.org/abs/2612.47992"
+    }
+  ],
+  "lastUpdated": "2026-12-31T12:36:30Z"
+}
