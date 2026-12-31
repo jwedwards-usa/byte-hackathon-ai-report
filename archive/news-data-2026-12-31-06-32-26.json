@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+    "url": "https://arxiv.org/abs/2612.48724"
+  },
+  "topStories": [
+    {
+      "text": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "url": "https://arxiv.org/abs/2612.47830"
+    },
+    {
+      "text": "Cuba Strikes, Military AI, and Silicon Valley",
+      "url": "https://www.lesswrong.com/posts/nkbyPJxoR5zvds5gx/cuba-strikes-military-ai-and-silicon-valley"
+    },
+    {
+      "text": "Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?",
+      "url": "https://arxiv.org/abs/2612.48328"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency",
+      "url": "https://arxiv.org/abs/2612.48404"
+    },
+    {
+      "text": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+      "url": "https://arxiv.org/abs/2612.47351"
+    },
+    {
+      "text": "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+      "url": "https://arxiv.org/abs/2612.47464"
+    },
+    {
+      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "url": "https://arxiv.org/abs/2612.45919"
+    },
+    {
+      "text": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
+      "url": "https://arxiv.org/abs/2612.48402"
+    },
+    {
+      "text": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+      "url": "https://arxiv.org/abs/2612.49047"
+    },
+    {
+      "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
+      "url": "https://dailyai.com/2026/12/anthropic-cuts-off-spacex-tesla-claude-grok-distillation/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18588.jpg",
+        "alt": "Anthropic cut off SpaceX after Claude was used to train Grok",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Continual In-Domain Pre-training of Transformers to solve domain-specific NLP Tasks",
+      "url": "https://arxiv.org/abs/2612.48396"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
+      "url": "https://arxiv.org/abs/2612.47643"
+    },
+    {
+      "text": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+      "url": "https://arxiv.org/abs/2612.48290"
+    },
+    {
+      "text": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+      "url": "https://arxiv.org/abs/2612.48217"
+    },
+    {
+      "text": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+      "url": "https://arxiv.org/abs/2612.47551"
+    },
+    {
+      "text": "AI Agents Replacing Human Players: Application in Game Balancing",
+      "url": "https://arxiv.org/abs/2612.48927"
+    },
+    {
+      "text": "They Train the Fusion. We Measure It",
+      "url": "https://arxiv.org/abs/2612.48577"
+    },
+    {
+      "text": "Dutch ModernBERT: Pretraining, Design Ablations, and Text-and-Data-Mining Opt-Out Filtering",
+      "url": "https://arxiv.org/abs/2612.48583"
+    },
+    {
+      "text": "Emergent Effective Physics Inside Frozen Neural World Models",
+      "url": "https://arxiv.org/abs/2612.25794"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Strategic Perspective Activation in Argumentation: Removal versus Reversal of Blocked Attacks",
+      "url": "https://arxiv.org/abs/2612.47918"
+    },
+    {
+      "text": "FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents",
+      "url": "https://arxiv.org/abs/2612.47992"
+    },
+    {
+      "text": "Temporal Logics on Finite Traces: Automata-Theoretic Reasoning and Synthesis",
+      "url": "https://arxiv.org/abs/2612.48065"
+    },
+    {
+      "text": "OrganicBench: Can Large Language Models Reason Like Chemists?",
+      "url": "https://arxiv.org/abs/2612.48086"
+    },
+    {
+      "text": "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.48111"
+    },
+    {
+      "text": "Taming Update Drift in Asynchronous Federated Learning via Orthogonal Calibration",
+      "url": "https://arxiv.org/abs/2502.15940"
+    },
+    {
+      "text": "Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks",
+      "url": "https://arxiv.org/abs/2612.48121"
+    },
+    {
+      "text": "From Mixed Readings to Reliable NO2 Estimates: Mechanism-Informed Historical Contribution Modeling for Mobile Sensor Calibration",
+      "url": "https://arxiv.org/abs/2612.48127"
+    }
+  ],
+  "lastUpdated": "2026-12-31T06:32:26Z"
+}
