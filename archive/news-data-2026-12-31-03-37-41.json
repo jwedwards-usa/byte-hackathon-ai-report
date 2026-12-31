@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "Cuba Strikes, Military AI, and Silicon Valley",
+    "url": "https://www.lesswrong.com/posts/nkbyPJxoR5zvds5gx/cuba-strikes-military-ai-and-silicon-valley"
+  },
+  "topStories": [
+    {
+      "text": "Resurrection of LessOnline 2026",
+      "url": "https://www.lesswrong.com/posts/sE2jPJXDBzFppEyNz/resurrection-of-lessonline-2026"
+    },
+    {
+      "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
+      "url": "https://dailyai.com/2026/12/anthropic-cuts-off-spacex-tesla-claude-grok-distillation/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18588.jpg",
+        "alt": "Anthropic cut off SpaceX after Claude was used to train Grok",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
+      "url": "https://arxiv.org/abs/2601.10527"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Solving the alignment problem with Scott Alexander's weird 14-year-old reading of 'Moby-Dick'",
+      "url": "https://www.lesswrong.com/posts/gTZNCjtGdwtZBXNpX/solving-the-alignment-problem-with-scott-alexander-s-weird"
+    },
+    {
+      "text": "Telling LLMs what their episode is for reduces reward hacking",
+      "url": "https://www.lesswrong.com/posts/7LfhXy7YKpsNeTL6R/telling-llms-what-their-episode-is-for-reduces-reward"
+    },
+    {
+      "text": "Anthropic’s trust problem: two more Claude checks and a refund row",
+      "url": "https://dailyai.com/2026/12/anthropic-trust-problem-claude-sift-glistening-summit-refund/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18568.jpg",
+        "alt": "Anthropic’s trust problem: two more Claude checks and a refund row",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "url": "https://arxiv.org/abs/2612.46406"
+    },
+    {
+      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "url": "https://arxiv.org/abs/2612.45919"
+    },
+    {
+      "text": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "url": "https://arxiv.org/abs/2612.45520"
+    },
+    {
+      "text": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
+      "url": "https://arxiv.org/abs/2612.45877"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Minimax-Optimal Average-Reward RL via $\\lambda$-Targeted Q-Learning",
+      "url": "https://arxiv.org/abs/2612.46828"
+    },
+    {
+      "text": "Conversational DNA: A Visual Language and Interactive Atlas of Human and AI Dialogue",
+      "url": "https://arxiv.org/abs/2508.07520"
+    },
+    {
+      "text": "A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift",
+      "url": "https://arxiv.org/abs/2612.46883"
+    },
+    {
+      "text": "Calibrating Long-Range Attention with Semantic Needles for Long-Context Pretraining Data Selection",
+      "url": "https://arxiv.org/abs/2612.45860"
+    },
+    {
+      "text": "BREAKING THE GRADIENT BARRIER: UNVEILING LARGE LANGUAGE MODELS FOR STRATEGIC CLASSIFICATION",
+      "url": "https://arxiv.org/abs/2511.06979"
+    },
+    {
+      "text": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
+      "url": "https://arxiv.org/abs/2612.47028"
+    },
+    {
+      "text": "Informed Asymmetric Actor-Critic: Leveraging Privileged Signals Beyond Full-State Access",
+      "url": "https://arxiv.org/abs/2509.26000"
+    },
+    {
+      "text": "Masked Training for Robust Arrhythmia Detection from Digitalized Multiple Layout ECG Images",
+      "url": "https://arxiv.org/abs/2508.09165"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
+      "url": "https://arxiv.org/abs/2612.46021"
+    },
+    {
+      "text": "Unified Weakly Modular Function Guarantees",
+      "url": "https://arxiv.org/abs/2612.22912"
+    },
+    {
+      "text": "vNeuro: Foundation for EEG Vision Models",
+      "url": "https://arxiv.org/abs/2612.46051"
+    },
+    {
+      "text": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
+      "url": "https://arxiv.org/abs/2612.46053"
+    },
+    {
+      "text": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "url": "https://arxiv.org/abs/2612.46057"
+    },
+    {
+      "text": "Random Splits Overstate Knowledge Tracing",
+      "url": "https://arxiv.org/abs/2612.17303"
+    },
+    {
+      "text": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
+      "url": "https://arxiv.org/abs/2612.27635"
+    },
+    {
+      "text": "Learning One Decision Tree Across Survival Prediction Horizons",
+      "url": "https://arxiv.org/abs/2612.11676"
+    }
+  ],
+  "lastUpdated": "2026-12-31T03:37:41Z"
+}
