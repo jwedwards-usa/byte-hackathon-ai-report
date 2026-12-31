@@ -1,12 +1,12 @@
 {
   "mainHeadline": {
-    "text": "The Collective Theory of Change of AI Safety",
-    "url": "https://www.lesswrong.com/posts/RDN6mENfu6CxMLq2K/the-collective-theory-of-change-of-ai-safety-1"
+    "text": "Resurrection of LessOnline 2026",
+    "url": "https://www.lesswrong.com/posts/sE2jPJXDBzFppEyNz/resurrection-of-lessonline-2026"
   },
   "topStories": [
     {
-      "text": "Anthropic and Alignment",
-      "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
+      "text": "Telling LLMs what their episode is for reduces reward hacking",
+      "url": "https://www.lesswrong.com/posts/7LfhXy7YKpsNeTL6R/telling-llms-what-their-episode-is-for-reduces-reward"
     },
     {
       "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
@@ -19,22 +19,22 @@
       }
     },
     {
-      "text": "Telling LLMs what their episode is for reduces reward hacking",
-      "url": "https://www.lesswrong.com/posts/7LfhXy7YKpsNeTL6R/telling-llms-what-their-episode-is-for-reduces-reward"
+      "text": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
+      "url": "https://arxiv.org/abs/2601.10527"
     }
   ],
   "leftColumn": [
     {
-      "text": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
-      "url": "https://arxiv.org/abs/2601.10527"
-    },
-    {
-      "text": "LoRA Cramming: You can hide 100 behaviours in one LoRA at different strengths",
-      "url": "https://www.lesswrong.com/posts/Hx83RWiEdsBwRjpDG/lora-cramming-you-can-hide-100-behaviours-in-one-lora-at"
-    },
-    {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Do the English love flowers?",
+      "url": "https://www.lesswrong.com/posts/nN7JtvN3zqKYD8Saa/do-the-english-love-flowers"
+    },
+    {
+      "text": "Solving the alignment problem with Scott Alexander's weird 14-year-old reading of 'Moby-Dick'",
+      "url": "https://www.lesswrong.com/posts/gTZNCjtGdwtZBXNpX/solving-the-alignment-problem-with-scott-alexander-s-weird"
     },
     {
       "text": "HPMOR Illustrated Audiobook",
@@ -51,38 +51,30 @@
       }
     },
     {
-      "text": "Machine Learning-Based Day-Ahead Renewable Curtailment Forecasting",
-      "url": "https://arxiv.org/abs/2612.45550"
-    },
-    {
-      "text": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
-      "url": "https://arxiv.org/abs/2612.45520"
+      "text": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
+      "url": "https://arxiv.org/abs/2612.45877"
     },
     {
       "text": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
       "url": "https://arxiv.org/abs/2612.45939"
+    },
+    {
+      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "url": "https://arxiv.org/abs/2612.45919"
     }
   ],
   "centerColumn": [
     {
-      "text": "The Feedback Hamiltonian is the Score Function: A Diffusion-Model Framework for Quantum Trajectory Reversal",
-      "url": "https://arxiv.org/abs/2604.21210"
+      "text": "POSITION-BASED TIE-BREAKING DISTORTS RANK-BASED COMPONENT SELECTION EVEN AFTER RECALIBRATION",
+      "url": "https://arxiv.org/abs/2612.45779"
     },
     {
-      "text": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
-      "url": "https://arxiv.org/abs/2612.45905"
+      "text": "Inverse design of the transmission matrix in a random system using Machine Learning",
+      "url": "https://arxiv.org/abs/2506.13057"
     },
     {
-      "text": "Optimal Calibration and Power Limits for Large Language Model Watermark Detection",
-      "url": "https://arxiv.org/abs/2612.46062"
-    },
-    {
-      "text": "Rare or Absent? Label-Shift Correction for Source-Free Domain Adaptation with Possibly Missing Classes",
-      "url": "https://arxiv.org/abs/2612.46109"
-    },
-    {
-      "text": "SurfaceGen: Surface-by-Surface Lens Design and Continuation with Ray-Tracing Feedback",
-      "url": "https://arxiv.org/abs/2612.46196"
+      "text": "LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance",
+      "url": "https://arxiv.org/abs/2603.00200"
     },
     {
       "text": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
@@ -93,43 +85,51 @@
       "url": "https://arxiv.org/abs/2611.38271"
     },
     {
-      "text": "From Training to Formulas: Rethinking Linear Probing",
-      "url": "https://arxiv.org/abs/2612.46473"
+      "text": "Global Virtual Node-Enhanced Graph Neural Networks for AC Power Flow Prediction",
+      "url": "https://arxiv.org/abs/2612.45963"
+    },
+    {
+      "text": "Optimal Calibration and Power Limits for Large Language Model Watermark Detection",
+      "url": "https://arxiv.org/abs/2612.46062"
+    },
+    {
+      "text": "Rare or Absent? Label-Shift Correction for Source-Free Domain Adaptation with Possibly Missing Classes",
+      "url": "https://arxiv.org/abs/2612.46109"
     }
   ],
   "rightColumn": [
     {
-      "text": "Synapo: Contrastive Character Learning for Image-Based Phylogenetic Inference",
-      "url": "https://arxiv.org/abs/2612.46814"
+      "text": "Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space",
+      "url": "https://arxiv.org/abs/2612.07173"
     },
     {
-      "text": "TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps",
-      "url": "https://arxiv.org/abs/2612.46826"
+      "text": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "url": "https://arxiv.org/abs/2612.46643"
     },
     {
-      "text": "Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models",
-      "url": "https://arxiv.org/abs/2612.46404"
+      "text": "What Does It Cost to Trust a Prediction? An Efficient Frontier for Best-Arm Identification with Advice",
+      "url": "https://arxiv.org/abs/2612.46213"
     },
     {
-      "text": "Agentic Control of Post-Drift Evolutionary Adaptation for Streaming Data-Driven Optimization",
-      "url": "https://arxiv.org/abs/2612.45967"
+      "text": "Forecast: Today's Query Is Tomorrow's Key",
+      "url": "https://arxiv.org/abs/2612.46228"
     },
     {
-      "text": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes",
-      "url": "https://arxiv.org/abs/2612.45929"
+      "text": "Seen but Not Acted Upon: Vision-Language Models Compute Compositional Risk Yet Rarely Act on It",
+      "url": "https://arxiv.org/abs/2612.46242"
     },
     {
-      "text": "Where does learning beat classical solvers on long-range interactions? An equal-accuracy frontier across seven cases",
-      "url": "https://arxiv.org/abs/2612.46479"
+      "text": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+      "url": "https://arxiv.org/abs/2612.46254"
     },
     {
-      "text": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
-      "url": "https://arxiv.org/abs/2612.45890"
+      "text": "Learning Transferable Representations Across Distributional Shifts via Koopman Operator and Optimal Transport",
+      "url": "https://arxiv.org/abs/2611.40883"
     },
     {
-      "text": "GO-Flow: Positive-Only Graph Learning from Conditional Flow Fields",
-      "url": "https://arxiv.org/abs/2612.46515"
+      "text": "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
+      "url": "https://arxiv.org/abs/2611.35059"
     }
   ],
-  "lastUpdated": "2026-12-30T21:32:09Z"
+  "lastUpdated": "2026-12-31T00:50:06Z"
 }
