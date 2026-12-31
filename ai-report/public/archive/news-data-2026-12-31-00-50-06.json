@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "Resurrection of LessOnline 2026",
+    "url": "https://www.lesswrong.com/posts/sE2jPJXDBzFppEyNz/resurrection-of-lessonline-2026"
+  },
+  "topStories": [
+    {
+      "text": "Telling LLMs what their episode is for reduces reward hacking",
+      "url": "https://www.lesswrong.com/posts/7LfhXy7YKpsNeTL6R/telling-llms-what-their-episode-is-for-reduces-reward"
+    },
+    {
+      "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
+      "url": "https://dailyai.com/2026/12/anthropic-cuts-off-spacex-tesla-claude-grok-distillation/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18588.jpg",
+        "alt": "Anthropic cut off SpaceX after Claude was used to train Grok",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
+      "url": "https://arxiv.org/abs/2601.10527"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Do the English love flowers?",
+      "url": "https://www.lesswrong.com/posts/nN7JtvN3zqKYD8Saa/do-the-english-love-flowers"
+    },
+    {
+      "text": "Solving the alignment problem with Scott Alexander's weird 14-year-old reading of 'Moby-Dick'",
+      "url": "https://www.lesswrong.com/posts/gTZNCjtGdwtZBXNpX/solving-the-alignment-problem-with-scott-alexander-s-weird"
+    },
+    {
+      "text": "HPMOR Illustrated Audiobook",
+      "url": "https://www.lesswrong.com/posts/vjAGA3kY4mYEn6n2w/hpmor-illustrated-audiobook"
+    },
+    {
+      "text": "Anthropic’s trust problem: two more Claude checks and a refund row",
+      "url": "https://dailyai.com/2026/12/anthropic-trust-problem-claude-sift-glistening-summit-refund/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18568.jpg",
+        "alt": "Anthropic’s trust problem: two more Claude checks and a refund row",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
+      "url": "https://arxiv.org/abs/2612.45877"
+    },
+    {
+      "text": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "url": "https://arxiv.org/abs/2612.45939"
+    },
+    {
+      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "url": "https://arxiv.org/abs/2612.45919"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "POSITION-BASED TIE-BREAKING DISTORTS RANK-BASED COMPONENT SELECTION EVEN AFTER RECALIBRATION",
+      "url": "https://arxiv.org/abs/2612.45779"
+    },
+    {
+      "text": "Inverse design of the transmission matrix in a random system using Machine Learning",
+      "url": "https://arxiv.org/abs/2506.13057"
+    },
+    {
+      "text": "LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance",
+      "url": "https://arxiv.org/abs/2603.00200"
+    },
+    {
+      "text": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.03091"
+    },
+    {
+      "text": "MOLDCAST: Finding and Explaining Contradictions with a Single Inner Product",
+      "url": "https://arxiv.org/abs/2611.38271"
+    },
+    {
+      "text": "Global Virtual Node-Enhanced Graph Neural Networks for AC Power Flow Prediction",
+      "url": "https://arxiv.org/abs/2612.45963"
+    },
+    {
+      "text": "Optimal Calibration and Power Limits for Large Language Model Watermark Detection",
+      "url": "https://arxiv.org/abs/2612.46062"
+    },
+    {
+      "text": "Rare or Absent? Label-Shift Correction for Source-Free Domain Adaptation with Possibly Missing Classes",
+      "url": "https://arxiv.org/abs/2612.46109"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space",
+      "url": "https://arxiv.org/abs/2612.07173"
+    },
+    {
+      "text": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "url": "https://arxiv.org/abs/2612.46643"
+    },
+    {
+      "text": "What Does It Cost to Trust a Prediction? An Efficient Frontier for Best-Arm Identification with Advice",
+      "url": "https://arxiv.org/abs/2612.46213"
+    },
+    {
+      "text": "Forecast: Today's Query Is Tomorrow's Key",
+      "url": "https://arxiv.org/abs/2612.46228"
+    },
+    {
+      "text": "Seen but Not Acted Upon: Vision-Language Models Compute Compositional Risk Yet Rarely Act on It",
+      "url": "https://arxiv.org/abs/2612.46242"
+    },
+    {
+      "text": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+      "url": "https://arxiv.org/abs/2612.46254"
+    },
+    {
+      "text": "Learning Transferable Representations Across Distributional Shifts via Koopman Operator and Optimal Transport",
+      "url": "https://arxiv.org/abs/2611.40883"
+    },
+    {
+      "text": "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
+      "url": "https://arxiv.org/abs/2611.35059"
+    }
+  ],
+  "lastUpdated": "2026-12-31T00:50:06Z"
+}
