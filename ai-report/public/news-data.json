@@ -1,12 +1,46 @@
 {
   "mainHeadline": {
-    "text": "Cuba Strikes, Military AI, and Silicon Valley",
-    "url": "https://www.lesswrong.com/posts/nkbyPJxoR5zvds5gx/cuba-strikes-military-ai-and-silicon-valley"
+    "text": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+    "url": "https://arxiv.org/abs/2612.48724"
   },
   "topStories": [
     {
-      "text": "Resurrection of LessOnline 2026",
-      "url": "https://www.lesswrong.com/posts/sE2jPJXDBzFppEyNz/resurrection-of-lessonline-2026"
+      "text": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "url": "https://arxiv.org/abs/2612.47830"
+    },
+    {
+      "text": "Cuba Strikes, Military AI, and Silicon Valley",
+      "url": "https://www.lesswrong.com/posts/nkbyPJxoR5zvds5gx/cuba-strikes-military-ai-and-silicon-valley"
+    },
+    {
+      "text": "Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?",
+      "url": "https://arxiv.org/abs/2612.48328"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency",
+      "url": "https://arxiv.org/abs/2612.48404"
+    },
+    {
+      "text": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+      "url": "https://arxiv.org/abs/2612.47351"
+    },
+    {
+      "text": "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+      "url": "https://arxiv.org/abs/2612.47464"
+    },
+    {
+      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "url": "https://arxiv.org/abs/2612.45919"
+    },
+    {
+      "text": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
+      "url": "https://arxiv.org/abs/2612.48402"
+    },
+    {
+      "text": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+      "url": "https://arxiv.org/abs/2612.49047"
     },
     {
       "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
@@ -19,117 +53,77 @@
       }
     },
     {
-      "text": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",
-      "url": "https://arxiv.org/abs/2601.10527"
-    }
-  ],
-  "leftColumn": [
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
-    },
-    {
-      "text": "Solving the alignment problem with Scott Alexander's weird 14-year-old reading of 'Moby-Dick'",
-      "url": "https://www.lesswrong.com/posts/gTZNCjtGdwtZBXNpX/solving-the-alignment-problem-with-scott-alexander-s-weird"
-    },
-    {
-      "text": "Telling LLMs what their episode is for reduces reward hacking",
-      "url": "https://www.lesswrong.com/posts/7LfhXy7YKpsNeTL6R/telling-llms-what-their-episode-is-for-reduces-reward"
-    },
-    {
-      "text": "Anthropic’s trust problem: two more Claude checks and a refund row",
-      "url": "https://dailyai.com/2026/12/anthropic-trust-problem-claude-sift-glistening-summit-refund/",
-      "image": {
-        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18568.jpg",
-        "alt": "Anthropic’s trust problem: two more Claude checks and a refund row",
-        "width": 600,
-        "height": 400
-      }
-    },
-    {
-      "text": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
-      "url": "https://arxiv.org/abs/2612.46406"
-    },
-    {
-      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
-      "url": "https://arxiv.org/abs/2612.45919"
-    },
-    {
-      "text": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
-      "url": "https://arxiv.org/abs/2612.45520"
-    },
-    {
-      "text": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
-      "url": "https://arxiv.org/abs/2612.45877"
+      "text": "Continual In-Domain Pre-training of Transformers to solve domain-specific NLP Tasks",
+      "url": "https://arxiv.org/abs/2612.48396"
     }
   ],
   "centerColumn": [
     {
-      "text": "Minimax-Optimal Average-Reward RL via $\\lambda$-Targeted Q-Learning",
-      "url": "https://arxiv.org/abs/2612.46828"
+      "text": "Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
+      "url": "https://arxiv.org/abs/2612.47643"
     },
     {
-      "text": "Conversational DNA: A Visual Language and Interactive Atlas of Human and AI Dialogue",
-      "url": "https://arxiv.org/abs/2508.07520"
+      "text": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+      "url": "https://arxiv.org/abs/2612.48290"
     },
     {
-      "text": "A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift",
-      "url": "https://arxiv.org/abs/2612.46883"
+      "text": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+      "url": "https://arxiv.org/abs/2612.48217"
     },
     {
-      "text": "Calibrating Long-Range Attention with Semantic Needles for Long-Context Pretraining Data Selection",
-      "url": "https://arxiv.org/abs/2612.45860"
+      "text": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+      "url": "https://arxiv.org/abs/2612.47551"
     },
     {
-      "text": "BREAKING THE GRADIENT BARRIER: UNVEILING LARGE LANGUAGE MODELS FOR STRATEGIC CLASSIFICATION",
-      "url": "https://arxiv.org/abs/2511.06979"
+      "text": "AI Agents Replacing Human Players: Application in Game Balancing",
+      "url": "https://arxiv.org/abs/2612.48927"
     },
     {
-      "text": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
-      "url": "https://arxiv.org/abs/2612.47028"
+      "text": "They Train the Fusion. We Measure It",
+      "url": "https://arxiv.org/abs/2612.48577"
     },
     {
-      "text": "Informed Asymmetric Actor-Critic: Leveraging Privileged Signals Beyond Full-State Access",
-      "url": "https://arxiv.org/abs/2509.26000"
+      "text": "Dutch ModernBERT: Pretraining, Design Ablations, and Text-and-Data-Mining Opt-Out Filtering",
+      "url": "https://arxiv.org/abs/2612.48583"
     },
     {
-      "text": "Masked Training for Robust Arrhythmia Detection from Digitalized Multiple Layout ECG Images",
-      "url": "https://arxiv.org/abs/2508.09165"
+      "text": "Emergent Effective Physics Inside Frozen Neural World Models",
+      "url": "https://arxiv.org/abs/2612.25794"
     }
   ],
   "rightColumn": [
     {
-      "text": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
-      "url": "https://arxiv.org/abs/2612.46021"
+      "text": "Strategic Perspective Activation in Argumentation: Removal versus Reversal of Blocked Attacks",
+      "url": "https://arxiv.org/abs/2612.47918"
     },
     {
-      "text": "Unified Weakly Modular Function Guarantees",
-      "url": "https://arxiv.org/abs/2612.22912"
+      "text": "FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents",
+      "url": "https://arxiv.org/abs/2612.47992"
     },
     {
-      "text": "vNeuro: Foundation for EEG Vision Models",
-      "url": "https://arxiv.org/abs/2612.46051"
+      "text": "Temporal Logics on Finite Traces: Automata-Theoretic Reasoning and Synthesis",
+      "url": "https://arxiv.org/abs/2612.48065"
     },
     {
-      "text": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
-      "url": "https://arxiv.org/abs/2612.46053"
+      "text": "OrganicBench: Can Large Language Models Reason Like Chemists?",
+      "url": "https://arxiv.org/abs/2612.48086"
     },
     {
-      "text": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
-      "url": "https://arxiv.org/abs/2612.46057"
+      "text": "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.48111"
     },
     {
-      "text": "Random Splits Overstate Knowledge Tracing",
-      "url": "https://arxiv.org/abs/2612.17303"
+      "text": "Taming Update Drift in Asynchronous Federated Learning via Orthogonal Calibration",
+      "url": "https://arxiv.org/abs/2502.15940"
     },
     {
-      "text": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
-      "url": "https://arxiv.org/abs/2612.27635"
+      "text": "Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks",
+      "url": "https://arxiv.org/abs/2612.48121"
     },
     {
-      "text": "Learning One Decision Tree Across Survival Prediction Horizons",
-      "url": "https://arxiv.org/abs/2612.11676"
+      "text": "From Mixed Readings to Reliable NO2 Estimates: Mechanism-Informed Historical Contribution Modeling for Mobile Sensor Calibration",
+      "url": "https://arxiv.org/abs/2612.48127"
     }
   ],
-  "lastUpdated": "2026-12-31T03:37:41Z"
+  "lastUpdated": "2026-12-31T06:32:26Z"
 }
