@@ -1,36 +1,30 @@
 {
   "mainHeadline": {
-    "text": "My 2027 Bingo Card",
-    "url": "https://www.lesswrong.com/posts/zDqYwkLYbT8gG9Qzg/my-2027-bingo-card"
+    "text": "AI #201: DeepMind Hacked",
+    "url": "https://www.lesswrong.com/posts/9tjCe6KaNbzgeKYY8/ai-201-deepmind-hacked"
   },
   "topStories": [
+    {
+      "text": "My 2027 Bingo Card",
+      "url": "https://www.lesswrong.com/posts/zDqYwkLYbT8gG9Qzg/my-2027-bingo-card"
+    },
     {
       "text": "User Message Fine-tuning:  Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
       "url": "https://www.lesswrong.com/posts/4HGmPMSKEX6xzig8g/user-message-fine-tuning-implanting-beliefs-preferences-and"
     },
     {
-      "text": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-    },
-    {
-      "text": "DailyAI Briefing: Amodei puts security first, plus 4 more",
-      "url": "https://dailyai.com/2026/12/dailyai-briefing-amodei-security-first-plus-4-more/",
-      "image": {
-        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18656.jpg",
-        "alt": "DailyAI Briefing: Amodei puts security first, plus 4 more",
-        "width": 600,
-        "height": 400
-      }
+      "text": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+      "url": "https://arxiv.org/abs/2612.48724"
     }
   ],
   "leftColumn": [
     {
-      "text": "Newer Claude seems more willing to implement user tracking",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+      "text": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
     },
     {
-      "text": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
-      "url": "https://arxiv.org/abs/2612.48724"
+      "text": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "url": "https://arxiv.org/abs/2612.47830"
     },
     {
       "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
@@ -43,93 +37,99 @@
       }
     },
     {
-      "text": "The Modulation Lens",
-      "url": "https://www.lesswrong.com/posts/Jg2eRsEqSML3rdXCp/the-modulation-lens"
-    },
-    {
-      "text": "Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs",
-      "url": "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/"
-    },
-    {
-      "text": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
-      "url": "https://arxiv.org/abs/2612.47830"
-    },
-    {
-      "text": "Cuba Strikes, Military AI, and Silicon Valley",
-      "url": "https://www.lesswrong.com/posts/nkbyPJxoR5zvds5gx/cuba-strikes-military-ai-and-silicon-valley"
-    },
-    {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Predictions for 2027",
+      "url": "https://www.lesswrong.com/posts/uh69LQBpnfEMuxnzc/predictions-for-2027"
+    },
+    {
+      "text": "DailyAI Briefing: Amodei puts security first, plus 4 more",
+      "url": "https://dailyai.com/2026/12/dailyai-briefing-amodei-security-first-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18656.jpg",
+        "alt": "DailyAI Briefing: Amodei puts security first, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    },
+    {
+      "text": "An attempt to model AI-induced growth in individual research productivity",
+      "url": "https://www.lesswrong.com/posts/Z3iwBCYfZuLw6ehFd/an-attempt-to-model-ai-induced-growth-in-individual-research"
     }
   ],
   "centerColumn": [
     {
-      "text": "Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory",
-      "url": "https://arxiv.org/abs/2612.48768"
+      "text": "AI Agents Replacing Human Players: Application in Game Balancing",
+      "url": "https://arxiv.org/abs/2612.48927"
     },
     {
-      "text": "Dynamic Memory-enhanced Pattern Relevance Prediction for Long-tailed Graph Classification",
-      "url": "https://arxiv.org/abs/2611.27141"
-    },
-    {
-      "text": "When Tool Knowledge Remains but Access Fails: Factorized Tool Memory for Continual Tool Learning",
-      "url": "https://arxiv.org/abs/2610.15492"
+      "text": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+      "url": "https://arxiv.org/abs/2612.48956"
     },
     {
       "text": "AdaWrite: Adaptive Write Depth Routing for Test-Time Training",
       "url": "https://arxiv.org/abs/2612.48634"
     },
     {
-      "text": "Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization",
-      "url": "https://arxiv.org/abs/2612.00626"
+      "text": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
+      "url": "https://arxiv.org/abs/2612.47513"
     },
     {
-      "text": "Emergent Effective Physics Inside Frozen Neural World Models",
-      "url": "https://arxiv.org/abs/2612.25794"
+      "text": "Hidden Tails: Certifying Tail-Risk Claims under Selective Labels",
+      "url": "https://arxiv.org/abs/2611.12713"
     },
     {
-      "text": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
-      "url": "https://arxiv.org/abs/2612.48312"
+      "text": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+      "url": "https://arxiv.org/abs/2612.48290"
     },
     {
-      "text": "Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective",
-      "url": "https://arxiv.org/abs/2612.33022"
+      "text": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+      "url": "https://arxiv.org/abs/2612.48217"
+    },
+    {
+      "text": "CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)",
+      "url": "https://arxiv.org/abs/2612.47206"
     }
   ],
   "rightColumn": [
     {
-      "text": "Emergent Inverse-Depth Scaling From Nonlinearity In Attention",
-      "url": "https://arxiv.org/abs/2610.11063"
+      "text": "UniShield: An Adaptive Multi-Agent Framework for Unified Forgery Image Detection and Localization",
+      "url": "https://arxiv.org/abs/2510.03161"
     },
     {
-      "text": "When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.48676"
+      "text": "Certified Deep Large-Margin SVDD for Robust Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.48106"
     },
     {
-      "text": "How Much Speedup Is Left for Speculative Decoding on MoE Models?",
-      "url": "https://arxiv.org/abs/2612.47734"
+      "text": "ROVER: Recursive Reasoning Over Videos with Vision-Language Models for Embodied Tasks",
+      "url": "https://arxiv.org/abs/2508.01943"
     },
     {
-      "text": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
-      "url": "https://arxiv.org/abs/2612.47735"
+      "text": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+      "url": "https://arxiv.org/abs/2612.48151"
     },
     {
-      "text": "Efficient Preconditioned Optimization Methods with Frequent Directions",
-      "url": "https://arxiv.org/abs/2610.16792"
+      "text": "LoopNav: Benchmarking Spatial Consistency in World Models",
+      "url": "https://arxiv.org/abs/2505.22976"
     },
     {
-      "text": "Steering and certified editing with nearest prototypes",
-      "url": "https://arxiv.org/abs/2612.49148"
+      "text": "Spectral-Inspired Neural Operator Learning with Limited Data and Unknown Physics",
+      "url": "https://arxiv.org/abs/2505.21573"
     },
     {
-      "text": "Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed",
-      "url": "https://arxiv.org/abs/2612.48619"
+      "text": "SageAttention2++: A More Efficient Implementation of SageAttention2",
+      "url": "https://arxiv.org/abs/2505.21136"
     },
     {
-      "text": "Entity-Centric Exploration through Latent Dynamics for Visual Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.47771"
+      "text": "OCRBench v2: An Improved Benchmark for Evaluating Large Multimodal Models on Visual Text Localization and Reasoning",
+      "url": "https://arxiv.org/abs/2501.00321"
     }
   ],
-  "lastUpdated": "2026-12-31T15:35:40Z"
+  "lastUpdated": "2026-12-31T18:35:35Z"
 }
