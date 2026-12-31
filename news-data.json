@@ -1,46 +1,26 @@
 {
   "mainHeadline": {
-    "text": "An attempt to model AI-induced growth in individual research productivity",
-    "url": "https://www.lesswrong.com/posts/Z3iwBCYfZuLw6ehFd/an-attempt-to-model-ai-induced-growth-in-individual-research"
+    "text": "My 2027 Bingo Card",
+    "url": "https://www.lesswrong.com/posts/zDqYwkLYbT8gG9Qzg/my-2027-bingo-card"
   },
   "topStories": [
     {
-      "text": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
-      "url": "https://arxiv.org/abs/2612.48724"
+      "text": "User Message Fine-tuning:  Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+      "url": "https://www.lesswrong.com/posts/4HGmPMSKEX6xzig8g/user-message-fine-tuning-implanting-beliefs-preferences-and"
     },
     {
-      "text": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
-      "url": "https://arxiv.org/abs/2612.47830"
+      "text": "Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs",
+      "url": "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/"
     },
     {
-      "text": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-      "url": "https://arxiv.org/abs/2612.49047"
+      "text": "An attempt to model AI-induced growth in individual research productivity",
+      "url": "https://www.lesswrong.com/posts/Z3iwBCYfZuLw6ehFd/an-attempt-to-model-ai-induced-growth-in-individual-research"
     }
   ],
   "leftColumn": [
     {
-      "text": "Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?",
-      "url": "https://arxiv.org/abs/2612.48328"
-    },
-    {
-      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
-      "url": "https://arxiv.org/abs/2612.45919"
-    },
-    {
-      "text": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
-      "url": "https://arxiv.org/abs/2612.48402"
-    },
-    {
-      "text": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
-      "url": "https://arxiv.org/abs/2612.47351"
-    },
-    {
-      "text": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency",
-      "url": "https://arxiv.org/abs/2612.48404"
-    },
-    {
-      "text": "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
-      "url": "https://arxiv.org/abs/2612.47464"
+      "text": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+      "url": "https://arxiv.org/abs/2612.48724"
     },
     {
       "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
@@ -53,77 +33,97 @@
       }
     },
     {
-      "text": "Improving Reliability and Explainability of Medical Question Answering through Atomic Fact Checking in Retrieval-Augmented LLMs",
-      "url": "https://arxiv.org/abs/2505.24830"
+      "text": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "url": "https://arxiv.org/abs/2612.47830"
+    },
+    {
+      "text": "Cuba Strikes, Military AI, and Silicon Valley",
+      "url": "https://www.lesswrong.com/posts/nkbyPJxoR5zvds5gx/cuba-strikes-military-ai-and-silicon-valley"
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+      "url": "https://arxiv.org/abs/2612.49047"
+    },
+    {
+      "text": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency",
+      "url": "https://arxiv.org/abs/2612.48404"
+    },
+    {
+      "text": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+      "url": "https://arxiv.org/abs/2612.45919"
     }
   ],
   "centerColumn": [
     {
-      "text": "Training-Free One-Shot Learning Across Domains",
-      "url": "https://arxiv.org/abs/2612.47854"
+      "text": "SFed-LoRA: A Client-Size and Rank-Aware Scaling Law for the Stability of Linear Federated Low-Rank Adaptation",
+      "url": "https://arxiv.org/abs/2603.08058"
     },
     {
-      "text": "Model and Harness: Execution Repairs and Policy Adaptation in Pac-Man",
-      "url": "https://arxiv.org/abs/2612.38505"
+      "text": "Temporal Straightening for Latent Planning",
+      "url": "https://arxiv.org/abs/2603.12231"
     },
     {
-      "text": "SignDiT: Hand-Faithful Pose-Guided Video Generation for Sign Language",
-      "url": "https://arxiv.org/abs/2612.47450"
+      "text": "AI Agents Replacing Human Players: Application in Game Balancing",
+      "url": "https://arxiv.org/abs/2612.48927"
     },
     {
-      "text": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
-      "url": "https://arxiv.org/abs/2612.48290"
+      "text": "Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima",
+      "url": "https://arxiv.org/abs/2604.09258"
     },
     {
-      "text": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
-      "url": "https://arxiv.org/abs/2612.47444"
+      "text": "Mean Flow Policy Optimization",
+      "url": "https://arxiv.org/abs/2604.14698"
     },
     {
-      "text": "Does the Validation Protocol Change the Verdict? Spatial and Temporal Transferability of Machine-Learning Air-Quality Models Across Beijing's Monitoring Network",
-      "url": "https://arxiv.org/abs/2612.48175"
+      "text": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+      "url": "https://arxiv.org/abs/2612.48956"
     },
     {
-      "text": "ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.47350"
+      "text": "Dutch ModernBERT: Pretraining, Design Ablations, and Text-and-Data-Mining Opt-Out Filtering",
+      "url": "https://arxiv.org/abs/2612.48583"
     },
     {
-      "text": "Spatio-Spectral Domain-Adversarial Learning for Cross-Session Semantic EEG Decoding",
-      "url": "https://arxiv.org/abs/2612.47640"
+      "text": "Binary Attention: Towards Computationally Efficient Large Language Models",
+      "url": "https://arxiv.org/abs/2612.48556"
     }
   ],
   "rightColumn": [
     {
-      "text": "Less Is More: Grounding Patient Simulators in Real Conversations",
-      "url": "https://arxiv.org/abs/2612.47347"
+      "text": "Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads",
+      "url": "https://arxiv.org/abs/2612.47859"
     },
     {
-      "text": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
-      "url": "https://arxiv.org/abs/2612.48890"
+      "text": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+      "url": "https://arxiv.org/abs/2612.48089"
     },
     {
-      "text": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
-      "url": "https://arxiv.org/abs/2612.47611"
+      "text": "NEBULA: A Spherical Representation for Panoramic Depth Estimation",
+      "url": "https://arxiv.org/abs/2612.47882"
     },
     {
-      "text": "Learning the dynamics of clinical trajectories during hospitalization",
-      "url": "https://arxiv.org/abs/2612.47620"
+      "text": "Certified Deep Large-Margin SVDD for Robust Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.48106"
     },
     {
-      "text": "Beyond Prompt Activations: Steering Language Models with Completion Trajectories",
-      "url": "https://arxiv.org/abs/2612.48826"
+      "text": "Inferring Interatomic Potentials from Dynamical Observables without Differentiating Trajectories",
+      "url": "https://arxiv.org/abs/2611.32851"
     },
     {
-      "text": "Gaussian Process Covariances for the Prediction Error of Boosted Trees",
-      "url": "https://arxiv.org/abs/2612.48777"
+      "text": "Strategic Perspective Activation in Argumentation: Removal versus Reversal of Blocked Attacks",
+      "url": "https://arxiv.org/abs/2612.47918"
     },
     {
-      "text": "When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.48676"
+      "text": "Sparse-to-Sparse Feature Learning for Cross-Layer Analysis and Steering",
+      "url": "https://arxiv.org/abs/2611.33640"
     },
     {
-      "text": "How Much Speedup Is Left for Speculative Decoding on MoE Models?",
-      "url": "https://arxiv.org/abs/2612.47734"
+      "text": "FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents",
+      "url": "https://arxiv.org/abs/2612.47992"
     }
   ],
-  "lastUpdated": "2026-12-31T09:40:43Z"
+  "lastUpdated": "2026-12-31T12:36:30Z"
 }
