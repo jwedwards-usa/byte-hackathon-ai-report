@@ -1,0 +1,141 @@
+{
+  "mainHeadline": {
+    "text": "AI #201: DeepMind Hacked",
+    "url": "https://www.lesswrong.com/posts/9tjCe6KaNbzgeKYY8/ai-201-deepmind-hacked"
+  },
+  "topStories": [
+    {
+      "text": "AI Governance on Short Timelines: A Survey of our Options",
+      "url": "https://www.lesswrong.com/posts/o7WxD5kmHEYwpxrqL/ai-governance-on-short-timelines-a-survey-of-our-options"
+    },
+    {
+      "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18665.jpg",
+        "alt": "SpaceX’s Grok 5 lands just behind Anthropic and OpenAI",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "My 2027 Bingo Card",
+      "url": "https://www.lesswrong.com/posts/zDqYwkLYbT8gG9Qzg/my-2027-bingo-card"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "User Message Fine-tuning:  Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+      "url": "https://www.lesswrong.com/posts/4HGmPMSKEX6xzig8g/user-message-fine-tuning-implanting-beliefs-preferences-and"
+    },
+    {
+      "text": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+      "url": "https://arxiv.org/abs/2612.48724"
+    },
+    {
+      "text": "OPENAI ADMITS CODEX APP SENT USERS’ CODE DESPITE OPT-OUT",
+      "url": "https://dailyai.com/2026/12/openai-codex-app-sent-code-analytics-off/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18662.jpg",
+        "alt": "OpenAI admits Codex app sent users’ code despite opt-out",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "url": "https://arxiv.org/abs/2612.47830"
+    },
+    {
+      "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
+      "url": "https://dailyai.com/2026/12/anthropic-cuts-off-spacex-tesla-claude-grok-distillation/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18588.jpg",
+        "alt": "Anthropic cut off SpaceX after Claude was used to train Grok",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    },
+    {
+      "text": "An attempt to model AI-induced growth in individual research productivity",
+      "url": "https://www.lesswrong.com/posts/Z3iwBCYfZuLw6ehFd/an-attempt-to-model-ai-induced-growth-in-individual-research"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory",
+      "url": "https://arxiv.org/abs/2612.48768"
+    },
+    {
+      "text": "AI Agents Replacing Human Players: Application in Game Balancing",
+      "url": "https://arxiv.org/abs/2612.48927"
+    },
+    {
+      "text": "Gamifying Language-Mediated Abstraction: Three Years of Word Ladders in the Wild",
+      "url": "https://arxiv.org/abs/2612.48452"
+    },
+    {
+      "text": "AdaWrite: Adaptive Write Depth Routing for Test-Time Training",
+      "url": "https://arxiv.org/abs/2612.48634"
+    },
+    {
+      "text": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+      "url": "https://arxiv.org/abs/2612.48956"
+    },
+    {
+      "text": "They Train the Fusion. We Measure It",
+      "url": "https://arxiv.org/abs/2612.48577"
+    },
+    {
+      "text": "Revise, Don't Freeze: Sampler-Matched Training for Self-Correcting Masked Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2606.01026"
+    },
+    {
+      "text": "Rescue, Don't Spoil: Expected Gain Ranking for Single-Check Routing to the Cloud",
+      "url": "https://arxiv.org/abs/2612.48412"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+      "url": "https://arxiv.org/abs/2612.48044"
+    },
+    {
+      "text": "From Mind to Action: Reinforcement Fine-Tuning based E-commerce Customer Behavior Prediction with Theory of Mind",
+      "url": "https://arxiv.org/abs/2612.48600"
+    },
+    {
+      "text": "Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs",
+      "url": "https://arxiv.org/abs/2612.48193"
+    },
+    {
+      "text": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
+      "url": "https://arxiv.org/abs/2611.28732"
+    },
+    {
+      "text": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+      "url": "https://arxiv.org/abs/2612.48089"
+    },
+    {
+      "text": "EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models",
+      "url": "https://arxiv.org/abs/2611.06748"
+    },
+    {
+      "text": "Certified Deep Large-Margin SVDD for Robust Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.48106"
+    },
+    {
+      "text": "ChoreoStudio: Planning What, When, and Who in Music-Driven Group Choreography",
+      "url": "https://arxiv.org/abs/2610.32325"
+    }
+  ],
+  "lastUpdated": "2026-12-31T21:35:11Z"
+}
