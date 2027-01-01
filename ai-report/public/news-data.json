@@ -19,6 +19,16 @@
   ],
   "leftColumn": [
     {
+      "text": "DailyAI Briefing: New York’s AI safety law in force, plus 4 more",
+      "url": "https://dailyai.com/2027/01/dailyai-briefing-new-york-ai-safety-law-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18675.jpg",
+        "alt": "DailyAI Briefing: New York’s AI safety law in force, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
       "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
       "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
       "image": {
@@ -43,10 +53,6 @@
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "3 Claude Skills Every Data Scientist Needs in 2027",
-      "url": "https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/"
-    },
-    {
       "text": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
       "url": "https://dailyai.com/2027/01/anthropic-confirms-claude-chat-titles-sift/",
       "image": {
@@ -61,34 +67,34 @@
       "url": "https://arxiv.org/abs/2612.50306"
     },
     {
-      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
-      "url": "https://arxiv.org/abs/2612.42560"
-    },
-    {
       "text": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
       "url": "https://arxiv.org/abs/2612.49254"
+    },
+    {
+      "text": "Penny Wise, Pixel Foolish: Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",
+      "url": "https://arxiv.org/abs/2604.16515"
     }
   ],
   "centerColumn": [
     {
-      "text": "Agent Personas Shift Allocation Decisions About People: A Detail Shared with One Candidate Can Outweigh Merit",
-      "url": "https://arxiv.org/abs/2605.28114"
+      "text": "How Much Is Left to Learn? Predicting Model Accuracy Beyond the Learning Curve",
+      "url": "https://arxiv.org/abs/2612.50236"
     },
     {
-      "text": "Decoupled and Divergence-Conditioned Prompt for Multi-domain Dynamic Graph Foundation Models",
-      "url": "https://arxiv.org/abs/2605.13540"
+      "text": "Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion",
+      "url": "https://arxiv.org/abs/2612.50407"
     },
     {
-      "text": "Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps",
-      "url": "https://arxiv.org/abs/2612.50211"
+      "text": "Noemia: A Shared Thought Space for Asymmetric Multimodal Grounding in Human--AI Voice Dialogue",
+      "url": "https://arxiv.org/abs/2612.49550"
     },
     {
-      "text": "LifeFuse-Mem: Lifecycle-Aware Residual Fusion Against Temporary Instruction Overwriting for Long-Term Memory",
-      "url": "https://arxiv.org/abs/2609.12436"
+      "text": "The Optimizer Behind the Recurrence: Stability-Aware Learning Rates for Test-Time Training",
+      "url": "https://arxiv.org/abs/2612.50590"
     },
     {
-      "text": "LoCo: Low-Bit Communication Adaptor for Large-scale Model Training",
-      "url": "https://arxiv.org/abs/2407.04480"
+      "text": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+      "url": "https://arxiv.org/abs/2612.49673"
     },
     {
       "text": "Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets",
@@ -99,43 +105,43 @@
       "url": "https://arxiv.org/abs/2612.50315"
     },
     {
-      "text": "Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks",
-      "url": "https://arxiv.org/abs/2611.36322"
+      "text": "Goal-Directed Language Generation with Born Machines",
+      "url": "https://arxiv.org/abs/2612.50056"
     }
   ],
   "rightColumn": [
-    {
-      "text": "Physics is the Best Teacher: Consistency Learning for Time-Invariant Operators of Chaotic Dynamics",
-      "url": "https://arxiv.org/abs/2610.04108"
-    },
-    {
-      "text": "Token-Depth Aggregation: Reading Task Information from the Intermediate Layers of Frozen Language Models",
-      "url": "https://arxiv.org/abs/2612.49469"
-    },
-    {
-      "text": "MLoRA: Spectral Balancing in Task-Adaptive Subspaces for Continual Low-Rank Adaptation",
-      "url": "https://arxiv.org/abs/2610.02283"
-    },
-    {
-      "text": "Measuring the calibration of non-binary ratings",
-      "url": "https://arxiv.org/abs/2612.41565"
-    },
-    {
-      "text": "MARCO: Multi-Round Agentic Reinforcement for Conditional Molecular Optimization",
-      "url": "https://arxiv.org/abs/2609.36683"
-    },
     {
       "text": "From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources",
       "url": "https://arxiv.org/abs/2612.50135"
     },
     {
-      "text": "Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery",
-      "url": "https://arxiv.org/abs/2612.48949"
+      "text": "Decision instability beyond retrieval metrics in consolidated agent memory",
+      "url": "https://arxiv.org/abs/2612.49782"
     },
     {
-      "text": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
-      "url": "https://arxiv.org/abs/2612.49359"
+      "text": "Learned Modality Gating for Prostate MRI Lesion Segmentation: Five-Fold Component Contrasts and Gate Behavior in Convolutional and State-Space Networks",
+      "url": "https://arxiv.org/abs/2604.10702"
+    },
+    {
+      "text": "Does Each Fine-Tuning Run Need Its Own Data Selection Strategy?",
+      "url": "https://arxiv.org/abs/2612.50196"
+    },
+    {
+      "text": "Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning",
+      "url": "https://arxiv.org/abs/2603.26660"
+    },
+    {
+      "text": "Information Required to Preserve Past Learning",
+      "url": "https://arxiv.org/abs/2612.50215"
+    },
+    {
+      "text": "Hidden Tokenization Tax in Masked Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.50054"
+    },
+    {
+      "text": "Coordinated Humanoid Manipulation with Choice Policies",
+      "url": "https://arxiv.org/abs/2512.25072"
     }
   ],
-  "lastUpdated": "2027-01-01T12:41:51Z"
+  "lastUpdated": "2027-01-01T15:35:50Z"
 }
