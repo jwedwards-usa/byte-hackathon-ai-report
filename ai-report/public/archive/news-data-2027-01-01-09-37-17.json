@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "AI #201: DeepMind Hacked",
+    "url": "https://www.lesswrong.com/posts/9tjCe6KaNbzgeKYY8/ai-201-deepmind-hacked"
+  },
+  "topStories": [
+    {
+      "text": "AI Governance on Short Timelines: A Survey of our Options",
+      "url": "https://www.lesswrong.com/posts/o7WxD5kmHEYwpxrqL/ai-governance-on-short-timelines-a-survey-of-our-options"
+    },
+    {
+      "text": "AI 2026: Foreword and an Interactive AI Progress Infographic",
+      "url": "https://www.lesswrong.com/posts/skwgZuzBDndpctb7G/ai-2026-foreword-and-an-interactive-ai-progress-infographic"
+    },
+    {
+      "text": "Bingo 2027",
+      "url": "https://www.lesswrong.com/posts/fKzMLJhLHnabeggFo/bingo-2027"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
+      "url": "https://dailyai.com/2027/01/anthropic-confirms-claude-chat-titles-sift/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18669.jpg",
+        "alt": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
+      "url": "https://arxiv.org/abs/2612.50053"
+    },
+    {
+      "text": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
+      "url": "https://arxiv.org/abs/2612.50306"
+    },
+    {
+      "text": "PROMPT2BOX: Improving LLM Weakness Discovery and Specificity Estimation by Uncovering Entailment Structure among Prompts",
+      "url": "https://arxiv.org/abs/2603.21438"
+    },
+    {
+      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.42560"
+    },
+    {
+      "text": "Penny Wise, Pixel Foolish: Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",
+      "url": "https://arxiv.org/abs/2604.16515"
+    },
+    {
+      "text": "SepSeq: A Training-Free Framework for Long Numerical Sequence Processing in LLMs",
+      "url": "https://arxiv.org/abs/2604.07737"
+    },
+    {
+      "text": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
+      "url": "https://arxiv.org/abs/2609.11211"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba",
+      "url": "https://arxiv.org/abs/2612.49810"
+    },
+    {
+      "text": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+      "url": "https://arxiv.org/abs/2612.49213"
+    },
+    {
+      "text": "Gaia: Stress-Testing Programmatic Policies via Active Environment Shaping",
+      "url": "https://arxiv.org/abs/2612.50346"
+    },
+    {
+      "text": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "https://arxiv.org/abs/2612.51184"
+    },
+    {
+      "text": "Words as Prototypes: Learning, Localizing, and Explaining Named Visual Concepts",
+      "url": "https://arxiv.org/abs/2612.50315"
+    },
+    {
+      "text": "Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets",
+      "url": "https://arxiv.org/abs/2612.50309"
+    },
+    {
+      "text": "QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens",
+      "url": "https://arxiv.org/abs/2611.29280"
+    },
+    {
+      "text": "Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps",
+      "url": "https://arxiv.org/abs/2612.50211"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Online Realizable Regression and Applications for ReLU Networks",
+      "url": "https://arxiv.org/abs/2602.19172"
+    },
+    {
+      "text": "Asymptotic (in)consistency of the method of mixtures and Bayesian plug-in betting",
+      "url": "https://arxiv.org/abs/2612.49406"
+    },
+    {
+      "text": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "url": "https://arxiv.org/abs/2612.49404"
+    },
+    {
+      "text": "SDG: State-Dependent Gating at Chunk Boundaries for Linear Attention",
+      "url": "https://arxiv.org/abs/2611.26637"
+    },
+    {
+      "text": "Learned Modality Gating for Prostate MRI Lesion Segmentation: Five-Fold Component Contrasts and Gate Behavior in Convolutional and State-Space Networks",
+      "url": "https://arxiv.org/abs/2604.10702"
+    },
+    {
+      "text": "When Do New Labels Improve Predictions Under a Display Budget?",
+      "url": "https://arxiv.org/abs/2604.23987"
+    },
+    {
+      "text": "When Errors Can Be Beneficial: A Categorization of Imperfect Rewards for Policy Gradient",
+      "url": "https://arxiv.org/abs/2604.25872"
+    },
+    {
+      "text": "Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents",
+      "url": "https://arxiv.org/abs/2609.28609"
+    }
+  ],
+  "lastUpdated": "2027-01-01T09:37:17Z"
+}
