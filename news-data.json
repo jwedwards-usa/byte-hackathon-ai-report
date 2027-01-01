@@ -1,13 +1,9 @@
 {
   "mainHeadline": {
-    "text": "AI #201: DeepMind Hacked",
-    "url": "https://www.lesswrong.com/posts/9tjCe6KaNbzgeKYY8/ai-201-deepmind-hacked"
+    "text": "AI Governance on Short Timelines: A Survey of our Options",
+    "url": "https://www.lesswrong.com/posts/o7WxD5kmHEYwpxrqL/ai-governance-on-short-timelines-a-survey-of-our-options"
   },
   "topStories": [
-    {
-      "text": "AI Governance on Short Timelines: A Survey of our Options",
-      "url": "https://www.lesswrong.com/posts/o7WxD5kmHEYwpxrqL/ai-governance-on-short-timelines-a-survey-of-our-options"
-    },
     {
       "text": "AI 2026: Foreword and an Interactive AI Progress Infographic",
       "url": "https://www.lesswrong.com/posts/skwgZuzBDndpctb7G/ai-2026-foreword-and-an-interactive-ai-progress-infographic"
@@ -15,6 +11,16 @@
     {
       "text": "Bingo 2027",
       "url": "https://www.lesswrong.com/posts/fKzMLJhLHnabeggFo/bingo-2027"
+    },
+    {
+      "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18665.jpg",
+        "alt": "SpaceX’s Grok 5 lands just behind Anthropic and OpenAI",
+        "width": 600,
+        "height": 400
+      }
     }
   ],
   "leftColumn": [
@@ -29,28 +35,26 @@
       }
     },
     {
-      "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
-      "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
-      "image": {
-        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18665.jpg",
-        "alt": "SpaceX’s Grok 5 lands just behind Anthropic and OpenAI",
-        "width": 600,
-        "height": 400
-      }
-    },
-    {
-      "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
-      "url": "https://dailyai.com/2026/12/anthropic-cuts-off-spacex-tesla-claude-grok-distillation/",
-      "image": {
-        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18588.jpg",
-        "alt": "Anthropic cut off SpaceX after Claude was used to train Grok",
-        "width": 600,
-        "height": 400
-      }
-    },
-    {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Incoming House Speaker Jeffries calls for a pause on advanced AI",
+      "url": "https://dailyai.com/2027/01/jeffries-calls-for-pause-advanced-ai/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18679.jpg",
+        "alt": "Incoming House Speaker Jeffries calls for a pause on advanced AI",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "I Tip My Hat to the New Constitution",
+      "url": "https://www.lesswrong.com/posts/q8SPW5AZjEHXK2Ezk/i-tip-my-hat-to-the-new-constitution"
+    },
+    {
+      "text": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
     },
     {
       "text": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
@@ -63,85 +67,81 @@
       }
     },
     {
-      "text": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
-      "url": "https://arxiv.org/abs/2612.50306"
+      "text": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
+      "url": "https://arxiv.org/abs/2609.11211"
     },
     {
-      "text": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
-      "url": "https://arxiv.org/abs/2612.49254"
-    },
-    {
-      "text": "Penny Wise, Pixel Foolish: Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",
-      "url": "https://arxiv.org/abs/2604.16515"
+      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.42560"
     }
   ],
   "centerColumn": [
     {
-      "text": "How Much Is Left to Learn? Predicting Model Accuracy Beyond the Learning Curve",
-      "url": "https://arxiv.org/abs/2612.50236"
+      "text": "The geometry of an uncertain future sets the cost of common ground",
+      "url": "https://arxiv.org/abs/2612.50617"
+    },
+    {
+      "text": "Reflections on Trusting Trust, Revisited: Evolution Poisoning Attacks against Self-Modifying Coding Agents with Poisoned Benchmarks",
+      "url": "https://arxiv.org/abs/2609.17817"
+    },
+    {
+      "text": "4DStreamCtrl: Interactive Video Generation with Online 4D Control",
+      "url": "https://arxiv.org/abs/2608.25479"
+    },
+    {
+      "text": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+      "url": "https://arxiv.org/abs/2612.50030"
+    },
+    {
+      "text": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.50045"
     },
     {
       "text": "Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion",
       "url": "https://arxiv.org/abs/2612.50407"
     },
     {
-      "text": "Noemia: A Shared Thought Space for Asymmetric Multimodal Grounding in Human--AI Voice Dialogue",
-      "url": "https://arxiv.org/abs/2612.49550"
+      "text": "DLAM: Distributional Latent Actions with Temporal Constraints",
+      "url": "https://arxiv.org/abs/2607.27138"
     },
     {
-      "text": "The Optimizer Behind the Recurrence: Stability-Aware Learning Rates for Test-Time Training",
-      "url": "https://arxiv.org/abs/2612.50590"
-    },
-    {
-      "text": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
-      "url": "https://arxiv.org/abs/2612.49673"
-    },
-    {
-      "text": "Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets",
-      "url": "https://arxiv.org/abs/2612.50309"
-    },
-    {
-      "text": "Words as Prototypes: Learning, Localizing, and Explaining Named Visual Concepts",
-      "url": "https://arxiv.org/abs/2612.50315"
-    },
-    {
-      "text": "Goal-Directed Language Generation with Born Machines",
-      "url": "https://arxiv.org/abs/2612.50056"
+      "text": "Seen, Said, or Forgotten? A Causal Audit of Visual KV Memory Across Dialog Turns",
+      "url": "https://arxiv.org/abs/2607.25467"
     }
   ],
   "rightColumn": [
     {
-      "text": "From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources",
-      "url": "https://arxiv.org/abs/2612.50135"
+      "text": "MemReread: Enhancing Agentic Long-Context Reasoning via Memory-Guided Rereading",
+      "url": "https://arxiv.org/abs/2605.10268"
     },
     {
-      "text": "Decision instability beyond retrieval metrics in consolidated agent memory",
-      "url": "https://arxiv.org/abs/2612.49782"
+      "text": "Optimal Robust Pricing via Online Product Design",
+      "url": "https://arxiv.org/abs/2612.50413"
     },
     {
-      "text": "Learned Modality Gating for Prostate MRI Lesion Segmentation: Five-Fold Component Contrasts and Gate Behavior in Convolutional and State-Space Networks",
-      "url": "https://arxiv.org/abs/2604.10702"
+      "text": "Adapt, Then Certify: Stage-Decoupled Selective Prediction with Knowledge Graph Foundation Models on Unseen Graphs",
+      "url": "https://arxiv.org/abs/2612.50418"
     },
     {
-      "text": "Does Each Fine-Tuning Run Need Its Own Data Selection Strategy?",
-      "url": "https://arxiv.org/abs/2612.50196"
+      "text": "Component Replacement in Transfer Learning Systems Under Joint Regret and Loss Criteria",
+      "url": "https://arxiv.org/abs/2612.50428"
     },
     {
-      "text": "Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning",
-      "url": "https://arxiv.org/abs/2603.26660"
+      "text": "Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Flow Matching in Zero-Shot Text-to-Speech",
+      "url": "https://arxiv.org/abs/2605.09386"
     },
     {
-      "text": "Information Required to Preserve Past Learning",
-      "url": "https://arxiv.org/abs/2612.50215"
+      "text": "SOD: Step-wise On-policy Distillation for Small Language Model Agents",
+      "url": "https://arxiv.org/abs/2605.07725"
     },
     {
-      "text": "Hidden Tokenization Tax in Masked Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.50054"
+      "text": "X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning",
+      "url": "https://arxiv.org/abs/2605.05611"
     },
     {
-      "text": "Coordinated Humanoid Manipulation with Choice Policies",
-      "url": "https://arxiv.org/abs/2512.25072"
+      "text": "Checking Clinical Risk Models for Directional Reversals and Incompatible Nested Outcomes",
+      "url": "https://arxiv.org/abs/2612.50454"
     }
   ],
-  "lastUpdated": "2027-01-01T15:35:50Z"
+  "lastUpdated": "2027-01-01T18:28:22Z"
 }
