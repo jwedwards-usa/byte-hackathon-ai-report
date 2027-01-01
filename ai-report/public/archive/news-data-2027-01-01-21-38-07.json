@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "The 2026 AI safety contributions I like the most",
+    "url": "https://www.lesswrong.com/posts/hDbgFhLoZyNrrn5ER/the-2026-ai-safety-contributions-i-like-the-most"
+  },
+  "topStories": [
+    {
+      "text": "The Four T's of AI Catastrophic Risk",
+      "url": "https://www.lesswrong.com/posts/ynqLedQdxwnfBS6gY/the-four-t-s-of-ai-catastrophic-risk"
+    },
+    {
+      "text": "2027 Predictions",
+      "url": "https://www.lesswrong.com/posts/WwCJBiyEqQ8PJWvTy/2027-predictions"
+    },
+    {
+      "text": "My notes on China's AI draft bill: positive steps but not a panacea",
+      "url": "https://www.lesswrong.com/posts/y5CocyC4KYfk6y3q8/my-notes-on-china-s-ai-draft-bill-positive-steps-but-not-a"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18665.jpg",
+        "alt": "SpaceX’s Grok 5 lands just behind Anthropic and OpenAI",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "I Tip My Hat to the New Constitution",
+      "url": "https://www.lesswrong.com/posts/q8SPW5AZjEHXK2Ezk/i-tip-my-hat-to-the-new-constitution"
+    },
+    {
+      "text": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "text": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
+      "url": "https://dailyai.com/2027/01/anthropic-confirms-claude-chat-titles-sift/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18669.jpg",
+        "alt": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.42560"
+    },
+    {
+      "text": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+      "url": "https://arxiv.org/abs/2612.49254"
+    },
+    {
+      "text": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
+      "url": "https://arxiv.org/abs/2609.11211"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets",
+      "url": "https://arxiv.org/abs/2612.50309"
+    },
+    {
+      "text": "Words as Prototypes: Learning, Localizing, and Explaining Named Visual Concepts",
+      "url": "https://arxiv.org/abs/2612.50315"
+    },
+    {
+      "text": "IndustryCode: A Benchmark for Industry Code Generation",
+      "url": "https://arxiv.org/abs/2604.02729"
+    },
+    {
+      "text": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+      "url": "https://arxiv.org/abs/2612.50984"
+    },
+    {
+      "text": "Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs",
+      "url": "https://arxiv.org/abs/2612.50393"
+    },
+    {
+      "text": "Gaia: Stress-Testing Programmatic Policies via Active Environment Shaping",
+      "url": "https://arxiv.org/abs/2612.50346"
+    },
+    {
+      "text": "Peacodec: Automatic Compressor Discovery with AI",
+      "url": "https://arxiv.org/abs/2612.51042"
+    },
+    {
+      "text": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+      "url": "https://arxiv.org/abs/2612.49213"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257"
+    },
+    {
+      "text": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295"
+    },
+    {
+      "text": "Generalized Edit Flows Beyond Single-Token Edits",
+      "url": "https://arxiv.org/abs/2612.49356"
+    },
+    {
+      "text": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "url": "https://arxiv.org/abs/2612.51113"
+    },
+    {
+      "text": "Online Realizable Regression and Applications for ReLU Networks",
+      "url": "https://arxiv.org/abs/2602.19172"
+    },
+    {
+      "text": "Decision Boundaries and Selective Risk in Reasoning Verification",
+      "url": "https://arxiv.org/abs/2612.50972"
+    },
+    {
+      "text": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351"
+    },
+    {
+      "text": "The Colon Is Not the Cause: Calibration Text Formatting and Expert Pruning in OLMoE",
+      "url": "https://arxiv.org/abs/2602.17798"
+    }
+  ],
+  "lastUpdated": "2027-01-01T21:38:07Z"
+}
