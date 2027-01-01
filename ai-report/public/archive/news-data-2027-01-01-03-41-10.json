@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "AI #201: DeepMind Hacked",
+    "url": "https://www.lesswrong.com/posts/9tjCe6KaNbzgeKYY8/ai-201-deepmind-hacked"
+  },
+  "topStories": [
+    {
+      "text": "AI 2026: Foreword and an Interactive AI Progress Infographic",
+      "url": "https://www.lesswrong.com/posts/skwgZuzBDndpctb7G/ai-2026-foreword-and-an-interactive-ai-progress-infographic"
+    },
+    {
+      "text": "Bingo 2027",
+      "url": "https://www.lesswrong.com/posts/fKzMLJhLHnabeggFo/bingo-2027"
+    },
+    {
+      "text": "AI Governance on Short Timelines: A Survey of our Options",
+      "url": "https://www.lesswrong.com/posts/o7WxD5kmHEYwpxrqL/ai-governance-on-short-timelines-a-survey-of-our-options"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18665.jpg",
+        "alt": "SpaceX’s Grok 5 lands just behind Anthropic and OpenAI",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+      "url": "https://arxiv.org/abs/2612.48724"
+    },
+    {
+      "text": "Know (or: Letter to a Superintelligence)",
+      "url": "https://www.lesswrong.com/posts/rKfjar2HqKFhhbyJL/know-or-letter-to-a-superintelligence"
+    },
+    {
+      "text": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+    },
+    {
+      "text": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "url": "https://arxiv.org/abs/2612.47830"
+    },
+    {
+      "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
+      "url": "https://dailyai.com/2026/12/anthropic-cuts-off-spacex-tesla-claude-grok-distillation/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18588.jpg",
+        "alt": "Anthropic cut off SpaceX after Claude was used to train Grok",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Alignment steering via data selection",
+      "url": "https://www.lesswrong.com/posts/d3MCGobjvchgwAMxe/alignment-steering-via-data-selection"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "AdaWrite: Adaptive Write Depth Routing for Test-Time Training",
+      "url": "https://arxiv.org/abs/2612.48634"
+    },
+    {
+      "text": "Predicting Rare-Mode Collapse in Recursive Generative Training from Single-Generation Calibration",
+      "url": "https://arxiv.org/abs/2611.30897"
+    },
+    {
+      "text": "CREST: Self-Evolving LLMs via Reference-Solution-Free Optimization Environments",
+      "url": "https://arxiv.org/abs/2612.47817"
+    },
+    {
+      "text": "MOSAIC: Memory-Organized Search with Anti-Imitation Crossover for Training-Free Microarchitecture Optimization",
+      "url": "https://arxiv.org/abs/2611.31733"
+    },
+    {
+      "text": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+      "url": "https://arxiv.org/abs/2612.48259"
+    },
+    {
+      "text": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+      "url": "https://arxiv.org/abs/2612.48281"
+    },
+    {
+      "text": "Between Randomness and Meaning - Random projections are better than Self-Supervised Pretraining more often than you think",
+      "url": "https://arxiv.org/abs/2612.48837"
+    },
+    {
+      "text": "Self-evolving AI agents acquire and transfer experimental know-how",
+      "url": "https://arxiv.org/abs/2612.48797"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Rethinking Historical Exogenous Sequence Encoding for Time Series Forecasting with Known Future Exogenous Variables",
+      "url": "https://arxiv.org/abs/2612.48031"
+    },
+    {
+      "text": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "url": "https://arxiv.org/abs/2612.47203"
+    },
+    {
+      "text": "Canopy Gradient Descent Achieves a $T^{-27/20}$ Rate with Randomized Step Lengths",
+      "url": "https://arxiv.org/abs/2612.48042"
+    },
+    {
+      "text": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+      "url": "https://arxiv.org/abs/2612.48044"
+    },
+    {
+      "text": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+      "url": "https://arxiv.org/abs/2612.47735"
+    },
+    {
+      "text": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "url": "https://arxiv.org/abs/2612.47207"
+    },
+    {
+      "text": "Machine Studying",
+      "url": "https://arxiv.org/abs/2612.47254"
+    },
+    {
+      "text": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "url": "https://arxiv.org/abs/2612.47265"
+    }
+  ],
+  "lastUpdated": "2027-01-01T03:41:10Z"
+}
