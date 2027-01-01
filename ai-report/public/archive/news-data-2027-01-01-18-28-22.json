@@ -1,0 +1,147 @@
+{
+  "mainHeadline": {
+    "text": "AI Governance on Short Timelines: A Survey of our Options",
+    "url": "https://www.lesswrong.com/posts/o7WxD5kmHEYwpxrqL/ai-governance-on-short-timelines-a-survey-of-our-options"
+  },
+  "topStories": [
+    {
+      "text": "AI 2026: Foreword and an Interactive AI Progress Infographic",
+      "url": "https://www.lesswrong.com/posts/skwgZuzBDndpctb7G/ai-2026-foreword-and-an-interactive-ai-progress-infographic"
+    },
+    {
+      "text": "Bingo 2027",
+      "url": "https://www.lesswrong.com/posts/fKzMLJhLHnabeggFo/bingo-2027"
+    },
+    {
+      "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18665.jpg",
+        "alt": "SpaceX’s Grok 5 lands just behind Anthropic and OpenAI",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "DailyAI Briefing: New York’s AI safety law in force, plus 4 more",
+      "url": "https://dailyai.com/2027/01/dailyai-briefing-new-york-ai-safety-law-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18675.jpg",
+        "alt": "DailyAI Briefing: New York’s AI safety law in force, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Incoming House Speaker Jeffries calls for a pause on advanced AI",
+      "url": "https://dailyai.com/2027/01/jeffries-calls-for-pause-advanced-ai/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18679.jpg",
+        "alt": "Incoming House Speaker Jeffries calls for a pause on advanced AI",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "I Tip My Hat to the New Constitution",
+      "url": "https://www.lesswrong.com/posts/q8SPW5AZjEHXK2Ezk/i-tip-my-hat-to-the-new-constitution"
+    },
+    {
+      "text": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "text": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
+      "url": "https://dailyai.com/2027/01/anthropic-confirms-claude-chat-titles-sift/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18669.jpg",
+        "alt": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
+      "url": "https://arxiv.org/abs/2609.11211"
+    },
+    {
+      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.42560"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "The geometry of an uncertain future sets the cost of common ground",
+      "url": "https://arxiv.org/abs/2612.50617"
+    },
+    {
+      "text": "Reflections on Trusting Trust, Revisited: Evolution Poisoning Attacks against Self-Modifying Coding Agents with Poisoned Benchmarks",
+      "url": "https://arxiv.org/abs/2609.17817"
+    },
+    {
+      "text": "4DStreamCtrl: Interactive Video Generation with Online 4D Control",
+      "url": "https://arxiv.org/abs/2608.25479"
+    },
+    {
+      "text": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+      "url": "https://arxiv.org/abs/2612.50030"
+    },
+    {
+      "text": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.50045"
+    },
+    {
+      "text": "Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion",
+      "url": "https://arxiv.org/abs/2612.50407"
+    },
+    {
+      "text": "DLAM: Distributional Latent Actions with Temporal Constraints",
+      "url": "https://arxiv.org/abs/2607.27138"
+    },
+    {
+      "text": "Seen, Said, or Forgotten? A Causal Audit of Visual KV Memory Across Dialog Turns",
+      "url": "https://arxiv.org/abs/2607.25467"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "MemReread: Enhancing Agentic Long-Context Reasoning via Memory-Guided Rereading",
+      "url": "https://arxiv.org/abs/2605.10268"
+    },
+    {
+      "text": "Optimal Robust Pricing via Online Product Design",
+      "url": "https://arxiv.org/abs/2612.50413"
+    },
+    {
+      "text": "Adapt, Then Certify: Stage-Decoupled Selective Prediction with Knowledge Graph Foundation Models on Unseen Graphs",
+      "url": "https://arxiv.org/abs/2612.50418"
+    },
+    {
+      "text": "Component Replacement in Transfer Learning Systems Under Joint Regret and Loss Criteria",
+      "url": "https://arxiv.org/abs/2612.50428"
+    },
+    {
+      "text": "Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Flow Matching in Zero-Shot Text-to-Speech",
+      "url": "https://arxiv.org/abs/2605.09386"
+    },
+    {
+      "text": "SOD: Step-wise On-policy Distillation for Small Language Model Agents",
+      "url": "https://arxiv.org/abs/2605.07725"
+    },
+    {
+      "text": "X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning",
+      "url": "https://arxiv.org/abs/2605.05611"
+    },
+    {
+      "text": "Checking Clinical Risk Models for Directional Reversals and Incompatible Nested Outcomes",
+      "url": "https://arxiv.org/abs/2612.50454"
+    }
+  ],
+  "lastUpdated": "2027-01-01T18:28:22Z"
+}
