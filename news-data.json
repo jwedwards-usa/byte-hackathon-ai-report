@@ -19,6 +19,34 @@
   ],
   "leftColumn": [
     {
+      "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18665.jpg",
+        "alt": "SpaceX’s Grok 5 lands just behind Anthropic and OpenAI",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
+      "url": "https://dailyai.com/2026/12/anthropic-cuts-off-spacex-tesla-claude-grok-distillation/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18588.jpg",
+        "alt": "Anthropic cut off SpaceX after Claude was used to train Grok",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "3 Claude Skills Every Data Scientist Needs in 2027",
+      "url": "https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/"
+    },
+    {
       "text": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
       "url": "https://dailyai.com/2027/01/anthropic-confirms-claude-chat-titles-sift/",
       "image": {
@@ -29,101 +57,85 @@
       }
     },
     {
-      "text": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
-      "url": "https://arxiv.org/abs/2612.50053"
-    },
-    {
       "text": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
       "url": "https://arxiv.org/abs/2612.50306"
-    },
-    {
-      "text": "PROMPT2BOX: Improving LLM Weakness Discovery and Specificity Estimation by Uncovering Entailment Structure among Prompts",
-      "url": "https://arxiv.org/abs/2603.21438"
     },
     {
       "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
       "url": "https://arxiv.org/abs/2612.42560"
     },
     {
-      "text": "Penny Wise, Pixel Foolish: Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",
-      "url": "https://arxiv.org/abs/2604.16515"
-    },
-    {
-      "text": "SepSeq: A Training-Free Framework for Long Numerical Sequence Processing in LLMs",
-      "url": "https://arxiv.org/abs/2604.07737"
-    },
-    {
-      "text": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
-      "url": "https://arxiv.org/abs/2609.11211"
+      "text": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+      "url": "https://arxiv.org/abs/2612.49254"
     }
   ],
   "centerColumn": [
     {
-      "text": "Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba",
-      "url": "https://arxiv.org/abs/2612.49810"
+      "text": "Agent Personas Shift Allocation Decisions About People: A Detail Shared with One Candidate Can Outweigh Merit",
+      "url": "https://arxiv.org/abs/2605.28114"
     },
     {
-      "text": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
-      "url": "https://arxiv.org/abs/2612.49213"
+      "text": "Decoupled and Divergence-Conditioned Prompt for Multi-domain Dynamic Graph Foundation Models",
+      "url": "https://arxiv.org/abs/2605.13540"
     },
     {
-      "text": "Gaia: Stress-Testing Programmatic Policies via Active Environment Shaping",
-      "url": "https://arxiv.org/abs/2612.50346"
+      "text": "Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps",
+      "url": "https://arxiv.org/abs/2612.50211"
     },
     {
-      "text": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
-      "url": "https://arxiv.org/abs/2612.51184"
+      "text": "LifeFuse-Mem: Lifecycle-Aware Residual Fusion Against Temporary Instruction Overwriting for Long-Term Memory",
+      "url": "https://arxiv.org/abs/2609.12436"
     },
     {
-      "text": "Words as Prototypes: Learning, Localizing, and Explaining Named Visual Concepts",
-      "url": "https://arxiv.org/abs/2612.50315"
+      "text": "LoCo: Low-Bit Communication Adaptor for Large-scale Model Training",
+      "url": "https://arxiv.org/abs/2407.04480"
     },
     {
       "text": "Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets",
       "url": "https://arxiv.org/abs/2612.50309"
     },
     {
-      "text": "QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens",
-      "url": "https://arxiv.org/abs/2611.29280"
+      "text": "Words as Prototypes: Learning, Localizing, and Explaining Named Visual Concepts",
+      "url": "https://arxiv.org/abs/2612.50315"
     },
     {
-      "text": "Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps",
-      "url": "https://arxiv.org/abs/2612.50211"
+      "text": "Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks",
+      "url": "https://arxiv.org/abs/2611.36322"
     }
   ],
   "rightColumn": [
     {
-      "text": "Online Realizable Regression and Applications for ReLU Networks",
-      "url": "https://arxiv.org/abs/2602.19172"
+      "text": "Physics is the Best Teacher: Consistency Learning for Time-Invariant Operators of Chaotic Dynamics",
+      "url": "https://arxiv.org/abs/2610.04108"
     },
     {
-      "text": "Asymptotic (in)consistency of the method of mixtures and Bayesian plug-in betting",
-      "url": "https://arxiv.org/abs/2612.49406"
+      "text": "Token-Depth Aggregation: Reading Task Information from the Intermediate Layers of Frozen Language Models",
+      "url": "https://arxiv.org/abs/2612.49469"
     },
     {
-      "text": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
-      "url": "https://arxiv.org/abs/2612.49404"
+      "text": "MLoRA: Spectral Balancing in Task-Adaptive Subspaces for Continual Low-Rank Adaptation",
+      "url": "https://arxiv.org/abs/2610.02283"
     },
     {
-      "text": "SDG: State-Dependent Gating at Chunk Boundaries for Linear Attention",
-      "url": "https://arxiv.org/abs/2611.26637"
+      "text": "Measuring the calibration of non-binary ratings",
+      "url": "https://arxiv.org/abs/2612.41565"
     },
     {
-      "text": "Learned Modality Gating for Prostate MRI Lesion Segmentation: Five-Fold Component Contrasts and Gate Behavior in Convolutional and State-Space Networks",
-      "url": "https://arxiv.org/abs/2604.10702"
+      "text": "MARCO: Multi-Round Agentic Reinforcement for Conditional Molecular Optimization",
+      "url": "https://arxiv.org/abs/2609.36683"
     },
     {
-      "text": "When Do New Labels Improve Predictions Under a Display Budget?",
-      "url": "https://arxiv.org/abs/2604.23987"
+      "text": "From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources",
+      "url": "https://arxiv.org/abs/2612.50135"
     },
     {
-      "text": "When Errors Can Be Beneficial: A Categorization of Imperfect Rewards for Policy Gradient",
-      "url": "https://arxiv.org/abs/2604.25872"
+      "text": "Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery",
+      "url": "https://arxiv.org/abs/2612.48949"
     },
     {
-      "text": "Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents",
-      "url": "https://arxiv.org/abs/2609.28609"
+      "text": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
+      "url": "https://arxiv.org/abs/2612.49359"
     }
   ],
-  "lastUpdated": "2027-01-01T09:37:17Z"
+  "lastUpdated": "2027-01-01T12:41:51Z"
 }
