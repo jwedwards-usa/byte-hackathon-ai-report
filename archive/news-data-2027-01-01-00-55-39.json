@@ -1,0 +1,141 @@
+{
+  "mainHeadline": {
+    "text": "AI #201: DeepMind Hacked",
+    "url": "https://www.lesswrong.com/posts/9tjCe6KaNbzgeKYY8/ai-201-deepmind-hacked"
+  },
+  "topStories": [
+    {
+      "text": "AI Governance on Short Timelines: A Survey of our Options",
+      "url": "https://www.lesswrong.com/posts/o7WxD5kmHEYwpxrqL/ai-governance-on-short-timelines-a-survey-of-our-options"
+    },
+    {
+      "text": "AI 2026: Foreword and an Interactive AI Progress Infographic",
+      "url": "https://www.lesswrong.com/posts/skwgZuzBDndpctb7G/ai-2026-foreword-and-an-interactive-ai-progress-infographic"
+    },
+    {
+      "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18665.jpg",
+        "alt": "SpaceX’s Grok 5 lands just behind Anthropic and OpenAI",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "My 2027 Bingo Card",
+      "url": "https://www.lesswrong.com/posts/zDqYwkLYbT8gG9Qzg/my-2027-bingo-card"
+    },
+    {
+      "text": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+      "url": "https://arxiv.org/abs/2612.48724"
+    },
+    {
+      "text": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+    },
+    {
+      "text": "OPENAI ADMITS CODEX APP SENT USERS’ CODE DESPITE OPT-OUT",
+      "url": "https://dailyai.com/2026/12/openai-codex-app-sent-code-analytics-off/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18662.jpg",
+        "alt": "OpenAI admits Codex app sent users’ code despite opt-out",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "url": "https://arxiv.org/abs/2612.47830"
+    },
+    {
+      "text": "Anthropic cut off SpaceX after Claude was used to train Grok",
+      "url": "https://dailyai.com/2026/12/anthropic-cuts-off-spacex-tesla-claude-grok-distillation/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18588.jpg",
+        "alt": "Anthropic cut off SpaceX after Claude was used to train Grok",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Red-teaming Reasoning Monitors by Compressing Hidden Scratchpads",
+      "url": "https://www.lesswrong.com/posts/HKkot7Jeqh7Bnnt69/red-teaming-reasoning-monitors-by-compressing-hidden"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+      "url": "https://arxiv.org/abs/2612.49041"
+    },
+    {
+      "text": "Does the Validation Protocol Change the Verdict? Spatial and Temporal Transferability of Machine-Learning Air-Quality Models Across Beijing's Monitoring Network",
+      "url": "https://arxiv.org/abs/2612.48175"
+    },
+    {
+      "text": "CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)",
+      "url": "https://arxiv.org/abs/2612.47206"
+    },
+    {
+      "text": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
+      "url": "https://arxiv.org/abs/2612.49014"
+    },
+    {
+      "text": "Whose Word Is Worth Checking? Verification and Expressed Support in LLM Agent Societies",
+      "url": "https://arxiv.org/abs/2612.47323"
+    },
+    {
+      "text": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
+      "url": "https://arxiv.org/abs/2612.47513"
+    },
+    {
+      "text": "Kill Matching: learning to generate structured data with killed Markov chains",
+      "url": "https://arxiv.org/abs/2612.48278"
+    },
+    {
+      "text": "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO",
+      "url": "https://arxiv.org/abs/2612.47436"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+      "url": "https://arxiv.org/abs/2612.47560"
+    },
+    {
+      "text": "The Misreading of Man: Readability, Intelligence, and Language Ideology",
+      "url": "https://arxiv.org/abs/2612.47339"
+    },
+    {
+      "text": "Adaptive Model Inversion Attacks Generalize a Privacy-Robustness Tradeoff",
+      "url": "https://arxiv.org/abs/2610.07677"
+    },
+    {
+      "text": "Learning the dynamics of clinical trajectories during hospitalization",
+      "url": "https://arxiv.org/abs/2612.47620"
+    },
+    {
+      "text": "Scores Are Not Selections: Sampling Regimes of Score-Based Data Selection",
+      "url": "https://arxiv.org/abs/2612.47955"
+    },
+    {
+      "text": "DOHF: Online Diffusion Fine-tuning with Doob's h-transform Guidance",
+      "url": "https://arxiv.org/abs/2609.31882"
+    },
+    {
+      "text": "What Converges in the Platonic Representation Hypothesis? Structure over Geometry",
+      "url": "https://arxiv.org/abs/2609.27252"
+    },
+    {
+      "text": "How Much Speedup Is Left for Speculative Decoding on MoE Models?",
+      "url": "https://arxiv.org/abs/2612.47734"
+    }
+  ],
+  "lastUpdated": "2027-01-01T00:55:39Z"
+}

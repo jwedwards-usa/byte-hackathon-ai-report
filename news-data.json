@@ -9,6 +9,10 @@
       "url": "https://www.lesswrong.com/posts/o7WxD5kmHEYwpxrqL/ai-governance-on-short-timelines-a-survey-of-our-options"
     },
     {
+      "text": "AI 2026: Foreword and an Interactive AI Progress Infographic",
+      "url": "https://www.lesswrong.com/posts/skwgZuzBDndpctb7G/ai-2026-foreword-and-an-interactive-ai-progress-infographic"
+    },
+    {
       "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
       "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
       "image": {
@@ -17,20 +21,20 @@
         "width": 600,
         "height": 400
       }
-    },
-    {
-      "text": "My 2027 Bingo Card",
-      "url": "https://www.lesswrong.com/posts/zDqYwkLYbT8gG9Qzg/my-2027-bingo-card"
     }
   ],
   "leftColumn": [
     {
-      "text": "User Message Fine-tuning:  Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
-      "url": "https://www.lesswrong.com/posts/4HGmPMSKEX6xzig8g/user-message-fine-tuning-implanting-beliefs-preferences-and"
+      "text": "My 2027 Bingo Card",
+      "url": "https://www.lesswrong.com/posts/zDqYwkLYbT8gG9Qzg/my-2027-bingo-card"
     },
     {
       "text": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
       "url": "https://arxiv.org/abs/2612.48724"
+    },
+    {
+      "text": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
     },
     {
       "text": "OPENAI ADMITS CODEX APP SENT USERS’ CODE DESPITE OPT-OUT",
@@ -61,81 +65,77 @@
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "Newer Claude seems more willing to implement user tracking",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
-    },
-    {
-      "text": "An attempt to model AI-induced growth in individual research productivity",
-      "url": "https://www.lesswrong.com/posts/Z3iwBCYfZuLw6ehFd/an-attempt-to-model-ai-induced-growth-in-individual-research"
+      "text": "Red-teaming Reasoning Monitors by Compressing Hidden Scratchpads",
+      "url": "https://www.lesswrong.com/posts/HKkot7Jeqh7Bnnt69/red-teaming-reasoning-monitors-by-compressing-hidden"
     }
   ],
   "centerColumn": [
     {
-      "text": "Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory",
-      "url": "https://arxiv.org/abs/2612.48768"
+      "text": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+      "url": "https://arxiv.org/abs/2612.49041"
     },
     {
-      "text": "AI Agents Replacing Human Players: Application in Game Balancing",
-      "url": "https://arxiv.org/abs/2612.48927"
+      "text": "Does the Validation Protocol Change the Verdict? Spatial and Temporal Transferability of Machine-Learning Air-Quality Models Across Beijing's Monitoring Network",
+      "url": "https://arxiv.org/abs/2612.48175"
     },
     {
-      "text": "Gamifying Language-Mediated Abstraction: Three Years of Word Ladders in the Wild",
-      "url": "https://arxiv.org/abs/2612.48452"
+      "text": "CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)",
+      "url": "https://arxiv.org/abs/2612.47206"
     },
     {
-      "text": "AdaWrite: Adaptive Write Depth Routing for Test-Time Training",
-      "url": "https://arxiv.org/abs/2612.48634"
+      "text": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
+      "url": "https://arxiv.org/abs/2612.49014"
     },
     {
-      "text": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
-      "url": "https://arxiv.org/abs/2612.48956"
+      "text": "Whose Word Is Worth Checking? Verification and Expressed Support in LLM Agent Societies",
+      "url": "https://arxiv.org/abs/2612.47323"
     },
     {
-      "text": "They Train the Fusion. We Measure It",
-      "url": "https://arxiv.org/abs/2612.48577"
+      "text": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
+      "url": "https://arxiv.org/abs/2612.47513"
     },
     {
-      "text": "Revise, Don't Freeze: Sampler-Matched Training for Self-Correcting Masked Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2606.01026"
+      "text": "Kill Matching: learning to generate structured data with killed Markov chains",
+      "url": "https://arxiv.org/abs/2612.48278"
     },
     {
-      "text": "Rescue, Don't Spoil: Expected Gain Ranking for Single-Check Routing to the Cloud",
-      "url": "https://arxiv.org/abs/2612.48412"
+      "text": "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO",
+      "url": "https://arxiv.org/abs/2612.47436"
     }
   ],
   "rightColumn": [
     {
-      "text": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
-      "url": "https://arxiv.org/abs/2612.48044"
+      "text": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+      "url": "https://arxiv.org/abs/2612.47560"
     },
     {
-      "text": "From Mind to Action: Reinforcement Fine-Tuning based E-commerce Customer Behavior Prediction with Theory of Mind",
-      "url": "https://arxiv.org/abs/2612.48600"
+      "text": "The Misreading of Man: Readability, Intelligence, and Language Ideology",
+      "url": "https://arxiv.org/abs/2612.47339"
     },
     {
-      "text": "Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs",
-      "url": "https://arxiv.org/abs/2612.48193"
+      "text": "Adaptive Model Inversion Attacks Generalize a Privacy-Robustness Tradeoff",
+      "url": "https://arxiv.org/abs/2610.07677"
     },
     {
-      "text": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
-      "url": "https://arxiv.org/abs/2611.28732"
+      "text": "Learning the dynamics of clinical trajectories during hospitalization",
+      "url": "https://arxiv.org/abs/2612.47620"
     },
     {
-      "text": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
-      "url": "https://arxiv.org/abs/2612.48089"
+      "text": "Scores Are Not Selections: Sampling Regimes of Score-Based Data Selection",
+      "url": "https://arxiv.org/abs/2612.47955"
     },
     {
-      "text": "EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models",
-      "url": "https://arxiv.org/abs/2611.06748"
+      "text": "DOHF: Online Diffusion Fine-tuning with Doob's h-transform Guidance",
+      "url": "https://arxiv.org/abs/2609.31882"
     },
     {
-      "text": "Certified Deep Large-Margin SVDD for Robust Anomaly Detection",
-      "url": "https://arxiv.org/abs/2612.48106"
+      "text": "What Converges in the Platonic Representation Hypothesis? Structure over Geometry",
+      "url": "https://arxiv.org/abs/2609.27252"
     },
     {
-      "text": "ChoreoStudio: Planning What, When, and Who in Music-Driven Group Choreography",
-      "url": "https://arxiv.org/abs/2610.32325"
+      "text": "How Much Speedup Is Left for Speculative Decoding on MoE Models?",
+      "url": "https://arxiv.org/abs/2612.47734"
     }
   ],
-  "lastUpdated": "2026-12-31T21:35:11Z"
+  "lastUpdated": "2027-01-01T00:55:39Z"
 }
