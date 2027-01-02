@@ -1,0 +1,147 @@
+{
+  "mainHeadline": {
+    "text": "An opinionated guide to AI safety fellowships",
+    "url": "https://www.lesswrong.com/posts/GqW65EYS4GD7timm8/an-opinionated-guide-to-ai-safety-fellowships-1"
+  },
+  "topStories": [
+    {
+      "text": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
+    {
+      "text": "Moral character is not epistemic character",
+      "url": "https://www.lesswrong.com/posts/ESJxWhadsgEBpFvrD/moral-character-is-not-epistemic-character"
+    },
+    {
+      "text": "After Sift apology, Anthropic faces four Claude privacy lawsuits",
+      "url": "https://dailyai.com/2027/01/anthropic-class-actions-claude-sift-wiretap/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18743.jpg",
+        "alt": "After Sift apology, Anthropic faces four Claude privacy lawsuits",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Let’s be clear: The AI safety community opposes vigilante violence",
+      "url": "https://www.lesswrong.com/posts/jhKzYivomq4ukqFvp/let-s-be-clear-the-ai-safety-community-opposes-vigilante"
+    },
+    {
+      "text": "How I Survived the AI Apocalypse",
+      "url": "https://www.lesswrong.com/posts/wuRbRNX5ntLEPPid8/how-i-survived-the-ai-apocalypse"
+    },
+    {
+      "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18665.jpg",
+        "alt": "SpaceX’s Grok 5 lands just behind Anthropic and OpenAI",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "DailyAI Briefing: Google’s Antigravity copied secrets, plus 4 more",
+      "url": "https://dailyai.com/2027/01/dailyai-briefing-google-antigravity-secrets-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18751.jpg",
+        "alt": "DailyAI Briefing: Google’s Antigravity copied secrets, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "3D Printed Ceiling Fan Air Purifier",
+      "url": "https://www.lesswrong.com/posts/eNY73GdiJ5aJ9EkSq/3d-printed-ceiling-fan-air-purifier"
+    },
+    {
+      "text": "A US-China AI pause isn’t a global one",
+      "url": "https://dailyai.com/2027/01/us-china-ai-pause-not-global-maya-low/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18747.jpg",
+        "alt": "A US-China AI pause isn’t a global one",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Seven Names a Minute",
+      "url": "https://www.lesswrong.com/posts/i5zrxatjARcsHAjuW/seven-names-a-minute"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens",
+      "url": "https://arxiv.org/abs/2611.29280"
+    },
+    {
+      "text": "GNNs: Interpolation at depth",
+      "url": "https://arxiv.org/abs/2612.49365"
+    },
+    {
+      "text": "Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription",
+      "url": "https://arxiv.org/abs/2612.19422"
+    },
+    {
+      "text": "Auxiliary Tasks Determine the Retention of Learned Rules under Shortcut Learning",
+      "url": "https://arxiv.org/abs/2612.42114"
+    },
+    {
+      "text": "Scaling Predictive Coding to Large Language Models",
+      "url": "https://arxiv.org/abs/2612.49276"
+    },
+    {
+      "text": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+      "url": "https://arxiv.org/abs/2612.49673"
+    },
+    {
+      "text": "Noemia: A Shared Thought Space for Asymmetric Multimodal Grounding in Human--AI Voice Dialogue",
+      "url": "https://arxiv.org/abs/2612.49550"
+    },
+    {
+      "text": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+      "url": "https://arxiv.org/abs/2612.49238"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+      "url": "https://arxiv.org/abs/2612.49620"
+    },
+    {
+      "text": "Verified and Learned State Writing for Few-Step Flow-Map Language Models",
+      "url": "https://arxiv.org/abs/2612.49495"
+    },
+    {
+      "text": "Chance or Volume: What Redrawing a Random Committee Buys in Intrusion Detection",
+      "url": "https://arxiv.org/abs/2612.49534"
+    },
+    {
+      "text": "Source-Supervised Reranking for EEG-to-Image Retrieval in Unseen Subjects",
+      "url": "https://arxiv.org/abs/2612.49600"
+    },
+    {
+      "text": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+      "url": "https://arxiv.org/abs/2612.49639"
+    },
+    {
+      "text": "When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels",
+      "url": "https://arxiv.org/abs/2612.49642"
+    },
+    {
+      "text": "How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R",
+      "url": "https://arxiv.org/abs/2612.49651"
+    },
+    {
+      "text": "Risk-Regularized Spectral Recycling for Continual Low-Rank Adaptation",
+      "url": "https://arxiv.org/abs/2612.50325"
+    }
+  ],
+  "lastUpdated": "2027-01-02T15:47:41Z"
+}
