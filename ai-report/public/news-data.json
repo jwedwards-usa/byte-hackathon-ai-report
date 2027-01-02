@@ -1,12 +1,32 @@
 {
   "mainHeadline": {
-    "text": "My AI bingo card for 2027",
-    "url": "https://www.lesswrong.com/posts/GcoeSKJpyupGN5Thr/my-ai-bingo-card-for-2027"
+    "text": "An opinionated guide to AI safety fellowships",
+    "url": "https://www.lesswrong.com/posts/GqW65EYS4GD7timm8/an-opinionated-guide-to-ai-safety-fellowships-1"
   },
   "topStories": [
     {
       "text": "2026 in LLMs: The year of tools in a loop",
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
+    {
+      "text": "Moral character is not epistemic character",
+      "url": "https://www.lesswrong.com/posts/ESJxWhadsgEBpFvrD/moral-character-is-not-epistemic-character"
+    },
+    {
+      "text": "After Sift apology, Anthropic faces four Claude privacy lawsuits",
+      "url": "https://dailyai.com/2027/01/anthropic-class-actions-claude-sift-wiretap/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18743.jpg",
+        "alt": "After Sift apology, Anthropic faces four Claude privacy lawsuits",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Let’s be clear: The AI safety community opposes vigilante violence",
+      "url": "https://www.lesswrong.com/posts/jhKzYivomq4ukqFvp/let-s-be-clear-the-ai-safety-community-opposes-vigilante"
     },
     {
       "text": "How I Survived the AI Apocalypse",
@@ -21,109 +41,107 @@
         "width": 600,
         "height": 400
       }
-    }
-  ],
-  "leftColumn": [
+    },
     {
       "text": "Sample Blog Post",
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "Beliefs and position going into 2027",
-      "url": "https://www.lesswrong.com/posts/Ry4CakLnY6Q6ckFLB/beliefs-and-position-going-into-2027"
+      "text": "DailyAI Briefing: Google’s Antigravity copied secrets, plus 4 more",
+      "url": "https://dailyai.com/2027/01/dailyai-briefing-google-antigravity-secrets-plus-4-more/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18751.jpg",
+        "alt": "DailyAI Briefing: Google’s Antigravity copied secrets, plus 4 more",
+        "width": 600,
+        "height": 400
+      }
     },
     {
-      "text": "Our other image problem: We need better pictures",
-      "url": "https://www.lesswrong.com/posts/acYMEDJPvvEcyFKNQ/our-other-image-problem-we-need-better-pictures"
+      "text": "3D Printed Ceiling Fan Air Purifier",
+      "url": "https://www.lesswrong.com/posts/eNY73GdiJ5aJ9EkSq/3d-printed-ceiling-fan-air-purifier"
     },
     {
-      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
-      "url": "https://arxiv.org/abs/2612.42560"
+      "text": "A US-China AI pause isn’t a global one",
+      "url": "https://dailyai.com/2027/01/us-china-ai-pause-not-global-maya-low/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18747.jpg",
+        "alt": "A US-China AI pause isn’t a global one",
+        "width": 600,
+        "height": 400
+      }
     },
     {
-      "text": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
-      "url": "https://arxiv.org/abs/2612.49254"
-    },
-    {
-      "text": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
-      "url": "https://arxiv.org/abs/2612.50306"
-    },
-    {
-      "text": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
-      "url": "https://arxiv.org/abs/2612.50053"
-    },
-    {
-      "text": "Penny Wise, Pixel Foolish: Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",
-      "url": "https://arxiv.org/abs/2604.16515"
+      "text": "Seven Names a Minute",
+      "url": "https://www.lesswrong.com/posts/i5zrxatjARcsHAjuW/seven-names-a-minute"
     }
   ],
   "centerColumn": [
     {
+      "text": "QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens",
+      "url": "https://arxiv.org/abs/2611.29280"
+    },
+    {
+      "text": "GNNs: Interpolation at depth",
+      "url": "https://arxiv.org/abs/2612.49365"
+    },
+    {
+      "text": "Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription",
+      "url": "https://arxiv.org/abs/2612.19422"
+    },
+    {
+      "text": "Auxiliary Tasks Determine the Retention of Learned Rules under Shortcut Learning",
+      "url": "https://arxiv.org/abs/2612.42114"
+    },
+    {
+      "text": "Scaling Predictive Coding to Large Language Models",
+      "url": "https://arxiv.org/abs/2612.49276"
+    },
+    {
+      "text": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+      "url": "https://arxiv.org/abs/2612.49673"
+    },
+    {
+      "text": "Noemia: A Shared Thought Space for Asymmetric Multimodal Grounding in Human--AI Voice Dialogue",
+      "url": "https://arxiv.org/abs/2612.49550"
+    },
+    {
       "text": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
       "url": "https://arxiv.org/abs/2612.49238"
-    },
-    {
-      "text": "EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming",
-      "url": "https://arxiv.org/abs/2611.16728"
-    },
-    {
-      "text": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
-      "url": "https://arxiv.org/abs/2612.49247"
-    },
-    {
-      "text": "Stochastic Kernel Mode Decomposition: Information, Uncertainty, and Conditional Regime Inference",
-      "url": "https://arxiv.org/abs/2611.16874"
-    },
-    {
-      "text": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models",
-      "url": "https://arxiv.org/abs/2612.50494"
-    },
-    {
-      "text": "SimMTM: A Simple Pre-Training Framework for Masked Time-Series Modeling",
-      "url": "https://arxiv.org/abs/2302.00861"
-    },
-    {
-      "text": "TimeSiam: A Pre-Training Framework for Siamese Time-Series Modeling",
-      "url": "https://arxiv.org/abs/2402.02475"
-    },
-    {
-      "text": "MeshPrior: Training-Time 3D Supervision for Photorealistic Generation",
-      "url": "https://arxiv.org/abs/2612.41529"
     }
   ],
   "rightColumn": [
     {
-      "text": "JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization",
-      "url": "https://arxiv.org/abs/2405.18642"
+      "text": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+      "url": "https://arxiv.org/abs/2612.49620"
     },
     {
-      "text": "Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks",
-      "url": "https://arxiv.org/abs/2612.50257"
+      "text": "Verified and Learned State Writing for Few-Step Flow-Map Language Models",
+      "url": "https://arxiv.org/abs/2612.49495"
     },
     {
-      "text": "Sufficient Conditions for the Identifiability of Exponential-Family Recognition-Parametrised Models",
-      "url": "https://arxiv.org/abs/2612.49199"
+      "text": "Chance or Volume: What Redrawing a Random Committee Buys in Intrusion Detection",
+      "url": "https://arxiv.org/abs/2612.49534"
     },
     {
-      "text": "ReCarve: Exact Unlearning When Shards Are Carved from the Data",
-      "url": "https://arxiv.org/abs/2612.50250"
+      "text": "Source-Supervised Reranking for EEG-to-Image Retrieval in Unseen Subjects",
+      "url": "https://arxiv.org/abs/2612.49600"
     },
     {
-      "text": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-      "url": "https://arxiv.org/abs/2612.49257"
+      "text": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+      "url": "https://arxiv.org/abs/2612.49639"
     },
     {
-      "text": "FennecLens: Open Estimation of Age, Sex, Height and Weight from CT",
-      "url": "https://arxiv.org/abs/2612.31303"
+      "text": "When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels",
+      "url": "https://arxiv.org/abs/2612.49642"
     },
     {
-      "text": "Best-arm identification from pooled counts with imperfect matching",
-      "url": "https://arxiv.org/abs/2612.49275"
+      "text": "How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R",
+      "url": "https://arxiv.org/abs/2612.49651"
     },
     {
-      "text": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
-      "url": "https://arxiv.org/abs/2612.49351"
+      "text": "Risk-Regularized Spectral Recycling for Continual Low-Rank Adaptation",
+      "url": "https://arxiv.org/abs/2612.50325"
     }
   ],
-  "lastUpdated": "2027-01-02T12:38:55Z"
+  "lastUpdated": "2027-01-02T15:47:41Z"
 }
