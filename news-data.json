@@ -5,12 +5,12 @@
   },
   "topStories": [
     {
-      "text": "The Four T's of AI Catastrophic Risk",
-      "url": "https://www.lesswrong.com/posts/ynqLedQdxwnfBS6gY/the-four-t-s-of-ai-catastrophic-risk"
+      "text": "2026 in AI predictions",
+      "url": "https://www.lesswrong.com/posts/deRQdDuuczMpaEuqG/2026-in-ai-predictions"
     },
     {
-      "text": "2027 Predictions",
-      "url": "https://www.lesswrong.com/posts/WwCJBiyEqQ8PJWvTy/2027-predictions"
+      "text": "Do LLMs think training hurts?",
+      "url": "https://www.lesswrong.com/posts/oLKJuWA7Ck3EAToSA/do-llms-think-training-hurts"
     },
     {
       "text": "My notes on China's AI draft bill: positive steps but not a panacea",
@@ -18,6 +18,10 @@
     }
   ],
   "leftColumn": [
+    {
+      "text": "The Four T's of AI Catastrophic Risk",
+      "url": "https://www.lesswrong.com/posts/ynqLedQdxwnfBS6gY/the-four-t-s-of-ai-catastrophic-risk"
+    },
     {
       "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
       "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
@@ -33,12 +37,8 @@
       "url": "https://www.anthropic.com/news"
     },
     {
-      "text": "I Tip My Hat to the New Constitution",
-      "url": "https://www.lesswrong.com/posts/q8SPW5AZjEHXK2Ezk/i-tip-my-hat-to-the-new-constitution"
-    },
-    {
-      "text": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      "text": "Aging is a ribosome disease",
+      "url": "https://www.lesswrong.com/posts/bPxwnD4Xg5TYzkdvW/aging-is-a-ribosome-disease"
     },
     {
       "text": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
@@ -51,12 +51,12 @@
       }
     },
     {
-      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
-      "url": "https://arxiv.org/abs/2612.42560"
+      "text": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
+      "url": "https://arxiv.org/abs/2612.50306"
     },
     {
-      "text": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
-      "url": "https://arxiv.org/abs/2612.49254"
+      "text": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
+      "url": "https://arxiv.org/abs/2612.50053"
     },
     {
       "text": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
@@ -65,71 +65,71 @@
   ],
   "centerColumn": [
     {
-      "text": "Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets",
-      "url": "https://arxiv.org/abs/2612.50309"
-    },
-    {
       "text": "Words as Prototypes: Learning, Localizing, and Explaining Named Visual Concepts",
       "url": "https://arxiv.org/abs/2612.50315"
     },
     {
-      "text": "IndustryCode: A Benchmark for Industry Code Generation",
-      "url": "https://arxiv.org/abs/2604.02729"
+      "text": "Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks",
+      "url": "https://arxiv.org/abs/2611.36322"
     },
     {
-      "text": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
-      "url": "https://arxiv.org/abs/2612.50984"
+      "text": "Do Correctness Probes Track What Is True or What LLMs Take to Be True?",
+      "url": "https://arxiv.org/abs/2607.16799"
+    },
+    {
+      "text": "Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription",
+      "url": "https://arxiv.org/abs/2612.19422"
+    },
+    {
+      "text": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+      "url": "https://arxiv.org/abs/2612.50127"
+    },
+    {
+      "text": "E-PMQ: Expert-Guided Post-Merge Quantization with Merged-Weight Anchoring",
+      "url": "https://arxiv.org/abs/2605.16882"
+    },
+    {
+      "text": "Overcoming Stiffness Barriers in Neural ODE Training",
+      "url": "https://arxiv.org/abs/2612.50038"
     },
     {
       "text": "Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs",
       "url": "https://arxiv.org/abs/2612.50393"
-    },
-    {
-      "text": "Gaia: Stress-Testing Programmatic Policies via Active Environment Shaping",
-      "url": "https://arxiv.org/abs/2612.50346"
-    },
-    {
-      "text": "Peacodec: Automatic Compressor Discovery with AI",
-      "url": "https://arxiv.org/abs/2612.51042"
-    },
-    {
-      "text": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
-      "url": "https://arxiv.org/abs/2612.49213"
     }
   ],
   "rightColumn": [
     {
-      "text": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-      "url": "https://arxiv.org/abs/2612.49257"
+      "text": "Keeping Weak Signals in View: A Network-Based Approach to Text Mining for Foresight in Space Research",
+      "url": "https://arxiv.org/abs/2612.49400"
     },
     {
-      "text": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
-      "url": "https://arxiv.org/abs/2612.49295"
+      "text": "Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Flow Matching in Zero-Shot Text-to-Speech",
+      "url": "https://arxiv.org/abs/2605.09386"
     },
     {
-      "text": "Generalized Edit Flows Beyond Single-Token Edits",
-      "url": "https://arxiv.org/abs/2612.49356"
+      "text": "SOD: Step-wise On-policy Distillation for Small Language Model Agents",
+      "url": "https://arxiv.org/abs/2605.07725"
     },
     {
-      "text": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
-      "url": "https://arxiv.org/abs/2612.51113"
+      "text": "Marginal-Preserving Latent Coupling for Reconstructing Arousal Trajectories",
+      "url": "https://arxiv.org/abs/2612.50350"
     },
     {
-      "text": "Online Realizable Regression and Applications for ReLU Networks",
-      "url": "https://arxiv.org/abs/2602.19172"
+      "text": "X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning",
+      "url": "https://arxiv.org/abs/2605.05611"
     },
     {
-      "text": "Decision Boundaries and Selective Risk in Reasoning Verification",
-      "url": "https://arxiv.org/abs/2612.50972"
+      "text": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "url": "https://arxiv.org/abs/2612.49429"
     },
     {
-      "text": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
-      "url": "https://arxiv.org/abs/2612.49351"
+      "text": "ReBPE: Iteratively Improving the Internal Structure of a Structured Tokeniser by Mining its Internal Structure",
+      "url": "https://arxiv.org/abs/2612.49453"
     },
     {
-      "text": "The Colon Is Not the Cause: Calibration Text Formatting and Expert Pruning in OLMoE",
-      "url": "https://arxiv.org/abs/2602.17798"
+      "text": "Maximizing Rollout Informativeness under a Fixed Budget: A Submodular View of Tree Search for Tool-Use Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2605.05262"
     }
   ],
-  "lastUpdated": "2027-01-01T21:38:07Z"
+  "lastUpdated": "2027-01-02T00:52:23Z"
 }
