@@ -1,0 +1,135 @@
+{
+  "mainHeadline": {
+    "text": "My AI bingo card for 2027",
+    "url": "https://www.lesswrong.com/posts/GcoeSKJpyupGN5Thr/my-ai-bingo-card-for-2027"
+  },
+  "topStories": [
+    {
+      "text": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
+    {
+      "text": "2026 in AI predictions",
+      "url": "https://www.lesswrong.com/posts/deRQdDuuczMpaEuqG/2026-in-ai-predictions"
+    },
+    {
+      "text": "The 2026 AI safety contributions I like the most",
+      "url": "https://www.lesswrong.com/posts/hDbgFhLoZyNrrn5ER/the-2026-ai-safety-contributions-i-like-the-most"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Do LLMs think training hurts?",
+      "url": "https://www.lesswrong.com/posts/oLKJuWA7Ck3EAToSA/do-llms-think-training-hurts"
+    },
+    {
+      "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18665.jpg",
+        "alt": "SpaceX’s Grok 5 lands just behind Anthropic and OpenAI",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Aging is a ribosome disease",
+      "url": "https://www.lesswrong.com/posts/bPxwnD4Xg5TYzkdvW/aging-is-a-ribosome-disease"
+    },
+    {
+      "text": "My notes on China's AI draft bill: positive steps but not a panacea",
+      "url": "https://www.lesswrong.com/posts/y5CocyC4KYfk6y3q8/my-notes-on-china-s-ai-draft-bill-positive-steps-but-not-a"
+    },
+    {
+      "text": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
+      "url": "https://dailyai.com/2027/01/anthropic-confirms-claude-chat-titles-sift/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18669.jpg",
+        "alt": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "text": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
+      "url": "https://arxiv.org/abs/2612.50306"
+    },
+    {
+      "text": "Penny Wise, Pixel Foolish: Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",
+      "url": "https://arxiv.org/abs/2604.16515"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Activation Programming for Reasoning Repair in Language Models",
+      "url": "https://arxiv.org/abs/2612.50108"
+    },
+    {
+      "text": "Pretrain the Editor: Towards Generalizable Action Editing for Robot Foundation Models",
+      "url": "https://arxiv.org/abs/2611.38517"
+    },
+    {
+      "text": "RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation",
+      "url": "https://arxiv.org/abs/2612.49958"
+    },
+    {
+      "text": "Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba",
+      "url": "https://arxiv.org/abs/2612.49810"
+    },
+    {
+      "text": "A Progressive Training Strategy for Embodied Vision-Language Models to Mitigate Spatio-Temporal Hallucinations",
+      "url": "https://arxiv.org/abs/2604.10506"
+    },
+    {
+      "text": "TFRBench: A Reasoning Benchmark for Evaluating Forecasting Systems",
+      "url": "https://arxiv.org/abs/2604.05364"
+    },
+    {
+      "text": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+      "url": "https://arxiv.org/abs/2612.50030"
+    },
+    {
+      "text": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.50045"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "url": "https://arxiv.org/abs/2612.49429"
+    },
+    {
+      "text": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+      "url": "https://arxiv.org/abs/2612.50264"
+    },
+    {
+      "text": "Cross-modal drifting",
+      "url": "https://arxiv.org/abs/2612.50266"
+    },
+    {
+      "text": "Coordinated Humanoid Manipulation with Choice Policies",
+      "url": "https://arxiv.org/abs/2512.25072"
+    },
+    {
+      "text": "DIVER-1: Scaling Intracranial EEG Foundation Models for Transferable Representations",
+      "url": "https://arxiv.org/abs/2512.19097"
+    },
+    {
+      "text": "Two Vectors per Token: Exact Gradient Accumulation for Mixture-of-Experts",
+      "url": "https://arxiv.org/abs/2612.50278"
+    },
+    {
+      "text": "ReBPE: Iteratively Improving the Internal Structure of a Structured Tokeniser by Mining its Internal Structure",
+      "url": "https://arxiv.org/abs/2612.49453"
+    },
+    {
+      "text": "EchoAlign: Learning Personalized Style from Parts to Whole",
+      "url": "https://arxiv.org/abs/2612.50284"
+    }
+  ],
+  "lastUpdated": "2027-01-02T03:37:00Z"
+}
