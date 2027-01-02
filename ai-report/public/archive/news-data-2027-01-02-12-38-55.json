@@ -1,0 +1,129 @@
+{
+  "mainHeadline": {
+    "text": "My AI bingo card for 2027",
+    "url": "https://www.lesswrong.com/posts/GcoeSKJpyupGN5Thr/my-ai-bingo-card-for-2027"
+  },
+  "topStories": [
+    {
+      "text": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
+    {
+      "text": "How I Survived the AI Apocalypse",
+      "url": "https://www.lesswrong.com/posts/wuRbRNX5ntLEPPid8/how-i-survived-the-ai-apocalypse"
+    },
+    {
+      "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
+      "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
+      "image": {
+        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18665.jpg",
+        "alt": "SpaceX’s Grok 5 lands just behind Anthropic and OpenAI",
+        "width": 600,
+        "height": 400
+      }
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Sample Blog Post",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "text": "Beliefs and position going into 2027",
+      "url": "https://www.lesswrong.com/posts/Ry4CakLnY6Q6ckFLB/beliefs-and-position-going-into-2027"
+    },
+    {
+      "text": "Our other image problem: We need better pictures",
+      "url": "https://www.lesswrong.com/posts/acYMEDJPvvEcyFKNQ/our-other-image-problem-we-need-better-pictures"
+    },
+    {
+      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.42560"
+    },
+    {
+      "text": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+      "url": "https://arxiv.org/abs/2612.49254"
+    },
+    {
+      "text": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
+      "url": "https://arxiv.org/abs/2612.50306"
+    },
+    {
+      "text": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
+      "url": "https://arxiv.org/abs/2612.50053"
+    },
+    {
+      "text": "Penny Wise, Pixel Foolish: Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",
+      "url": "https://arxiv.org/abs/2604.16515"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+      "url": "https://arxiv.org/abs/2612.49238"
+    },
+    {
+      "text": "EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming",
+      "url": "https://arxiv.org/abs/2611.16728"
+    },
+    {
+      "text": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247"
+    },
+    {
+      "text": "Stochastic Kernel Mode Decomposition: Information, Uncertainty, and Conditional Regime Inference",
+      "url": "https://arxiv.org/abs/2611.16874"
+    },
+    {
+      "text": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models",
+      "url": "https://arxiv.org/abs/2612.50494"
+    },
+    {
+      "text": "SimMTM: A Simple Pre-Training Framework for Masked Time-Series Modeling",
+      "url": "https://arxiv.org/abs/2302.00861"
+    },
+    {
+      "text": "TimeSiam: A Pre-Training Framework for Siamese Time-Series Modeling",
+      "url": "https://arxiv.org/abs/2402.02475"
+    },
+    {
+      "text": "MeshPrior: Training-Time 3D Supervision for Photorealistic Generation",
+      "url": "https://arxiv.org/abs/2612.41529"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization",
+      "url": "https://arxiv.org/abs/2405.18642"
+    },
+    {
+      "text": "Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks",
+      "url": "https://arxiv.org/abs/2612.50257"
+    },
+    {
+      "text": "Sufficient Conditions for the Identifiability of Exponential-Family Recognition-Parametrised Models",
+      "url": "https://arxiv.org/abs/2612.49199"
+    },
+    {
+      "text": "ReCarve: Exact Unlearning When Shards Are Carved from the Data",
+      "url": "https://arxiv.org/abs/2612.50250"
+    },
+    {
+      "text": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257"
+    },
+    {
+      "text": "FennecLens: Open Estimation of Age, Sex, Height and Weight from CT",
+      "url": "https://arxiv.org/abs/2612.31303"
+    },
+    {
+      "text": "Best-arm identification from pooled counts with imperfect matching",
+      "url": "https://arxiv.org/abs/2612.49275"
+    },
+    {
+      "text": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351"
+    }
+  ],
+  "lastUpdated": "2027-01-02T12:38:55Z"
+}
