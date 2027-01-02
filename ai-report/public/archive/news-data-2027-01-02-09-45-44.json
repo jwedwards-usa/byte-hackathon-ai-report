@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "My AI bingo card for 2027",
+    "url": "https://www.lesswrong.com/posts/GcoeSKJpyupGN5Thr/my-ai-bingo-card-for-2027"
+  },
+  "topStories": [
+    {
+      "text": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
+    {
+      "text": "2026 in AI predictions",
+      "url": "https://www.lesswrong.com/posts/deRQdDuuczMpaEuqG/2026-in-ai-predictions"
+    },
+    {
+      "text": "How I Survived the AI Apocalypse",
+      "url": "https://www.lesswrong.com/posts/wuRbRNX5ntLEPPid8/how-i-survived-the-ai-apocalypse"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "Our other image problem: We need better pictures",
+      "url": "https://www.lesswrong.com/posts/acYMEDJPvvEcyFKNQ/our-other-image-problem-we-need-better-pictures"
+    },
+    {
+      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.42560"
+    },
+    {
+      "text": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
+      "url": "https://arxiv.org/abs/2612.50306"
+    },
+    {
+      "text": "Penny Wise, Pixel Foolish: Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",
+      "url": "https://arxiv.org/abs/2604.16515"
+    },
+    {
+      "text": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
+      "url": "https://arxiv.org/abs/2609.11211"
+    },
+    {
+      "text": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+      "url": "https://arxiv.org/abs/2612.49254"
+    },
+    {
+      "text": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
+      "url": "https://arxiv.org/abs/2612.50053"
+    },
+    {
+      "text": "Failed Jailbreaks Can Still Break Your LLM",
+      "url": "https://arxiv.org/abs/2612.49454"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+      "url": "https://arxiv.org/abs/2612.50030"
+    },
+    {
+      "text": "The geometry of an uncertain future sets the cost of common ground",
+      "url": "https://arxiv.org/abs/2612.50617"
+    },
+    {
+      "text": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.50045"
+    },
+    {
+      "text": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+      "url": "https://arxiv.org/abs/2612.50434"
+    },
+    {
+      "text": "Domo: Scaffolding Routine Management for Children with ADHD through AI-mediated Child-Parent Collaboration on Planning, Tracking, and Reflection",
+      "url": "https://arxiv.org/abs/2612.40436"
+    },
+    {
+      "text": "Agent Personas Shift Allocation Decisions About People: A Detail Shared with One Candidate Can Outweigh Merit",
+      "url": "https://arxiv.org/abs/2605.28114"
+    },
+    {
+      "text": "Estimating and Certifying an LLM Judge's Order-Averaged Winner",
+      "url": "https://arxiv.org/abs/2612.49882"
+    },
+    {
+      "text": "How Bregman Divergences Shape Shampoo",
+      "url": "https://arxiv.org/abs/2610.08534"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "Relative Weight Allocation: A New Paradigm for Expressivity Analysis",
+      "url": "https://arxiv.org/abs/2612.43413"
+    },
+    {
+      "text": "Teaching Coding Agents Engineering Judgment",
+      "url": "https://arxiv.org/abs/2612.42393"
+    },
+    {
+      "text": "MV-JEPA: A World Model for Planning across Observation Conditions",
+      "url": "https://arxiv.org/abs/2612.39254"
+    },
+    {
+      "text": "Intermediate-Goal-Informed Scorer for Long-Horizon Goal-Conditioned RL",
+      "url": "https://arxiv.org/abs/2612.49737"
+    },
+    {
+      "text": "GP-JEPA: Probabilistic World Models under Partial Observability",
+      "url": "https://arxiv.org/abs/2612.36031"
+    },
+    {
+      "text": "Folds Under Covariate Shift: Sharp Rates for Importance-Weighted Cross-Validation",
+      "url": "https://arxiv.org/abs/2612.32757"
+    },
+    {
+      "text": "Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety",
+      "url": "https://arxiv.org/abs/2612.49823"
+    },
+    {
+      "text": "DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval",
+      "url": "https://arxiv.org/abs/2612.49871"
+    }
+  ],
+  "lastUpdated": "2027-01-02T09:45:44Z"
+}

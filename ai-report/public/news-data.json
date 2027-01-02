@@ -9,22 +9,30 @@
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     },
     {
-      "text": "The 2026 AI safety contributions I like the most",
-      "url": "https://www.lesswrong.com/posts/hDbgFhLoZyNrrn5ER/the-2026-ai-safety-contributions-i-like-the-most"
-    },
-    {
       "text": "2026 in AI predictions",
       "url": "https://www.lesswrong.com/posts/deRQdDuuczMpaEuqG/2026-in-ai-predictions"
+    },
+    {
+      "text": "How I Survived the AI Apocalypse",
+      "url": "https://www.lesswrong.com/posts/wuRbRNX5ntLEPPid8/how-i-survived-the-ai-apocalypse"
     }
   ],
   "leftColumn": [
+    {
+      "text": "Our other image problem: We need better pictures",
+      "url": "https://www.lesswrong.com/posts/acYMEDJPvvEcyFKNQ/our-other-image-problem-we-need-better-pictures"
+    },
+    {
+      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.42560"
+    },
     {
       "text": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
       "url": "https://arxiv.org/abs/2612.50306"
     },
     {
-      "text": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
-      "url": "https://arxiv.org/abs/2612.50053"
+      "text": "Penny Wise, Pixel Foolish: Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",
+      "url": "https://arxiv.org/abs/2604.16515"
     },
     {
       "text": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
@@ -35,89 +43,81 @@
       "url": "https://arxiv.org/abs/2612.49254"
     },
     {
-      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
-      "url": "https://arxiv.org/abs/2612.42560"
+      "text": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
+      "url": "https://arxiv.org/abs/2612.50053"
     },
     {
-      "text": "Penny Wise, Pixel Foolish: Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",
-      "url": "https://arxiv.org/abs/2604.16515"
-    },
-    {
-      "text": "Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs",
-      "url": "https://arxiv.org/abs/2612.49913"
-    },
-    {
-      "text": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
-      "url": "https://arxiv.org/abs/2612.49496"
+      "text": "Failed Jailbreaks Can Still Break Your LLM",
+      "url": "https://arxiv.org/abs/2612.49454"
     }
   ],
   "centerColumn": [
     {
-      "text": "Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion",
-      "url": "https://arxiv.org/abs/2612.50407"
-    },
-    {
-      "text": "Mine or Yours? Self-Other Confusion in Latent LLM Communication",
-      "url": "https://arxiv.org/abs/2610.33020"
-    },
-    {
-      "text": "How Much Is Left to Learn? Predicting Model Accuracy Beyond the Learning Curve",
-      "url": "https://arxiv.org/abs/2612.50236"
-    },
-    {
-      "text": "Peer-Predictive Self-Training for Language Model Reasoning",
-      "url": "https://arxiv.org/abs/2604.13356"
-    },
-    {
-      "text": "AutiHero: Engaging Parents in Creating Personalized, Multi-path Social Narratives for Autistic Children",
-      "url": "https://arxiv.org/abs/2509.17608"
-    },
-    {
-      "text": "Self-Indexing Attention for Compression-Compatible Sparse Long-Context LLM Inference",
-      "url": "https://arxiv.org/abs/2609.13205"
+      "text": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+      "url": "https://arxiv.org/abs/2612.50030"
     },
     {
       "text": "The geometry of an uncertain future sets the cost of common ground",
       "url": "https://arxiv.org/abs/2612.50617"
     },
     {
-      "text": "TimeSiam: A Pre-Training Framework for Siamese Time-Series Modeling",
-      "url": "https://arxiv.org/abs/2402.02475"
+      "text": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.50045"
+    },
+    {
+      "text": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+      "url": "https://arxiv.org/abs/2612.50434"
+    },
+    {
+      "text": "Domo: Scaffolding Routine Management for Children with ADHD through AI-mediated Child-Parent Collaboration on Planning, Tracking, and Reflection",
+      "url": "https://arxiv.org/abs/2612.40436"
+    },
+    {
+      "text": "Agent Personas Shift Allocation Decisions About People: A Detail Shared with One Candidate Can Outweigh Merit",
+      "url": "https://arxiv.org/abs/2605.28114"
+    },
+    {
+      "text": "Estimating and Certifying an LLM Judge's Order-Averaged Winner",
+      "url": "https://arxiv.org/abs/2612.49882"
+    },
+    {
+      "text": "How Bregman Divergences Shape Shampoo",
+      "url": "https://arxiv.org/abs/2610.08534"
     }
   ],
   "rightColumn": [
     {
-      "text": "DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval",
-      "url": "https://arxiv.org/abs/2612.49871"
+      "text": "Relative Weight Allocation: A New Paradigm for Expressivity Analysis",
+      "url": "https://arxiv.org/abs/2612.43413"
     },
     {
-      "text": "HiQ-CEEN: High-order causality-enforced evolutional networks with quasi-Newton optimization for long-time integration of PDEs",
-      "url": "https://arxiv.org/abs/2612.49831"
+      "text": "Teaching Coding Agents Engineering Judgment",
+      "url": "https://arxiv.org/abs/2612.42393"
     },
     {
-      "text": "Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety",
-      "url": "https://arxiv.org/abs/2612.49823"
-    },
-    {
-      "text": "Replay Boosting: Learning to Update Forecasts under Shared Shocks",
-      "url": "https://arxiv.org/abs/2612.49791"
-    },
-    {
-      "text": "Asymptotic (in)consistency of the method of mixtures and Bayesian plug-in betting",
-      "url": "https://arxiv.org/abs/2612.49406"
-    },
-    {
-      "text": "Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport",
-      "url": "https://arxiv.org/abs/2612.49772"
+      "text": "MV-JEPA: A World Model for Planning across Observation Conditions",
+      "url": "https://arxiv.org/abs/2612.39254"
     },
     {
       "text": "Intermediate-Goal-Informed Scorer for Long-Horizon Goal-Conditioned RL",
       "url": "https://arxiv.org/abs/2612.49737"
     },
     {
-      "text": "Functional ANOVA Regression with a Frozen Tabular Foundation Model",
-      "url": "https://arxiv.org/abs/2612.49434"
+      "text": "GP-JEPA: Probabilistic World Models under Partial Observability",
+      "url": "https://arxiv.org/abs/2612.36031"
+    },
+    {
+      "text": "Folds Under Covariate Shift: Sharp Rates for Importance-Weighted Cross-Validation",
+      "url": "https://arxiv.org/abs/2612.32757"
+    },
+    {
+      "text": "Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety",
+      "url": "https://arxiv.org/abs/2612.49823"
+    },
+    {
+      "text": "DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval",
+      "url": "https://arxiv.org/abs/2612.49871"
     }
   ],
-  "lastUpdated": "2027-01-02T06:40:38Z"
+  "lastUpdated": "2027-01-02T09:45:44Z"
 }
