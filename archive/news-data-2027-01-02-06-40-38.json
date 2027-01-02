@@ -1,0 +1,123 @@
+{
+  "mainHeadline": {
+    "text": "My AI bingo card for 2027",
+    "url": "https://www.lesswrong.com/posts/GcoeSKJpyupGN5Thr/my-ai-bingo-card-for-2027"
+  },
+  "topStories": [
+    {
+      "text": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
+    {
+      "text": "The 2026 AI safety contributions I like the most",
+      "url": "https://www.lesswrong.com/posts/hDbgFhLoZyNrrn5ER/the-2026-ai-safety-contributions-i-like-the-most"
+    },
+    {
+      "text": "2026 in AI predictions",
+      "url": "https://www.lesswrong.com/posts/deRQdDuuczMpaEuqG/2026-in-ai-predictions"
+    }
+  ],
+  "leftColumn": [
+    {
+      "text": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
+      "url": "https://arxiv.org/abs/2612.50306"
+    },
+    {
+      "text": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
+      "url": "https://arxiv.org/abs/2612.50053"
+    },
+    {
+      "text": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
+      "url": "https://arxiv.org/abs/2609.11211"
+    },
+    {
+      "text": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+      "url": "https://arxiv.org/abs/2612.49254"
+    },
+    {
+      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.42560"
+    },
+    {
+      "text": "Penny Wise, Pixel Foolish: Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",
+      "url": "https://arxiv.org/abs/2604.16515"
+    },
+    {
+      "text": "Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs",
+      "url": "https://arxiv.org/abs/2612.49913"
+    },
+    {
+      "text": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "url": "https://arxiv.org/abs/2612.49496"
+    }
+  ],
+  "centerColumn": [
+    {
+      "text": "Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion",
+      "url": "https://arxiv.org/abs/2612.50407"
+    },
+    {
+      "text": "Mine or Yours? Self-Other Confusion in Latent LLM Communication",
+      "url": "https://arxiv.org/abs/2610.33020"
+    },
+    {
+      "text": "How Much Is Left to Learn? Predicting Model Accuracy Beyond the Learning Curve",
+      "url": "https://arxiv.org/abs/2612.50236"
+    },
+    {
+      "text": "Peer-Predictive Self-Training for Language Model Reasoning",
+      "url": "https://arxiv.org/abs/2604.13356"
+    },
+    {
+      "text": "AutiHero: Engaging Parents in Creating Personalized, Multi-path Social Narratives for Autistic Children",
+      "url": "https://arxiv.org/abs/2509.17608"
+    },
+    {
+      "text": "Self-Indexing Attention for Compression-Compatible Sparse Long-Context LLM Inference",
+      "url": "https://arxiv.org/abs/2609.13205"
+    },
+    {
+      "text": "The geometry of an uncertain future sets the cost of common ground",
+      "url": "https://arxiv.org/abs/2612.50617"
+    },
+    {
+      "text": "TimeSiam: A Pre-Training Framework for Siamese Time-Series Modeling",
+      "url": "https://arxiv.org/abs/2402.02475"
+    }
+  ],
+  "rightColumn": [
+    {
+      "text": "DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval",
+      "url": "https://arxiv.org/abs/2612.49871"
+    },
+    {
+      "text": "HiQ-CEEN: High-order causality-enforced evolutional networks with quasi-Newton optimization for long-time integration of PDEs",
+      "url": "https://arxiv.org/abs/2612.49831"
+    },
+    {
+      "text": "Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety",
+      "url": "https://arxiv.org/abs/2612.49823"
+    },
+    {
+      "text": "Replay Boosting: Learning to Update Forecasts under Shared Shocks",
+      "url": "https://arxiv.org/abs/2612.49791"
+    },
+    {
+      "text": "Asymptotic (in)consistency of the method of mixtures and Bayesian plug-in betting",
+      "url": "https://arxiv.org/abs/2612.49406"
+    },
+    {
+      "text": "Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport",
+      "url": "https://arxiv.org/abs/2612.49772"
+    },
+    {
+      "text": "Intermediate-Goal-Informed Scorer for Long-Horizon Goal-Conditioned RL",
+      "url": "https://arxiv.org/abs/2612.49737"
+    },
+    {
+      "text": "Functional ANOVA Regression with a Frozen Tabular Foundation Model",
+      "url": "https://arxiv.org/abs/2612.49434"
+    }
+  ],
+  "lastUpdated": "2027-01-02T06:40:38Z"
+}
