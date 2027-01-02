@@ -9,127 +9,115 @@
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     },
     {
-      "text": "2026 in AI predictions",
-      "url": "https://www.lesswrong.com/posts/deRQdDuuczMpaEuqG/2026-in-ai-predictions"
-    },
-    {
       "text": "The 2026 AI safety contributions I like the most",
       "url": "https://www.lesswrong.com/posts/hDbgFhLoZyNrrn5ER/the-2026-ai-safety-contributions-i-like-the-most"
+    },
+    {
+      "text": "2026 in AI predictions",
+      "url": "https://www.lesswrong.com/posts/deRQdDuuczMpaEuqG/2026-in-ai-predictions"
     }
   ],
   "leftColumn": [
-    {
-      "text": "Do LLMs think training hurts?",
-      "url": "https://www.lesswrong.com/posts/oLKJuWA7Ck3EAToSA/do-llms-think-training-hurts"
-    },
-    {
-      "text": "SPACEX’S GROK 5 LANDS JUST BEHIND ANTHROPIC AND OPENAI",
-      "url": "https://dailyai.com/2026/12/spacex-grok-5-launch-artificial-analysis/",
-      "image": {
-        "src": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-18665.jpg",
-        "alt": "SpaceX’s Grok 5 lands just behind Anthropic and OpenAI",
-        "width": 600,
-        "height": 400
-      }
-    },
-    {
-      "text": "Sample Blog Post",
-      "url": "https://www.anthropic.com/news"
-    },
-    {
-      "text": "Aging is a ribosome disease",
-      "url": "https://www.lesswrong.com/posts/bPxwnD4Xg5TYzkdvW/aging-is-a-ribosome-disease"
-    },
-    {
-      "text": "My notes on China's AI draft bill: positive steps but not a panacea",
-      "url": "https://www.lesswrong.com/posts/y5CocyC4KYfk6y3q8/my-notes-on-china-s-ai-draft-bill-positive-steps-but-not-a"
-    },
-    {
-      "text": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
-      "url": "https://dailyai.com/2027/01/anthropic-confirms-claude-chat-titles-sift/",
-      "image": {
-        "src": "https://dailyai.com/wp-content/uploads/2027/01/dai-house-18669.jpg",
-        "alt": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
-        "width": 600,
-        "height": 400
-      }
-    },
     {
       "text": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
       "url": "https://arxiv.org/abs/2612.50306"
     },
     {
+      "text": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
+      "url": "https://arxiv.org/abs/2612.50053"
+    },
+    {
+      "text": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
+      "url": "https://arxiv.org/abs/2609.11211"
+    },
+    {
+      "text": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+      "url": "https://arxiv.org/abs/2612.49254"
+    },
+    {
+      "text": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.42560"
+    },
+    {
       "text": "Penny Wise, Pixel Foolish: Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",
       "url": "https://arxiv.org/abs/2604.16515"
+    },
+    {
+      "text": "Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs",
+      "url": "https://arxiv.org/abs/2612.49913"
+    },
+    {
+      "text": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "url": "https://arxiv.org/abs/2612.49496"
     }
   ],
   "centerColumn": [
     {
-      "text": "Activation Programming for Reasoning Repair in Language Models",
-      "url": "https://arxiv.org/abs/2612.50108"
+      "text": "Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion",
+      "url": "https://arxiv.org/abs/2612.50407"
     },
     {
-      "text": "Pretrain the Editor: Towards Generalizable Action Editing for Robot Foundation Models",
-      "url": "https://arxiv.org/abs/2611.38517"
+      "text": "Mine or Yours? Self-Other Confusion in Latent LLM Communication",
+      "url": "https://arxiv.org/abs/2610.33020"
     },
     {
-      "text": "RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation",
-      "url": "https://arxiv.org/abs/2612.49958"
+      "text": "How Much Is Left to Learn? Predicting Model Accuracy Beyond the Learning Curve",
+      "url": "https://arxiv.org/abs/2612.50236"
     },
     {
-      "text": "Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba",
-      "url": "https://arxiv.org/abs/2612.49810"
+      "text": "Peer-Predictive Self-Training for Language Model Reasoning",
+      "url": "https://arxiv.org/abs/2604.13356"
     },
     {
-      "text": "A Progressive Training Strategy for Embodied Vision-Language Models to Mitigate Spatio-Temporal Hallucinations",
-      "url": "https://arxiv.org/abs/2604.10506"
+      "text": "AutiHero: Engaging Parents in Creating Personalized, Multi-path Social Narratives for Autistic Children",
+      "url": "https://arxiv.org/abs/2509.17608"
     },
     {
-      "text": "TFRBench: A Reasoning Benchmark for Evaluating Forecasting Systems",
-      "url": "https://arxiv.org/abs/2604.05364"
+      "text": "Self-Indexing Attention for Compression-Compatible Sparse Long-Context LLM Inference",
+      "url": "https://arxiv.org/abs/2609.13205"
     },
     {
-      "text": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
-      "url": "https://arxiv.org/abs/2612.50030"
+      "text": "The geometry of an uncertain future sets the cost of common ground",
+      "url": "https://arxiv.org/abs/2612.50617"
     },
     {
-      "text": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
-      "url": "https://arxiv.org/abs/2612.50045"
+      "text": "TimeSiam: A Pre-Training Framework for Siamese Time-Series Modeling",
+      "url": "https://arxiv.org/abs/2402.02475"
     }
   ],
   "rightColumn": [
     {
-      "text": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
-      "url": "https://arxiv.org/abs/2612.49429"
+      "text": "DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval",
+      "url": "https://arxiv.org/abs/2612.49871"
     },
     {
-      "text": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
-      "url": "https://arxiv.org/abs/2612.50264"
+      "text": "HiQ-CEEN: High-order causality-enforced evolutional networks with quasi-Newton optimization for long-time integration of PDEs",
+      "url": "https://arxiv.org/abs/2612.49831"
     },
     {
-      "text": "Cross-modal drifting",
-      "url": "https://arxiv.org/abs/2612.50266"
+      "text": "Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety",
+      "url": "https://arxiv.org/abs/2612.49823"
     },
     {
-      "text": "Coordinated Humanoid Manipulation with Choice Policies",
-      "url": "https://arxiv.org/abs/2512.25072"
+      "text": "Replay Boosting: Learning to Update Forecasts under Shared Shocks",
+      "url": "https://arxiv.org/abs/2612.49791"
     },
     {
-      "text": "DIVER-1: Scaling Intracranial EEG Foundation Models for Transferable Representations",
-      "url": "https://arxiv.org/abs/2512.19097"
+      "text": "Asymptotic (in)consistency of the method of mixtures and Bayesian plug-in betting",
+      "url": "https://arxiv.org/abs/2612.49406"
     },
     {
-      "text": "Two Vectors per Token: Exact Gradient Accumulation for Mixture-of-Experts",
-      "url": "https://arxiv.org/abs/2612.50278"
+      "text": "Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport",
+      "url": "https://arxiv.org/abs/2612.49772"
     },
     {
-      "text": "ReBPE: Iteratively Improving the Internal Structure of a Structured Tokeniser by Mining its Internal Structure",
-      "url": "https://arxiv.org/abs/2612.49453"
+      "text": "Intermediate-Goal-Informed Scorer for Long-Horizon Goal-Conditioned RL",
+      "url": "https://arxiv.org/abs/2612.49737"
     },
     {
-      "text": "EchoAlign: Learning Personalized Style from Parts to Whole",
-      "url": "https://arxiv.org/abs/2612.50284"
+      "text": "Functional ANOVA Regression with a Frozen Tabular Foundation Model",
+      "url": "https://arxiv.org/abs/2612.49434"
     }
   ],
-  "lastUpdated": "2027-01-02T03:37:00Z"
+  "lastUpdated": "2027-01-02T06:40:38Z"
 }
